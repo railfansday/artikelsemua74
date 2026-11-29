@@ -150,13 +150,13 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-160989">I built my first RAG system two years ago. It cost me $400 in OpenAI API calls before I realized the team was querying the same 50 documents repeatedly. We were paying per token for retrieval over a static knowledge base. That's when it clicked-most RAG use cases don't need a frontier model in the cloud. They need a decent local model, a vector store that doesn't require a PhD to operate, and a framework that gets out of your way.</p>
-<p>If you've ever wanted to run a production-grade retrieval-augmented chatbot on your own infrastructure-on a laptop, a homelab server, or a single VPS-this is the stack I'd recommend in 2025: LangChain for orchestration, ChromaDB for vector storage, and Ollama for the LLM runtime. No API keys. No per-token billing. No data leaving your network.</p>
-<p>Let me walk you through building one end-to-end, including the parts most tutorials skip: chunking strategy, retrieval tuning, conversation memory, caching, monitoring, and Docker deployment. <span style="font-size:13px;">(Related: <a href="electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-161752.html" style="color:#2563eb; font-weight:600;">Electronics manufacturers set up memory 'war rooms' to ...</a>)</span></p>
+<p>If you've ever wanted to run a production-grade retrieval-augmented chatbot on your own infrastructure-on a laptop, a homelab server, or a single VPS-this is the stack I'd recommend in 2025: LangChain for orchestration, ChromaDB for vector storage, and Ollama for the LLM runtime. No API keys. No per-token billing. No data leaving your network. <span style="font-size:13px;">(Related: <a href="retrieval-augmented-generation-with-huggingface-transformers-and--173167.html" style="color:#2563eb; font-weight:600;">Retrieval Augmented Generation with Huggingface Transfo...</a>)</span></p>
+<p>Let me walk you through building one end-to-end, including the parts most tutorials skip: chunking strategy, retrieval tuning, conversation memory, caching, monitoring, and Docker deployment. <span style="font-size:13px;">(Related: <a href="breaking-simple-considerations-for-simple-people-building-fancy-n-173166.html" style="color:#2563eb; font-weight:600;">Breaking: Simple considerations for simple people build...</a>)</span></p>
 <p>For the LLM, I'll use Llama 3.1 8B through this guide. It's a solid default-small enough to run on a laptop, capable enough for most RAG tasks. If you have more RAM, swap in qwen2.5:14b or mistral-nemo and the code stays the same.</p>
 <p>Here's the request flow for our chatbot:.</p>
 <p>The pipeline is straightforward:.</p>
 <p>The ingestion pipeline (run separately) looks like:.</p>
-<p>Sources indicate that keep chroma_db/ on a persistent volume in production. Lose that directory and you'll re-embed your entire corpus, which for large datasets means hours of compute and a window where the chatbot returns zero results. <span style="font-size:13px;">(Related: <a href="f1-star-max-verstappen-played-40-hours-of-gta-6-before-winning-la-161780.html" style="color:#2563eb; font-weight:600;">F1 star Max Verstappen played 40 hours of GTA 6 before ...</a>)</span></p>
+<p>Sources indicate that keep chroma_db/ on a persistent volume in production. Lose that directory and you'll re-embed your entire corpus, which for large datasets means hours of compute and a window where the chatbot returns zero results.</p>
 <p>Install Ollama from ollama.com or via the install script:.</p>
 <p id="sec-mid-160989">Recent findings suggest that I prefer nomic-embed-text over OpenAI's text-embedding-3-small for local setups. It's a 137M parameter model, runs in milliseconds on CPU, and produces embeddings competitive with proprietary options on standard benchmarks. If you need multilingual support, swap in bge-m3.</p>
 <p>It has been revealed that embedding the same chunk twice is wasted compute. LangChain supports caching out of the box:.</p>
@@ -191,20 +191,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="this-week-in-pc-games-raise-a-psychedelic-baby-invent-terrible-fr-155056.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #155056. This week in PC games: Raise a psychedelic baby, invent terrible fresh religions, and run your own PC hardware business
+        <a href="this-week-in-pc-games-raise-a-psychedelic-baby-invent-terrible-ne-166478.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #166478. This week in PC games: Raise a psychedelic baby, invent terrible newly introduced religions, and run your own PC hardware business
         </a>
         
-        <a href="tech-report-florian-wirtzs-last-four-goals-sum-him-up-perfectly-n-151559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #151559. Tech Report: Florian Wirtz's last four goals sum him up perfectly - now Liverpool need to take this form into derby
+        <a href="tech-report-intel-and-hugging-face-partner-to-democratize-machine-173089.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #173089. Tech Report: Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration
         </a>
         
-        <a href="latest-update-i-love-youtube-on-tv-but-we-desperately-need-better-161720.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161720. Latest Update: I love YouTube on TV, but we desperately need better watchlist controls
+        <a href="build-a-hardware-diagnostic-log-with-vanilla-javascript-172908.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172908. Build a Hardware Diagnostic Log with Vanilla JavaScript
         </a>
         
-        <a href="breaking-suspected-poacher-electrocuted-to-death-by-his-own-trap--161718.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161718. Breaking: Suspected poacher electrocuted to death by his own trap as animals avoid it
+        <a href="personal-copilot-train-your-own-coding-assistant-172862.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172862. Personal Copilot: Train Your Own Coding Assistant
         </a>
         
     </div>

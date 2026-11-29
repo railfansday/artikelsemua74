@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-27T21:56:05.394285",
-  "totalArticles": 12475,
+  "generatedAt": "2026-11-29T07:37:34.853305",
+  "totalArticles": 12396,
   "categoryBreakdown": {
-    "General": 10243,
-    "AI & Tech": 960,
-    "Hardware & Chips": 196,
-    "EV & Auto": 198,
-    "Gadgets": 364,
-    "Business & Policy": 514
+    "General": 10241,
+    "AI & Tech": 936,
+    "Hardware & Chips": 187,
+    "Business & Policy": 471,
+    "Gadgets": 352,
+    "EV & Auto": 209
   },
   "topSources": {
     "Hugging Face": 918,
-    "Co": 894,
-    "Sciencedaily": 214,
+    "Co": 768,
+    "Sciencedaily": 215,
     "Eschoolnews": 200,
     "Cbssports": 173,
+    "Yahoo": 149,
     "Electrek": 148,
-    "Yahoo": 144,
     "Dw": 144,
-    "Dailymail": 135,
-    "Realworkfromanywhere": 123
+    "Dailymail": 139,
+    "Realworkfromanywhere": 120
   },
   "latestHeadlines": [
     {
-      "id": 161784,
-      "title": "Umamusume fans call out “shameless” knockoff packed with ads",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/umamusume-fans-call-out-shameless-knockoff-packed-with-ads-161784.html",
+      "id": 173180,
+      "title": "How to train a fresh language model from scratch using Transformers and Tokenizers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html",
       "category": "General"
     },
     {
-      "id": 161783,
-      "title": "Steam is pitting 10 years of Game of the Year winners against each other",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/steam-is-pitting-10-years-of-game-of-the-year-winners-against-eac-161783.html",
+      "id": 173179,
+      "title": "Breaking: How to generate text: using different decoding methods for language generation with Transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-how-to-generate-text-using-different-decoding-methods-fo-173179.html",
       "category": "General"
     },
     {
-      "id": 161782,
-      "title": "Scientists find “field” of washing machines in ocean during shipwreck hunt",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/scientists-find-field-of-washing-machines-in-ocean-during-shipwre-161782.html",
+      "id": 173178,
+      "title": "The Reformer - Pushing the limits of language modeling",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-173178.html",
       "category": "General"
     },
     {
-      "id": 161781,
-      "title": "CD Projekt Red says The Witcher 4 will be as big a leap as GTA 6 was from GTA 5",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/cd-projekt-red-says-the-witcher-4-will-be-as-big-a-leap-as-gta-6--161781.html",
+      "id": 173177,
+      "title": "Breaking: Block Sparse Matrices for Smaller and Faster Language Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html",
       "category": "General"
     },
     {
-      "id": 161780,
-      "title": "F1 star Max Verstappen played 40 hours of GTA 6 before winning Las Vegas grand prix",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/f1-star-max-verstappen-played-40-hours-of-gta-6-before-winning-la-161780.html",
+      "id": 173176,
+      "title": "Transformer-based Encoder-Decoder Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-173176.html",
       "category": "General"
     },
     {
-      "id": 161779,
-      "title": "GTA 6 players who used PS5 New Zealand trick are missing out on a stat buff",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/gta-6-players-who-used-ps5-new-zealand-trick-are-missing-out-on-a-161779.html",
+      "id": 173175,
+      "title": "Hyperparameter Search with Transformers and Ray Tune",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-173175.html",
       "category": "General"
     },
     {
-      "id": 161778,
-      "title": "Amazon responds after delivery drone smashes into garage “like a sick bird”",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/amazon-responds-after-delivery-drone-smashes-into-garage-like-a-s-161778.html",
+      "id": 173174,
+      "title": "Porting fairseq wmt19 translation system to transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-173174.html",
       "category": "General"
     },
     {
-      "id": 161777,
-      "title": "Among Us player & his mom reveal how they helped save kidnapped girl he met in-game",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/among-us-player-his-mom-reveal-how-they-helped-save-kidnapped-gir-161777.html",
+      "id": 173173,
+      "title": "Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-173173.html",
       "category": "General"
     },
     {
-      "id": 161776,
-      "title": "Tech Report: Over $60k raised for famous station cat after he suddenly falls ill",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-over-60k-raised-for-famous-station-cat-after-he-sudde-161776.html",
+      "id": 173172,
+      "title": "How we sped up transformer inference 100x for 🤗 API customers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-173172.html",
       "category": "General"
     },
     {
-      "id": 161775,
-      "title": "Breaking: GTA 6 devs reveal major gameplay features that didn’t make the final cut",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-gta-6-devs-reveal-major-gameplay-features-that-didnt-mak-161775.html",
+      "id": 173171,
+      "title": "Breaking: Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-predicting-and-detecting-failures-how-azure-strengthens--173171.html",
       "category": "General"
     }
   ]

@@ -150,12 +150,12 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-161000">Recent findings suggest that I'm Saathwik, founder of Saanora, and I'm building Mark. This post is a short setup guide for Mark 1x-27B, our latest model, using the OpenAI Python SDK you probably already have.</p>
-<p>Industry observers note that you can try the model in the browser with no signup at saanora.com. The rest of this article is about calling it from code. <span style="font-size:13px;">(Related: <a href="industry-news-which-samsung-folding-phone-is-right-for-you-galaxy-161749.html" style="color:#2563eb; font-weight:600;">Industry News: Which Samsung folding phone is right for...</a>)</span></p>
-<p>In a recent development, the API is OpenAI-compatible. Point the client at https://api.saanora.com/v1 and set the model to mark-1x-27b. Chat completions, streaming, tool calling, and image input all use the usual request shape. Context is 262K. You can set reasoning_effort to low, medium, or high. Medium is the default, and it is also how we ran the scores below.</p>
+<p>Industry observers note that you can try the model in the browser with no signup at saanora.com. The rest of this article is about calling it from code. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
+<p>In a recent development, the API is OpenAI-compatible. Point the client at https://api.saanora.com/v1 and set the model to mark-1x-27b. Chat completions, streaming, tool calling, and image input all use the usual request shape. Context is 262K. You can set reasoning_effort to low, medium, or high. Medium is the default, and it is also how we ran the scores below. <span style="font-size:13px;">(Related: <a href="leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-173173.html" style="color:#2563eb; font-weight:600;">Leveraging Pre-trained Language Model Checkpoints for E...</a>)</span></p>
 <p>Price is $0.10 per 1M input tokens and $0.60 per 1M output tokens, with free credit to start. Create a key in the API console and put it in SAANORA_API_KEY.</p>
 <p>Scores at medium effort: GPQA 84.7, level with the best open models its size; AIME25 86.7; HMMT Feb26 73.5. The longer write-up is on our blog.</p>
 <p id="sec-mid-161000">The answer is in choices[0].message.content.</p>
-<p>It has been revealed that the model's thinking comes back in a separate reasoning field, not mixed into the answer. Higher effort costs more time and more output tokens, so I use high for proofs, tricky bugs, and long intends, and leave the default alone for everyday questions. <span style="font-size:13px;">(Related: <a href="scientists-find-field-of-washing-machines-in-ocean-during-shipwre-161782.html" style="color:#2563eb; font-weight:600;">Scientists find “field” of washing machines in ocean du...</a>)</span></p>
+<p>It has been revealed that the model's thinking comes back in a separate reasoning field, not mixed into the answer. Higher effort costs more time and more output tokens, so I use high for proofs, tricky bugs, and long intends, and leave the default alone for everyday questions.</p>
 <p>max_tokens includes the reasoning and defaults to 32,768. If a hard problem may think for a long time, raise that budget and stream the response.</p>
 <p>The model scales down when no one is using it. After a quiet period, the first request can return 503 while it starts, which can take a few minutes. That request is not charged. The OpenAI SDK's built-in retry is usually not enough, so I retry until it answers:.</p>
 <p id="sec-end-161000">According to recent reports, if you try this in an editor extension, a coding agent, or a plain script, tell me what worked and what broke. I'm around in the comments.</p>
@@ -182,20 +182,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="umamusume-fans-call-out-shameless-knockoff-packed-with-ads-161784.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161784. Umamusume fans call out “shameless” knockoff packed with ads
+        <a href="getting-started-with-sentiment-analysis-using-python-173126.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #173126. Getting Started with Sentiment Analysis using Python
         </a>
         
-        <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-161673.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161673. Build Live Video Chat With WebRTC: From First Call to Production Debugging
+        <a href="student-ambassador-programs-call-for-applications-is-open-173102.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #173102. Student Ambassador Program’s call for applications is open!
         </a>
         
-        <a href="latest-update-new-openai-and-anthropic-models-sound-alarms-on-saf-161633.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161633. Latest Update: New OpenAI and Anthropic models sound alarms on safety and control, report
+        <a href="latest-update-from-openai-to-open-llms-with-messages-api-on-huggi-172822.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172822. Latest Update: From OpenAI to Open LLMs with Messages API on Hugging Face
         </a>
         
-        <a href="aws-weekly-roundup-amazon-bedrock-managed-agents-powered-by-opena-161361.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161361. AWS Weekly Roundup: Amazon Bedrock Managed Agents powered by OpenAI, Q3 service availability updates, Kiro workflows, and more (October 5, 2026)
+        <a href="license-to-call-introducing-transformers-agents-20-172769.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172769. License to Call: Introducing Transformers Agents 2.0
         </a>
         
     </div>

@@ -3,217 +3,235 @@
   <title>Portal Berita Interaktif - Atom Feed</title>
   <link href="https://railfansday.github.io/artikelsemua74/atom.xml" rel="self"/>
   <link href="https://railfansday.github.io/artikelsemua74/"/>
-  <updated>2026-11-27T21:55:57Z</updated>
+  <updated>2026-11-29T07:37:27Z</updated>
   <id>https://railfansday.github.io/artikelsemua74/</id>
   
   <entry>
-    <title>Umamusume fans call out “shameless” knockoff packed with ads</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/umamusume-fans-call-out-shameless-knockoff-packed-with-ads-161784.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/umamusume-fans-call-out-shameless-knockoff-packed-with-ads-161784.html</id>
-    <updated>2026-11-25T12:14:47Z</updated>
-    <summary>An Umamusume clone that uses artwork closely resembling the game’s popular horse girls and racing features has appeared on the Google Play Store, leaving the community wondering how it managed to slip through the net. From free browser games that com...</summary>
+    <title>How to train a fresh language model from scratch using Transformers and Tokenizers</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html</id>
+    <updated>2020-02-14T00:00:00Z</updated>
+    <summary>Over the past few months, we made several improvements to our transformers and tokenizers libraries, with the goal of making it easier than ever to train a upcoming language model from scratch. In a recent development, in this post we’ll demo how to ...</summary>
   </entry>
   <entry>
-    <title>Steam is pitting 10 years of Game of the Year winners against each other</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/steam-is-pitting-10-years-of-game-of-the-year-winners-against-eac-161783.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/steam-is-pitting-10-years-of-game-of-the-year-winners-against-eac-161783.html</id>
-    <updated>2026-11-25T13:06:44Z</updated>
-    <summary>Steam players will be able to vote for the best game of the past decade as Valve pits previous Game of the Year winners against each other in a latest award category. To celebrate the 10th anniversary of the Steam Awards, Valve has introduced a speci...</summary>
+    <title>Breaking: How to generate text: using different decoding methods for language generation with Transformers</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-how-to-generate-text-using-different-decoding-methods-fo-173179.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-how-to-generate-text-using-different-decoding-methods-fo-173179.html</id>
+    <updated>2020-03-01T00:00:00Z</updated>
+    <summary>Note: Edited on July 2023 with up-to-date references and examples. In recent years, there has been an increasing interest in open-ended
+language generation thanks to the rise of large transformer-based
+language models trained on millions of webpages,...</summary>
   </entry>
   <entry>
-    <title>Scientists find “field” of washing machines in ocean during shipwreck hunt</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/scientists-find-field-of-washing-machines-in-ocean-during-shipwre-161782.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/scientists-find-field-of-washing-machines-in-ocean-during-shipwre-161782.html</id>
-    <updated>2026-11-25T13:23:50Z</updated>
-    <summary>Scientists were left stunned after finding a “surreal” site of kitchen appliances at the bottom of the ocean, all while they thought it was part of a shipwreck. Oceans are, notoriously, one of the last places on Earth that haven’t been fully explored...</summary>
+    <title>The Reformer - Pushing the limits of language modeling</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-173178.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-173178.html</id>
+    <updated>2020-07-03T00:00:00Z</updated>
+    <summary>It has been revealed that the Reformer model as introduced by Kitaev, Kaiser et al. (2020) is one of the most memory-efficient transformer models for long sequence modeling as of today. Recently, long sequence modeling has experienced a surge of inte...</summary>
   </entry>
   <entry>
-    <title>CD Projekt Red says The Witcher 4 will be as big a leap as GTA 6 was from GTA 5</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/cd-projekt-red-says-the-witcher-4-will-be-as-big-a-leap-as-gta-6--161781.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/cd-projekt-red-says-the-witcher-4-will-be-as-big-a-leap-as-gta-6--161781.html</id>
-    <updated>2026-11-25T13:25:07Z</updated>
-    <summary>CD Projekt Red says the jump from The Witcher 3 to The Witcher 4 will be comparable to the one Rockstar made between GTA 5 and GTA 6, with improvements planned for nearly every part of the game. GTA 6’s launch has already drawn a reaction from CD Pro...</summary>
+    <title>Breaking: Block Sparse Matrices for Smaller and Faster Language Models</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html</id>
+    <updated>2020-09-10T00:00:00Z</updated>
+    <summary>In previous blog
+posts 
+we introduced sparse matrices and what they could do to improve neural networks. In a recent development, the basic assumption is that full dense layers are often overkill and can be pruned without a significant loss in precis...</summary>
   </entry>
   <entry>
-    <title>F1 star Max Verstappen played 40 hours of GTA 6 before winning Las Vegas grand prix</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/f1-star-max-verstappen-played-40-hours-of-gta-6-before-winning-la-161780.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/f1-star-max-verstappen-played-40-hours-of-gta-6-before-winning-la-161780.html</id>
-    <updated>2026-11-25T14:32:07Z</updated>
-    <summary>Formula 1 world champion Max Verstappen revealed he played 40 hours of Grand Theft Auto 6 ahead of his win at the Las Vegas Grand Prix. On November 19, after 13 years of waiting, Grand Theft Auto fans were finally able to jump into GTA 6. Rockstar Ga...</summary>
+    <title>Transformer-based Encoder-Decoder Models</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-173176.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-173176.html</id>
+    <updated>2020-10-10T00:00:00Z</updated>
+    <summary>The transformer-based encoder-decoder model was introduced by Vaswani
+et al. in the famous Attention is all you need
+paper and is today the de-facto
+standard encoder-decoder architecture in natural language processing
+(NLP). Recent findings suggest t...</summary>
   </entry>
   <entry>
-    <title>GTA 6 players who used PS5 New Zealand trick are missing out on a stat buff</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/gta-6-players-who-used-ps5-new-zealand-trick-are-missing-out-on-a-161779.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/gta-6-players-who-used-ps5-new-zealand-trick-are-missing-out-on-a-161779.html</id>
-    <updated>2026-11-25T14:57:21Z</updated>
-    <summary>GTA 6 players who used the Latest Zealand trick to play early on PS5 may have inadvertently purchased a censored version of the game that’s missing a useful stamina buff. With GTA 6 launching at midnight local time on November 19, impatient fans arou...</summary>
+    <title>Hyperparameter Search with Transformers and Ray Tune</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-173175.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-173175.html</id>
+    <updated>2020-11-02T00:00:00Z</updated>
+    <summary>With cutting edge research implementations, thousands of trained models easily accessible, the Hugging Face transformers library has become critical to the success and growth of natural language processing today. Sources indicate that for any machine...</summary>
   </entry>
   <entry>
-    <title>Amazon responds after delivery drone smashes into garage “like a sick bird”</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/amazon-responds-after-delivery-drone-smashes-into-garage-like-a-s-161778.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/amazon-responds-after-delivery-drone-smashes-into-garage-like-a-s-161778.html</id>
-    <updated>2026-11-25T15:32:09Z</updated>
-    <summary>Amazon has responded after one of its delivery drones crashed into a Michigan homeowner’s garage, prompting an investigation by the Federal Aviation Administration (FAA). The incident occurred on November 20 in Huntington Woods, Michigan, after a cou...</summary>
+    <title>Porting fairseq wmt19 translation system to transformers</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-173174.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-173174.html</id>
+    <updated>2020-11-03T00:00:00Z</updated>
+    <summary>This article is an attempt to document how fairseq wmt19 translation system was ported to transformers. I was looking for some interesting project to work on and Sam Shleifer suggested I work on porting a high quality translator. I read the short pap...</summary>
   </entry>
   <entry>
-    <title>Among Us player &amp; his mom reveal how they helped save kidnapped girl he met in-game</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/among-us-player-his-mom-reveal-how-they-helped-save-kidnapped-gir-161777.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/among-us-player-his-mom-reveal-how-they-helped-save-kidnapped-gir-161777.html</id>
-    <updated>2026-11-25T15:44:25Z</updated>
-    <summary>A 16-year-old boy has revealed how a chance encounter in Among Us led to him and his mother helping rescue a teenage girl who had allegedly been held captive for more than 500 days. Earlier in November, 17-year-old Kylie Arellano was rescued after se...</summary>
+    <title>Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-173173.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-173173.html</id>
+    <updated>2020-11-09T00:00:00Z</updated>
+    <summary>Transformer-based encoder-decoder models were proposed in Vaswani et
+al. (2017) and have recently
+experienced a surge of interest, e.g. Lewis et al. (2019), Raffel et al. (2019), Zhang et al. (2020), Zaheer et al. (2020), Yan et al. (2020). Sources i...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Over $60k raised for famous station cat after he suddenly falls ill</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-over-60k-raised-for-famous-station-cat-after-he-sudde-161776.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/tech-report-over-60k-raised-for-famous-station-cat-after-he-sudde-161776.html</id>
-    <updated>2026-11-25T16:16:18Z</updated>
-    <summary>Over $60,000 has been raised to help cover the vet bills of a beloved railway station cat in England after he suddenly fell ill. On November 23, a 12-year-old ginger cat known for greeting passengers at a train station in the UK was taken to the vet ...</summary>
+    <title>How we sped up transformer inference 100x for 🤗 API customers</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-173172.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-173172.html</id>
+    <updated>2021-01-18T00:00:00Z</updated>
+    <summary>In a recent development, 🤗 Transformers has become the default library for data scientists all around the world to explore state of the art NLP models and build new NLP features. With over 5,000 pre-trained and fine-tuned models available, in over 25...</summary>
   </entry>
   <entry>
-    <title>Breaking: GTA 6 devs reveal major gameplay features that didn’t make the final cut</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-gta-6-devs-reveal-major-gameplay-features-that-didnt-mak-161775.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-gta-6-devs-reveal-major-gameplay-features-that-didnt-mak-161775.html</id>
-    <updated>2026-11-25T16:59:28Z</updated>
-    <summary>Rockstar Games has revealed several features that were scrapped during the development of GTA 6, including activities that were available in previous Grand Theft Auto games. Recent findings suggest that after years of anticipation, GTA 6 has finally ...</summary>
+    <title>Breaking: Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-predicting-and-detecting-failures-how-azure-strengthens--173171.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-predicting-and-detecting-failures-how-azure-strengthens--173171.html</id>
+    <updated>2026-11-04T16:00:00Z</updated>
+    <summary>Azure Failure Prediction and Detection (AFPD) helps reduce interruptions by predicting hardware failures, moving eligible workloads, and notifying customers when action is needed. See what that means for SAP on Azure and other mission-critical worklo...</summary>
   </entry>
   <entry>
-    <title>Mechs vs Kaiju’s Ragdoll codes (November 2026)</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/mechs-vs-kaijus-ragdoll-codes-november-2026-161774.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/mechs-vs-kaijus-ragdoll-codes-november-2026-161774.html</id>
-    <updated>2026-11-25T17:55:43Z</updated>
-    <summary>It has been revealed that A kaiju’s size isn’t much of an advantage when a giant robot can grab it by the legs and throw it into a building. That’s the kind of destruction you’re signing up for in Roblox Mechs vs Kaiju’s Ragdoll, where codes can help...</summary>
+    <title>Fit More and Train Faster With ZeRO via DeepSpeed and FairScale</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-173170.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-173170.html</id>
+    <updated>2021-01-19T00:00:00Z</updated>
+    <summary>A guest blog post by Hugging Face fellow Stas Bekman. As recent Machine Learning models have been growing much faster than the amount of GPU memory added to newly released cards, many users are unable to train or even just load some of those huge mod...</summary>
   </entry>
   <entry>
-    <title>This newly introduced chip survives 1300°F (700°C) and could change AI forever</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/this-newly-introduced-chip-survives-1300f-700c-and-could-change-a-161773.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/this-newly-introduced-chip-survives-1300f-700c-and-could-change-a-161773.html</id>
-    <updated>2026-04-07T05:32:38Z</updated>
-    <summary>Modern electronics power everything from smartphones to satellites, but they all share a major limitation. Heat. Once temperatures climb above roughly 200 degrees Celsius, most devices begin to break down. For decades, this thermal barrier has been o...</summary>
+    <title>Faster TensorFlow models in Hugging Face Transformers</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/faster-tensorflow-models-in-hugging-face-transformers-173169.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/faster-tensorflow-models-in-hugging-face-transformers-173169.html</id>
+    <updated>2021-01-26T00:00:00Z</updated>
+    <summary>Sources indicate that in the last few months, the Hugging Face team has been working hard on improving Transformers’ TensorFlow models to make them more robust and faster. The recent improvements are mainly focused on two aspects:. In a recent develo...</summary>
   </entry>
   <entry>
-    <title>This website has GTA 6 fans queuing for hours to take over a stranger’s PS5 and play for free</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/this-website-has-gta-6-fans-queuing-for-hours-to-take-over-a-stra-161772.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/this-website-has-gta-6-fans-queuing-for-hours-to-take-over-a-stra-161772.html</id>
-    <updated>2026-11-25T19:40:03Z</updated>
-    <summary>A GTA 6 player has created a website that allows anyone to play Rockstar Games’ latest release for free by remotely taking control of their PS5. While GTA 6 is currently available on PS5 and Xbox Series X/S, those without either console have been lef...</summary>
+    <title>Breaking: Hugging Face on PyTorch / XLA TPUs</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-hugging-face-on-pytorch-xla-tpus-173168.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-hugging-face-on-pytorch-xla-tpus-173168.html</id>
+    <updated>2021-02-09T00:00:00Z</updated>
+    <summary>Recent findings suggest that the PyTorch-TPU project originated as a collaborative effort between the Facebook PyTorch and Google TPU teams and officially introduced at the 2019 PyTorch Developer Conference 2019. Since then, we’ve worked with the Hug...</summary>
   </entry>
   <entry>
-    <title>Latest Update: This latest chip could slash data center energy waste</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/latest-update-this-latest-chip-could-slash-data-center-energy-was-161771.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/latest-update-this-latest-chip-could-slash-data-center-energy-was-161771.html</id>
-    <updated>2026-04-10T12:45:22Z</updated>
-    <summary>As data centers consume more energy to support growing digital demands, engineers at the University of California San Diego have introduced a new chip design that could make powering graphics processing units (GPUs) more efficient. The innovation foc...</summary>
+    <title>Retrieval Augmented Generation with Huggingface Transformers and Ray</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/retrieval-augmented-generation-with-huggingface-transformers-and--173167.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/retrieval-augmented-generation-with-huggingface-transformers-and--173167.html</id>
+    <updated>2021-02-10T00:00:00Z</updated>
+    <summary>Huggingface Transformers recently added the Retrieval Augmented Generation (RAG) model, a new NLP architecture that leverages external documents (like Wikipedia) to augment its knowledge and achieve state of the art results on knowledge-intensive tas...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Uber Eats driver saves elderly woman after hearing cries for help behind front door</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/latest-update-uber-eats-driver-saves-elderly-woman-after-hearing--161770.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/latest-update-uber-eats-driver-saves-elderly-woman-after-hearing--161770.html</id>
-    <updated>2026-11-25T20:46:28Z</updated>
-    <summary>An Uber Eats driver in Massachusetts helped save an elderly woman after hearing her faint cries for help while attempting to complete a delivery. Brandon McSorley had started delivering orders through Uber Eats to earn extra money ahead of the holida...</summary>
+    <title>Breaking: Simple considerations for simple people building fancy neural networks</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-simple-considerations-for-simple-people-building-fancy-n-173166.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-simple-considerations-for-simple-people-building-fancy-n-173166.html</id>
+    <updated>2021-02-25T00:00:00Z</updated>
+    <summary>According to recent reports, photo by Henry &amp; Co. on Unsplash. As machine learning continues penetrating all aspects of the industry, neural networks have never been so hyped. For instance, models like GPT-3 have been all over social media in the pas...</summary>
   </entry>
   <entry>
-    <title>PETA demands Nvidia boss Jensen Huang replace iconic leather jacket with vegan one made from olives</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/peta-demands-nvidia-boss-jensen-huang-replace-iconic-leather-jack-161769.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/peta-demands-nvidia-boss-jensen-huang-replace-iconic-leather-jack-161769.html</id>
-    <updated>2026-11-25T20:49:28Z</updated>
-    <summary>Animal rights organization PETA is urging Nvidia CEO Jensen Huang to ditch his iconic black leather jacket, even sending the billionaire an $875 vegan alternative made from olive waste. Much like Steve Jobs with his black turtlenecks and Mark Zuckerb...</summary>
+    <title>Breaking: Hugging Face Reads, Feb. 2021 - Long-range Transformers</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-hugging-face-reads-feb-2021-long-range-transformers-173165.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-hugging-face-reads-feb-2021-long-range-transformers-173165.html</id>
+    <updated>2021-03-09T00:00:00Z</updated>
+    <summary>Co-written by Teven Le Scao, Patrick Von Platen, Suraj Patil, Yacine Jernite and Victor Sanh. Each month, we will choose a topic to focus on, reading a set of four papers recently published on the subject. We will then write a short blog post summari...</summary>
   </entry>
   <entry>
-    <title>“Giant superatoms” could finally solve quantum computing’s biggest problem</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/giant-superatoms-could-finally-solve-quantum-computings-biggest-p-161768.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/giant-superatoms-could-finally-solve-quantum-computings-biggest-p-161768.html</id>
-    <updated>2026-04-13T12:38:46Z</updated>
-    <summary>Researchers at Chalmers University of Technology in Sweden have introduced a new theoretical design for quantum systems based on what they call "giant superatoms." This concept offers a fresh way to protect, control, and share quantum information, po...</summary>
+    <title>Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/fine-tune-wav2vec2-for-english-asr-in-hugging-face-with-transform-173164.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/fine-tune-wav2vec2-for-english-asr-in-hugging-face-with-transform-173164.html</id>
+    <updated>2021-03-12T00:00:00Z</updated>
+    <summary>Wav2Vec2 is a pretrained model for Automatic Speech Recognition (ASR)
+and was released in September
+2020
+by Alexei Baevski, Michael Auli, and Alex Conneau. In a recent development, using a novel contrastive pretraining objective, Wav2Vec2 learns
+powe...</summary>
   </entry>
   <entry>
-    <title>Dummy Lab codes (November 2026)</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/dummy-lab-codes-november-2026-161767.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/dummy-lab-codes-november-2026-161767.html</id>
-    <updated>2026-11-26T08:28:22Z</updated>
-    <summary>According to recent reports, roblox Dummy Lab’s most interesting feature comes after the impact: switch to X-ray and inspect exactly what happened to your crash-test dummy. Its codes can put extra Cash, Tokens, and Knockouts into your account, giving...</summary>
+    <title>My Journey to a serverless transformers pipeline on Google Cloud</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-173163.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-173163.html</id>
+    <updated>2021-03-18T00:00:00Z</updated>
+    <summary>Recent findings suggest that this article will discuss my journey to deploy the transformers sentiment-analysis pipeline on Google Cloud. We will start with a quick introduction to transformers and then move to the technical part of the implementatio...</summary>
   </entry>
   <entry>
-    <title>Breaking: This simple change stops robot swarms from getting stuck</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-this-simple-change-stops-robot-swarms-from-getting-stuck-161766.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-this-simple-change-stops-robot-swarms-from-getting-stuck-161766.html</id>
-    <updated>2026-04-15T07:45:51Z</updated>
-    <summary>Imagine a swarm of robots rushing to complete an urgent job, such as cleaning up an oil spill or assembling complex machinery. At first, adding more robots speeds things up. But after a certain point, the space becomes crowded, robots start interferi...</summary>
+    <title>The Partnership: Amazon SageMaker and Hugging Face</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/the-partnership-amazon-sagemaker-and-hugging-face-173162.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/the-partnership-amazon-sagemaker-and-hugging-face-173162.html</id>
+    <updated>2021-03-23T00:00:00Z</updated>
+    <summary>Today, we announce a strategic partnership between Hugging Face and Amazon to make it easier for companies to leverage State of the Art Machine Learning models, and ship cutting-edge NLP features faster. Through this partnership, Hugging Face is leve...</summary>
   </entry>
   <entry>
-    <title>103-year-old grandmother competing in Tekken 8 tournament but doesn’t actually want to win</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/103-year-old-grandmother-competing-in-tekken-8-tournament-but-doe-161765.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/103-year-old-grandmother-competing-in-tekken-8-tournament-but-doe-161765.html</id>
-    <updated>2026-11-26T10:06:09Z</updated>
-    <summary>A 103-year-old gaming grandmother is taking part in a Tekken tournament, with one of her closest rivals also being 95 years old. It has been revealed that even though gaming, and especially esports, are seen as a hobby for the younger generation, the...</summary>
+    <title>Understanding BigBird's Block Sparse Attention</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/understanding-bigbirds-block-sparse-attention-173161.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/understanding-bigbirds-block-sparse-attention-173161.html</id>
+    <updated>2021-03-31T00:00:00Z</updated>
+    <summary>Transformer-based models have shown to be very useful for many NLP tasks. However, a major limitation of transformers-based models is its O(n2)O(n^2)O(n2) time &amp; memory complexity (where nnn is sequence length). Hence, it's computationally very expen...</summary>
   </entry>
   <entry>
-    <title>Quantum AI just got shockingly good at predicting chaos</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/quantum-ai-just-got-shockingly-good-at-predicting-chaos-161764.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/quantum-ai-just-got-shockingly-good-at-predicting-chaos-161764.html</id>
-    <updated>2026-04-18T03:51:09Z</updated>
-    <summary>A fresh study led by researchers at UCL (University College London) shows that combining quantum computing with artificial intelligence can significantly improve predictions of complex physical systems over long periods. The hybrid approach outperfor...</summary>
+    <title>Distributed Training: Train BART/T5 for Summarization using 🤗 Transformers and Amazon SageMaker</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/distributed-training-train-bartt5-for-summarization-using-transfo-173160.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/distributed-training-train-bartt5-for-summarization-using-transfo-173160.html</id>
+    <updated>2021-04-08T00:00:00Z</updated>
+    <summary>In case you missed it: on March 25th we announced a collaboration with Amazon SageMaker to make it easier to create State-of-the-Art Machine Learning models, and ship cutting-edge NLP features faster. Together with the SageMaker team, we built 🤗  Tra...</summary>
   </entry>
   <entry>
-    <title>Japan expands AI piracy hunt after finding pirated manga on 94% of flagged sites</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/japan-expands-ai-piracy-hunt-after-finding-pirated-manga-on-94-of-161763.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/japan-expands-ai-piracy-hunt-after-finding-pirated-manga-on-94-of-161763.html</id>
-    <updated>2026-11-26T10:36:52Z</updated>
-    <summary>Japan is expanding its AI crackdown on manga and anime piracy overseas after testing a system that can find websites hosting unauthorized copies. Recent findings suggest that on November 24, The Yomiuri Shimbun reported that Japan’s Agency for Cultur...</summary>
+    <title>Introducing 🤗 Accelerate</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/introducing-accelerate-173159.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/introducing-accelerate-173159.html</id>
+    <updated>2021-04-16T00:00:00Z</updated>
+    <summary>Run your raw PyTorch training scripts on any kind of device. Most high-level libraries above PyTorch provide support for distributed training and mixed precision, but the abstraction they introduce require a user to learn a new API if they want to cu...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Think AI "knows" what it’s doing? Scientists say think again</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/latest-update-think-ai-knows-what-its-doing-scientists-say-think--161762.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/latest-update-think-ai-knows-what-its-doing-scientists-say-think--161762.html</id>
-    <updated>2026-04-19T08:02:23Z</updated>
-    <summary>Think, know, understand, remember. These are everyday words people use to describe what goes on in the human mind. But when those same terms are applied to artificial intelligence, they can unintentionally make machines seem more human than they real...</summary>
+    <title>Breaking: Scaling-up BERT Inference on CPU (Part 1)</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/breaking-scaling-up-bert-inference-on-cpu-part-1-173158.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/breaking-scaling-up-bert-inference-on-cpu-part-1-173158.html</id>
+    <updated>2021-04-20T00:00:00Z</updated>
+    <summary>Back in October 2019, my colleague Lysandre Debut published a comprehensive (at the time) inference performance 
+benchmarking blog (1). Since then, 🤗 transformers (2) welcomed a tremendous number
+of new architectures and thousands of new models were ...</summary>
   </entry>
   <entry>
-    <title>GTA 6 made real gyms empty out as players chose in-game workouts instead</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/gta-6-made-real-gyms-empty-out-as-players-chose-in-game-workouts--161761.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/gta-6-made-real-gyms-empty-out-as-players-chose-in-game-workouts--161761.html</id>
-    <updated>2026-11-26T11:07:32Z</updated>
-    <summary>Grand Theft Auto 6 caused a pretty massive drop in real-life gym workouts, with new data revealing just how much people focused on working out in-game instead. On November 19, Grand Theft Auto fans finally got to get their hands on GTA 6, rapidly div...</summary>
+    <title>Industry News: Using &amp; Mixing Hugging Face Models with Gradio 2.0</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/industry-news-using-mixing-hugging-face-models-with-gradio-20-173157.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/industry-news-using-mixing-hugging-face-models-with-gradio-20-173157.html</id>
+    <updated>2021-05-25T00:00:00Z</updated>
+    <summary>According to recent reports, the Hugging Face Model Hub has more than 10,000 machine learning models submitted by people. You’ll find all kinds of natural language processing models that, for example, translate between Finnish and English or recogniz...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Artificial neurons successfully communicate with living brain cells</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-artificial-neurons-successfully-communicate-with-livi-161760.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/tech-report-artificial-neurons-successfully-communicate-with-livi-161760.html</id>
-    <updated>2026-04-18T07:32:36Z</updated>
-    <summary>Engineers at Northwestern University have created printed artificial neurons that go beyond imitation and can directly interact with real brain cells. These flexible, low-cost devices produce electrical signals that closely resemble those generated b...</summary>
+    <title>Tech Report: Few-shot learning in practice: GPT-Neo and the 🤗 Accelerated Inference API</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-few-shot-learning-in-practice-gpt-neo-and-the-acceler-173156.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/tech-report-few-shot-learning-in-practice-gpt-neo-and-the-acceler-173156.html</id>
+    <updated>2021-06-03T00:00:00Z</updated>
+    <summary>In many Machine Learning applications, the amount of available labeled data is a barrier to producing a high-performing model. The latest developments in NLP show that you can overcome this limitation by providing a few examples at inference time wit...</summary>
   </entry>
   <entry>
-    <title>Runaway horse visits McDonald’s before leading police on neighborhood chase</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/runaway-horse-visits-mcdonalds-before-leading-police-on-neighborh-161759.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/runaway-horse-visits-mcdonalds-before-leading-police-on-neighborh-161759.html</id>
-    <updated>2026-11-26T11:42:17Z</updated>
-    <summary>A runaway horse in Virginia made an unexpected trip to McDonald’s before leading police on a chase through a residential neighborhood. On November 17, police in Colonial Heights were called to a McDonald’s after a horse named Rolo was spotted wanderi...</summary>
+    <title>Latest Update: Sentence Transformers in the Hugging Face Hub</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/latest-update-sentence-transformers-in-the-hugging-face-hub-173155.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/latest-update-sentence-transformers-in-the-hugging-face-hub-173155.html</id>
+    <updated>2021-06-28T00:00:00Z</updated>
+    <summary>According to recent reports, over the past few weeks, we've built collaborations with many Open Source frameworks in the machine learning ecosystem. One that gets us particularly excited is Sentence Transformers. Sentence Transformers is a framework ...</summary>
   </entry>
   <entry>
-    <title>Woman forced to jump in stranger’s car after being chased by “agressive” turkeys</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/woman-forced-to-jump-in-strangers-car-after-being-chased-by-agres-161758.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/woman-forced-to-jump-in-strangers-car-after-being-chased-by-agres-161758.html</id>
-    <updated>2026-11-26T12:07:49Z</updated>
-    <summary>A woman has gone viral after being forced to jump into a stranger’s car by a pack of wild turkeys, with the helpful driver calling them “bullies” as well. Sources indicate that getting chased by animals when you’re going about your day can, at times,...</summary>
+    <title>Deploy Hugging Face models easily with Amazon SageMaker</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/deploy-hugging-face-models-easily-with-amazon-sagemaker-173154.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/deploy-hugging-face-models-easily-with-amazon-sagemaker-173154.html</id>
+    <updated>2021-07-08T00:00:00Z</updated>
+    <summary>In a recent development, earlier this year we announced a strategic collaboration with Amazon to make it easier for companies to use Hugging Face in Amazon SageMaker, and ship cutting-edge Machine Learning features faster. We introduced new Hugging F...</summary>
   </entry>
   <entry>
-    <title>Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/nvidia-stops-ai-gpu-shipments-to-southeast-asia-amid-purported-ch-161757.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/nvidia-stops-ai-gpu-shipments-to-southeast-asia-amid-purported-ch-161757.html</id>
-    <updated>2026-11-26T16:00:00Z</updated>
-    <summary>AI data centers in Singapore, Thailand, Malaysia, and Indonesia are facing trouble as Nvidia has reportedly ordered its manufacturing partners to stop shipping AI servers to the region. According to the Financial Times, Dell, Supermicro, and other fi...</summary>
+    <title>Welcome spaCy to the Hugging Face Hub</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/welcome-spacy-to-the-hugging-face-hub-173153.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/welcome-spacy-to-the-hugging-face-hub-173153.html</id>
+    <updated>2021-07-13T00:00:00Z</updated>
+    <summary>spaCy is a popular library for advanced Natural Language Processing used widely across industry. spaCy makes it easy to use and train pipelines for tasks like named entity recognition, text classification, part of speech tagging and more, and lets yo...</summary>
   </entry>
   <entry>
-    <title>Tech Report: AI swarms could hijack democracy without anyone noticing</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-ai-swarms-could-hijack-democracy-without-anyone-notic-161756.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/tech-report-ai-swarms-could-hijack-democracy-without-anyone-notic-161756.html</id>
-    <updated>2026-04-20T09:47:25Z</updated>
-    <summary>A latest kind of political threat may be emerging, and it is far less visible than protests or traditional voter manipulation. Researchers warn that highly realistic AI-controlled personas could soon play a major role in shaping public opinion and in...</summary>
+    <title>Deep Learning over the Internet: Training Language Models Collaboratively</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/deep-learning-over-the-internet-training-language-models-collabor-173152.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/deep-learning-over-the-internet-training-language-models-collabor-173152.html</id>
+    <updated>2021-07-15T00:00:00Z</updated>
+    <summary>Sources indicate that modern language models often require a significant amount of compute for pretraining, making it impossible to obtain them without access to tens and hundreds of GPUs or TPUs. Though in theory it might be possible to combine the ...</summary>
   </entry>
   <entry>
-    <title>This AI knew the answers but didn’t understand the questions</title>
-    <link href="https://railfansday.github.io/artikelsemua74/artikel/this-ai-knew-the-answers-but-didnt-understand-the-questions-161755.html"/>
-    <id>https://railfansday.github.io/artikelsemua74/artikel/this-ai-knew-the-answers-but-didnt-understand-the-questions-161755.html</id>
-    <updated>2026-04-30T06:44:03Z</updated>
-    <summary>Psychologists have long debated whether the human mind can be explained by a single, unified theory or if different functions such as attention and memory must be studied separately. Now, artificial intelligence (AI) is entering that debate, offering...</summary>
+    <title>Introducing Optimum: The Optimization Toolkit for Transformers at Scale</title>
+    <link href="https://railfansday.github.io/artikelsemua74/artikel/introducing-optimum-the-optimization-toolkit-for-transformers-at--173151.html"/>
+    <id>https://railfansday.github.io/artikelsemua74/artikel/introducing-optimum-the-optimization-toolkit-for-transformers-at--173151.html</id>
+    <updated>2021-09-14T00:00:00Z</updated>
+    <summary>This post is the first step of a journey for Hugging Face to democratize
+state-of-the-art Machine Learning production performance. To get there, we will work hand in hand with our
+Hardware Partners, as we have with Intel below. Join us in this journe...</summary>
   </entry>
 </feed>

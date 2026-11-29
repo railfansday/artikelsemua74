@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why you keep hitting Claude Code's usage limit: 8 fixes, measured on 6 billion tokens</title>
+    <meta name="description" content="According to recent reports, if Claude Code tells you &quot;You've hit your session limit&quot; more often than you expect, the cause is usually not the work you ask">
+    <meta name="keywords" content="claude, every, tokens, recent, model, session, keep, turn">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/why-you-keep-hitting-claude-codes-usage-limit-8-fixes-measured-on-172161.html">
+    
+    <meta property="og:title" content="Why you keep hitting Claude Code's usage limit: 8 fixes, measured on 6 billion tokens">
+    <meta property="og:description" content="According to recent reports, if Claude Code tells you &quot;You've hit your session limit&quot; more often than you expect, the cause is usually not the work you ask">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4rpbt1asyk0ewxysgmqj.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/why-you-keep-hitting-claude-codes-usage-limit-8-fixes-measured-on-172161.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Why you keep hitting Claude Code's usage limit: 8 fixes, measured on 6 billion tokens">
+    <meta name="twitter:description" content="According to recent reports, if Claude Code tells you &quot;You've hit your session limit&quot; more often than you expect, the cause is usually not the work you ask">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4rpbt1asyk0ewxysgmqj.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Why you keep hitting Claude Code's usage limit: 8 fixes, measured on 6 billion tokens", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4rpbt1asyk0ewxysgmqj.png"], "datePublished": "2026-11-29T07:00:00", "dateModified": "2026-11-29T07:03:22.149538", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/why-you-keep-hitting-claude-codes-usage-limit-8-fixes-measured-on-172161.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Why you keep hitting Claude Code's usage limit: 8 fixes, measured on 6 billion t?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Why you keep hitting Claude Code's usage limit: 8 fixes, mea' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Why you keep hitting Claude Code's usage limit: 8 fixes, measured on 6 billion tokens</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 29 Nov 2026 &bull; ⏱️ 3 min read (672 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, if Claude Code tells you "You've hit your session limit" more often than you expect, the cause is usually not the work you asked for.</li><li style='margin-bottom:6px;'>It has been revealed that I measured three months of my own logs (6 billion tokens, 624 sessions, 2,193 subagents) with Agent Wrapped.</li><li style='margin-bottom:6px;'>Sources indicate that in 7 of my 9 limit walls, the biggest consumer was a scheduled agent: a claude -p job running every 15 to 30 minutes.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-172161"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-172161"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-172161"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Why you keep hitting Claude Code's usage limit: 8 fixes, measured on 6 billion tokens" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4rpbt1asyk0ewxysgmqj.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-172161">According to recent reports, if Claude Code tells you "You've hit your session limit" more often than you expect, the cause is usually not the work you asked for. It's what rides along with every request.</p>
+<p>It has been revealed that I measured three months of my own logs (6 billion tokens, 624 sessions, 2,193 subagents) with Agent Wrapped. 71% of the spend was context (the conversation written to the prompt cache and read back each turn), not the model's answers. Here are the fixes that matter, roughly in order of what they saved. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
+<p>Sources indicate that in 7 of my 9 limit walls, the biggest consumer was a scheduled agent: a claude -p job running every 15 to 30 minutes. Each run starts a fresh session and pays the full startup cost (system prompt, tool definitions, memory files) before doing anything. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-173174.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
+<p>Recent findings suggest that fix: list what runs on a schedule (cron, Task Scheduler, launchd, ~/.claude/scheduled-tasks/). Run each job less often, or batch the work into fewer, larger runs.</p>
+<p>According to recent reports, every turn re-reads the entire conversation. Past about 150k tokens, each extra turn pays for all of it again. My most expensive sessions peaked above 500k tokens of context.</p>
+<p>According to recent reports, fix: when you switch to a new task, /clear. The new task doesn't need the old task's 200k tokens riding along.</p>
+<p>Sources indicate that the prompt cache expires. Come back after a long pause and the whole conversation is written to the cache again at the full write price, which is much more than reading it.</p>
+<p>Recent findings suggest that fix: at a natural stopping point, /compact and say what to keep (/compact keep the API design and the failing test). Coming back to a small context is cheap.</p>
+<p>Caches are per model, and the tool list sits at the start of the prompt. Switching with /model, or connecting and disconnecting MCP servers partway through, throws the cache away and rewrites everything after it.</p>
+<p>Fix: pick the model and tools at the start of a session.</p>
+<p>Every connected server adds its tool descriptions to every request of every session and every subagent. My median subagent started at 28k tokens before doing any work.</p>
+<p id="sec-mid-172161">Fix: /mcp and turn off what this project doesn't need.</p>
+<p>According to recent reports, CLAUDE.md and memory files load on every request. A 6,000-token CLAUDE.md costs 6,000 tokens on every turn.</p>
+<p>Fix: keep only what the agent needs every time. Move rarely needed detail into separate files it reads on demand.</p>
+<p>Recent findings suggest that one big tool result (a PDF, a lock file, a full test log) is paid for when it arrives and again on every later turn of the session. I had 5,858 results over 4,000 tokens.</p>
+<p>Fix: "read lines 100 to 180", Grep first, add | tail -50 to noisy commands, and give page ranges for PDFs. Put "keep command output short" in CLAUDE.md so it's the default.</p>
+<p>Sources indicate that subagents were 60% of my usage. Much of that work is searching and summarizing, which a smaller model handles well.</p>
+<p>Fix: in .claude/agents/.md, add model: haiku or model: sonnet to agents that only search, read or summarize. Keep the top model for the main thread.</p>
+<p>According to recent reports, I packaged these checks as a Claude Code plugin. Install it:.</p>
+<p>Then run /agent-wrapped:leak-check. Claude inspects your MCP servers, CLAUDE.md size, scheduled jobs, biggest sessions and subagent settings, and gives you a fix list. It's read-only.</p>
+<p>Sources indicate that for the actual numbers (tokens and API-price value per session, every cache rebuild, oversized context, the biggest tool results, and what was running before each time you hit the limit), open the free Agent Wrapped page. It reads your ~/.claude logs in the browser and uploads nothing. There's also a $9 version with the per-session detail and an export.</p>
+<p>What's the biggest leak you've found in your own setup? I'm collecting them for the next version.</p>
+<p id="sec-end-172161">Independent tool, not made or endorsed by Anthropic.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/nova_studio_127963f255de4/why-you-keep-hitting-claude-codes-usage-limit-8-fixes-measured-on-6-billion-tokens-33ej" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="keep-the-tokens-flowing-lessons-from-16-open-source-rl-libraries-172291.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172291. Keep the Tokens Flowing: Lessons from 16 Open-Source RL Libraries
+        </a>
+        
+        <a href="why-you-keep-falling-off-your-fitness-routine-and-the-2-minute-pl-171476.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #171476. Why You Keep Falling Off Your Fitness Routine (and the 2-Minute Plan That Fixes It)
+        </a>
+        
+        <a href="xrp-holders-want-to-burn-31-billion-tokens-but-ripple-cto-pushes--167502.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #167502. XRP Holders Want to Burn 31 Billion Tokens, But Ripple CTO Pushes Back
+        </a>
+        
+        <a href="industry-news-does-task-framing-change-how-claude-code-works-a-pr-165831.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #165831. Industry News: Does Task Framing Change How Claude Code Works? A Preliminary Study
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

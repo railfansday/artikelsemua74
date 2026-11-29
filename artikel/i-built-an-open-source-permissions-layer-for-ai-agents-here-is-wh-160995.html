@@ -156,14 +156,14 @@ code. In most codebases, what an agent is allowed to do is whatever its API
 keys allow, and the record of what it did is scattered application logs.</p>
 <p>In a recent development, security teams are starting to ask the obvious questions. Which agents
 exist? What can each one call? Who approved the risky action? Can you prove
-what happened? Right now most teams can't answer. <span style="font-size:13px;">(Related: <a href="this-ai-knew-the-answers-but-didnt-understand-the-questions-161755.html" style="color:#2563eb; font-weight:600;">This AI knew the answers but didn’t understand the ques...</a>)</span></p>
+what happened? Right now most teams can't answer.</p>
 <p>I built Agent Tessera to answer them without tying you to one LLM provider or
-agent framework. It is open source (Apache 2.0). <span style="font-size:13px;">(Related: <a href="tech-report-ai-swarms-could-hijack-democracy-without-anyone-notic-161756.html" style="color:#2563eb; font-weight:600;">Tech Report: AI swarms could hijack democracy without a...</a>)</span></p>
+agent framework. It is open source (Apache 2.0).</p>
 <p>You write what an agent may do in a short YAML file:.</p>
 <p>You mark your tools, or wrap your LLM client:.</p>
 <p>Industry observers note that anything the policy doesn't allow is denied before the function runs, and
 the decision lands in an audit log. Each event includes the hash of the
-previous one, so editing the log afterwards is detectable:.</p>
+previous one, so editing the log afterwards is detectable:. <span style="font-size:13px;">(Related: <a href="industry-news-using-mixing-hugging-face-models-with-gradio-20-173157.html" style="color:#2563eb; font-weight:600;">Industry News: Using &amp; Mixing Hugging Face Models with ...</a>)</span></p>
 <p>Enforce locally, govern centrally. The SDK evaluates the policy inside
 your process. There's no network call per decision, so it is fast and keeps
 working if the control plane is down. The optional server registers agents,
@@ -173,7 +173,7 @@ web console.</p>
 <p>Default deny, one decision order. Suspension and kill switches come first,
 then explicit denies, delegation limits, the allow-rule check (no matching rule
 means deny), rate limits and quotas, and approvals last. There's one order,
-documented, and table-tested.</p>
+documented, and table-tested. <span style="font-size:13px;">(Related: <a href="the-reformer-pushing-the-limits-of-language-modeling-173178.html" style="color:#2563eb; font-weight:600;">The Reformer - Pushing the limits of language modeling...</a>)</span></p>
 <p>It has been revealed that plain YAML policies. I deliberately did not adopt a general policy
 language. The people who review agent permissions are often not the people who
 write the agent, and a short YAML file is something they can actually read.</p>
@@ -225,20 +225,20 @@ Docs: https://agent-tessera.dev/.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="open-source-llms-as-langchain-agents-172834.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172834. Open-source LLMs as LangChain Agents
+        </a>
+        
+        <a href="open-source-deepresearch-freeing-our-search-agents-172620.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172620. Open-source DeepResearch – Freeing our search agents
+        </a>
+        
         <a href="jetbrains-finds-agents-may-cheat-with-open-source-161333.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #161333. JetBrains finds agents may cheat with open source
         </a>
         
         <a href="breaking-the-best-things-in-open-source-are-built-together-161267.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #161267. Breaking: The best things in open source are built together
-        </a>
-        
-        <a href="open-source-llms-as-langchain-agents-149989.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #149989. Open-source LLMs as LangChain Agents
-        </a>
-        
-        <a href="open-source-deepresearch-freeing-our-search-agents-149780.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #149780. Open-source DeepResearch – Freeing our search agents
         </a>
         
     </div>

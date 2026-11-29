@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-160998">Part 1: Understanding swarms and training to communicate.</p>
-<p>This is an aspirational blog series for aspirational readers. We (us, the community, you) want to build our own agent swarms because they're exciting, challenging, and increasingly capable. Furthermore, it would be extremely cool if we could train our own agents to work in a swarm. And exponentially cool if those swarms used small and affordable models. <span style="font-size:13px;">(Related: <a href="this-newly-introduced-chip-survives-1300f-700c-and-could-change-a-161773.html" style="color:#2563eb; font-weight:600;">This newly introduced chip survives 1300°F (700°C) and ...</a>)</span></p>
-<p>That's what we'll do in this series! Each blog post will include some context on building swarms, alongside reproducible examples that you can run on Hugging Face Jobs. This post's example takes about five hours on two H200s, which costs roughly $50. <span style="font-size:13px;">(Related: <a href="f1-star-max-verstappen-played-40-hours-of-gta-6-before-winning-la-161780.html" style="color:#2563eb; font-weight:600;">F1 star Max Verstappen played 40 hours of GTA 6 before ...</a>)</span></p>
+<p>This is an aspirational blog series for aspirational readers. We (us, the community, you) want to build our own agent swarms because they're exciting, challenging, and increasingly capable. Furthermore, it would be extremely cool if we could train our own agents to work in a swarm. And exponentially cool if those swarms used small and affordable models. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
+<p>That's what we'll do in this series! Each blog post will include some context on building swarms, alongside reproducible examples that you can run on Hugging Face Jobs. This post's example takes about five hours on two H200s, which costs roughly $50. <span style="font-size:13px;">(Related: <a href="faster-tensorflow-models-in-hugging-face-transformers-173169.html" style="color:#2563eb; font-weight:600;">Faster TensorFlow models in Hugging Face Transformers...</a>)</span></p>
 <p>Multi-Agent Systems are hard to get working. Adding agents changes the agent's context, the budget, and in turn the complexity of the whole system. Mixing agents' context together through communication is not an inherent performance boost compared to a single agent. The model needs to learn to communicate through training. How do we define what models should learn? And which model weights do we update when we're dealing with many agents?</p>
 <p>It has been revealed that in this series, we'll work through those problems with an educational overview and practical examples. Each post will introduce a question, build a small system, and examine what happens and how you can reproduce it. This first example starts with four agents, a shared language model, and a simple verifiable task. It's ideal to implement yourself, to tinker with, and to learn from.</p>
 <p>First, we'll start off with some context on swarms.</p>
@@ -228,16 +228,16 @@
             📰 #161396. Tech Report: What an AI Marketing Agent Actually Does, and How to Build a Guarded One
         </a>
         
-        <a href="tech-report-the-rise-of-the-multi-market-agent-why-local-expertis-156567.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #156567. Tech Report: The rise of the multi-market agent: Why local expertise is going global
+        <a href="tech-report-introducing-the-private-hub-a-latest-way-to-build-wit-173070.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #173070. Tech Report: Introducing the Private Hub: A Latest Way to Build With Machine Learning
         </a>
         
-        <a href="tech-report-ai-swarms-could-hijack-democracy-without-anyone-notic-161756.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161756. Tech Report: AI swarms could hijack democracy without anyone noticing
+        <a href="industry-news-why-your-ai-agent-cant-read-the-web-and-how-to-buil-173064.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #173064. Industry News: Why Your AI Agent Can't Read the Web (and How to Build a Fetch Layer That Can)
         </a>
         
-        <a href="tech-report-how-agent-anomaly-detection-scores-on-benchmarks-we-d-161545.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161545. Tech Report: How Agent Anomaly Detection scores on benchmarks we didn't write
+        <a href="jack-of-all-trades-master-of-some-a-multi-purpose-transformer-age-172779.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172779. Jack of All Trades, Master of Some, a Multi-Purpose Transformer Agent
         </a>
         
     </div>

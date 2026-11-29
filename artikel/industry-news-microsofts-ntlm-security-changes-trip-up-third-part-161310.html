@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-161310">It's not our fault if you've implemented it wrong.</p>
-<p>Microsoft's November security updates can break authentication in some third-party applications and devices following changes to NTLM message signing. <span style="font-size:13px;">(Related: <a href="mechs-vs-kaijus-ragdoll-codes-november-2026-161774.html" style="color:#2563eb; font-weight:600;">Mechs vs Kaiju’s Ragdoll codes (November 2026)...</a>)</span></p>
+<p>Microsoft's November security updates can break authentication in some third-party applications and devices following changes to NTLM message signing.</p>
 <p>Affected systems include authentication proxy servers, single sign-on (SSO) products, and application packaging tools, the company's support notice says.</p>
-<p>The failures stem from products that claim to supply required information during NTLM authentication but return incomplete or empty data, Microsoft said: "An affected device might set the NTLMSSP_NEGOTIATE_TARGET_INFO flag in its CHALLENGE_MESSAGE but provide an empty or incomplete TargetInfo field.". <span style="font-size:13px;">(Related: <a href="scientists-find-field-of-washing-machines-in-ocean-during-shipwre-161782.html" style="color:#2563eb; font-weight:600;">Scientists find “field” of washing machines in ocean du...</a>)</span></p>
-<p>Administrators can use the notice's network trace and event log examples to identify affected products. For confirmed cases, the temporary workaround is to set the ClientAllowUnsignedNtlm Registry value to 1 on affected clients. This stops the client offering signing, backing out the upcoming default rather than fixing the incompatible product. The recommended long-term options are a vendor patch or Kerberos authentication, where supported.</p>
+<p>The failures stem from products that claim to supply required information during NTLM authentication but return incomplete or empty data, Microsoft said: "An affected device might set the NTLMSSP_NEGOTIATE_TARGET_INFO flag in its CHALLENGE_MESSAGE but provide an empty or incomplete TargetInfo field.". <span style="font-size:13px;">(Related: <a href="breaking-predicting-and-detecting-failures-how-azure-strengthens--173171.html" style="color:#2563eb; font-weight:600;">Breaking: Predicting and detecting failures: How Azure ...</a>)</span></p>
+<p>Administrators can use the notice's network trace and event log examples to identify affected products. For confirmed cases, the temporary workaround is to set the ClientAllowUnsignedNtlm Registry value to 1 on affected clients. This stops the client offering signing, backing out the upcoming default rather than fixing the incompatible product. The recommended long-term options are a vendor patch or Kerberos authentication, where supported. <span style="font-size:13px;">(Related: <a href="tech-report-course-launch-community-event-173142.html" style="color:#2563eb; font-weight:600;">Tech Report: Course Launch Community Event...</a>)</span></p>
 <p>The value sits under HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa\MSV1_0 and defaults to 0, enabling clients to offer signing on non-anonymous connections.</p>
 <p id="sec-mid-161310">The NTLM changes arrived in the November 10 revision as phase 1 in a 2-phase process. In phase 1, "Windows client devices begin offering NTLM signing on all connections by default. Servers accept both signed and unsigned clients. Auditing events identify clients not using signing.".</p>
 <p>According to recent reports, phase 2, scheduled for May 2027, will make Windows servers require NTLM signing by default. "Clients that do not offer signing will be rejected by secure servers," Microsoft stated.</p>
@@ -184,20 +184,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="cursor-traces-malicious-claude-code-extensions-to-third-party-bre-161124.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161124. Cursor Traces Malicious Claude Code Extensions to Third-Party Breach
+        <a href="industry-news-space-secrets-security-update-172756.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172756. Industry News: Space secrets security update
         </a>
         
-        <a href="optimizely-malware-attacks-highlight-third-party-vendor-risks-161119.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161119. Optimizely Malware Attacks Highlight Third-Party Vendor Risks
+        <a href="industry-news-hugging-face-and-jfrog-partner-to-make-ai-security--172601.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172601. Industry News: Hugging Face and JFrog partner to make AI Security more transparent
         </a>
         
-        <a href="microsoft-patches-more-than-1400-security-flaws-161106.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161106. Microsoft Patches More Than 1,400 Security Flaws
+        <a href="industry-news-microsoft-ignite-2026-whats-new-in-azure-the-platfo-172464.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172464. Industry News: Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI
         </a>
         
-        <a href="microsoft-fixes-nearly-1100-security-vulnerabilities-161070.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161070. Microsoft Fixes Nearly 1,100 Security Vulnerabilities
+        <a href="microsoft-debuts-offensive-defensive-security-tools-for-the-ai-er-172194.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #172194. Microsoft Debuts Offensive, Defensive Security Tools for the AI Era
         </a>
         
     </div>

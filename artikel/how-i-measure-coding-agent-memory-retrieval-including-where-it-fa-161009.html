@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-161009">Here is a situation most teams using coding agents will recognise.</p>
-<p>It has been revealed that on Tuesday, your agent spends forty minutes working out why a retry around the payments webhook keeps failing. It isn't the backoff. The upstream returns a 409 on the second attempt because the idempotency key is regenerated on every retry. The fix is two lines. The understanding behind it took most of the afternoon. <span style="font-size:13px;">(Related: <a href="latest-update-uber-eats-driver-saves-elderly-woman-after-hearing--161770.html" style="color:#2563eb; font-weight:600;">Latest Update: Uber Eats driver saves elderly woman aft...</a>)</span></p>
-<p>Recent findings suggest that on Thursday, a teammate picks up a related ticket. Their agent starts from zero. It proposes raising the backoff. It suggests the same dead ends. Nobody wrote the finding down, because writing things down is the step that always gets skipped. <span style="font-size:13px;">(Related: <a href="japan-expands-ai-piracy-hunt-after-finding-pirated-manga-on-94-of-161763.html" style="color:#2563eb; font-weight:600;">Japan expands AI piracy hunt after finding pirated mang...</a>)</span></p>
-<p>That gap, where one agent learned something and the next one never hears about it, is the problem I'm working on with Palace. Palace is an MIT-licensed memory engine for coding agents: one Rust binary, one SQLite file, a local embedder, and hybrid BM25 + vector search, exposed over MCP to Claude Code, Cursor, Codex, OpenCode and other clients. (It is a separate project from the Python "mempalace". The two get confused.).</p>
+<p>It has been revealed that on Tuesday, your agent spends forty minutes working out why a retry around the payments webhook keeps failing. It isn't the backoff. The upstream returns a 409 on the second attempt because the idempotency key is regenerated on every retry. The fix is two lines. The understanding behind it took most of the afternoon. <span style="font-size:13px;">(Related: <a href="understanding-bigbirds-block-sparse-attention-173161.html" style="color:#2563eb; font-weight:600;">Understanding BigBird's Block Sparse Attention...</a>)</span></p>
+<p>Recent findings suggest that on Thursday, a teammate picks up a related ticket. Their agent starts from zero. It proposes raising the backoff. It suggests the same dead ends. Nobody wrote the finding down, because writing things down is the step that always gets skipped.</p>
+<p>That gap, where one agent learned something and the next one never hears about it, is the problem I'm working on with Palace. Palace is an MIT-licensed memory engine for coding agents: one Rust binary, one SQLite file, a local embedder, and hybrid BM25 + vector search, exposed over MCP to Claude Code, Cursor, Codex, OpenCode and other clients. (It is a separate project from the Python "mempalace". The two get confused.). <span style="font-size:13px;">(Related: <a href="hyperparameter-search-with-transformers-and-ray-tune-173175.html" style="color:#2563eb; font-weight:600;">Hyperparameter Search with Transformers and Ray Tune...</a>)</span></p>
 <p>A memory layer is only useful if it brings back the right thing when asked. So this post is about how I measure that, which numbers I report, and where the numbers fall down.</p>
 <p>Industry observers note that the benchmark is LongMemEval. Each question comes with its own haystack of past chat sessions, and one or more of those sessions holds the answer.</p>
 <p>It has been revealed that many memory systems report QA accuracy: an LLM reads what was retrieved, writes an answer, and another LLM grades it. That measures the whole pipeline, including the reader model.</p>
@@ -205,20 +205,20 @@ palacememory.com/trial.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="where-winds-meet-decembers-calendar-is-full-of-upcoming-content-i-166983.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #166983. Where Winds Meet December's calendar is full of upcoming content, including a new region and the mobile launch you've been waiting for
+        </a>
+        
+        <a href="fresh-agent-framework-facilitates-biological-database-retrieval-a-166674.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #166674. Fresh agent framework facilitates biological database retrieval and integration
+        </a>
+        
         <a href="industry-news-why-the-agent-isnt-the-hard-part-where-developers-g-161430.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #161430. Industry News: Why the Agent Isn’t the Hard Part: Where Developers Go Wrong With Agentic Workflows
         </a>
         
         <a href="breaking-how-much-memory-does-your-agent-actually-need-161352.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #161352. Breaking: How Much Memory Does Your Agent Actually Need?
-        </a>
-        
-        <a href="breaking-from-files-to-cited-answers-in-one-api-call-managed-inge-161305.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161305. Breaking: From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval
-        </a>
-        
-        <a href="give-your-coding-agents-a-memory-you-own-161304.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161304. Give Your Coding Agents a Memory You Own
         </a>
         
     </div>

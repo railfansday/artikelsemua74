@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -154,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-172208">According to recent reports, deepSeek released V4 today. Two MoE checkpoints are on the Hub: DeepSeek-V4-Pro at 1.6T total parameters with 49B active, and DeepSeek-V4-Flash at 284B total with 13B active. Both have a 1M-token context window. The benchmark numbers are competitive, but not SOTA. It doesn't matter. The real innovation is how DeepSeek v4 is designed for efficient large context length support, and hence as one of the best candidates for agentic tasks.</p>
-<p>Recent findings suggest that focusing on long running agentic workloads. Running a frontier open model as an agent today breaks in predictable ways. The model stops. You reprompt. The trace blows past the context budget, or the KV cache fills the GPU, or tool-call round trips degrade halfway through a long task. V4 is built to fix these known failures, and point the way for the community to follow. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
-<p>This post covers three things: what the architecture does differently to make long-context inference cheap, the agent-specific post-training decisions that compound on top of it, and some takeaways from the paper that help reason about these changes. <span style="font-size:13px;">(Related: <a href="how-we-sped-up-transformer-inference-100x-for-api-customers-173172.html" style="color:#2563eb; font-weight:600;">How we sped up transformer inference 100x for 🤗 API cus...</a>)</span></p>
+<p>Recent findings suggest that focusing on long running agentic workloads. Running a frontier open model as an agent today breaks in predictable ways. The model stops. You reprompt. The trace blows past the context budget, or the KV cache fills the GPU, or tool-call round trips degrade halfway through a long task. V4 is built to fix these known failures, and point the way for the community to follow. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-184669.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>This post covers three things: what the architecture does differently to make long-context inference cheap, the agent-specific post-training decisions that compound on top of it, and some takeaways from the paper that help reason about these changes. <span style="font-size:13px;">(Related: <a href="industry-news-rockstar-made-every-gta-6-interaction-three-times-s-184665.html" style="color:#2563eb; font-weight:600;">Industry News: Rockstar made every GTA 6 interaction th...</a>)</span></p>
 <p>It has been revealed that A 1M context window is just capacity, not performance. Whether you can use it depends on the cost of every forward pass at that depth. For an agent running a long tool-use trajectory (a SWE-bench task, a multi-step browse session, a terminal session with hundreds of commands), every tool result is appended to the context, and every subsequent token pays the full attention cost against everything that came before.</p>
 <p>In a recent development, two numbers matter: single-token inference FLOPs and KV cache size. Both grow with sequence length. At 1M tokens, DeepSeek-V4-Pro requires 27% of single-token inference FLOPs compared with DeepSeek-V3.2, so it runs faster on the same hardware. It also uses 10% of the KV cache memory. V4-Flash drops these numbers even further: 10% of the FLOPs and 7% of the KV cache.</p>
 <p>Sources indicate that if we compare the KV cache memory against a established architecture like grouped query attention with 8 heads, stored in the usual bfloat16 format, DeepSeek v4 requires roughly 2% the cache size. This makes it much easier to deploy for very large context handling.</p>
@@ -211,20 +207,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-how-to-set-up-ai-agents-that-work-toward-a-million--167732.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #167732. Industry News: How to Set Up AI Agents That Work Toward a Million-Dollar Business Goal Instead of Following Prompts
+        <a href="industry-news-rockstar-made-every-gta-6-interaction-three-times-s-184665.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184665. Industry News: Rockstar made every GTA 6 interaction three times so characters can use either hand
         </a>
         
-        <a href="industry-news-i-ride-e-bikes-for-a-living-this-is-the-real-gear-i-167054.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #167054. Industry News: I ride e-bikes for a living. This is the real gear I actually use
+        <a href="review-the-alexa-tablet-12-pro-is-an-ipad-alternative-i-actually--184504.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184504. Review: The Alexa Tablet 12 Pro is an iPad alternative I actually want to use
         </a>
         
-        <a href="industry-news-introducing-snowball-fight-our-first-ml-agents-envi-173137.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173137. Industry News: Introducing Snowball Fight ☃️, our first ML-Agents environment
+        <a href="industry-news-what-an-ai-marketing-agent-actually-does-and-how-to-184463.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184463. Industry News: What an AI Marketing Agent Actually Does, and How to Build a Guarded One
         </a>
         
-        <a href="industry-news-open-r1-a-fully-open-reproduction-of-deepseek-r1-172628.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172628. Industry News: Open-R1: a fully open reproduction of DeepSeek-R1
+        <a href="holo31-fast-local-computer-use-agents-184303.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184303. Holo3.1: Fast & Local Computer Use Agents
         </a>
         
     </div>

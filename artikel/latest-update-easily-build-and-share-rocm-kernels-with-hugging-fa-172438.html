@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -154,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-172438">Custom kernels are the backbone of high-performance deep learning, enabling GPU operations tailored precisely to your workload; whether that’s image processing, tensor transformations, or other compute-heavy tasks. But compiling these kernels for the right architectures, wiring all the build flags, and integrating them cleanly into PyTorch extensions can quickly become a mess of CMake/Nix, compiler errors, and ABI issues, which is not fun. Hugging Face’s kernels library makes it easy to build (with kernel-builder) and share these kernels with the kernels-community, with support for multiple GPU and accelerator backends, including CUDA, ROCm, Metal, and XPU. This ensures your kernels are fast, portable, and seamlessly integrated with PyTorch.</p>
-<p>Industry observers note that in this guide, we focus exclusively on ROCm-compatible kernels and show how to build, test, and share them using kernels. You’ll learn how to create kernels that run efficiently on AMD GPUs, along with best practices for reproducibility, packaging, and deployment. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
-<p>According to recent reports, this ROCm-specific walkthrough is a streamlined version of the original kernel-builder guide. If you’re looking for the broader CUDA-focused version, you can find it here: A Guide to Building and Scaling Production-Ready CUDA Kernels. <span style="font-size:13px;">(Related: <a href="breaking-simple-considerations-for-simple-people-building-fancy-n-173166.html" style="color:#2563eb; font-weight:600;">Breaking: Simple considerations for simple people build...</a>)</span></p>
+<p>Industry observers note that in this guide, we focus exclusively on ROCm-compatible kernels and show how to build, test, and share them using kernels. You’ll learn how to create kernels that run efficiently on AMD GPUs, along with best practices for reproducibility, packaging, and deployment. <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
+<p>According to recent reports, this ROCm-specific walkthrough is a streamlined version of the original kernel-builder guide. If you’re looking for the broader CUDA-focused version, you can find it here: A Guide to Building and Scaling Production-Ready CUDA Kernels. <span style="font-size:13px;">(Related: <a href="voters-want-action-on-affordability-trumps-people-are-focused-on--184684.html" style="color:#2563eb; font-weight:600;">Voters want action on affordability. Trump’s people are...</a>)</span></p>
 <p>We will use the GEMM kernel from RadeonFlow_Kernels as an example. If you want to go straight to the guide, click here.</p>
 <p>This section was written by the RadeonFlow GEMM kernel authors to introduce the kernel.Authors: ColorsWind, Zesen Liu, and Andy.</p>
 <p>According to recent reports, the RadeonFlow GEMM kernel is a high-performance, FP8 block-wise matrix multiplication implementation optimized for the AMD Instinct MI300X GPU. GEMM (General Matrix Multiplication) is the core building block behind most deep learning workloads: given two matrices A and B, you compute their product C = A × B. Here it’s implemented in FP8, a low-precision floating-point format that trades a bit of accuracy for much higher throughput and lower memory bandwidth. This kernel was developed for the AMD Developer Challenge 2025, it was awarded the 🏆 Grand Prize in June 2025, recognizing its excellence in performance and innovation on AMD hardware.</p>
@@ -237,8 +233,8 @@ and c is the output matrix:.</p>
             📰 #172670. Share your open ML datasets on Hugging Face Hub!
         </a>
         
-        <a href="faster-tensorflow-models-in-hugging-face-transformers-173169.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173169. Faster TensorFlow models in Hugging Face Transformers
+        <a href="tech-report-migrating-your-github-ci-to-hugging-face-jobs-184292.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184292. Tech Report: Migrating Your GitHub CI to Hugging Face Jobs
         </a>
         
     </div>

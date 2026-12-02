@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -154,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-172430">TL;DR: in this blog post, starting from attention mechanisms and KV caching, we derive continuous batching by optimizing for throughput.</p>
-<p>If you've ever used Qwen, Claude, or any other AI chatbot, you've probably noticed something: it takes a while for the first word of the response to appear, and then words appear one-by-one on your screen with (hopefully) a regular and fast-paced frequency. That's because at the heart of it, all LLMs are just fancy next token predictors. An LLM first processes your entire prompt to produce one latest token. Then it keeps adding tokens one by one, each time reading everything that came before, until it decides generation is over. <span style="font-size:13px;">(Related: <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-173179.html" style="color:#2563eb; font-weight:600;">Breaking: How to generate text: using different decodin...</a>)</span></p>
-<p>Industry observers note that this generation process is computationally expensive: it requires passing the input through billions of parameters for each token generated. To make these models practical for real-world applications, particularly when serving many consumers simultaneously, researchers and engineers have developed a range of efficient inference techniques.One of the most impactful optimizations is continuous batching, which attempts to maximize performance by processing multiple conversations in parallel and swapping them out when they are done. <span style="font-size:13px;">(Related: <a href="breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html" style="color:#2563eb; font-weight:600;">Breaking: Block Sparse Matrices for Smaller and Faster ...</a>)</span></p>
+<p>If you've ever used Qwen, Claude, or any other AI chatbot, you've probably noticed something: it takes a while for the first word of the response to appear, and then words appear one-by-one on your screen with (hopefully) a regular and fast-paced frequency. That's because at the heart of it, all LLMs are just fancy next token predictors. An LLM first processes your entire prompt to produce one latest token. Then it keeps adding tokens one by one, each time reading everything that came before, until it decides generation is over. <span style="font-size:13px;">(Related: <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="color:#2563eb; font-weight:600;">Breaking: Show, Don't Certify: How to Prepare for Your ...</a>)</span></p>
+<p>Industry observers note that this generation process is computationally expensive: it requires passing the input through billions of parameters for each token generated. To make these models practical for real-world applications, particularly when serving many consumers simultaneously, researchers and engineers have developed a range of efficient inference techniques.One of the most impactful optimizations is continuous batching, which attempts to maximize performance by processing multiple conversations in parallel and swapping them out when they are done. <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
 <p>To understand how continuous batching works and why it's so effective in high-load serving scenarios, we'll build up from the fundamentals of how LLMs process tokens.</p>
 <p>Sources indicate that the attention mechanism is the central piece of how LLMs work. A language model processes text by breaking it down into pieces that we call tokens. We can conceptually think of "tokens" as "words", but sometimes a word might be composed of several tokens. For each token sequence, the network computes a prediction of what the next token should be.</p>
 <p>According to recent reports, many operations in the network are token-wise: each token is processed independently, and the output for a given token depends only on that token's content, not on any other tokens in the sequence. Operations like this include layer normalization or matrix multiplication. However, to create connections between words in a sentence, we need operations where tokens can influence each other.</p>
@@ -244,20 +240,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="unlocking-asynchronicity-in-continuous-batching-172177.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172177. Unlocking asynchronicity in continuous batching
+        <a href="unlocking-asynchronicity-in-continuous-batching-184322.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184322. Unlocking asynchronicity in continuous batching
         </a>
         
-        <a href="industry-news-introducing-snowball-fight-our-first-ml-agents-envi-173137.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173137. Industry News: Introducing Snowball Fight ☃️, our first ML-Agents environment
+        <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184679. Breaking: Show, Don't Certify: How to Prepare for Your First Data Analyst Job
         </a>
         
-        <a href="tech-report-putting-ethical-principles-at-the-core-of-the-researc-173098.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173098. Tech Report: Putting ethical principles at the core of the research lifecycle
+        <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184677. Industry News: Build Live Video Chat With WebRTC: From First Call to Production Debugging
         </a>
         
-        <a href="liftoff-how-to-get-started-with-your-first-ml-project-173084.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173084. Liftoff! How to get started with your first ML project 🚀
+        <a href="gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-184664.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184664. GTA 6 becomes first video game soundtrack to top Billboard 200
         </a>
         
     </div>

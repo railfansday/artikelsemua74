@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -154,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-173163">Recent findings suggest that this article will discuss my journey to deploy the transformers sentiment-analysis pipeline on Google Cloud. We will start with a quick introduction to transformers and then move to the technical part of the implementation. Finally, we'll summarize this implementation and review what we have achieved.</p>
-<p>Industry observers note that I wanted to create a micro-service that automatically detects whether a customer review left in Discord is positive or negative. This would allow me to treat the comment accordingly and improve the customer experience. For instance, if the review was negative, I could create a feature which would contact the customer, apologize for the poor quality of service, and inform him/her that our support team will contact him/her as soon as possible to assist him and hopefully fix the problem. Since I don't blueprint to get more than 2,000 requests per month, I didn't impose any performance constraints regarding the time and the scalability. <span style="font-size:13px;">(Related: <a href="industry-news-using-mixing-hugging-face-models-with-gradio-20-173157.html" style="color:#2563eb; font-weight:600;">Industry News: Using &amp; Mixing Hugging Face Models with ...</a>)</span></p>
-<p>I was a bit confused at the beginning when I downloaded the .h5 file. I thought it would be compatible with tensorflow.keras.models.load_model, but this wasn't the case. After a few minutes of research I was able to figure out that the file was a weights checkpoint rather than a Keras model. After that, I tried out the API that Hugging Face offers and read a bit more about the pipeline feature they offer. Since the results of the API &amp; the pipeline were great, I decided that I could serve the model through the pipeline on my own server. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
+<p>Industry observers note that I wanted to create a micro-service that automatically detects whether a customer review left in Discord is positive or negative. This would allow me to treat the comment accordingly and improve the customer experience. For instance, if the review was negative, I could create a feature which would contact the customer, apologize for the poor quality of service, and inform him/her that our support team will contact him/her as soon as possible to assist him and hopefully fix the problem. Since I don't blueprint to get more than 2,000 requests per month, I didn't impose any performance constraints regarding the time and the scalability. <span style="font-size:13px;">(Related: <a href="shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-184681.html" style="color:#2563eb; font-weight:600;">Shared vs Dedicated vCPUs: How to Tell Whether Your VPS...</a>)</span></p>
+<p>I was a bit confused at the beginning when I downloaded the .h5 file. I thought it would be compatible with tensorflow.keras.models.load_model, but this wasn't the case. After a few minutes of research I was able to figure out that the file was a weights checkpoint rather than a Keras model. After that, I tried out the API that Hugging Face offers and read a bit more about the pipeline feature they offer. Since the results of the API &amp; the pipeline were great, I decided that I could serve the model through the pipeline on my own server. <span style="font-size:13px;">(Related: <a href="youtuber-says-he-could-lose-his-home-after-being-sued-by-mindseye-184670.html" style="color:#2563eb; font-weight:600;">YouTuber says he could lose his home after being sued b...</a>)</span></p>
 <p>Below is the official example from the Transformers GitHub page.</p>
 <p>GCP is chosen as it is the cloud environment I am using in my personal organization.</p>
 <p>Industry observers note that I already knew that I could use an API-Service like flask to serve a transformers model. I searched in the Google Cloud AI documentation and found a service to host Tensorflow models named AI-Platform Prediction. I also found App Engine and Cloud Run there, but I was concerned about the memory usage for App Engine and was not very familiar with Docker.</p>
@@ -201,20 +197,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="pay-for-hugging-face-hub-with-your-google-cloud-account-183916.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #183916. Pay for Hugging Face Hub with your Google Cloud Account
+        </a>
+        
+        <a href="a-hrefhttpswwwfiercehealthcarecomhealth-techweekly-rundown-waysta-179538.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #179538. <a href="https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai" hreflang="en">Weekly Rundown: Waystar integrates into Google Cloud’s Gemini for healthcare; Oracle debuts AI agents for clinical trials</a>
+        </a>
+        
         <a href="google-cloud-tpus-made-available-to-hugging-face-users-172735.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #172735. Google Cloud TPUs made available to Hugging Face users
         </a>
         
         <a href="deploy-meta-llama-31-405b-on-google-cloud-vertex-ai-172711.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #172711. Deploy Meta Llama 3.1 405B on Google Cloud Vertex AI
-        </a>
-        
-        <a href="breaking-google-cloud-c4-brings-a-70-tco-improvement-on-gpt-oss-w-172458.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172458. Breaking: Google Cloud C4 Brings a 70% TCO improvement on GPT OSS with Intel and Hugging Face
-        </a>
-        
-        <a href="building-for-an-open-future-our-latest-partnership-with-google-cl-172441.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172441. Building for an Open Future - our latest partnership with Google Cloud
         </a>
         
     </div>

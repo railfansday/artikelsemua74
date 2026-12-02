@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -156,9 +152,9 @@
 <p id="sec-start-172750">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
 <p>Recent findings suggest that weekly. Free. One click to leave.</p>
 <p>7 Day Free Trial. Cancel Anytime.</p>
-<p>We sent 1,000 streaming calls at the same moment through three self-hosted LLM gateways: the Langfuse AI Gateway, the LiteLLM proxy and AcruxCore. Each gateway was limited to 2 CPUs. As shipped, Langfuse finished 261 of the 1,000 streams and LiteLLM finished 403. Neither failure came from the gateway's own code.</p>
-<p>Industry observers note that langfuse's failures came from Linux's open-file limit, which Docker sets to 1,024 by default. LiteLLM had that problem too, plus a second one: an empty key cache sent hundreds of database lookups at once, and the ones that waited longer than 10 seconds were rejected. This article shows how each failure looked, how we traced it to its cause, and the settings that fixed it. <span style="font-size:13px;">(Related: <a href="breaking-predicting-and-detecting-failures-how-azure-strengthens--173171.html" style="color:#2563eb; font-weight:600;">Breaking: Predicting and detecting failures: How Azure ...</a>)</span></p>
-<p>This benchmark measured the resource consumption of three LLM gateways under scaling concurrent streaming loads. <span style="font-size:13px;">(Related: <a href="breaking-scaling-up-bert-inference-on-cpu-part-1-173158.html" style="color:#2563eb; font-weight:600;">Breaking: Scaling-up BERT Inference on CPU (Part 1)...</a>)</span></p>
+<p>We sent 1,000 streaming calls at the same moment through three self-hosted LLM gateways: the Langfuse AI Gateway, the LiteLLM proxy and AcruxCore. Each gateway was limited to 2 CPUs. As shipped, Langfuse finished 261 of the 1,000 streams and LiteLLM finished 403. Neither failure came from the gateway's own code. <span style="font-size:13px;">(Related: <a href="twitch-streamer-calls-for-refunds-after-power-outage-cut-paid-tok-184672.html" style="color:#2563eb; font-weight:600;">Twitch streamer calls for refunds after power outage cu...</a>)</span></p>
+<p>Industry observers note that langfuse's failures came from Linux's open-file limit, which Docker sets to 1,024 by default. LiteLLM had that problem too, plus a second one: an empty key cache sent hundreds of database lookups at once, and the ones that waited longer than 10 seconds were rejected. This article shows how each failure looked, how we traced it to its cause, and the settings that fixed it. <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
+<p>This benchmark measured the resource consumption of three LLM gateways under scaling concurrent streaming loads.</p>
 <p>Full latency, memory, and feature results are available in the Langfuse vs LiteLLM vs AcruxCore benchmark.</p>
 <p>Industry observers note that first-token times are medians of the streams that succeeded. Up to 250 streams, every gateway succeeded. Then the errors started, and they did not look alike:.</p>
 <p>Industry observers note that A 502 and a 503 point at different layers, so we expected two different causes. Two of the three turned out to share one cause.</p>
@@ -212,16 +208,16 @@
             📰 #172496. How Much Latency Does a Self-Hosted LLM Gateway Add? Langfuse vs LiteLLM vs AcruxCore
         </a>
         
-        <a href="self-hosted-langsmith-alternatives-4-tools-tested-on-one-typescri-172943.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172943. Self-Hosted LangSmith Alternatives: 4 Tools Tested on One TypeScript Agent
+        <a href="qwen-incidents-show-self-hosted-ai-models-need-stronger-steering-183946.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #183946. Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering
         </a>
         
-        <a href="prefill-and-decode-for-concurrent-requests-optimizing-llm-perform-172572.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172572. Prefill and Decode for Concurrent Requests - Optimizing LLM Performance
+        <a href="how-i-taught-my-old-api-gateway-to-be-llm-ready-183825.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #183825. How I Taught My Old API Gateway to be LLM-Ready
         </a>
         
-        <a href="qwen-incidents-show-self-hosted-ai-models-need-stronger-steering-161102.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161102. Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering
+        <a href="breaking-self-hosted-video-hosting-script-what-reelpip-offers-for-183807.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #183807. Breaking: Self-hosted video hosting script: what ReelPip offers for HLS and multi-server setups
         </a>
         
     </div>

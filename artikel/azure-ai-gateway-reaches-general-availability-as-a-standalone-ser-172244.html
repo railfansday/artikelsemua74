@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -171,9 +167,9 @@ Azure AI Gateway Reaches General Availability as a Standalone Service.</p>
 									
 									4
 									min read.</p>
-<p>Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing how applications and agents reach AI models and MCP tools, three months after it entered public preview as a dedicated tier of Azure API Management. <span style="font-size:13px;">(Related: <a href="breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html" style="color:#2563eb; font-weight:600;">Breaking: Block Sparse Matrices for Smaller and Faster ...</a>)</span></p>
-<p>When InfoQ covered the preview in August, the AI gateway tier ran only in East US 2 and Sweden Central, carried no SLA, and had no revealed pricing. With general availability, Microsoft has moved it out of API Management into its own product with an AI-only roadmap. According to the Microsoft Learn overview, both services still use the Microsoft.ApiManagement resource provider, but as different resource types, and AI workloads on other API Management SKUs remain supported. Microsoft documents a migration path from the AIGateway SKU and suggests keeping business APIs in API Management while routing model and tool traffic through AI Gateway. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
-<p>Pricing is now public: each gateway gets 10,000 free requests per month, and paid billing begins January 1, 2027, at $500 per gateway per month for up to 10 million requests, plus $20 for each additional million. The service right now runs in 17 regions, and Microsoft will publish regional prices when billing starts.</p>
+<p>Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing how applications and agents reach AI models and MCP tools, three months after it entered public preview as a dedicated tier of Azure API Management. <span style="font-size:13px;">(Related: <a href="shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-184681.html" style="color:#2563eb; font-weight:600;">Shared vs Dedicated vCPUs: How to Tell Whether Your VPS...</a>)</span></p>
+<p>When InfoQ covered the preview in August, the AI gateway tier ran only in East US 2 and Sweden Central, carried no SLA, and had no revealed pricing. With general availability, Microsoft has moved it out of API Management into its own product with an AI-only roadmap. According to the Microsoft Learn overview, both services still use the Microsoft.ApiManagement resource provider, but as different resource types, and AI workloads on other API Management SKUs remain supported. Microsoft documents a migration path from the AIGateway SKU and suggests keeping business APIs in API Management while routing model and tool traffic through AI Gateway.</p>
+<p>Pricing is now public: each gateway gets 10,000 free requests per month, and paid billing begins January 1, 2027, at $500 per gateway per month for up to 10 million requests, plus $20 for each additional million. The service right now runs in 17 regions, and Microsoft will publish regional prices when billing starts. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-184673.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
 <p>Sources indicate that on the model side, the gateway fronts Microsoft Foundry, Azure OpenAI, OpenAI, Anthropic, Amazon Bedrock, Google Vertex AI, and any OpenAI-compatible endpoint behind custom aliases, with routing by priority, weight, or custom conditions and failover between backends. Applications call it through an OpenAI-compatible API or the Anthropic Messages API, while a cost- and quality-based Model Router remains in preview. For tools, it federates MCP servers and turns OpenAPI specifications, connectors, and API Management APIs into MCP tools, and Microsoft Agent 365 can discover those servers and apply tool policies that the gateway enforces.</p>
 <p>(Source: Microsoft Tech Community).</p>
 <p>For cost control, the gateway tracks tokens and estimated cost by user, team, application, agent, and provider, and enforced budgets stop latest requests once estimated spend reaches the limit.</p>
@@ -213,20 +209,20 @@ Azure AI Gateway Reaches General Availability as a Standalone Service.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="merced-detective-receives-honor-the-honorable-the-attorney-genera-170127.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #170127. Merced detective receives Honor the Honorable: The Attorney General’s Award for Distinguished Service in Policing
+        <a href="aws-weekly-roundup-amazon-bedrock-managed-agents-powered-by-opena-184218.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184218. AWS Weekly Roundup: Amazon Bedrock Managed Agents powered by OpenAI, Q3 service availability updates, Kiro workflows, and more (October 5, 2026)
         </a>
         
-        <a href="aws-weekly-roundup-amazon-bedrock-managed-agents-powered-by-opena-161361.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161361. AWS Weekly Roundup: Amazon Bedrock Managed Agents powered by OpenAI, Q3 service availability updates, Kiro workflows, and more (October 5, 2026)
+        <a href="sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-184650.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184650. Sizing GPU Memory for a RAG Service: KV Cache, Context and Concurrency
         </a>
         
-        <a href="breaking-predicting-and-detecting-failures-how-azure-strengthens--173171.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173171. Breaking: Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads
+        <a href="batman-arkham-shadow-and-3-other-top-rated-games-just-joined-meta-184392.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184392. Batman: Arkham Shadow and 3 other top-rated games just joined Meta’s Game Pass-like service
         </a>
         
-        <a href="supercharged-customer-service-with-machine-learning-173112.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173112. Supercharged Customer Service with Machine Learning
+        <a href="latest-update-amazon-releases-eero-enterprise-hardware-subscripti-184377.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184377. Latest Update: Amazon releases Eero Enterprise hardware subscription service
         </a>
         
     </div>

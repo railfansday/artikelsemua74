@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -163,18 +159,18 @@ the vLLM V0 to V1 migration.</p>
 <p>TL;DR. vLLM V1 matched our vLLM V0 reference after we fixed four things:
 processed rollout logprobs, V1-specific runtime defaults, the inflight
 weight-revision path, and the fp32 lm_head used for the final projection. We
-fixed the backend behavior before changing the RL objective.</p>
+fixed the backend behavior before changing the RL objective. <span style="font-size:13px;">(Related: <a href="industry-news-5-things-most-developers-get-wrong-when-turning-ima-184663.html" style="color:#2563eb; font-weight:600;">Industry News: 5 Things Most Developers Get Wrong When ...</a>)</span></p>
 <p>The reference run used vLLM 0.8.5; the V1 runs used vLLM 0.18.1. Figure 1
 indicates the final result. The red run is the initial V1 attempt, and the green
 run is the final V1 run after the fixes described below.</p>
 <p>vLLM V1 is a substantial rewrite of the V0 engine. Our migration target was
 therefore deliberately narrow:.</p>
-<p>The first visible symptoms appeared in:.</p>
+<p>The first visible symptoms appeared in:. <span style="font-size:13px;">(Related: <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="color:#2563eb; font-weight:600;">Breaking: Show, Don't Certify: How to Prepare for Your ...</a>)</span></p>
 <p>In a recent development, those metrics came from a GSPO training run, the objective used for this
 experiment. The same class of mismatch can surface in PPO, GRPO, or any online
-RL system that treats rollout-side logprobs as part of the optimization target. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-173174.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
+RL system that treats rollout-side logprobs as part of the optimization target.</p>
 <p>Industry observers note that the initial V1 run indicated the problem clearly. The trainer-side logprobs and
-reward moved away from the V0 reference early in training. <span style="font-size:13px;">(Related: <a href="distributed-training-train-bartt5-for-summarization-using-transfo-173160.html" style="color:#2563eb; font-weight:600;">Distributed Training: Train BART/T5 for Summarization u...</a>)</span></p>
+reward moved away from the V0 reference early in training.</p>
 <p>In a recent development, the same pattern appears in the trainer metrics. Clip rate is the easiest signal
 to read in the initial comparison.</p>
 <p>We separated the possible causes into three layers:.</p>
@@ -267,20 +263,20 @@ then add corrections for the mismatch that remains.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-introducing-multi-backends-trt-llm-vllm-support-for-172637.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172637. Latest Update: Introducing multi-backends (TRT-LLM, vLLM) support for Text Generation Inference
+        <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-184666.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184666. Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
         </a>
         
-        <a href="no-gpu-left-behind-unlocking-efficiency-with-co-located-vllm-in-t-172549.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172549. No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL
+        <a href="what-to-check-before-adding-a-tripo-model-to-a-website-184603.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184603. What to Check Before Adding a Tripo Model to a Website
         </a>
         
-        <a href="the-4-secret-amazon-clearance-sites-you-should-check-before-buyin-172378.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172378. The 4 secret Amazon clearance sites you should check before buying retail
+        <a href="what-to-get-right-before-you-ship-webhooks-184583.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184583. What to get right before you ship webhooks
         </a>
         
-        <a href="brain-speech-hub-builds-a-blueprint-before-we-speak-172045.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172045. Brain Speech Hub Builds a “Blueprint” Before We Speak
+        <a href="ai-uncovers-hidden-bladder-cancer-warning-signs-years-before-diag-184460.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184460. AI uncovers hidden bladder cancer warning signs years before diagnosis
         </a>
         
     </div>

@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-29T07:37:34.853305",
-  "totalArticles": 12396,
+  "generatedAt": "2026-12-02T02:38:56.732220",
+  "totalArticles": 12505,
   "categoryBreakdown": {
-    "General": 10241,
-    "AI & Tech": 936,
-    "Hardware & Chips": 187,
-    "Business & Policy": 471,
-    "Gadgets": 352,
-    "EV & Auto": 209
+    "General": 10244,
+    "Business & Policy": 521,
+    "AI & Tech": 1011,
+    "Hardware & Chips": 190,
+    "Gadgets": 336,
+    "EV & Auto": 203
   },
   "topSources": {
-    "Hugging Face": 918,
-    "Co": 768,
+    "Hugging Face": 921,
+    "Co": 834,
     "Sciencedaily": 215,
     "Eschoolnews": 200,
-    "Cbssports": 173,
-    "Yahoo": 149,
-    "Electrek": 148,
-    "Dw": 144,
+    "Cbssports": 170,
+    "Electrek": 147,
+    "Yahoo": 146,
+    "Dw": 146,
     "Dailymail": 139,
-    "Realworkfromanywhere": 120
+    "Sitepoint": 119
   },
   "latestHeadlines": [
     {
-      "id": 173180,
-      "title": "How to train a fresh language model from scratch using Transformers and Tokenizers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html",
+      "id": 184685,
+      "title": "Democrats need to hire fast or risk failing on the blue wave’s significant promises",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-need-to-hire-fast-or-risk-failing-on-the-blue-waves-sig-184685.html",
       "category": "General"
     },
     {
-      "id": 173179,
-      "title": "Breaking: How to generate text: using different decoding methods for language generation with Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-how-to-generate-text-using-different-decoding-methods-fo-173179.html",
+      "id": 184684,
+      "title": "Voters want action on affordability. Trump’s people are focused on his projects.",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/voters-want-action-on-affordability-trumps-people-are-focused-on--184684.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 184683,
+      "title": "Breaking: His case against anti-ICE protesters imploded. Now a prosecutor faces a reckoning.",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-his-case-against-anti-ice-protesters-imploded-now-a-pros-184683.html",
       "category": "General"
     },
     {
-      "id": 173178,
-      "title": "The Reformer - Pushing the limits of language modeling",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-173178.html",
+      "id": 184682,
+      "title": "Tech Report: Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-schumer-van-hollen-face-off-in-senate-democratic-lead-184682.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 184681,
+      "title": "Shared vs Dedicated vCPUs: How to Tell Whether Your VPS Is Slowing Your App Down",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-184681.html",
       "category": "General"
     },
     {
-      "id": 173177,
-      "title": "Breaking: Block Sparse Matrices for Smaller and Faster Language Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html",
+      "id": 184680,
+      "title": "Best Ecommerce Platforms for Developers: Six Options and the Layers Each Leaves to You",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/best-ecommerce-platforms-for-developers-six-options-and-the-layer-184680.html",
       "category": "General"
     },
     {
-      "id": 173176,
-      "title": "Transformer-based Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-173176.html",
+      "id": 184679,
+      "title": "Breaking: Show, Don't Certify: How to Prepare for Your First Data Analyst Job",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html",
       "category": "General"
     },
     {
-      "id": 173175,
-      "title": "Hyperparameter Search with Transformers and Ray Tune",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-173175.html",
+      "id": 184678,
+      "title": "What Is the Best UI design Tool? 8 Tools Compared by the Job They Do (2026)",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--184678.html",
       "category": "General"
     },
     {
-      "id": 173174,
-      "title": "Porting fairseq wmt19 translation system to transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-173174.html",
+      "id": 184677,
+      "title": "Industry News: Build Live Video Chat With WebRTC: From First Call to Production Debugging",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html",
       "category": "General"
     },
     {
-      "id": 173173,
-      "title": "Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-173173.html",
-      "category": "General"
-    },
-    {
-      "id": 173172,
-      "title": "How we sped up transformer inference 100x for 🤗 API customers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-173172.html",
-      "category": "General"
-    },
-    {
-      "id": 173171,
-      "title": "Breaking: Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-predicting-and-detecting-failures-how-azure-strengthens--173171.html",
+      "id": 184676,
+      "title": "Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/building-email-integrations-apis-webhooks-automation-and-delivera-184676.html",
       "category": "General"
     }
   ]

@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -156,9 +152,9 @@
 <p id="sec-start-172212">QIMMA validates benchmarks before evaluating models, ensuring reported scores reflect genuine Arabic language capability in LLMs.</p>
 <p>🏆 Leaderboard  · 🔧 GitHub · 📄 Paper.</p>
 <p>If you've been tracking Arabic LLM evaluation, you've probably noticed a growing tension: the number of benchmarks and leaderboards is expanding rapidly, but are we actually measuring what we think we're measuring?</p>
-<p>We built QIMMA قمّة (Arabic for "summit"), to answer that question systematically. Instead of aggregating existing Arabic benchmarks as-is and running models on them, we applied a rigorous quality validation pipeline before any evaluation took place. What we found was sobering: even widely-used, well-regarded Arabic benchmarks contain systematic quality challenges that can quietly corrupt evaluation results. <span style="font-size:13px;">(Related: <a href="breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html" style="color:#2563eb; font-weight:600;">Breaking: Block Sparse Matrices for Smaller and Faster ...</a>)</span></p>
-<p>This post walks through what QIMMA is, how we built it, what problems we found, and what the model rankings look like once you clean things up. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
-<p>Recent findings suggest that arabic is spoken by over 400 million people across diverse dialects and cultural contexts, yet the Arabic NLP evaluation landscape remains fragmented. A few key pain points have motivated this work:.</p>
+<p>We built QIMMA قمّة (Arabic for "summit"), to answer that question systematically. Instead of aggregating existing Arabic benchmarks as-is and running models on them, we applied a rigorous quality validation pipeline before any evaluation took place. What we found was sobering: even widely-used, well-regarded Arabic benchmarks contain systematic quality challenges that can quietly corrupt evaluation results.</p>
+<p>This post walks through what QIMMA is, how we built it, what problems we found, and what the model rankings look like once you clean things up. <span style="font-size:13px;">(Related: <a href="industry-news-5-things-most-developers-get-wrong-when-turning-ima-184663.html" style="color:#2563eb; font-weight:600;">Industry News: 5 Things Most Developers Get Wrong When ...</a>)</span></p>
+<p>Recent findings suggest that arabic is spoken by over 400 million people across diverse dialects and cultural contexts, yet the Arabic NLP evaluation landscape remains fragmented. A few key pain points have motivated this work:. <span style="font-size:13px;">(Related: <a href="voters-want-action-on-affordability-trumps-people-are-focused-on--184684.html" style="color:#2563eb; font-weight:600;">Voters want action on affordability. Trump’s people are...</a>)</span></p>
 <p>Translation problems. Many Arabic benchmarks are translations from English. This introduces distributional shifts. Questions that feel natural in English become awkward or culturally misaligned in Arabic, making benchmark data less representative of how Arabic is naturally used.</p>
 <p>Industry observers note that absent quality validation. Even native Arabic benchmarks are often released without rigorous quality checks. Annotation inconsistencies, incorrect gold answers, encoding errors, and cultural bias in ground-truth labels have all been documented in established resources.</p>
 <p>Reproducibility gaps. Evaluation scripts and per-sample outputs are rarely released publicly, making it hard to audit results or build on prior work.</p>
@@ -212,20 +208,20 @@ correlation emerges. However, there are interesting exceptions:.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="latest-update-introducing-the-open-arabic-llm-leaderboard-184338.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184338. Latest Update: Introducing the Open Arabic LLM Leaderboard
+        </a>
+        
         <a href="breaking-the-open-arabic-llm-leaderboard-2-172619.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #172619. Breaking: The Open Arabic LLM Leaderboard 2
         </a>
         
-        <a href="latest-update-introducing-the-open-arabic-llm-leaderboard-161566.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161566. Latest Update: Introducing the Open Arabic LLM Leaderboard
+        <a href="tech-report-the-open-asr-leaderboard-adds-its-first-global-south--184115.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184115. Tech Report: The Open ASR Leaderboard Adds Its First Global South Language
         </a>
         
-        <a href="whats-going-on-with-the-open-llm-leaderboard-172926.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172926. What's going on with the Open LLM Leaderboard?
-        </a>
-        
-        <a href="industry-news-open-llm-leaderboard-drop-deep-dive-172856.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172856. Industry News: Open LLM Leaderboard: DROP deep dive
+        <a href="presentation-ai-first-quality-always-agentic-sdlc-adoption-case-s-184020.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184020. Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study
         </a>
         
     </div>

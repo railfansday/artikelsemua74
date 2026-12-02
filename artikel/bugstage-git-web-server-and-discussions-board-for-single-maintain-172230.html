@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -155,12 +151,12 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-172230">In fact, it is a side-project of a side-project (PocketBase) of a side-project (Presentator).</p>
 <p>I hope that you'll find it useful BUT note that I've tailored it for my own personal needs and it has a very narrow scope:.</p>
-<p>Collaboration is intended through a discussion-first approach and users can submit bug fixes or improvements to a project either by direct inline code or by uploading a git patch file (git diff &gt; myfix.diff) as part of their discussion.</p>
-<p>Obviously not everyone will agree with this decision, but the main benefit for me of this approach is that it encourages small contributions that are easy to discuss and review without putting pressure on the maintainer to merge it, because after all they are treated as what they are - a suggestion for a change and nothing more.</p>
-<p>There is no CI/CD support out of the box yet but you can implement your own programmatic build/release flow by using the available PocketBase server-side hooks and Web APIs (at least that is what I'm doing for my own projects). <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
+<p>Collaboration is intended through a discussion-first approach and users can submit bug fixes or improvements to a project either by direct inline code or by uploading a git patch file (git diff &gt; myfix.diff) as part of their discussion. <span style="font-size:13px;">(Related: <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="color:#2563eb; font-weight:600;">Breaking: Show, Don't Certify: How to Prepare for Your ...</a>)</span></p>
+<p>Obviously not everyone will agree with this decision, but the main benefit for me of this approach is that it encourages small contributions that are easy to discuss and review without putting pressure on the maintainer to merge it, because after all they are treated as what they are - a suggestion for a change and nothing more. <span style="font-size:13px;">(Related: <a href="this-simple-change-stops-robot-swarms-from-getting-stuck-184648.html" style="color:#2563eb; font-weight:600;">This simple change stops robot swarms from getting stuc...</a>)</span></p>
+<p>There is no CI/CD support out of the box yet but you can implement your own programmatic build/release flow by using the available PocketBase server-side hooks and Web APIs (at least that is what I'm doing for my own projects).</p>
 <p>There are also no exposed Git hooks at the moment but there are prepares to eventually introduce them sometime in the future with the support for PocketBase user-defined app level hooks (there are no ETAs).</p>
 <p>For convenience and portability Git operations are currently performed with go-git,
-                        which unfortunately is not very efficient when working with large repositories that have years of accumulated history and hundreds of references. <span style="font-size:13px;">(Related: <a href="large-language-models-a-latest-moores-law-173143.html" style="color:#2563eb; font-weight:600;">Large Language Models: A Latest Moore's Law?...</a>)</span></p>
+                        which unfortunately is not very efficient when working with large repositories that have years of accumulated history and hundreds of references.</p>
 <p>To give an example, even for a medium sized project like PocketBase (2500+ commits, 290+ tags and 3+ branches), git clone takes around 5 minutes to complete on a good network. You can of course speed up the cloning with --depth=1 (completes in ~3s) but nevertheless it will be slower compared to other Git forges that utilizes the Git CLI or the libgit2 C bindings.</p>
 <p id="sec-mid-172230">Memory consumption could be also an issue and it is recommended to use BugStage with enabled swap partition.</p>
 <p>BugStage has only 3 access levels:.</p>
@@ -195,20 +191,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="introducing-pull-requests-and-discussions-173094.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173094. Introducing Pull Requests and Discussions 🥳
+        <a href="tech-report-retail-merchandising-principles-for-web-designers-and-184658.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184658. Tech Report: Retail Merchandising Principles for Web Designers and Developers: Display Design, Ranking Rules and Measurement
         </a>
         
-        <a href="industry-news-why-your-ai-agent-cant-read-the-web-and-how-to-buil-173064.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173064. Industry News: Why Your AI Agent Can't Read the Web (and How to Build a Fetch Layer That Can)
+        <a href="breaking-every-single-pair-of-xreal-smart-glasses-is-now-on-sale--184575.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184575. Breaking: Every single pair of Xreal smart glasses is now on sale for Black Friday
         </a>
         
-        <a href="run-a-chatgpt-like-chatbot-on-a-single-gpu-with-rocm-172954.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172954. Run a Chatgpt-like Chatbot on a Single GPU with ROCm
+        <a href="designing-an-event-driven-fraud-detection-pipeline-for-web-applic-184363.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184363. Designing an Event-Driven Fraud Detection Pipeline for Web Applications
         </a>
         
-        <a href="industry-news-making-a-web-app-generator-with-open-ml-models-172921.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172921. Industry News: Making a web app generator with open ML models
+        <a href="accelerating-development-for-massive-git-repositories-184327.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184327. Accelerating development for massive Git repositories
         </a>
         
     </div>

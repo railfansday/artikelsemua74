@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -154,15 +150,15 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-172297">If you care about performance, you’ve probably come across ISPC, Intel’s SPMD Program Compiler, and maybe wondered how its features stack up against Odin’s, especially #soa. Both exist for the same reason. A CPU can work on several values at once, but only when the data is laid out for it and the code is written to use it. Where they differ is in how much they do for you.</p>
-<p>Industry observers note that ISPC’s design rests on one question. Does this value vary across the SIMD lanes? You write your code as if for a single element, much like a GPU shading language, and answer that question for each value. Anything that differs per element is varying, the default, and anything shared is uniform. From there, the ISPC compiler does the rest for you. It runs your code across a gang of program instances, spread over the CPU’s SIMD lanes, and quietly handles the awkward parts. When some instances take an if and others don’t, it masks off the ones that shouldn’t run. The size of the gang comes from the --target you compile for. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
-<p>Odin is plainer. #soa is just a data layout, and a loop over an #soa array is just a loop, the same as you’d write for any other array. With -o:speed, LLVM tries to vectorize it whenever that gives the same result. And when you want vector code of a particular width, you write it yourself. An #simd[8]f32 is eight f32 lanes on every target, and core:simd has the operations for it.</p>
+<p>Industry observers note that ISPC’s design rests on one question. Does this value vary across the SIMD lanes? You write your code as if for a single element, much like a GPU shading language, and answer that question for each value. Anything that differs per element is varying, the default, and anything shared is uniform. From there, the ISPC compiler does the rest for you. It runs your code across a gang of program instances, spread over the CPU’s SIMD lanes, and quietly handles the awkward parts. When some instances take an if and others don’t, it masks off the ones that shouldn’t run. The size of the gang comes from the --target you compile for. <span style="font-size:13px;">(Related: <a href="shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-184681.html" style="color:#2563eb; font-weight:600;">Shared vs Dedicated vCPUs: How to Tell Whether Your VPS...</a>)</span></p>
+<p>Odin is plainer. #soa is just a data layout, and a loop over an #soa array is just a loop, the same as you’d write for any other array. With -o:speed, LLVM tries to vectorize it whenever that gives the same result. And when you want vector code of a particular width, you write it yourself. An #simd[8]f32 is eight f32 lanes on every target, and core:simd has the operations for it. <span style="font-size:13px;">(Related: <a href="industry-news-rockstar-made-every-gta-6-interaction-three-times-s-184665.html" style="color:#2563eb; font-weight:600;">Industry News: Rockstar made every GTA 6 interaction th...</a>)</span></p>
 <p>According to recent reports, so ISPC is the more implicit of the two and Odin the more explicit. You’d expect that to make the Odin code longer, but it mostly doesn’t, and once or twice it’s actually shorter.</p>
 <p>Note: All the timings in this article come from an AMD Ryzen 9 7950X (Zen 4) running Windows 11, Odin, LLVM 22, and ISPC 1.32.0. Unless a table says otherwise, each timing is 20000 passes over 4096 elements (built with -o:speed).</p>
 <p>If you’ve written a structure of arrays (SoA) in ISPC, or in C, you’ve most likely done it by hand, with one array per field. In Odin you keep the struct and ask for the layout instead.</p>
 <p>Both store all 1024 x values, then all the y values, then all the z values. In ISPC that’s three arrays with three names to keep in step. In Odin it’s one #soa array of Points, and pts[10] is still a Point.</p>
 <p>You don’t lose the separate arrays either. pts.x is the whole x column, a [1024]f32, and pts.x[:] is a slice of it you can pass to anything that takes a []f32. Nor are you stuck with fixed sizes. #soa[]Point is a slice with the same layout, #soa[dynamic]Point grows with append like any other dynamic array, and #soa[dynamic; N]Point has a fixed capacity of N, stored inline.</p>
 <p>In a recent development, there’s one more detail Odin takes care of. With a power-of-two length like 1024, the columns would start exactly 4 KiB apart, and memory 4 KiB apart fights over the same few slots in the L1 cache. A loop touching many columns could keep evicting its own data. So Odin staggers the columns, and the ones in pts start 4224 bytes apart instead of 4096.</p>
-<p>Sources indicate that most of what people write in ISPC are kernels, small pieces of work done to every element of an array. The classic one moves every particle along by its velocity. <span style="font-size:13px;">(Related: <a href="breaking-simple-considerations-for-simple-people-building-fancy-n-173166.html" style="color:#2563eb; font-weight:600;">Breaking: Simple considerations for simple people build...</a>)</span></p>
+<p>Sources indicate that most of what people write in ISPC are kernels, small pieces of work done to every element of an array. The classic one moves every particle along by its velocity.</p>
 <p>In ISPC, foreach hands each program instance its own i, and everything the gang shares is marked uniform. In Odin there’s nothing to mark. #soa[]Particle carries all six columns and their length in a single parameter, and for &amp;p in ps is a normal loop. Each iteration only touches its own particle, so LLVM is free to vectorize it at -o:speed.</p>
 <p>According to recent reports, note: You’ll notice the gains shrink as the vectors get wider. That’s because the loop does very little arithmetic for all the data it moves. Each particle means reading 24 bytes and writing 12 bytes, just for three multiplies and three adds. At 96 KiB, the columns don’t even fit in the Zen 4’s 32 KiB L1 cache. Make it 196 MiB and they have to come all the way from main memory, and then every build takes about 60 ms. At that point, the vectors spend most of their time waiting for data regardless of how wide they are.</p>
 <p>ISPC is a separate language with its own compiler. It builds the kernel and writes a C header, and your C or C++ program calls the kernel through that header. In Odin the kernel is just part of your program, because #soa is part of the language itself.</p>
@@ -229,20 +225,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="best-static-website-hosting-providers-in-2027-free-and-paid-optio-172970.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172970. Best Static Website Hosting Providers in 2027: Free and Paid Options Compared
+        <a href="what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--184678.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184678. What Is the Best UI design Tool? 8 Tools Compared by the Job They Do (2026)
         </a>
         
-        <a href="best-ai-humanizer-tools-tested-and-compared-7-options-for-web-con-172869.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172869. Best AI Humanizer Tools Tested and Compared: 7 Options for Web Content
+        <a href="why-the-airbus-a321neo-can-tail-strike-easier-compared-to-other-a-180056.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #180056. Why The Airbus A321neo Can Tail Strike Easier Compared To Other Aircraft Of Its Size
         </a>
         
-        <a href="hyatt-credit-cards-compared-is-the-personal-or-business-card-bett-168529.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #168529. Hyatt Credit Cards Compared: Is The Personal Or Business Card Better?
+        <a href="industry-news-performance-analysis-reveals-gta-6-has-a-more-stabl-177784.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #177784. Industry News: Performance analysis reveals GTA 6 has a more stable frame-rate on Xbox Series X compared to PlayStation 5
         </a>
         
-        <a href="menopause-hormone-therapy-med-popularity-increases-141-compared-t-168023.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #168023. Menopause hormone therapy med popularity increases 141% compared to previous years
+        <a href="who-is-carlos-maci-the-18-year-old-villarreal-midfielder-compared-176218.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #176218. Who is Carlos Macià? The 18-year-old Villarreal midfielder compared to Rodri and Busquets
         </a>
         
     </div>

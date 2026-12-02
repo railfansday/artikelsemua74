@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -154,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-173174">This article is an attempt to document how fairseq wmt19 translation system was ported to transformers.</p>
-<p>I was looking for some interesting project to work on and Sam Shleifer suggested I work on porting a high quality translator.</p>
-<p>I read the short paper: Facebook FAIR's WMT19 News Translation Task Submission that describes the original system and decided to give it a try.</p>
-<p>Initially, I had no idea how to approach this complex project and Sam helped me to break it down to smaller tasks, which was of a great help. <span style="font-size:13px;">(Related: <a href="breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-173177.html" style="color:#2563eb; font-weight:600;">Breaking: Block Sparse Matrices for Smaller and Faster ...</a>)</span></p>
-<p>In a recent development, I chose to work with the pre-trained en-ru/ru-en models during porting as I speak both languages. It'd have been much more difficult to work with de-en/en-de pairs as I don't speak German, and being able to evaluate the translation quality by just reading and making sense of the outputs at the advanced stages of the porting process saved me a lot of time. <span style="font-size:13px;">(Related: <a href="transformer-based-encoder-decoder-models-173176.html" style="color:#2563eb; font-weight:600;">Transformer-based Encoder-Decoder Models...</a>)</span></p>
+<p>I was looking for some interesting project to work on and Sam Shleifer suggested I work on porting a high quality translator. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-184673.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>I read the short paper: Facebook FAIR's WMT19 News Translation Task Submission that describes the original system and decided to give it a try. <span style="font-size:13px;">(Related: <a href="twitch-streamer-calls-for-refunds-after-power-outage-cut-paid-tok-184672.html" style="color:#2563eb; font-weight:600;">Twitch streamer calls for refunds after power outage cu...</a>)</span></p>
+<p>Initially, I had no idea how to approach this complex project and Sam helped me to break it down to smaller tasks, which was of a great help.</p>
+<p>In a recent development, I chose to work with the pre-trained en-ru/ru-en models during porting as I speak both languages. It'd have been much more difficult to work with de-en/en-de pairs as I don't speak German, and being able to evaluate the translation quality by just reading and making sense of the outputs at the advanced stages of the porting process saved me a lot of time.</p>
 <p>According to recent reports, also, as I did the initial porting with the en-ru/ru-en models, I was totally unaware that the de-en/en-de models used a merged vocabulary, whereas the former used 2 separate vocabularies of different sizes. So once I did the more complicated work of supporting 2 separate vocabularies, it was trivial to get the merged vocabulary to work.</p>
 <p>Recent findings suggest that the first step was to cheat, of course. Why make a significant effort when one can make a little one. So I wrote a short notebook that in a few lines of code provided a proxy to fairseq and emulated transformers API.</p>
 <p>Recent findings suggest that if no other things, but basic translation, was required, this would have been enough. But, of course, we wanted to have the full porting, so after having this small victory, I moved onto much harder things.</p>
@@ -359,20 +355,20 @@ has a script run_eval.py to perform the evaluation.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173180. How to train a fresh language model from scratch using Transformers and Tokenizers
+        <a href="latest-update-whats-new-in-androids-november-2026-google-system-u-184407.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184407. Latest Update: What’s new in Android’s November 2026 Google System Updates [U]
         </a>
         
-        <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-173179.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173179. Breaking: How to generate text: using different decoding methods for language generation with Transformers
+        <a href="fine-tune-xlsr-wav2vec2-for-low-resource-asr-with-transformers-184362.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184362. Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers
         </a>
         
-        <a href="hyperparameter-search-with-transformers-and-ray-tune-173175.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173175. Hyperparameter Search with Transformers and Ray Tune
+        <a href="breaking-accelerating-pytorch-transformers-with-intel-sapphire-ra-184352.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184352. Breaking: Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1
         </a>
         
-        <a href="faster-tensorflow-models-in-hugging-face-transformers-173169.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173169. Faster TensorFlow models in Hugging Face Transformers
+        <a href="latest-update-training-and-finetuning-reranker-models-with-senten-184333.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184333. Latest Update: Training and Finetuning Reranker Models with Sentence Transformers
         </a>
         
     </div>

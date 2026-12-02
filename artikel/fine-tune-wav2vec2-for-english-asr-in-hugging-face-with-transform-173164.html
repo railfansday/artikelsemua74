@@ -106,10 +106,6 @@
             h1 { font-size: 22px; }
         }
     </style>
-
-<!-- AD_INJECTED_V1 -->
-<script data-cfasync="false" src="https://bicea.org/14/27e3078e9c99bd3f4101e4f1d3fcefca"></script>
-
 </head>
 <body>
     <div class="article-wrapper">
@@ -169,13 +165,13 @@ powerful speech representations from more than 50.000 hours of unlabeled
 speech. Similar, to BERT's masked language
 modeling, the model learns
 contextualized speech representations by randomly masking feature
-vectors before passing them to a transformer network. <span style="font-size:13px;">(Related: <a href="how-to-train-a-fresh-language-model-from-scratch-using-transforme-173180.html" style="color:#2563eb; font-weight:600;">How to train a fresh language model from scratch using ...</a>)</span></p>
+vectors before passing them to a transformer network.</p>
 <p>For the first time, it has been shown that pretraining, followed by
 fine-tuning on very little labeled speech data achieves competitive
 results to state-of-the-art ASR systems. Using as little as 10 minutes
 of labeled data, Wav2Vec2 yields a word error rate (WER) of less than 5%
 on the clean test set of
-LibriSpeech - cf. with Table 9 of the paper. <span style="font-size:13px;">(Related: <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-173179.html" style="color:#2563eb; font-weight:600;">Breaking: How to generate text: using different decodin...</a>)</span></p>
+LibriSpeech - cf. with Table 9 of the paper. <span style="font-size:13px;">(Related: <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="color:#2563eb; font-weight:600;">Breaking: Show, Don't Certify: How to Prepare for Your ...</a>)</span></p>
 <p>According to recent reports, in this notebook, we will give an in-detail explanation of how
 Wav2Vec2's pretrained checkpoints can be fine-tuned on any English ASR
 dataset. Note that in this notebook, we will fine-tune Wav2Vec2 without
@@ -196,7 +192,7 @@ Awni Hannun.</p>
 <p>Recent findings suggest that before we start, let's install both datasets and transformers from
 master. Also, we need the soundfile package to load audio files and
 the jiwer to evaluate our fine-tuned model using the word error rate
-(WER) metric 1{}^11.</p>
+(WER) metric 1{}^11. <span style="font-size:13px;">(Related: <a href="5-ai-tools-for-creating-audio-led-music-videos-a-practical-workfl-184654.html" style="color:#2563eb; font-weight:600;">5 AI Tools for Creating Audio-Led Music Videos: A Pract...</a>)</span></p>
 <p>Next we strongly suggest to upload your training checkpoints directly to the Hugging Face Hub while training. The Hub has integrated version control so you can be sure that no model checkpoint is getting lost during training.</p>
 <p>Then you need to install Git-LFS to upload your model checkpoints:.</p>
 <p>According to recent reports, 1{}^11 Timit is usually evaluated using the phoneme error rate (PER),
@@ -484,6 +480,10 @@ understand CTC.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="fine-tune-xlsr-wav2vec2-for-low-resource-asr-with-transformers-184362.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184362. Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers
+        </a>
+        
         <a href="fine-tune-whisper-for-multilingual-asr-with-transformers-173035.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #173035. Fine-Tune Whisper For Multilingual ASR with 🤗 Transformers
         </a>
@@ -494,10 +494,6 @@ understand CTC.</p>
         
         <a href="breaking-fine-tune-any-llm-from-the-hugging-face-hub-with-togethe-172482.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #172482. Breaking: Fine-tune Any LLM from the Hugging Face Hub with Together AI
-        </a>
-        
-        <a href="fine-tune-xlsr-wav2vec2-for-low-resource-asr-with-transformers-161597.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #161597. Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers
         </a>
         
     </div>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: How I Built GitBridge AI — A Natural Language GitHub Interface with Zero Frameworks</title>
+    <meta name="description" content="This is a submission for the MLH x DEV Writing Challenge. No terminal. No commands. Just ask. Instead of typing git log --oneline -20 or digging through Gi">
+    <meta name="keywords" content="github, agent, gitbridge, repo, just, live, everything, built">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-i-built-gitbridge-ai-a-natural-language-github-in-183824.html">
+    
+    <meta property="og:title" content="Tech Report: How I Built GitBridge AI — A Natural Language GitHub Interface with Zero Frameworks">
+    <meta property="og:description" content="This is a submission for the MLH x DEV Writing Challenge. No terminal. No commands. Just ask. Instead of typing git log --oneline -20 or digging through Gi">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc061lh4g5a0a57xqiw3x.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-i-built-gitbridge-ai-a-natural-language-github-in-183824.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: How I Built GitBridge AI — A Natural Language GitHub Interface with Zero Frameworks">
+    <meta name="twitter:description" content="This is a submission for the MLH x DEV Writing Challenge. No terminal. No commands. Just ask. Instead of typing git log --oneline -20 or digging through Gi">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc061lh4g5a0a57xqiw3x.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: How I Built GitBridge AI — A Natural Language GitHub Interface with Zero Frameworks", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc061lh4g5a0a57xqiw3x.png"], "datePublished": "2026-12-02T01:58:29", "dateModified": "2026-12-02T02:07:29.473123", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-i-built-gitbridge-ai-a-natural-language-github-in-183824.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Tech Report: How I Built GitBridge AI — A Natural Language GitHub Interface with?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Tech Report: How I Built GitBridge AI — A Natural Language G' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: How I Built GitBridge AI — A Natural Language GitHub Interface with Zero Frameworks</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 02 Dec 2026 &bull; ⏱️ 2 min read (337 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This is a submission for the MLH x DEV Writing Challenge.</li><li style='margin-bottom:6px;'>Instead of typing git log --oneline -20 or digging through GitHub's UI, you say "show me what changed in the last 10 commits" and the agent parses your intent, hits the GitHub API, and returns the answer with a live action log showing every step it took.</li><li style='margin-bottom:6px;'>Accepts natural language queries about any connected GitHub repo
+Routes intent through an AI agent layer
+Returns commits, diffs, branch status, and open issues in plain English
+Runs as a persistent webhook server — no setup per query.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-183824"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-183824"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-183824"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Tech Report: How I Built GitBridge AI — A Natural Language GitHub Interface with Zero Frameworks" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc061lh4g5a0a57xqiw3x.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-183824">This is a submission for the MLH x DEV Writing Challenge.</p>
+<p>No terminal. No commands. Just ask.</p>
+<p>Instead of typing git log --oneline -20 or digging through GitHub's UI, you say "show me what changed in the last 10 commits" and the agent parses your intent, hits the GitHub API, and returns the answer with a live action log showing every step it took. <span style="font-size:13px;">(Related: <a href="voters-want-action-on-affordability-trumps-people-are-focused-on--184684.html" style="color:#2563eb; font-weight:600;">Voters want action on affordability. Trump’s people are...</a>)</span></p>
+<p>Accepts natural language queries about any connected GitHub repo
+Routes intent through an AI agent layer
+Returns commits, diffs, branch status, and open issues in plain English
+Runs as a persistent webhook server — no setup per query. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-184669.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>Live demo: ramoncortezai-demos.vercel.app/gitbridge-demo.html.</p>
+<p>Repo: github.com/rcortez056-spec/gitbridge-ai.</p>
+<p id="sec-mid-183824">GitBridge AI is built on the GitHub API — the core of everything. Every query the agent receives gets routed to GitHub's REST API endpoints: commits, pulls, concerns, refs. The agent layer sits on top and translates plain English into the right API call, then formats the response back into readable output.</p>
+<p>GitHub wasn't just a tool I used — it's the entire surface the agent operates on. The webhook integration means GitBridge AI receives real-time push events, so it always has live repo state without polling.</p>
+<p>I built this solo. No team, no co-founders — just a clear problem I kept running into: developers spend too much time navigating GitHub's UI or memorizing CLI flags to get basic answers about their own codebase.</p>
+<p>It has been revealed that the insight that drove everything was simple: the repo already knows everything. You just need to be able to talk to it.</p>
+<p>Industry observers note that what I'll remember most is the moment the agent returned its first real commit summary in plain English from a live repo. That was the proof of concept. Everything after that was polish.</p>
+<p>This project is now in my store as a $99 setup guide for developers who want to deploy their own instance. The build validated that the concept works. The challenge made me document it.</p>
+<p id="sec-end-183824">Deploy your own: store.ramoncortezai.com/b/EAbi6.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/rcortez056/how-i-built-gitbridge-ai-a-natural-language-github-interface-with-zero-frameworks-6oi" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-migrating-your-github-ci-to-hugging-face-jobs-184292.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184292. Tech Report: Migrating Your GitHub CI to Hugging Face Jobs
+        </a>
+        
+        <a href="tech-report-how-an-agent-built-a-3d-paris-gallery-by-chaining-two-184288.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184288. Tech Report: How an Agent Built a 3D Paris Gallery by Chaining Two Hugging Face Spaces
+        </a>
+        
+        <a href="tech-report-granite-42-llms-how-theyre-built-184124.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184124. Tech Report: Granite 4.2 LLMs: How They're Built
+        </a>
+        
+        <a href="tech-report-the-open-asr-leaderboard-adds-its-first-global-south--184115.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #184115. Tech Report: The Open ASR Leaderboard Adds Its First Global South Language
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

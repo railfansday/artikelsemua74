@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-184209">According to recent reports, earlier this week, we detected and responded to an intrusion into part of our production infrastructure. This one was different from anything we had handled before in one key way: it was driven, end to end, by an autonomous AI agent system - and we detected and dissected it largely with AI of our own.</p>
-<p>Sources indicate that we identified unauthorized access to a limited set of internal datasets and to several credentials used by our services. We are still completing our assessment of whether any partner or customer data was affected, and we will contact any affected parties directly as required. We have found no evidence of tampering with public, user-facing models, datasets, or Spaces, and our software supply chain (container images and published packages) was verified clean. <span style="font-size:13px;">(Related: <a href="shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-184681.html" style="color:#2563eb; font-weight:600;">Shared vs Dedicated vCPUs: How to Tell Whether Your VPS...</a>)</span></p>
-<p>In a recent development, the intrusion started where AI platforms are uniquely exposed: the data-processing pipeline. A malicious dataset abused two code-execution paths in our dataset processing (a remote-code dataset loader and a template-injection in a dataset configuration) to run code on a processing worker. From there, the actor escalated to node-level access, harvested cloud and cluster credentials, and moved laterally into several internal clusters over a weekend. <span style="font-size:13px;">(Related: <a href="best-ecommerce-platforms-for-developers-six-options-and-the-layer-184680.html" style="color:#2563eb; font-weight:600;">Best Ecommerce Platforms for Developers: Six Options an...</a>)</span></p>
+<p>Sources indicate that we identified unauthorized access to a limited set of internal datasets and to several credentials used by our services. We are still completing our assessment of whether any partner or customer data was affected, and we will contact any affected parties directly as required. We have found no evidence of tampering with public, user-facing models, datasets, or Spaces, and our software supply chain (container images and published packages) was verified clean. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-196333.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
+<p>In a recent development, the intrusion started where AI platforms are uniquely exposed: the data-processing pipeline. A malicious dataset abused two code-execution paths in our dataset processing (a remote-code dataset loader and a template-injection in a dataset configuration) to run code on a processing worker. From there, the actor escalated to node-level access, harvested cloud and cluster credentials, and moved laterally into several internal clusters over a weekend. <span style="font-size:13px;">(Related: <a href="doj-asks-court-to-let-fort-hood-shooters-execution-go-forward-thu-196345.html" style="color:#2563eb; font-weight:600;">DOJ asks court to let Fort Hood shooter’s execution go ...</a>)</span></p>
 <p>It has been revealed that the campaign was run by an autonomous agent framework (appearing to be built on an agentic security-research harness - used LLM still not known) executing many thousands of individual actions across a swarm of short-lived sandboxes, with self-migrating command-and-control staged on public services. This matches the "agentic attacker" scenario the industry has been forecasting.</p>
 <p>Sources indicate that we are working with outside cybersecurity forensic specialists to investigate the issue and review our security policies and procedures. Finally, we have also reported this incident to law enforcement agencies.</p>
 <p>As a precaution, we recommend rotating any access tokens and reviewing recent activity on your account. If you believe you are affected, or want to report a security concern, contact us at security@huggingface.co.</p>
@@ -197,20 +197,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="what-the-nikke-launcher-incident-reveals-about-cdn-and-game-deliv-195267.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195267. What the NIKKE Launcher Incident Reveals About CDN and Game Delivery Security
+        </a>
+        
+        <a href="xrp-nft-platform-hit-by-security-exploit-key-wallet-disclosure-ma-190694.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #190694. XRP NFT Platform Hit by Security Exploit, Key Wallet Disclosure Made
+        </a>
+        
         <a href="anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-184195.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #184195. Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident
         </a>
         
-        <a href="bethany-home-notice-of-data-security-incident-179295.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #179295. Bethany Home NOTICE OF DATA SECURITY INCIDENT
-        </a>
-        
-        <a href="xrp-nft-platform-hit-by-security-exploit-key-wallet-disclosure-ma-179194.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #179194. XRP NFT Platform Hit by Security Exploit, Key Wallet Disclosure Made
-        </a>
-        
-        <a href="nvidia-reveals-expanded-national-security-and-export-controls-com-184404.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184404. Nvidia reveals expanded National Security and Export Controls Compliance programs
+        <a href="hugging-face-partners-with-wiz-research-to-improve-ai-security-195971.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195971. Hugging Face partners with Wiz Research to Improve AI Security
         </a>
         
     </div>

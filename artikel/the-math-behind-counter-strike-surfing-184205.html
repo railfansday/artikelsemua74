@@ -150,15 +150,15 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-184205">Sources indicate that in the Counter-Strike series, surf maps (e.g. surf_egypt) are made of steep ramps that you slide along and then strafe from ramp to ramp.</p>
-<p>Recent findings suggest that surfing is a little bit like riding a bike in that it's hard to explain to people who have no experience with it. However, I'll try my best to make my technical explanations palatable to both surfers and surf-nots. And at the end I'll show you how my surfing bot works. <span style="font-size:13px;">(Related: <a href="voters-want-action-on-affordability-trumps-people-are-focused-on--184684.html" style="color:#2563eb; font-weight:600;">Voters want action on affordability. Trump’s people are...</a>)</span></p>
+<p>Recent findings suggest that surfing is a little bit like riding a bike in that it's hard to explain to people who have no experience with it. However, I'll try my best to make my technical explanations palatable to both surfers and surf-nots. And at the end I'll show you how my surfing bot works. <span style="font-size:13px;">(Related: <a href="tech-report-simple-considerations-for-simple-people-building-fanc-196323.html" style="color:#2563eb; font-weight:600;">Tech Report: Simple considerations for simple people bu...</a>)</span></p>
 <p>This smooth run is the world record for surf_utopia (53.6 s, Oct 2025) by saze (rendered live btw).</p>
-<p>The speed and the feel of surfing were born from a handful of physics primitives that were released in Quake back in 1996 but we'll take that historical detour in a little bit. First we need to cover a little bit of math. <span style="font-size:13px;">(Related: <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="color:#2563eb; font-weight:600;">Breaking: Show, Don't Certify: How to Prepare for Your ...</a>)</span></p>
+<p>The speed and the feel of surfing were born from a handful of physics primitives that were released in Quake back in 1996 but we'll take that historical detour in a little bit. First we need to cover a little bit of math.</p>
 <p>In a recent development, the velocity vector is like an arrow: where it points is where you're going, and its length defines the speed. For every game tick (usually 66 or 100 per second), the game moves you along your velocity.</p>
 <p>Sources indicate that in Counter-Strike, we measure speed in units per second (u/s). A unit being the map editor's grid unit (roughly an inch at character scale). A player is 72 units tall, and walking with a knife is 250 u/s (roughly 6 m/s, like a fast jog).</p>
 <p>If you look closely, you'll see that velocity catches up to where the player is looking. It's not an instant force. There's a certain "weight" to the feeling of movement in Quake-descended games.</p>
 <p>Recent findings suggest that in Quake and Source engine movement, there's another vector called the wish direction which represents the direction a player wishes to move in. The keys (WASD) pick the direction relative to where you're looking. So the wish here is: I'd like to go this way at 250 u/s. And then each tick, you're given some speed towards that wish.</p>
 <p>In the graphic above, you can see the speed bulge over 250 u/s before coming back down.</p>
-<p>The Source engine's Accelerate() function doesn't cap your overall speed but it caps how much of your speed can point in the direction you're pressing.</p>
+<p>The Source engine's Accelerate() function doesn't cap your overall speed but it caps how much of your speed can point in the direction you're pressing. <span style="font-size:13px;">(Related: <a href="introducing-accelerate-196316.html" style="color:#2563eb; font-weight:600;">Introducing 🤗 Accelerate...</a>)</span></p>
 <p>Recent findings suggest that this helps explain some of the bulge we saw earlier. Say you're heading 250 u/s north and wish to swing to the east. The game routine asks: how much of your speed already points east? The answer is zero, so there's lots of room. As you turn towards your wished direction, you're granted some eastern speed which brings your total speed slightly over 250 u/s.</p>
 <p>Recent findings suggest that this is the premise we'll be building on: existing velocity, combined with specific wish directions, allows a player to build speed beyond the intended game limits. On the ground, the bulge is tiny and brief because friction runs every tick and pulls it back to 250.</p>
 <p>In the air, a similar function runs, called AirAccelerate(). The differences are:.</p>
@@ -239,20 +239,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-a-latest-chapter-vavada-becomes-mouzs-official-part-184552.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184552. Latest Update: A latest chapter: Vavada becomes MOUZ’s official partner for Counter-Strike
+        <a href="play-counter-strike-16-inside-autocad-with-a-24mb-plug-in-195545.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195545. Play Counter-Strike 1.6 inside AutoCAD with a 24MB plug-in
         </a>
         
-        <a href="from-massive-wave-surfing-at-jaws-to-everest-7-photographers-on-t-183244.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #183244. From massive-wave surfing at Jaws to Everest: 7 photographers on the effort behind one shot
+        <a href="latest-update-from-big-wave-surfing-at-jaws-to-everest-7-photogra-194746.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #194746. Latest Update: From big-wave surfing at Jaws to Everest: 7 photographers on the effort behind one shot
         </a>
         
-        <a href="breaking-the-shockingly-simple-math-behind-social-security-182607.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #182607. Breaking: The Shockingly Simple Math Behind Social Security
+        <a href="the-shockingly-simple-math-behind-social-security-194134.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #194134. The Shockingly Simple Math Behind Social Security
         </a>
         
-        <a href="nears-inflation-cut-the-math-behind-a-527-to-337-staking-yield-179110.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #179110. NEAR’s Inflation Cut: The Math Behind a 5.27% to 3.37% Staking Yield
+        <a href="nears-inflation-cut-the-math-behind-a-527-to-337-staking-yield-190649.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #190649. NEAR’s Inflation Cut: The Math Behind a 5.27% to 3.37% Staking Yield
         </a>
         
     </div>

@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-183862">Part 1: Understanding swarms and training to communicate.</p>
-<p>In a recent development, this is an aspirational blog series for aspirational readers. We (us, the community, you) want to build our own agent swarms because they're exciting, challenging, and increasingly capable. Furthermore, it would be extremely cool if we could train our own agents to work in a swarm. And exponentially cool if those swarms used small and affordable models. <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
-<p>Sources indicate that that's what we'll do in this series! Each blog post will include some context on building swarms, alongside reproducible examples that you can run on Hugging Face Jobs. This post's example takes about five hours on two H200s, which costs roughly $50. <span style="font-size:13px;">(Related: <a href="building-email-integrations-apis-webhooks-automation-and-delivera-184676.html" style="color:#2563eb; font-weight:600;">Building Email Integrations: APIs, Webhooks, Automation...</a>)</span></p>
+<p>In a recent development, this is an aspirational blog series for aspirational readers. We (us, the community, you) want to build our own agent swarms because they're exciting, challenging, and increasingly capable. Furthermore, it would be extremely cool if we could train our own agents to work in a swarm. And exponentially cool if those swarms used small and affordable models. <span style="font-size:13px;">(Related: <a href="seawall-project-central-to-trumps-dc-golf-plans-could-take-four-p-196346.html" style="color:#2563eb; font-weight:600;">Seawall project central to Trump’s D.C. golf plans coul...</a>)</span></p>
+<p>Sources indicate that that's what we'll do in this series! Each blog post will include some context on building swarms, alongside reproducible examples that you can run on Hugging Face Jobs. This post's example takes about five hours on two H200s, which costs roughly $50. <span style="font-size:13px;">(Related: <a href="breaking-faster-tensorflow-models-in-hugging-face-transformers-196326.html" style="color:#2563eb; font-weight:600;">Breaking: Faster TensorFlow models in Hugging Face Tran...</a>)</span></p>
 <p>Multi-Agent Systems are hard to get working. Adding agents changes the agent's context, the budget, and in turn the complexity of the whole system. Mixing agents' context together through communication is not an inherent performance boost compared to a single agent. The model needs to learn to communicate through training. How do we define what models should learn? And which model weights do we revision when we're dealing with many agents?</p>
 <p>It has been revealed that in this series, we'll work through those problems with an educational overview and practical examples. Each post will introduce a question, build a small system, and examine what happens and how you can reproduce it. This first example starts with four agents, a shared language model, and a simple verifiable task. It's ideal to implement yourself, to tinker with, and to learn from.</p>
 <p>First, we'll start off with some context on swarms.</p>
@@ -224,20 +224,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-what-an-ai-marketing-agent-actually-does-and-how-to-184463.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184463. Industry News: What an AI Marketing Agent Actually Does, and How to Build a Guarded One
+        <a href="jack-of-all-trades-master-of-some-a-multi-purpose-transformer-age-195959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195959. Jack of All Trades, Master of Some, a Multi-Purpose Transformer Agent
         </a>
         
-        <a href="how-to-build-an-accessible-multi-step-form-a-practical-guide-with-184419.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184419. How to Build an Accessible Multi Step Form: A Practical Guide With a Vanilla JavaScript Example
+        <a href="industry-news-dabstep-data-agent-benchmark-for-multi-step-reasoni-195809.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195809. Industry News: DABStep: Data Agent Benchmark for Multi-step Reasoning
         </a>
         
-        <a href="build-once-run-on-any-agent-a-practical-guide-to-agent-skills-184142.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184142. Build once, run on any agent: A practical guide to agent skills
+        <a href="trace-evaluate-your-agent-with-arize-phoenix-195788.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195788. Trace & Evaluate your Agent with Arize Phoenix
         </a>
         
-        <a href="industry-news-how-to-strategy-retries-for-multi-agent-workflows-b-184010.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184010. Industry News: How to Strategy Retries for Multi-Agent Workflows Before You Write Code
+        <a href="power-bi-mcp-server-how-to-brief-an-ai-agent-to-build-accurate-me-195757.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195757. Power BI MCP server: how to brief an AI agent to build accurate measures
         </a>
         
     </div>

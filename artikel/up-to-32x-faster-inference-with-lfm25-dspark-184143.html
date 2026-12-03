@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-184143">Recent findings suggest that today, we release DSpark draft model checkpoints for three models from our LFM2.5 family: LFM2.5-1.2B-Instruct, LFM2.5-2.6B, and LFM2.5-8B-A1B. These add a speculative decoding path that trades a minimal memory increase for a large decoding speedup without changing output quality:.</p>
-<p>The decode phase in LLM inference is traditionally memory-bound. Most latency comes from streaming weights from DRAM into SRAM, not from intense computation. Speculative decoding addresses this by using a lightweight draft model to produce candidate tokens, then having the target model verify them all in a single forward pass, sharing the cost of loading the weights across all tokens we verify. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-184669.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
-<p>Over the years, multiple approaches of speculation have been proposed, with the most prominent being EAGLE-3, DFlash, and, most recently, DSpark, which combines three components:. <span style="font-size:13px;">(Related: <a href="youtuber-says-he-could-lose-his-home-after-being-sued-by-mindseye-184670.html" style="color:#2563eb; font-weight:600;">YouTuber says he could lose his home after being sued b...</a>)</span></p>
+<p>The decode phase in LLM inference is traditionally memory-bound. Most latency comes from streaming weights from DRAM into SRAM, not from intense computation. Speculative decoding addresses this by using a lightweight draft model to produce candidate tokens, then having the target model verify them all in a single forward pass, sharing the cost of loading the weights across all tokens we verify. <span style="font-size:13px;">(Related: <a href="doj-asks-court-to-let-fort-hood-shooters-execution-go-forward-thu-196345.html" style="color:#2563eb; font-weight:600;">DOJ asks court to let Fort Hood shooter’s execution go ...</a>)</span></p>
+<p>Over the years, multiple approaches of speculation have been proposed, with the most prominent being EAGLE-3, DFlash, and, most recently, DSpark, which combines three components:. <span style="font-size:13px;">(Related: <a href="seawall-project-central-to-trumps-dc-golf-plans-could-take-four-p-196346.html" style="color:#2563eb; font-weight:600;">Seawall project central to Trump’s D.C. golf plans coul...</a>)</span></p>
 <p>Industry observers note that we follow the DSpark recipe with a larger and more diverse data mix covering SFT, chat, code, and function-calling data. Based on our ablations, the first versions of the draft models are simplified attention-only draft models, with 5 layers and a block of 9. For each draft model, we ran 15 epochs on the entire dataset and selected the epoch with the highest acceptance rate rather than the lowest loss.</p>
 <p>The resulting draft models are relatively small, with each around ~300M parameters.</p>
 <p>Industry observers note that under greedy decoding, a draft token is only accepted if it matches the target model’s distribution. On rejection, the target model's own token takes its place. The emitted sequence is therefore identical to baseline greedy by construction, so benchmark accuracy (pass@1 or exact match) is unchanged.</p>
@@ -193,20 +193,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="breaking-aws-unveils-trainium3sr-to-bring-faster-inference-and-in-179464.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #179464. Breaking: AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite
+        <a href="faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-196179.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196179. Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB
         </a>
         
-        <a href="breaking-faster-training-and-inference-habana-gaudi2-vs-nvidia-a1-173016.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #173016. Breaking: Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB
+        <a href="latest-update-goodbye-cold-boot-how-we-made-lora-inference-300-fa-196029.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196029. Latest Update: Goodbye cold boot - how we made LoRA Inference 300% faster
         </a>
         
-        <a href="goodbye-cold-boot-how-we-made-lora-inference-300-faster-172854.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172854. Goodbye cold boot - how we made LoRA Inference 300% faster
+        <a href="speculative-decoding-for-2x-faster-whisper-inference-196022.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196022. Speculative Decoding for 2x Faster Whisper Inference
         </a>
         
-        <a href="speculative-decoding-for-2x-faster-whisper-inference-172846.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #172846. Speculative Decoding for 2x Faster Whisper Inference
+        <a href="block-sparse-matrices-for-smaller-and-faster-language-models-196333.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196333. Block Sparse Matrices for Smaller and Faster Language Models
         </a>
         
     </div>

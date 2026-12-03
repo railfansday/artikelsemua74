@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InferPlan: find the cheapest vLLM settings for your GPU under a latency limit</title>
+    <meta name="description" content="Sources indicate that serving an LLM with vLLM means choosing settings: how many requests share the GPU (--max-num-seqs), the number format (quantization, ">
+    <meta name="keywords" content="vllm, inferplan, nvidia, cheapest, settings, sources, indicate, much">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/inferplan-find-the-cheapest-vllm-settings-for-your-gpu-under-a-la-195264.html">
+    
+    <meta property="og:title" content="InferPlan: find the cheapest vLLM settings for your GPU under a latency limit">
+    <meta property="og:description" content="Sources indicate that serving an LLM with vLLM means choosing settings: how many requests share the GPU (--max-num-seqs), the number format (quantization, ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgk2osb59wq3ialpufq9p.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/inferplan-find-the-cheapest-vllm-settings-for-your-gpu-under-a-la-195264.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="InferPlan: find the cheapest vLLM settings for your GPU under a latency limit">
+    <meta name="twitter:description" content="Sources indicate that serving an LLM with vLLM means choosing settings: how many requests share the GPU (--max-num-seqs), the number format (quantization, ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgk2osb59wq3ialpufq9p.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "InferPlan: find the cheapest vLLM settings for your GPU under a latency limit", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgk2osb59wq3ialpufq9p.png"], "datePublished": "2026-12-03T06:59:39", "dateModified": "2026-12-03T07:02:03.969065", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/inferplan-find-the-cheapest-vllm-settings-for-your-gpu-under-a-la-195264.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding InferPlan: find the cheapest vLLM settings for your GPU under a latency limit?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in Hardware & Chips originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'InferPlan: find the cheapest vLLM settings for your GPU unde' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the Hardware & Chips section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">Hardware & Chips</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>InferPlan: find the cheapest vLLM settings for your GPU under a latency limit</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 03 Dec 2026 &bull; ⏱️ 1 min read (235 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that serving an LLM with vLLM means choosing settings: how many requests share the GPU (--max-num-seqs), the number format (quantization, dtype), how much memory to reserve, whether to cache repeated prompts, and more.</li><li style='margin-bottom:6px;'>InferPlan is an open-source Python library that does this search for you.</li><li style='margin-bottom:6px;'>You need an NVIDIA GPU, nvidia-smi and Python 3.10 or newer (on Windows, use WSL2).</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-195264"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-195264"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-195264"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="InferPlan: find the cheapest vLLM settings for your GPU under a latency limit" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgk2osb59wq3ialpufq9p.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-195264">Sources indicate that serving an LLM with vLLM means choosing settings: how many requests share the GPU (--max-num-seqs), the number format (quantization, dtype), how much memory to reserve, whether to cache repeated prompts, and more. They interact, and the best combination depends on your model, your prompts and your GPU. Most people try three or four combinations, pick one that works, and move on.</p>
+<p>InferPlan is an open-source Python library that does this search for you. In simple words: you tell it how much traffic you have and how fast it must respond, and it tells you the cheapest vllm serve setup that fits. <span style="font-size:13px;">(Related: <a href="latest-update-unredacted-florida-tax-filing-reveals-donors-behind-196337.html" style="color:#2563eb; font-weight:600;">Latest Update: Unredacted Florida tax filing reveals do...</a>)</span></p>
+<p>It wraps vllm serve and does not modify vLLM.</p>
+<p id="sec-mid-195264">You need an NVIDIA GPU, nvidia-smi and Python 3.10 or newer (on Windows, use WSL2).</p>
+<p>On my laptop GPU, one fixed setting measured 4730, 3083 and 801 tokens/s within 25 hours. Each reading repeated within 0.2%, so every individual result looked trustworthy. Nothing in the configuration had changed; the machine had drifted. Without a control that returns to a known setting, you would credit that difference to whichever knob you were turning. <span style="font-size:13px;">(Related: <a href="to-lead-the-senate-majority-a-choice-without-much-difference-196350.html" style="color:#2563eb; font-weight:600;">To lead the Senate majority, a choice without much diff...</a>)</span></p>
+<p>Sources indicate that it is an alpha release. I tested it with vLLM 0.34 on several NVIDIA GPUs (including 2-GPU tensor parallel) and Qwen2.5-0.5B, Qwen3-4B, Qwen2.5-7B and AWQ 7B. The controlled sweeps use small models; larger-model results are single sessions.</p>
+<p id="sec-end-195264">GitHub: https://github.com/MuslimAqeel311/inferplan (MIT license)
+Archive: https://doi.org/10.5281/zenodo.24770350.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/muslim311/inferplan-find-the-cheapest-vllm-settings-for-your-gpu-under-a-latency-limit-h2a" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="no-gpu-left-behind-unlocking-efficiency-with-co-located-vllm-in-t-195725.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195725. No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL
+        </a>
+        
+        <a href="cheapest-days-to-fly-how-to-find-the-best-airfare-194992.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #194992. Cheapest Days to Fly: How to Find the Best Airfare
+        </a>
+        
+        <a href="cheapest-major-cities-for-renters-20-where-rent-takes-under-a-qua-194124.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #194124. Cheapest Major Cities for Renters – 20 Where Rent Takes Under a Quarter of Pay
+        </a>
+        
+        <a href="breaking-kias-cheapest-ev-is-coming-next-year-and-it-could-cost-u-190905.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #190905. Breaking: Kia’s cheapest EV is coming next year, and it could cost under $25,000
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

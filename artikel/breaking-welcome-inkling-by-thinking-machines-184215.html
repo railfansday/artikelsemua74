@@ -152,9 +152,9 @@ Thinking Machines released Inkling 2 Small, the next generation of the Inkling f
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-184215">Patch: Inkling 2 Small is here! 🤗
 Thinking Machines released Inkling 2 Small, the next generation of the Inkling family. We have updated this post with a new section on Inkling 2 Small, covering what changed in the architecture and how to run it with transformers.</p>
-<p>Inkling is Thinking Machines' family of open multimodal models, and it now spans two generations on the Hub:.</p>
-<p>In this post, we start with the first-generation architecture, then walk through what changed in Inkling 2 Small and how to run it. The rest of the post covers inference, use cases, post-training, and deployment, with examples built on the first-generation checkpoints. <span style="font-size:13px;">(Related: <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="color:#2563eb; font-weight:600;">Breaking: Show, Don't Certify: How to Prepare for Your ...</a>)</span></p>
-<p>Recent findings suggest that inkling is the first large open model with ~1T parameters and 1M context window to natively receive image, text, and audio inputs, trained on 45 trillion tokens of text, images, audio and video. It’s focused on reasoning across modalities such as audio, images, and text. It is intended for domain adaptation via fine-tuning. We’ve tinkered (pun intended) with this model to build some demos and explore the architecture, and we think it’s great for building a fresh wave of multimodal reasoning apps. <span style="font-size:13px;">(Related: <a href="voters-want-action-on-affordability-trumps-people-are-focused-on--184684.html" style="color:#2563eb; font-weight:600;">Voters want action on affordability. Trump’s people are...</a>)</span></p>
+<p>Inkling is Thinking Machines' family of open multimodal models, and it now spans two generations on the Hub:. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-196333.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
+<p>In this post, we start with the first-generation architecture, then walk through what changed in Inkling 2 Small and how to run it. The rest of the post covers inference, use cases, post-training, and deployment, with examples built on the first-generation checkpoints. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-196335.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
+<p>Recent findings suggest that inkling is the first large open model with ~1T parameters and 1M context window to natively receive image, text, and audio inputs, trained on 45 trillion tokens of text, images, audio and video. It’s focused on reasoning across modalities such as audio, images, and text. It is intended for domain adaptation via fine-tuning. We’ve tinkered (pun intended) with this model to build some demos and explore the architecture, and we think it’s great for building a fresh wave of multimodal reasoning apps.</p>
 <p>Sources indicate that inkling is a decoder-only multimodal Mixture-of-Experts (MoEs) model with 975B total and 41B active parameters. There are a lot of things going on, so let’s break each part down:.</p>
 <p>Here’s a quick glance of the architecture.</p>
 <p>Relative attention: Instead of RoPE, which is the usual method to inject positional information in transformers models, Inkling uses relative attention to encode position information. Each attention layer learns position directly in the attention logits. Aside from key-query-values, there's a fourth projection producing a per-token, per-head relative feature R. This projection tensor is then tweaked with distance information (distance between the key and the query vector) and propagated into the attention module.</p>
@@ -238,16 +238,16 @@ Thinking Machines released Inkling 2 Small, the next generation of the Inkling f
             📰 #183874. Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup
         </a>
         
-        <a href="welcome-to-wrapped-season-184395.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184395. Welcome to ‘Wrapped’ season
+        <a href="welcome-spacy-to-the-hugging-face-hub-196310.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196310. Welcome spaCy to the Hugging Face Hub
         </a>
         
-        <a href="welcome-gemma-googles-new-open-llm-184344.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184344. Welcome Gemma - Google’s new open LLM
+        <a href="welcome-stable-baselines3-to-the-hugging-face-hub-196286.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196286. Welcome Stable-baselines3 to the Hugging Face Hub 🤗
         </a>
         
-        <a href="latest-update-thinking-of-ace-we-can-do-it-with-fewer-tokens-184169.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184169. Latest Update: Thinking of ACE? We Can Do It with Fewer Tokens
+        <a href="welcome-fastai-to-the-hugging-face-hub-196263.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196263. Welcome fastai to the Hugging Face Hub
         </a>
         
     </div>

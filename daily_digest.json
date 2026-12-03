@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-02T02:38:56.732220",
-  "totalArticles": 12505,
+  "generatedAt": "2026-12-03T08:15:47.001970",
+  "totalArticles": 12666,
   "categoryBreakdown": {
-    "General": 10244,
-    "Business & Policy": 521,
-    "AI & Tech": 1011,
-    "Hardware & Chips": 190,
-    "Gadgets": 336,
-    "EV & Auto": 203
+    "General": 10376,
+    "Business & Policy": 531,
+    "AI & Tech": 1026,
+    "Hardware & Chips": 216,
+    "Gadgets": 323,
+    "EV & Auto": 194
   },
   "topSources": {
-    "Hugging Face": 921,
-    "Co": 834,
-    "Sciencedaily": 215,
+    "Hugging Face": 925,
+    "Co": 819,
+    "Sciencedaily": 221,
     "Eschoolnews": 200,
-    "Cbssports": 170,
+    "Cbssports": 171,
+    "Yahoo": 149,
     "Electrek": 147,
-    "Yahoo": 146,
-    "Dw": 146,
+    "Dw": 147,
     "Dailymail": 139,
-    "Sitepoint": 119
+    "Realworkfromanywhere": 118
   },
   "latestHeadlines": [
     {
-      "id": 184685,
-      "title": "Democrats need to hire fast or risk failing on the blue wave’s significant promises",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-need-to-hire-fast-or-risk-failing-on-the-blue-waves-sig-184685.html",
+      "id": 196351,
+      "title": "‘America’s rifle’ killed her son. She wants Supreme Court to hear her pain.",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/americas-rifle-killed-her-son-she-wants-supreme-court-to-hear-her-196351.html",
       "category": "General"
     },
     {
-      "id": 184684,
-      "title": "Voters want action on affordability. Trump’s people are focused on his projects.",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/voters-want-action-on-affordability-trumps-people-are-focused-on--184684.html",
+      "id": 196350,
+      "title": "To lead the Senate majority, a choice without much difference",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/to-lead-the-senate-majority-a-choice-without-much-difference-196350.html",
       "category": "Business & Policy"
     },
     {
-      "id": 184683,
-      "title": "Breaking: His case against anti-ICE protesters imploded. Now a prosecutor faces a reckoning.",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-his-case-against-anti-ice-protesters-imploded-now-a-pros-184683.html",
+      "id": 196349,
+      "title": "After months of trading barbs, Vance and El-Sayed meet for ‘polite’ talk",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/after-months-of-trading-barbs-vance-and-el-sayed-meet-for-polite--196349.html",
       "category": "General"
     },
     {
-      "id": 184682,
-      "title": "Tech Report: Schumer, Van Hollen face off in Senate Democratic leadership vote Tuesday",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-schumer-van-hollen-face-off-in-senate-democratic-lead-184682.html",
+      "id": 196348,
+      "title": "Trump nominates Louis Gohmert for Texas U.S. attorney position",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-nominates-louis-gohmert-for-texas-us-attorney-position-196348.html",
       "category": "Business & Policy"
     },
     {
-      "id": 184681,
-      "title": "Shared vs Dedicated vCPUs: How to Tell Whether Your VPS Is Slowing Your App Down",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/shared-vs-dedicated-vcpus-how-to-tell-whether-your-vps-is-slowing-184681.html",
+      "id": 196347,
+      "title": "Senate Democrats picking majority leader by secret ballot",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/senate-democrats-picking-majority-leader-by-secret-ballot-196347.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 196346,
+      "title": "Seawall project central to Trump’s D.C. golf plans could take four-plus years",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/seawall-project-central-to-trumps-dc-golf-plans-could-take-four-p-196346.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 196345,
+      "title": "DOJ asks court to let Fort Hood shooter’s execution go forward Thursday",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/doj-asks-court-to-let-fort-hood-shooters-execution-go-forward-thu-196345.html",
       "category": "General"
     },
     {
-      "id": 184680,
-      "title": "Best Ecommerce Platforms for Developers: Six Options and the Layers Each Leaves to You",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/best-ecommerce-platforms-for-developers-six-options-and-the-layer-184680.html",
-      "category": "General"
+      "id": 196344,
+      "title": "Trump grumbles about Nobel Prize in meeting with Azerbaijani president",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-grumbles-about-nobel-prize-in-meeting-with-azerbaijani-pres-196344.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 184679,
-      "title": "Breaking: Show, Don't Certify: How to Prepare for Your First Data Analyst Job",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html",
-      "category": "General"
+      "id": 196343,
+      "title": "Trump claims he’s ‘in no rush’ to replace White House press secretary",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-claims-hes-in-no-rush-to-replace-white-house-press-secretar-196343.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 184678,
-      "title": "What Is the Best UI design Tool? 8 Tools Compared by the Job They Do (2026)",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--184678.html",
-      "category": "General"
-    },
-    {
-      "id": 184677,
-      "title": "Industry News: Build Live Video Chat With WebRTC: From First Call to Production Debugging",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html",
-      "category": "General"
-    },
-    {
-      "id": 184676,
-      "title": "Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/building-email-integrations-apis-webhooks-automation-and-delivera-184676.html",
-      "category": "General"
+      "id": 196342,
+      "title": "Breaking: These are the Senate Democrats who backed Schumer and Van Hollen for majority leader",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-these-are-the-senate-democrats-who-backed-schumer-and-va-196342.html",
+      "category": "Business & Policy"
     }
   ]
 }

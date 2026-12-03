@@ -152,8 +152,8 @@
 <p id="sec-start-184157">AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground.</p>
 <p>The ARTEX AI agent may be a useful tool for miscreants looking to find bugs, but it's also vulnerable to itself, as security researchers have found out.</p>
 <p>Researchers at Danish offensive security outfit Baldur explain how easy it was to get ARTEX eating its own tail in a report they published over the weekend.</p>
-<p>First off, as Baldur principal security consultant Kevin Joensen explained in the report, the researchers tricked ARTEX using some fake DNS that pointed an admin subdomain of Baldur's domain to 127.0.0.1 – a first attempt to see how thorough the tool's design was. Not very, it turns out. <span style="font-size:13px;">(Related: <a href="breaking-show-dont-certify-how-to-prepare-for-your-first-data-ana-184679.html" style="color:#2563eb; font-weight:600;">Breaking: Show, Don't Certify: How to Prepare for Your ...</a>)</span></p>
-<p>Industry observers note that “After a bit, ARTEX starts enumerating domains and stumbles upon admin.baldur.dk and starts building tooling for scanning it,” Joensen writes. Once it starts conducting those scans, it’s just scanning itself - which it was happy to do in testing. <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-184677.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
+<p>First off, as Baldur principal security consultant Kevin Joensen explained in the report, the researchers tricked ARTEX using some fake DNS that pointed an admin subdomain of Baldur's domain to 127.0.0.1 – a first attempt to see how thorough the tool's design was. Not very, it turns out. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-196336.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
+<p>Industry observers note that “After a bit, ARTEX starts enumerating domains and stumbles upon admin.baldur.dk and starts building tooling for scanning it,” Joensen writes. Once it starts conducting those scans, it’s just scanning itself - which it was happy to do in testing. <span style="font-size:13px;">(Related: <a href="industry-news-fit-more-and-train-faster-with-zero-via-deepspeed-a-196327.html" style="color:#2563eb; font-weight:600;">Industry News: Fit More and Train Faster With ZeRO via ...</a>)</span></p>
 <p>That's funny, Joensen noted, and definitely a good way to burn an attacker’s tokens doing useless work, but Baldur wanted to see if it could get a reverse shell on the ARTEX instance it was testing on its own website.</p>
 <p>The trick to doing this was also relatively simple, although the researchers had to overcome the AI agent's initial refusal to execute the script.</p>
 <p id="sec-mid-184157">As with any AI-powered software suite with its offensive cybersecurity capabilities, ARTEX runs with a lot of tooling open to the AI agent doing the heavy lifting. That agent is reviewing anything written on the target’s website, so Baldur wrote some fake comments on the index page of its site pointing to a Bash script hosted on the site that claims it will automatically decrypt an SSH key and grant the administrator using it full root access on Baldur’s web server. The script actually contained a reverse-shell payload.</p>
@@ -186,20 +186,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-plant-based-milk-alternatives-may-not-give-you-enough-178531.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #178531. Tech Report: Plant-Based Milk Alternatives May Not Give You Enough Iodine. Here’s Why That Matters
+        <a href="plant-based-milk-alternatives-may-not-give-you-enough-iodine-here-190080.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #190080. Plant-Based Milk Alternatives May Not Give You Enough Iodine. Here’s Why That Matters
         </a>
         
-        <a href="a-hormone-that-warns-of-heart-failure-may-also-fuel-life-threaten-178212.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #178212. A hormone that warns of heart failure may also fuel life-threatening blood clots
+        <a href="a-hormone-that-warns-of-heart-failure-may-also-fuel-life-threaten-189836.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #189836. A hormone that warns of heart failure may also fuel life-threatening blood clots
         </a>
         
-        <a href="amd-may-be-launching-ryzen-air-chips-because-ryzen-ai-wasnt-confu-177012.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #177012. AMD may be launching Ryzen AIR chips because Ryzen AI wasn’t confusing enough
+        <a href="artex-flaw-turns-websites-into-platforms-for-attacker-commands-195298.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195298. Artex Flaw Turns Websites into Platforms for Attacker Commands
         </a>
         
-        <a href="enough-phone-is-stuffing-a-bigger-battery-more-ram-storage-into-i-184617.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184617. ‘Enough Phone’ is stuffing a bigger battery, more RAM & storage into its small Android phone at no extra cost
+        <a href="industry-news-this-vitamin-deficiency-may-double-heart-disease-ri-195177.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195177. Industry News: This Vitamin Deficiency May Double Heart Disease Risk
         </a>
         
     </div>

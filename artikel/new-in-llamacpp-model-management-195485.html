@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-195485">llama.cpp server now ships with router mode, which lets you dynamically load, unload, and switch between multiple models without restarting.</p>
-<p>Reminder: llama.cpp server is a lightweight, OpenAI-compatible HTTP server for running LLMs locally.</p>
-<p>This feature was a popular request to bring Ollama-style model management to llama.cpp. It uses a multi-process architecture where each model runs in its own process, so if one model crashes, others remain unaffected. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-196336.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
-<p>Start the server in router mode by not specifying a model:. <span style="font-size:13px;">(Related: <a href="leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-196329.html" style="color:#2563eb; font-weight:600;">Leveraging Pre-trained Language Model Checkpoints for E...</a>)</span></p>
+<p>Reminder: llama.cpp server is a lightweight, OpenAI-compatible HTTP server for running LLMs locally. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-207973.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Users: Ollama, LM Studio...</a>)</span></p>
+<p>This feature was a popular request to bring Ollama-style model management to llama.cpp. It uses a multi-process architecture where each model runs in its own process, so if one model crashes, others remain unaffected. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-207965.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>Start the server in router mode by not specifying a model:.</p>
 <p>This auto-discovers models from your llama.cpp cache (LLAMA_CACHE or ~/.cache/llama.cpp). If you've previously downloaded models via llama-server -hf user/model, they'll be available automatically.</p>
 <p>You can also point to a local directory of GGUF files:.</p>
 <p>On the first request, the server automatically loads the model into memory (loading time depends on model size). Subsequent requests to the same model are instant since it's already loaded.</p>
@@ -200,20 +200,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-207973.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207973. Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
+        </a>
+        
+        <a href="transformers-now-runs-llamacpp-quants-207403.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207403. Transformers now runs llama.cpp quants
+        </a>
+        
+        <a href="introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-207188.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207188. Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
+        </a>
+        
         <a href="tech-report-ggml-and-llamacpp-join-hf-to-ensure-the-long-term-pro-195401.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #195401. Tech Report: GGML and llama.cpp join HF to ensure the long-term progress of Local AI
-        </a>
-        
-        <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-184666.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184666. Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
-        </a>
-        
-        <a href="industry-news-transformers-now-runs-llamacpp-quants-184075.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184075. Industry News: Transformers now runs llama.cpp quants
-        </a>
-        
-        <a href="introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-183858.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #183858. Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
         </a>
         
     </div>

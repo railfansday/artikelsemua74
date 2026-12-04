@@ -168,9 +168,9 @@ Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents.</p>
 									3
 									min read.</p>
 <p>In a recent development, cloudflare recently open-sourced Kitesurf, its browser engine for AI agents, on GitHub under the Apache 2.0 license. The engine runs on Cloudflare Workers rather than in a Chromium container, exposes the Chrome DevTools Protocol, and can be built and run locally with Wrangler.</p>
-<p>The tech giant introduced Kitesurf in August as a lightweight alternative to Chromium for automated workloads, built from the Blitz and Stylo engines and running each page in its own Dynamic Worker. Commenters at the time asked whether the company would release the source. Celso Martinho, Rui Figueira, Bernardo Pereira and Luís Duarte, the authors of the announcement, answer:. <span style="font-size:13px;">(Related: <a href="tech-report-predicting-and-detecting-failures-how-azure-strengthe-196340.html" style="color:#2563eb; font-weight:600;">Tech Report: Predicting and detecting failures: How Azu...</a>)</span></p>
+<p>The tech giant introduced Kitesurf in August as a lightweight alternative to Chromium for automated workloads, built from the Blitz and Stylo engines and running each page in its own Dynamic Worker. Commenters at the time asked whether the company would release the source. Celso Martinho, Rui Figueira, Bernardo Pereira and Luís Duarte, the authors of the announcement, answer:. <span style="font-size:13px;">(Related: <a href="the-fort-hood-gunman-faces-execution-families-must-decide-whether-207979.html" style="color:#2563eb; font-weight:600;">The Fort Hood gunman faces execution. Families must dec...</a>)</span></p>
 <p>That promise is now real. Kitesurf is open source on GitHub under the Apache 2.0 license. You can read the code, run it locally, change it, and deploy your own instance to Cloudflare Workers.</p>
-<p>The repository holds the Worker and CDP server, the page runtime and DOM shim, a Rust core compiled to WebAssembly for layout, painting and JavaScript, a scene rasterizer and a terminal client. Blitz provides HTML parsing, the DOM, layout and painting, Stylo the CSS cascade, Boa the JavaScript engine, the Linebender libraries text and 2D graphics, and Krilla the PDF output. Cloudflare's stated goal is a browser that loads pages, runs their JavaScript, and interacts with them using less CPU and memory than a full browser like Chromium. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-196336.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
+<p>The repository holds the Worker and CDP server, the page runtime and DOM shim, a Rust core compiled to WebAssembly for layout, painting and JavaScript, a scene rasterizer and a terminal client. Blitz provides HTML parsing, the DOM, layout and painting, Stylo the CSS cascade, Boa the JavaScript engine, the Linebender libraries text and 2D graphics, and Krilla the PDF output. Cloudflare's stated goal is a browser that loads pages, runs their JavaScript, and interacts with them using less CPU and memory than a full browser like Chromium. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-207974.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
 <p>A sequence diagram in the post follows one navigation through the parts: the Engine receives Page.navigate over the CDP WebSocket, spins up an isolate for the PageScript, which parses the page and runs its JavaScript in Blitz, and on Page.startScreencast the PageRenderer rasters each frame to JPEG for the Engine to return.</p>
 <p>A local build compiles the Rust core first, after which Wrangler serves a CDP endpoint on port 8787 that Puppeteer or an agent harness can connect to. Deploying to Cloudflare requires a Workers Paid blueprint, because each page gets an isolated Dynamic Worker, and the README warns that the engine ships without authentication: "Do not deploy Kitesurf without authentication in front of it.".</p>
 <p>Once the local server is up, an unmodified Puppeteer client connects over CDP:.</p>
@@ -207,20 +207,20 @@ Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-aws-strands-team-open-sources-factory-agents-for-au-183970.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #183970. Industry News: AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work
+        <a href="build-low-latency-multilingual-voice-agents-open-weights-full-dep-207499.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207499. Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS
+        </a>
+        
+        <a href="ibm-open-sources-cofrnets-for-parameter-efficient-ai-models-207298.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207298. IBM Open-Sources CoFrNets for Parameter-Efficient AI Models
+        </a>
+        
+        <a href="ibm-open-sources-cofrnets-a-way-to-build-ai-models-with-fewer-par-200312.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #200312. IBM open-sources CoFrNets, a way to build AI models with fewer parameters
         </a>
         
         <a href="open-source-llms-as-langchain-agents-196012.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #196012. Open-source LLMs as LangChain Agents
-        </a>
-        
-        <a href="open-source-deepresearch-freeing-our-search-agents-195806.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #195806. Open-source DeepResearch – Freeing our search agents
-        </a>
-        
-        <a href="ai-agents-are-turning-the-open-web-into-a-checkpoint-web-195281.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #195281. AI Agents Are Turning the Open Web Into a Checkpoint Web
         </a>
         
     </div>

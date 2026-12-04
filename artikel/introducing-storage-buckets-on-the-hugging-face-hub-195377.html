@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-195377">It has been revealed that hugging Face Models and Datasets repos are great for publishing final artifacts. But production ML generates a constant stream of intermediate files (checkpoints, optimizer states, processed shards, logs, traces, etc.) that change often, arrive from many jobs at once, and rarely need version control.</p>
-<p>Storage Buckets are built exactly for this: mutable, S3-like object storage you can browse on the Hub, script from Python, or manage with the hf CLI. And because they are backed by Xet, they are especially efficient for ML artifacts that share content across files. <span style="font-size:13px;">(Related: <a href="breaking-these-are-the-senate-democrats-who-backed-schumer-and-va-196342.html" style="color:#2563eb; font-weight:600;">Breaking: These are the Senate Democrats who backed Sch...</a>)</span></p>
-<p>Git starts to feel like the wrong abstraction pretty promptly when you're dealing with:.</p>
+<p>Storage Buckets are built exactly for this: mutable, S3-like object storage you can browse on the Hub, script from Python, or manage with the hf CLI. And because they are backed by Xet, they are especially efficient for ML artifacts that share content across files. <span style="font-size:13px;">(Related: <a href="breaking-from-script-to-screen-a-developers-workflow-for-long-for-207968.html" style="color:#2563eb; font-weight:600;">Breaking: From Script to Screen: A Developer's Workflow...</a>)</span></p>
+<p>Git starts to feel like the wrong abstraction pretty promptly when you're dealing with:. <span style="font-size:13px;">(Related: <a href="5-things-most-developers-get-wrong-when-turning-images-into-html-207972.html" style="color:#2563eb; font-weight:600;">5 Things Most Developers Get Wrong When Turning Images ...</a>)</span></p>
 <p>The storage need in all these cases is the same: write fast, overwrite when needed, sync directories, remove stale files, and keep things moving.</p>
-<p>Industry observers note that A Bucket is a non-versioned storage container on the Hub. It lives under a user or organization namespace, has standard Hugging Face permissions, can be private or public, has a page you can open in your browser, and can be addressed programmatically with a handle like hf://buckets/username/my-training-bucket. <span style="font-size:13px;">(Related: <a href="industry-news-fit-more-and-train-faster-with-zero-via-deepspeed-a-196327.html" style="color:#2563eb; font-weight:600;">Industry News: Fit More and Train Faster With ZeRO via ...</a>)</span></p>
+<p>Industry observers note that A Bucket is a non-versioned storage container on the Hub. It lives under a user or organization namespace, has standard Hugging Face permissions, can be private or public, has a page you can open in your browser, and can be addressed programmatically with a handle like hf://buckets/username/my-training-bucket.</p>
 <p>Buckets are built on Xet, Hugging Face’s chunk-based storage backend, and this matters more than it might seem.</p>
 <p>According to recent reports, instead of treating files as monolithic blobs, Xet breaks content into chunks and deduplicates across them. Upload a processed dataset that’s mostly similar to the raw one? Many chunks already exist. Store successive checkpoints where large parts of the model are frozen? Same story. Buckets skip the bytes that are already there, which means less bandwidth, faster transfers, and more efficient storage.</p>
 <p>It has been revealed that this is a natural fit for ML workloads. Training pipelines constantly produce families of related artifacts — raw and processed data, successive checkpoints, Agent traces and derived summaries — and Xet is designed to take advantage of that overlap.</p>
@@ -213,20 +213,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="record-train-and-deploy-from-one-place-with-strands-agents-lerobo-207486.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207486. Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets
+        </a>
+        
         <a href="introducing-bertopic-integration-with-the-hugging-face-hub-196111.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #196111. Introducing BERTopic Integration with the Hugging Face Hub
         </a>
         
-        <a href="record-train-and-deploy-from-one-place-with-strands-agents-lerobo-184159.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184159. Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets
+        <a href="from-the-hugging-face-hub-to-robot-hardware-with-strands-agents-a-207588.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207588. From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot
         </a>
         
-        <a href="sentence-transformers-in-the-hugging-face-hub-196312.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196312. Sentence Transformers in the Hugging Face Hub
-        </a>
-        
-        <a href="welcome-spacy-to-the-hugging-face-hub-196310.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196310. Welcome spaCy to the Hugging Face Hub
+        <a href="run-ai-workloads-on-any-cloud-store-on-hugging-face-zero-egress-s-207555.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207555. Run AI workloads on any cloud, store on Hugging Face: zero-egress storage with SkyPilot
         </a>
         
     </div>

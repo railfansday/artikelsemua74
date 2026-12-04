@@ -167,16 +167,16 @@ counter. It changes Morrisâs algorithm to use a binary log-linear
 counter instead of a pure logarithm. It reminded me of my hg64
 log-linear histograms, so I thought it would be fun to
 implement, especially since the algorithm can be made shorter and
-faster. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-196333.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
+faster. <span style="font-size:13px;">(Related: <a href="tech-report-congresss-big-changes-to-environmental-laws-207991.html" style="color:#2563eb; font-weight:600;">Tech Report: Congress’s big changes to environmental la...</a>)</span></p>
 <p>Sources indicate that we need to choose the number of bits to use for the exponent and
 mantissa of each approximate floating point counter. Typically the
 exponent will be 5 or 6 bits, corresponding to an unpacked exact
 counter of 32 or 64 bits. The mantissa will typically be the rest of
 an 8 or 16 bit integer (though languages such as Zig and C23 allow
 more adventurous integer sizes). Iâll call the approximate counter
-type usmol and the unpacked counter type ubig.</p>
+type usmol and the unpacked counter type ubig. <span style="font-size:13px;">(Related: <a href="gabe-newell-wanted-to-sell-physical-counter-strike-knives-on-stea-207960.html" style="color:#2563eb; font-weight:600;">Gabe Newell wanted to sell physical Counter-Strike kniv...</a>)</span></p>
 <p>Industry observers note that itâs straightforward to extract the exponent and mantissa from a
-usmol counter. Unpacking a usmol into a ubig is slightly tricky. <span style="font-size:13px;">(Related: <a href="industry-news-fit-more-and-train-faster-with-zero-via-deepspeed-a-196327.html" style="color:#2563eb; font-weight:600;">Industry News: Fit More and Train Faster With ZeRO via ...</a>)</span></p>
+usmol counter. Unpacking a usmol into a ubig is slightly tricky.</p>
 <p>It has been revealed that like hg64 and IEEE754, normal numbers (with a nonzero exponent) have
 an implicit leading bit, and denormal numbers (exponent is zero) do
 not. The effect is that small counts are represented exactly in a
@@ -239,20 +239,20 @@ floating point format.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="samsung-heavy-aims-for-worlds-first-large-floating-data-center-184126.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184126. Samsung Heavy Aims For World's First Large Floating Data Center
+        <a href="tech-report-doordash-warns-hackers-stole-customer-data-including--207887.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207887. Tech Report: DoorDash warns hackers stole customer data including delivery addresses & phone numbers
         </a>
         
-        <a href="large-language-models-a-upcoming-moores-law-196300.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196300. Large Language Models: A Upcoming Moore's Law?
+        <a href="most-small-businesses-are-using-ai-the-smart-ones-know-exactly-wh-207778.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207778. Most Small Businesses Are Using AI. The Smart Ones Know Exactly Where to Draw the Line
         </a>
         
-        <a href="making-automatic-speech-recognition-work-on-large-files-with-wav2-196284.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196284. Making automatic speech recognition work on large files with Wav2Vec2 in 🤗 Transformers
+        <a href="industry-news-my-monitoring-tool-said-0-events-6-times-in-a-row-i-207734.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207734. Industry News: My Monitoring Tool Said "0 Events" 6 Times in a Row. It Was Lying Every Time.
         </a>
         
-        <a href="accelerate-large-model-training-using-pytorch-fully-sharded-data--196265.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196265. Accelerate Large Model Training using PyTorch Fully Sharded Data Parallel
+        <a href="the-sideload-053-the-return-of-the-small-phone-207721.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207721. The Sideload 053: The return of the small phone
         </a>
         
     </div>

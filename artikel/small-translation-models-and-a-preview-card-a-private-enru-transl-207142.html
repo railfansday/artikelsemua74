@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Small translation models and a preview card: a private EN↔RU translator and email assistant on two CPU laptops</title>
+    <meta name="description" content="I write to English-speaking clients, mostly about embedded systems, telemetry and backend code, and my working language is Russian. For this kind of text, ">
+    <meta name="keywords" content="translation, models, base, model, development, fine, term, laptops">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/small-translation-models-and-a-preview-card-a-private-enru-transl-207142.html">
+    
+    <meta property="og:title" content="Small translation models and a preview card: a private EN↔RU translator and email assistant on two CPU laptops">
+    <meta property="og:description" content="I write to English-speaking clients, mostly about embedded systems, telemetry and backend code, and my working language is Russian. For this kind of text, ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo2me928ig9pfbob37w1i.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/small-translation-models-and-a-preview-card-a-private-enru-transl-207142.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Small translation models and a preview card: a private EN↔RU translator and email assistant on two CPU laptops">
+    <meta name="twitter:description" content="I write to English-speaking clients, mostly about embedded systems, telemetry and backend code, and my working language is Russian. For this kind of text, ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo2me928ig9pfbob37w1i.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Small translation models and a preview card: a private EN↔RU translator and email assistant on two CPU laptops", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo2me928ig9pfbob37w1i.png"], "datePublished": "2026-12-04T20:48:41", "dateModified": "2026-12-04T20:54:20.789038", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/small-translation-models-and-a-preview-card-a-private-enru-transl-207142.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Small translation models and a preview card: a private EN↔RU translator and emai?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in Hardware & Chips originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Small translation models and a preview card: a private EN↔RU' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the Hardware & Chips section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">Hardware & Chips</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Small translation models and a preview card: a private EN↔RU translator and email assistant on two CPU laptops</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 7 min read (1393 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>I write to English-speaking clients, mostly about embedded systems,
+telemetry and backend code, and my working language is Russian.</li><li style='margin-bottom:6px;'>The hardware was two ordinary laptops with no GPU: a Ryzen 7 PRO 3700U and a
+Core i7-10510U, 16 GB each.</li><li style='margin-bottom:6px;'>The result is xlate, now open source under Apache-2.0:
+https://github.com/oleg-kukharenko/xlate.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-207142"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-207142"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-207142"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Small translation models and a preview card: a private EN↔RU translator and email assistant on two CPU laptops" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo2me928ig9pfbob37w1i.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-207142">I write to English-speaking clients, mostly about embedded systems,
+telemetry and backend code, and my working language is Russian. For this
+kind of text, the requirements for a translator are narrow but strict:.</p>
+<p>The hardware was two ordinary laptops with no GPU: a Ryzen 7 PRO 3700U and a
+Core i7-10510U, 16 GB each.</p>
+<p>The result is xlate, now open source under Apache-2.0:
+https://github.com/oleg-kukharenko/xlate. It is a personal tool, published as
+is, without support. This article describes the decisions behind it, the
+numbers I measured, and what did not work. <span style="font-size:13px;">(Related: <a href="the-real-cost-of-trumps-support-for-jensen-huang-207984.html" style="color:#2563eb; font-weight:600;">The real cost of Trump’s support for Jensen Huang...</a>)</span></p>
+<p>xlate is a Linux desktop tool with two windows. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-207974.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>Industry observers note that A Rust daemon (xlated) does the work and exposes a D-Bus API. The GNOME
+Shell extension and the GJS/GTK 4 windows are thin clients with no logic. Translation runs on the work laptop. The local LLM (Gemma 4 E4B in a
+llama.cpp server) and a small knowledge base (multilingual-e5-small
+embeddings, SQLite with sqlite-vec) run on the second laptop, behind a
+firewall, connected by a direct cable. The split exists so that the LLM does
+not take CPU away from translation.</p>
+<p>The obvious choice today would be to translate with an LLM. I measured it on
+the target laptops: Qwen2.5-3B as a translator was 14 times slower than the
+dedicated model EN→RU and 5.5 times slower RU→EN. It also had a worse
+failure mode: it sometimes executed the text instead of translating it, for
+example answering a question it was given to translate. A half-second
+translation while typing is not possible with a CPU LLM.</p>
+<p>In a recent development, NLLB was the other candidate. On these laptops it was 3–4 times slower than
+Opus-MT tc-massive. It was less accurate EN→RU on my set (chrF++ 62.2 against
+66.2) and slightly more accurate RU→EN (69.6 against 68.0); speed decided.</p>
+<p>So the translation models are Opus-MT tc-big, one per direction, quantized
+to int8 with CTranslate2 and run on the CPU. A changed sentence of up to 12
+words is translated in 0.47 s EN→RU and 0.56 s RU→EN (median) in the
+Translator window; 13–25 words take 0.86 s and 1.00 s.</p>
+<p>Before writing the daemon in Rust, I ran a parity spike: the same models
+through the ct2rs binding and through the Python reference. The output was
+identical, and the Rust process used 555 MB against 870–948 MB in Python,
+about 40% less. The daemon translates the first sentence in 0.50 s, with a
+peak RSS of about 580 MB.</p>
+<p>It has been revealed that the models were fine-tuned on a custom corpus on free Kaggle GPUs, in
+several rounds. The corpus mixes domain pairs, 25–40% general language
+against forgetting, human parallel texts, business mail, everyday text, and
+later term pairs produced by a teacher LLM. On the development set, domain
+terms translated correctly went from 80.7% / 80.1% with the base models to
+90.0% in both directions. The local LLM is still used where it helps:
+summaries, drafts and an "Improve" editor that proposes a polished version
+of a translation, which I accept or reject.</p>
+<p>Recent findings suggest that masking is the main source of quality in the pipeline. Code, URLs, formulas,
+dates, sums, ranges and numbers with units are replaced by placeholders
+before translation and restored afterwards, verbatim or in the target
+language's notation. On a set of 18 phrases with units, ranges and ± / −
+signs, all 18 were distorted before the masking rules and none after.</p>
+<p>Sources indicate that the same idea handles names. A glossary and a per-contact dictionary keep
+names, organization names and agreed terms of a conversation as they are. Without it, "Rotterdam DC" (a distribution centre) became "District of
+Columbia".</p>
+<p>It has been revealed that in technical correspondence the difference between "must" and "should" is a
+difference in what you have promised. For RU→EN, a modality guard compares
+the obligation in the Russian source with the English output and flags one
+that was softened. A "≠ meaning" mark appears when the back-translation
+differs from the source. Both only warn; neither changes the text.</p>
+<p>Sometimes I need a stronger model than the one on my laptop. Two external
+models are wired in: DeepSeek (ds&gt;) and Claude (cl&gt;). From a closed
+(client) conversation, the path has four steps:.</p>
+<p>Recent findings suggest that from a closed conversation to the preview card takes about 30 s, mostly the
+local LLM. From an open conversation (public technical topics), the question
+goes out with fragments from the local knowledge base, and the answer cites
+them.</p>
+<p>On the anonymizer test sets: 0 leaks on 62 development cases, 15 held-out
+cases and 4,590 bypass-matrix checks. The red-team set has 2 known misses of
+68 (a name made only of common words at the start of a sentence, and a name
+form with a fleeting vowel); the per-contact dictionary covers both.</p>
+<p id="sec-mid-207142">Around the anonymizer there are more layers:.</p>
+<p>Thirty DeepSeek questions cost about 0.01 USD.</p>
+<p>The sealed test set for EN→RU is 189 phrases, mostly from articles collected
+after the training corpus was frozen, with a limit of 12 evaluations in
+total, so it stays a final check and not a tuning target. On it, chrF++ went
+from 53.7 with the base model to 56.2, +2.5 with a 95% bootstrap interval of
+[+1.4; +3.6]. The first fine-tuned round alone gave +2.1. RU→EN moved from
+66.8 to 67.9, which is not significant.</p>
+<p>In a recent development, but chrF++ did not separate the later training rounds from each other,
+although their term accuracy was clearly different. A blind A/B on 10–13
+pairs could not separate even the first fine-tuned round from the base
+model.</p>
+<p>In a recent development, what did work was a terminology key of 1,384 terms. I checked a random
+sample of 50 entries by hand: 45 were correct and 5 were fixed (90%); after
+the fixes, the EN→RU term scores moved by 0.2–0.3 percentage points and no
+earlier conclusion changed. On term evaluation pairs built around key terms,
+targeted fine-tuning moved EN→RU term accuracy from 45.9% to 82.1% and RU→EN
+from 56.2% to 78.9%. Model decisions now rest on the key, not on chrF++.</p>
+<p>The anonymizer was too careful. In the first live runs with fictional
+emails it labelled too much: about 10 of 30 external answers began with "not
+enough information". Adding technical vocabulary to the allow-list cut the
+labels on the same runs from 51 to 26, with no new leaks on the development
+and red-team sets.</p>
+<p>A leak through a cache. A cache audit found that the daemon kept
+translations in an on-disk SQLite cache, which meant client text outside the
+vault. The cache is now in memory only, and a canary test guards the fix.</p>
+<p>It has been revealed that an audit of outgoing requests reconstructed what was sent, where and
+when, without reading the content. It found one request that included a file
+from a secrets directory, because the path filter checked only the file
+name. The file held no secrets, but the filter now checks every path
+component.</p>
+<p>A systemd sandbox that did not sandbox. The first network-less sandbox
+used systemd-run --user -p PrivateNetwork=yes. Tested on Ubuntu 24.04, it
+did not remove network access. It was replaced with bubblewrap.</p>
+<p>Measured on the two laptops, CPU only, with the fine-tuned models. How each
+number was measured is in docs/evaluation.md.</p>
+<p>Configuration is data: every setting, prompt and interface string lives in
+YAML under config/, with JSON Schemas generated from the Rust types and the
+same loader in Rust and Python, checked for parity in CI. A CI guard rejects
+hard-coded addresses, paths, model names and keys in the code.</p>
+<p>The quick start builds the daemon with the public base Opus-MT models and
+translates from the command line. It needs no GNOME and no LLM, but it does
+need Linux x86-64, Python 3.12, cmake, a C++ compiler, rustup, about 15 GB of
+free disk and 4 GB of free RAM.</p>
+<p>On a clean Ubuntu 24.04 container with two build jobs, the whole demo took
+about an hour, almost all of it compiling CTranslate2 and oneDNN.</p>
+<p>Industry observers note that with the base models, term accuracy is that of the base model (about 80% on
+my key), not of the fine-tuned one. Masking, the modality guard and the
+back-translation work the same.</p>
+<p>Repository: https://github.com/oleg-kukharenko/xlate (Apache-2.0).</p>
+<p id="sec-end-207142">I take on paid embedded, backend and applied ML projects: Upwork, info@starflow.team.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/olegkukharenko/small-translation-models-and-a-preview-card-a-private-en-ru-translator-and-email-assistant-on-two-glb" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-hugging-face-and-amd-partner-on-accelerating-state--196101.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196101. Industry News: Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms
+        </a>
+        
+        <a href="industry-news-investing-in-performance-fine-tune-small-models-wit-195847.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #195847. Industry News: Investing in Performance: Fine-tune small models with LLM insights  - a CFM case study
+        </a>
+        
+        <a href="industry-news-building-email-integrations-apis-webhooks-automatio-207978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207978. Industry News: Building Email Integrations: APIs, Webhooks, Automation, and Deliverability
+        </a>
+        
+        <a href="gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unoffici-207920.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207920. GTA 6 PC release gets a fresh update as Take-Two targets unofficial port
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

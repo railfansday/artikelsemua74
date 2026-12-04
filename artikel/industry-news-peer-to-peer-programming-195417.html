@@ -150,22 +150,22 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-195417">Shapr and I only actually started using e2e-encrypted peer-to-peer terminal sharing when it became convenient enough.</p>
-<p>We had the tools for quite a while: the “Dilation” concept of Magic Wormhole, and the terminal sharing of “tty-share” can be set up with Fowl on the CLI with only a few commands.</p>
-<p>According to recent reports, however, even for seasoned terminal aficianados this was apparently “too hard” because we kept leaning on screen-sharing or (un-encrypted) tty-share -public instead of doing this (tiny amount of) work each time. It was only with the launch of Shell With Me that we routinely used our own software.</p>
+<p>We had the tools for quite a while: the “Dilation” concept of Magic Wormhole, and the terminal sharing of “tty-share” can be set up with Fowl on the CLI with only a few commands. <span style="font-size:13px;">(Related: <a href="latest-update-what-is-the-best-ui-design-tool-8-tools-compared-by-207981.html" style="color:#2563eb; font-weight:600;">Latest Update: What Is the Best UI design Tool? 8 Tools...</a>)</span></p>
+<p>According to recent reports, however, even for seasoned terminal aficianados this was apparently “too hard” because we kept leaning on screen-sharing or (un-encrypted) tty-share -public instead of doing this (tiny amount of) work each time. It was only with the launch of Shell With Me that we routinely used our own software. <span style="font-size:13px;">(Related: <a href="breaking-from-script-to-screen-a-developers-workflow-for-long-for-207968.html" style="color:#2563eb; font-weight:600;">Breaking: From Script to Screen: A Developer's Workflow...</a>)</span></p>
 <p>Recent findings suggest that shae coined the term “peer programming” to refer to what we were reaching toward. (It might be better to say “peer-to-peer programming” out loud though, to avoid confusion with plain “pair programming”).</p>
 <p>The current state is that terminal sharing is convenient: it’s shwim for one side (which generates a magic code) and shwim  for the other side. Copy-pasting this code into chat applications (e.g. Signal or Zulip) or speaking it aloud in a video-chat is straightforward.</p>
 <p>It has been revealed that however, we’d like a lot more out of “peer programming” than just a terminal. Let us explore those other ideas.</p>
 <p>Very briefly, fowl lets us leverage Magic Wormhole to teleport local-only streams from one machine to another (more).</p>
 <p>With client-type and server-type software on either end this can get a bit confusing. The CLI uses --client on the side that will run the client-type software. It should be no surprise that --service is used on the side that will run the server-type software.</p>
 <p>In a recent development, ideally, the chosen ports are not fixed but are random (i.e. let the OS choose) which avoids conflicts. Fowl does this by default (tying things together with the service name) and also allows explicit ports to be chosen. (Things like Web stuff often need the ports to match).</p>
-<p>Industry observers note that in the Python API, the service-side is the “Coop” (like a Chicken Coop) and the client-side “Roosts”. See for example shwim guest code vs. shwim host code for setting up for tty-share. <span style="font-size:13px;">(Related: <a href="industry-news-fit-more-and-train-faster-with-zero-via-deepspeed-a-196327.html" style="color:#2563eb; font-weight:600;">Industry News: Fit More and Train Faster With ZeRO via ...</a>)</span></p>
+<p>Industry observers note that in the Python API, the service-side is the “Coop” (like a Chicken Coop) and the client-side “Roosts”. See for example shwim guest code vs. shwim host code for setting up for tty-share.</p>
 <p>It has been revealed that for this “peer programming” concept we’d ultimately like to have far less Python code than even ShWiM has. Ideally there would be some short amount of config and wrapper code for the client and service sides.</p>
 <p>Recent findings suggest that the config here is enough to tell Fowl what sorts of channels to set up. The wrapper code might just be a template for the command to run (filled in via named ports)? Something like ShWiM then drives this, doing the UX for whatever plugins the user asked for etc. It’s easy to imagine TUI or GUI versions .. the more the merrier, really.</p>
 <p>Exploring futher, here are some plugin ideas we’ve got.</p>
 <p>It would be great to ditch any audio / video “chat services” altogether. The bare minimum for that would be to stream audio in both directions.</p>
 <p>In a recent development, GStreamer seems to be the most promising idea here. It has tcpserversink and tcpclientsrc. You can easily play from a terminal with gst-launch-1.0.</p>
 <p>Recent findings suggest that goal: enough gstreamer incantations to work via Fowl. To work over Fowl we need a “service” side listening on localhost and a “client” side connecting to that service.</p>
-<p>So once we have it working on one computer, there’s a simple Fowl incantation / setup to get it to work over Wormhole. <span style="font-size:13px;">(Related: <a href="tech-report-simple-considerations-for-simple-people-building-fanc-196323.html" style="color:#2563eb; font-weight:600;">Tech Report: Simple considerations for simple people bu...</a>)</span></p>
+<p>So once we have it working on one computer, there’s a simple Fowl incantation / setup to get it to work over Wormhole.</p>
 <p>The closest meejah has gotten at such a setup are these two pipelines:.</p>
 <p>Next Steps: make this work reliably over fowl.</p>
 <p>It is often convenient to share a one-off Git repository while pair-programming. This would replace e.g. “create repo at some service” like CodeBerg with quick opt-in Git sharing. That is, quick and ephemeral sharing with only your peer.</p>
@@ -217,20 +217,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-podcast-do-functional-programming-and-agents-play-w-184068.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184068. Industry News: Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?
+        <a href="industry-news-building-email-integrations-apis-webhooks-automatio-207978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207978. Industry News: Building Email Integrations: APIs, Webhooks, Automation, and Deliverability
         </a>
         
-        <a href="industry-news-fit-more-and-train-faster-with-zero-via-deepspeed-a-196327.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196327. Industry News: Fit More and Train Faster With ZeRO via DeepSpeed and FairScale
+        <a href="industry-news-rockstar-confirms-gta-6-almost-had-3-main-character-207962.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207962. Industry News: Rockstar confirms GTA 6 almost had 3 main characters as leak uncovers missing man
         </a>
         
-        <a href="industry-news-fine-tune-wav2vec2-for-english-asr-in-hugging-face--196321.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196321. Industry News: Fine-Tune Wav2Vec2 for English ASR in Hugging Face with 🤗 Transformers
+        <a href="industry-news-asmongold-unveils-streaming-break-to-deep-clean-hou-207948.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207948. Industry News: Asmongold unveils streaming break to deep clean house after “aura of rot” makes girlfriend sick
         </a>
         
-        <a href="industry-news-using-mixing-hugging-face-models-with-gradio-20-196314.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196314. Industry News: Using & Mixing Hugging Face Models with Gradio 2.0
+        <a href="industry-news-how-to-add-ai-facial-expression-editing-to-your-vid-207941.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207941. Industry News: How to Add AI Facial Expression Editing to Your Video Pipeline (2026)
         </a>
         
     </div>

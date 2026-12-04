@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our chatbot library died with the Assistants API. So we rebuilt it.</title>
+    <meta name="description" content="Industry observers note that on 26 August 2026, OpenAI shut down the Assistants API. @boldare/openai-assistant, a NestJS module with an Angular chat widget">
+    <meta name="keywords" content="openai, askdare, every, assistants, boldare, library, live, conversations">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/our-chatbot-library-died-with-the-assistants-api-so-we-rebuilt-it-207151.html">
+    
+    <meta property="og:title" content="Our chatbot library died with the Assistants API. So we rebuilt it.">
+    <meta property="og:description" content="Industry observers note that on 26 August 2026, OpenAI shut down the Assistants API. @boldare/openai-assistant, a NestJS module with an Angular chat widget">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgjs398b8nvomy5wv5eo2.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/our-chatbot-library-died-with-the-assistants-api-so-we-rebuilt-it-207151.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Our chatbot library died with the Assistants API. So we rebuilt it.">
+    <meta name="twitter:description" content="Industry observers note that on 26 August 2026, OpenAI shut down the Assistants API. @boldare/openai-assistant, a NestJS module with an Angular chat widget">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgjs398b8nvomy5wv5eo2.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Our chatbot library died with the Assistants API. So we rebuilt it.", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgjs398b8nvomy5wv5eo2.png"], "datePublished": "2026-12-04T20:47:58", "dateModified": "2026-12-04T20:54:21.205308", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/our-chatbot-library-died-with-the-assistants-api-so-we-rebuilt-it-207151.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Our chatbot library died with the Assistants API. So we rebuilt it.?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Our chatbot library died with the Assistants API. So we rebu' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Our chatbot library died with the Assistants API. So we rebuilt it.</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 4 min read (777 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that on 26 August 2026, OpenAI shut down the Assistants API.</li><li style='margin-bottom:6px;'>The Assistants API bundled four things that now live in different places.</li><li style='margin-bottom:6px;'>Two details matter more than the table.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-207151"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-207151"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-207151"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Our chatbot library died with the Assistants API. So we rebuilt it." loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgjs398b8nvomy5wv5eo2.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-207151">Industry observers note that on 26 August 2026, OpenAI shut down the Assistants API. @boldare/openai-assistant, a NestJS module with an Angular chat widget built entirely on that API, stopped working the same day, and so did its demo and its Heroku button. The repository has 104 stars and 22 forks, and every deployment built from it broke at once. This post is about its successor, askdare, and about the parts of the move that apply to anyone leaving the Assistants API.</p>
+<p>The Assistants API bundled four things that now live in different places. OpenAI's own migration guide maps them like this:. <span style="font-size:13px;">(Related: <a href="5-things-most-developers-get-wrong-when-turning-images-into-html-207972.html" style="color:#2563eb; font-weight:600;">5 Things Most Developers Get Wrong When Turning Images ...</a>)</span></p>
+<p>Two details matter more than the table. The call that read a thread's messages no longer works, so any history you didn't copy before the sunset is gone. And the dashboard replacement OpenAI pointed Assistants owners to, reusable prompt objects, shut down as well, on 30 November 2026. If your instructions lived in an object at OpenAI, they now have to live in your code, where they get versioned, reviewed and tested like the rest of it. <span style="font-size:13px;">(Related: <a href="latest-update-your-ai-pipeline-works-but-can-you-trust-it-207967.html" style="color:#2563eb; font-weight:600;">Latest Update: Your AI Pipeline Works. But Can You Trus...</a>)</span></p>
+<p>It has been revealed that I looked at a 2.0 of the old package first. Every layer of it touched something that no longer existed: an assistant object created at startup, run polling, thread controllers, knowledge files uploaded on boot with .env rewritten at runtime. None of that maps one to one onto streamed responses and conversations.</p>
+<p>Three more reasons made it a new library with a new name (ADR-0001):.</p>
+<p>We also weighed the shape. A template app is the cheapest to maintain, but a fork has no update path for security fixes. A platform with an admin panel was roughly three to four times the scope before a first release. A library means every export is a long-lived contract, and in return a fix reaches every deployment with a package update. We picked the library.</p>
+<p>Recent findings suggest that you add askdare to a Next.js 16 app with npm install @boldare/askdare zod and npx @boldare/askdare init. The bot is a few lines you own:.</p>
+<p>One route serves the chat, its API and its assets:.</p>
+<p>And any website, built with anything, embeds it with one tag:.</p>
+<p>According to recent reports, no database is required. By default, conversations live in OpenAI's Conversations API, and the visitor's browser keeps only a signed token.</p>
+<p id="sec-mid-207151">According to recent reports, out of the box you get short-lived session tokens, rate limits, daily token budgets and an origin allowlist, and the chat runs in an iframe that only the sites in allowedOrigins may embed. The old library had no sign-in and CORS open to every origin.</p>
+<p>Industry observers note that the old widget received raw Assistants stream events over socket.io. askdare streams server-sent events over POST in its own versioned protocol, and raw OpenAI events never reach the browser. When OpenAI changes an event, the fix lands in one mapper on the server. Owning the protocol also let us add what OpenAI doesn't offer, such as resuming an answer after a dropped connection. Every event carries a sequence number, so the client picks up where the stream stopped.</p>
+<p>Only one folder, src/openai/, may import openai, and a lint rule enforces it. A CI test checks that the published .d.ts files contain no openai or next types. openai is a regular dependency, not a peer, so you never manage its version. If the next API change comes, it stays inside that folder.</p>
+<p>In a recent development, every decision that is expensive to reverse gets an Architecture Decision Record, 40 so far. Some of them record spikes against the live API. ADR-0003, for example, measured OpenAI's server-side compaction inside a conversation at a 50,000-token threshold. The seven turns after it cost 12 to about 24 times as much as the same turns without it, because each compaction lost the prompt cache. So compaction waited, and later shipped as an opt-in for conversations kept in your own store.</p>
+<p>It has been revealed that the first commit landed on 29 October 2026. 0.8.0 shipped on 2 December.</p>
+<p>If you are migrating from @boldare/openai-assistant, here is part of the table from the migration guide:.</p>
+<p>The same split works without askdare: keep model, instructions and tools in code, keep the conversation ID on your server or in a token the browser can't read, and stream responses instead of polling runs.</p>
+<p>You pay OpenAI for tokens. askdare is MIT-licensed and adds no per-conversation or per-seat fee.</p>
+<p>It has been revealed that most deployments take an afternoon. The instructions, tools and knowledge files carry over:.</p>
+<p>askdare is MIT-licensed and made at Boldare.</p>
+<p id="sec-end-207151">Sebastian Musiał (sebastianmusial.pl) builds askdare at Boldare.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/sebastianmusial/our-chatbot-library-died-with-the-assistants-api-so-we-rebuilt-it-11ob" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-how-a-football-team-rebuilt-after-19-players-died-in--197263.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #197263. Tech Report: How a football team rebuilt after 19 players died in plane crash
+        </a>
+        
+        <a href="how-to-shut-down-a-nodejs-api-without-dropping-requests-207787.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207787. How to Shut Down a Node.js API Without Dropping Requests
+        </a>
+        
+        <a href="industry-news-googles-family-link-is-adding-a-chatbot-to-better-e-207738.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207738. Industry News: Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits
+        </a>
+        
+        <a href="rockstar-submits-gta-6-and-previously-unseen-archive-of-games-cre-207725.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207725. Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

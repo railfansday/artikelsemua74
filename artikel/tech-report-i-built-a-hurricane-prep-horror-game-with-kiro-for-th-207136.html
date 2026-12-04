@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: I built a hurricane-prep horror game with Kiro for the Kiroween 2026 hackathon</title>
+    <meta name="description" content="This post was written as part of the Kiroween 2026 hackathon. Every hurricane season in the Caribbean, people promise to prepare next week. Then they buy w">
+    <meta name="keywords" content="every, storm, duppy, tests, hurricane, ghost, property, game">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-i-built-a-hurricane-prep-horror-game-with-kiro-for-th-207136.html">
+    
+    <meta property="og:title" content="Tech Report: I built a hurricane-prep horror game with Kiro for the Kiroween 2026 hackathon">
+    <meta property="og:description" content="This post was written as part of the Kiroween 2026 hackathon. Every hurricane season in the Caribbean, people promise to prepare next week. Then they buy w">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5zw21sddjbb2gl2dfo2.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/tech-report-i-built-a-hurricane-prep-horror-game-with-kiro-for-th-207136.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: I built a hurricane-prep horror game with Kiro for the Kiroween 2026 hackathon">
+    <meta name="twitter:description" content="This post was written as part of the Kiroween 2026 hackathon. Every hurricane season in the Caribbean, people promise to prepare next week. Then they buy w">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5zw21sddjbb2gl2dfo2.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: I built a hurricane-prep horror game with Kiro for the Kiroween 2026 hackathon", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5zw21sddjbb2gl2dfo2.jpg"], "datePublished": "2026-12-04T20:50:30", "dateModified": "2026-12-04T20:54:20.481475", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-i-built-a-hurricane-prep-horror-game-with-kiro-for-th-207136.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Tech Report: I built a hurricane-prep horror game with Kiro for the Kiroween 202?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Tech Report: I built a hurricane-prep horror game with Kiro ' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: I built a hurricane-prep horror game with Kiro for the Kiroween 2026 hackathon</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 04 Dec 2026 &bull; ⏱️ 3 min read (535 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This post was written as part of the Kiroween 2026 hackathon.</li><li style='margin-bottom:6px;'>Every hurricane season in the Caribbean, people promise to prepare next week.</li><li style='margin-bottom:6px;'>Industry observers note that so I built Duppy Storm.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-207136"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-207136"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-207136"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Tech Report: I built a hurricane-prep horror game with Kiro for the Kiroween 2026 hackathon" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5zw21sddjbb2gl2dfo2.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-207136">This post was written as part of the Kiroween 2026 hackathon.</p>
+<p>Every hurricane season in the Caribbean, people promise to prepare next week. Then they buy water the day before the storm, when the shelves are empty. Checklists are easy to ignore. Dread is not. <span style="font-size:13px;">(Related: <a href="show-dont-certify-how-to-prepare-for-your-first-data-analyst-job-207982.html" style="color:#2563eb; font-weight:600;">Show, Don't Certify: How to Prepare for Your First Data...</a>)</span></p>
+<p>Industry observers note that so I built Duppy Storm. In Caribbean folklore a duppy is a ghost. In this game, the ghost is a hurricane. <span style="font-size:13px;">(Related: <a href="industry-news-building-email-integrations-apis-webhooks-automatio-207978.html" style="color:#2563eb; font-weight:600;">Industry News: Building Email Integrations: APIs, Webho...</a>)</span></p>
+<p>Play it: https://skywalkers-24.github.io/duppy-storm/ · Code: https://github.com/Skywalkers-24/duppy-storm.</p>
+<p>According to recent reports, you pick your town and a real past hurricane (Ivan, Irma, Maria, Dorian or Beryl, from NOAA's HURDAT2 data), moved to where you live. As the storm gets closer, the app haunts you more: rain, lightning, cracked glass, a heartbeat, and the items you forgot whispering their names. At landfall the power goes and you only see what your flashlight touches.</p>
+<p>At the end you get a real household plan: kit amounts from Ready.gov, a 72-hour timeline and a printable emergency card. It works offline, in four languages, and has a Gentle mode that removes every flash and loud sound.</p>
+<p id="sec-mid-207136">Specs for anything with rules or numbers. The initiative generator, the dread engine and the games each started as a Kiro spec: EARS requirements, a design with correctness properties, then tasks. Those properties became fast-check property-based tests (133 unit and property tests by the end). One property, "on Easy every household can win", failed on its first run with a household of one child and one baby and no adults. I would never have play-tested that.</p>
+<p>Vibe coding for visuals. Layout, the painted village and the haunted effects were faster to iterate in conversation and check with screenshots.</p>
+<p>Sources indicate that steering kept it honest. Steering files held the safety rules (no medical advice, every number sourced or marked illustrative, never sound like an official alert), the accessibility rules (at most 3 flashes per second) and a rule that every build and test runs in Docker.</p>
+<p>Sources indicate that hooks and review agents caught real mistakes. Hooks guard against committed secrets, run the tests after core edits, and keep four translations in sync. Three review-only custom agents (safety, accessibility, code) ran in parallel. They found that my safety disclaimer wasn't rendered anywhere, that two games had no way to stop the sound, and 11 code bugs. All fixed.</p>
+<p>One version of The Long Night, a task board called "Hold the House", passed every unit, property and browser test and was still unplayable: too much text, nothing you could see happen. All tests green did not mean fun. I replaced it the same day with Duppy Defense, a lane-defense yard where you drag the right kit item in front of each ghost. Later, player feedback said the ghosts were too fast. The cause was in the numbers (the whole night lasted 32 seconds), so I slowed it down and made each ghost show the item that stops it.</p>
+<p>Tests prove it works. Players prove it's good. Kiro helped me get the first part right quickly, which left me time for the second.</p>
+<p id="sec-end-207136">Recent findings suggest that A planning aid and a game, not an official warning. Always follow your national weather service.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/skywalkers24/i-built-a-hurricane-prep-horror-game-with-kiro-for-the-kiroween-2026-hackathon-2kjj" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="xboxs-next-halo-game-is-being-built-by-fortnite-and-call-of-duty--207748.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207748. Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans
+        </a>
+        
+        <a href="tech-report-i-built-a-bayesian-neural-network-from-one-neuron-and-207342.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207342. Tech Report: I Built a Bayesian Neural Network From One Neuron and Football Shots
+        </a>
+        
+        <a href="tech-report-building-a-world-for-unfinished-software-with-kiro-207157.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207157. Tech Report: Building a World for Unfinished Software with Kiro
+        </a>
+        
+        <a href="tech-report-otsos-waheela-r-is-a-gravel-race-bike-built-around-ri-206226.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #206226. Tech Report: Otso’s Waheela R Is a Gravel Race Bike Built Around Rider Choice
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

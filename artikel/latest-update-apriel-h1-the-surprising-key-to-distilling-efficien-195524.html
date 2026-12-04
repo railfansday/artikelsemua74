@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-195524">Industry observers note that we converted our 15B reasoning model to a Mamba hybrid achieving 2.1x throughput with minimal quality loss. The key? A non-obvious insight about what data to distill on, and why intuition fails here.</p>
-<p>According to recent reports, when MiniMax published their M2 post-mortem in October explaining why they abandoned efficient attention at 230B scale, the narrative briefly became "efficient attention is dead." Within days, Kimi Linear proved otherwise. The real lesson: it depends on your constraints. <span style="font-size:13px;">(Related: <a href="understanding-bigbirds-block-sparse-attention-196318.html" style="color:#2563eb; font-weight:600;">Understanding BigBird's Block Sparse Attention...</a>)</span></p>
-<p>According to recent reports, our constraint was simple: we had a strong 15B reasoning model and needed to make it efficient without starting over. No infinite compute for 20T-token pretraining. No luxury of architectural co-design from day one. Just a practical question: can you retrofit efficiency into an existing model through distillation? <span style="font-size:13px;">(Related: <a href="to-lead-the-senate-majority-a-choice-without-much-difference-196350.html" style="color:#2563eb; font-weight:600;">To lead the Senate majority, a choice without much diff...</a>)</span></p>
+<p>According to recent reports, when MiniMax published their M2 post-mortem in October explaining why they abandoned efficient attention at 230B scale, the narrative briefly became "efficient attention is dead." Within days, Kimi Linear proved otherwise. The real lesson: it depends on your constraints. <span style="font-size:13px;">(Related: <a href="gabe-newell-wanted-to-sell-physical-counter-strike-knives-on-stea-207960.html" style="color:#2563eb; font-weight:600;">Gabe Newell wanted to sell physical Counter-Strike kniv...</a>)</span></p>
+<p>According to recent reports, our constraint was simple: we had a strong 15B reasoning model and needed to make it efficient without starting over. No infinite compute for 20T-token pretraining. No luxury of architectural co-design from day one. Just a practical question: can you retrofit efficiency into an existing model through distillation? <span style="font-size:13px;">(Related: <a href="latest-update-what-is-the-best-ui-design-tool-8-tools-compared-by-207981.html" style="color:#2563eb; font-weight:600;">Latest Update: What Is the Best UI design Tool? 8 Tools...</a>)</span></p>
 <p>Spoilers: yes, but only if you ignore your intuition about what data to use.</p>
 <p>It has been revealed that the Apriel-H1 family: seven checkpoints spanning 25-40 Mamba layers (out of 50 total), showing the complete efficiency-quality frontier. Our flagship Apriel-H1-15b-Thinker-SFT achieves 2.1x throughput with minimal quality loss: MATH500 and MTBench improve a few points (0.90 → 0.92 and 8.30 → 8.58, respectively), while GSM8k (0.97 → 0.95), GPQA (0.59 → 0.55), and AIME24 (0.70 → 0.65) regress slightly. Total training: 76.8B tokens.</p>
 <p>In a recent development, apriel-H1-15b-Thinker-SFT (green) vs full-attention teacher (blue). Reasoning quality stays nearly flat across benchmarks while throughput increases 1.89-2.09x depending on context length.</p>
@@ -215,20 +215,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="latest-update-olmoearth-v11-a-more-efficient-family-of-earth-obse-207624.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207624. Latest Update: OlmoEarth v1.1: A more efficient family of Earth observation models
+        </a>
+        
+        <a href="ibm-open-sources-cofrnets-for-parameter-efficient-ai-models-207298.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207298. IBM Open-Sources CoFrNets for Parameter-Efficient AI Models
+        </a>
+        
+        <a href="latest-update-lab-grown-human-embryo-models-have-a-surprising-pro-196801.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #196801. Latest Update: Lab-grown human embryo models have a surprising problem
+        </a>
+        
         <a href="nphardeval-leaderboard-unveiling-the-reasoning-abilities-of-large-196001.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #196001. NPHardEval Leaderboard: Unveiling the Reasoning Abilities of Large Language Models through Complexity Classes and Dynamic Updates
-        </a>
-        
-        <a href="kimina-prover-applying-test-time-rl-search-on-large-formal-reason-195687.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #195687. Kimina-Prover: Applying Test-time RL Search on Large Formal Reasoning Models
-        </a>
-        
-        <a href="openai-finds-business-requests-shifting-toward-large-reasoning-mo-195342.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #195342. OpenAI Finds Business Requests Shifting Toward Large Reasoning Models
-        </a>
-        
-        <a href="latest-update-olmoearth-v11-a-more-efficient-family-of-earth-obse-184316.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #184316. Latest Update: OlmoEarth v1.1: A more efficient family of Earth observation models
         </a>
         
     </div>

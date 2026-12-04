@@ -151,14 +151,14 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-195477">Recent findings suggest that I’m replacing the heading font in a project with a newly introduced variable file. Easy enough to register the new font with @font-face right?</p>
 <p>It’s declared on the headings, of course, including a fallback insurance:.</p>
-<p>Cool, cool. But the new font-size needs a higher value than the UA defaults, as the default sizing is too darn small:.</p>
-<p>Industry observers note that let’s say that the upcoming font file fails to load for, you know, reasons. We get the system-ui font as a fallback:. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-196330.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
+<p>Cool, cool. But the new font-size needs a higher value than the UA defaults, as the default sizing is too darn small:. <span style="font-size:13px;">(Related: <a href="latest-update-sizing-gpu-memory-for-a-rag-service-kv-cache-contex-207969.html" style="color:#2563eb; font-weight:600;">Latest Update: Sizing GPU Memory for a RAG Service: KV ...</a>)</span></p>
+<p>Industry observers note that let’s say that the upcoming font file fails to load for, you know, reasons. We get the system-ui font as a fallback:. <span style="font-size:13px;">(Related: <a href="industry-news-building-email-integrations-apis-webhooks-automatio-207978.html" style="color:#2563eb; font-weight:600;">Industry News: Building Email Integrations: APIs, Webho...</a>)</span></p>
 <p>According to recent reports, oh gosh, that’s huge. That doesn’t suit my UI at all.</p>
 <p>There’s no way to set a fallback font-size for when a fallback font is used. I was really tempted to see if the experimental if() function might be a possibility as a future way to tackle it but, alas, the style(), media(), and supports() conditions it accepts can only use what the browser already knows. In other words, there’s no way to tell the browser if this font fails to load.</p>
 <p id="sec-mid-195477">Recent findings suggest that I ran my hand through my ever-thinning hair and remembered that we can use @font-face to register any font we want, even local ones, and give them a custom name. Say a default system font:.</p>
 <p>Now we’ve got something to play with! There are other descriptors we can fudge with in the at-rule that adjust the font size, like size-adjust. With a little eyeball testing:.</p>
 <p>Now that can be added to the font stack:.</p>
-<p>…adding sans-serif in there in any weird case where someone’s machine doesn’t have a system-ui font. You can remove "NewFont" from the stack to see the difference:. <span style="font-size:13px;">(Related: <a href="to-lead-the-senate-majority-a-choice-without-much-difference-196350.html" style="color:#2563eb; font-weight:600;">To lead the Senate majority, a choice without much diff...</a>)</span></p>
+<p>…adding sans-serif in there in any weird case where someone’s machine doesn’t have a system-ui font. You can remove "NewFont" from the stack to see the difference:.</p>
 <p>I suppose it could work the other way and simply use size-adjust to increase the default font. Either way, conventional wisdom is typically “choose the web font that best matches your custom font.” But there are other factors to consider, I guess. Maybe you already knew all this. I hadn’t thought of that before or really run into that situation. Hopefully it’s useful for you if you hit a similar hurdle.</p>
 <p id="sec-end-195477">There are lots and lots of other @font-face descriptors you might be keen to play with if you’re more persnickety about matching than me.</p>
 <p style="margin-top: 25px;">
@@ -184,20 +184,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-predicting-and-detecting-failures-how-azure-strengthe-196340.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196340. Tech Report: Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads
+        <a href="tech-report-congresss-big-changes-to-environmental-laws-207991.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207991. Tech Report: Congress’s big changes to environmental laws
         </a>
         
-        <a href="tech-report-transformer-based-encoder-decoder-models-196332.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196332. Tech Report: Transformer-based Encoder-Decoder Models
+        <a href="tech-report-is-kling-40-the-right-ai-video-generator-for-your-pro-207975.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207975. Tech Report: Is Kling 4.0 the Right AI Video Generator for Your Project?
         </a>
         
-        <a href="tech-report-simple-considerations-for-simple-people-building-fanc-196323.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196323. Tech Report: Simple considerations for simple people building fancy neural networks
+        <a href="tech-report-what-is-bio-tagging-and-how-to-use-it-for-document-ai-207964.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207964. Tech Report: What Is BIO Tagging and How to Use It for Document AI Training Data
         </a>
         
-        <a href="tech-report-scaling-up-bert-inference-on-cpu-part-1-196315.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196315. Tech Report: Scaling-up BERT Inference on CPU (Part 1)
+        <a href="tech-report-popular-youtuber-wrestling-bios-warns-channel-could-b-207930.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207930. Tech Report: Popular YouTuber Wrestling Bios warns channel could be terminated over WWE copyright strikes
         </a>
         
     </div>

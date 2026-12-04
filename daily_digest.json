@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-03T08:15:47.001970",
-  "totalArticles": 12666,
+  "generatedAt": "2026-12-04T21:26:30.297133",
+  "totalArticles": 12640,
   "categoryBreakdown": {
     "General": 10376,
-    "Business & Policy": 531,
-    "AI & Tech": 1026,
-    "Hardware & Chips": 216,
-    "Gadgets": 323,
-    "EV & Auto": 194
+    "Business & Policy": 546,
+    "Gadgets": 328,
+    "AI & Tech": 1015,
+    "Hardware & Chips": 193,
+    "EV & Auto": 182
   },
   "topSources": {
-    "Hugging Face": 925,
-    "Co": 819,
-    "Sciencedaily": 221,
+    "Hugging Face": 924,
+    "Co": 896,
+    "Sciencedaily": 213,
     "Eschoolnews": 200,
-    "Cbssports": 171,
-    "Yahoo": 149,
-    "Electrek": 147,
-    "Dw": 147,
-    "Dailymail": 139,
-    "Realworkfromanywhere": 118
+    "Cbssports": 170,
+    "Electrek": 149,
+    "Dw": 149,
+    "Yahoo": 142,
+    "Dailymail": 134,
+    "Realworkfromanywhere": 121
   },
   "latestHeadlines": [
     {
-      "id": 196351,
-      "title": "‘America’s rifle’ killed her son. She wants Supreme Court to hear her pain.",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/americas-rifle-killed-her-son-she-wants-supreme-court-to-hear-her-196351.html",
+      "id": 207991,
+      "title": "Tech Report: Congress’s big changes to environmental laws",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-congresss-big-changes-to-environmental-laws-207991.html",
       "category": "General"
     },
     {
-      "id": 196350,
-      "title": "To lead the Senate majority, a choice without much difference",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/to-lead-the-senate-majority-a-choice-without-much-difference-196350.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 196349,
-      "title": "After months of trading barbs, Vance and El-Sayed meet for ‘polite’ talk",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/after-months-of-trading-barbs-vance-and-el-sayed-meet-for-polite--196349.html",
+      "id": 207990,
+      "title": "Breaking: Congressional Black Caucus elects Rep. Troy Carter as fresh chair",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-congressional-black-caucus-elects-rep-troy-carter-as-fre-207990.html",
       "category": "General"
     },
     {
-      "id": 196348,
-      "title": "Trump nominates Louis Gohmert for Texas U.S. attorney position",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-nominates-louis-gohmert-for-texas-us-attorney-position-196348.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 196347,
-      "title": "Senate Democrats picking majority leader by secret ballot",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/senate-democrats-picking-majority-leader-by-secret-ballot-196347.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 196346,
-      "title": "Seawall project central to Trump’s D.C. golf plans could take four-plus years",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/seawall-project-central-to-trumps-dc-golf-plans-could-take-four-p-196346.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 196345,
-      "title": "DOJ asks court to let Fort Hood shooter’s execution go forward Thursday",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/doj-asks-court-to-let-fort-hood-shooters-execution-go-forward-thu-196345.html",
+      "id": 207989,
+      "title": "Supreme Court appears skeptical that bans on AR-15 rifles are constitutional",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/supreme-court-appears-skeptical-that-bans-on-ar-15-rifles-are-con-207989.html",
       "category": "General"
     },
     {
-      "id": 196344,
-      "title": "Trump grumbles about Nobel Prize in meeting with Azerbaijani president",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-grumbles-about-nobel-prize-in-meeting-with-azerbaijani-pres-196344.html",
+      "id": 207988,
+      "title": "G-20 Summit will shut down huge swath of main Florida highway, state warns",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/g-20-summit-will-shut-down-huge-swath-of-main-florida-highway-sta-207988.html",
+      "category": "General"
+    },
+    {
+      "id": 207987,
+      "title": "Latest Update: Trump calls Schumer to congratulate him on election as Senate majority leader",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-trump-calls-schumer-to-congratulate-him-on-election-207987.html",
       "category": "Business & Policy"
     },
     {
-      "id": 196343,
-      "title": "Trump claims he’s ‘in no rush’ to replace White House press secretary",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-claims-hes-in-no-rush-to-replace-white-house-press-secretar-196343.html",
+      "id": 207986,
+      "title": "Chicago’s U.S. attorney says he has ‘nothing to hide’ amid misconduct inquiry",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/chicagos-us-attorney-says-he-has-nothing-to-hide-amid-misconduct--207986.html",
+      "category": "General"
+    },
+    {
+      "id": 207985,
+      "title": "What a fresh definition of ‘ultra-processed’ means for your food",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/what-a-fresh-definition-of-ultra-processed-means-for-your-food-207985.html",
+      "category": "General"
+    },
+    {
+      "id": 207984,
+      "title": "The real cost of Trump’s support for Jensen Huang",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-real-cost-of-trumps-support-for-jensen-huang-207984.html",
       "category": "Business & Policy"
     },
     {
-      "id": 196342,
-      "title": "Breaking: These are the Senate Democrats who backed Schumer and Van Hollen for majority leader",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-these-are-the-senate-democrats-who-backed-schumer-and-va-196342.html",
-      "category": "Business & Policy"
+      "id": 207983,
+      "title": "Best Ecommerce Platforms for Developers: Six Options and the Layers Each Leaves to You",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/best-ecommerce-platforms-for-developers-six-options-and-the-layer-207983.html",
+      "category": "General"
+    },
+    {
+      "id": 207982,
+      "title": "Show, Don't Certify: How to Prepare for Your First Data Analyst Job",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/show-dont-certify-how-to-prepare-for-your-first-data-analyst-job-207982.html",
+      "category": "General"
     }
   ]
 }

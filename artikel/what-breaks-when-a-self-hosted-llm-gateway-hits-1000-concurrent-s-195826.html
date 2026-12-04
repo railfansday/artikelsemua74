@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-195826">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
-<p>According to recent reports, weekly. Free. One click to leave.</p>
-<p>7 Day Free Trial. Cancel Anytime.</p>
-<p>Industry observers note that we sent 1,000 streaming calls at the same moment through three self-hosted LLM gateways: the Langfuse AI Gateway, the LiteLLM proxy and AcruxCore. Each gateway was limited to 2 CPUs. As shipped, Langfuse finished 261 of the 1,000 streams and LiteLLM finished 403. Neither failure came from the gateway's own code. <span style="font-size:13px;">(Related: <a href="industry-news-fit-more-and-train-faster-with-zero-via-deepspeed-a-196327.html" style="color:#2563eb; font-weight:600;">Industry News: Fit More and Train Faster With ZeRO via ...</a>)</span></p>
-<p>Langfuse's failures came from Linux's open-file limit, which Docker sets to 1,024 by default. LiteLLM had that problem too, plus a second one: an empty key cache sent hundreds of database lookups at once, and the ones that waited longer than 10 seconds were rejected. This article shows how each failure looked, how we traced it to its cause, and the settings that fixed it. <span style="font-size:13px;">(Related: <a href="tech-report-predicting-and-detecting-failures-how-azure-strengthe-196340.html" style="color:#2563eb; font-weight:600;">Tech Report: Predicting and detecting failures: How Azu...</a>)</span></p>
+<p>According to recent reports, weekly. Free. One click to leave. <span style="font-size:13px;">(Related: <a href="gabe-newell-wanted-to-sell-physical-counter-strike-knives-on-stea-207960.html" style="color:#2563eb; font-weight:600;">Gabe Newell wanted to sell physical Counter-Strike kniv...</a>)</span></p>
+<p>7 Day Free Trial. Cancel Anytime. <span style="font-size:13px;">(Related: <a href="mrbeast-burger-trial-begins-as-mrbeast-tells-court-fans-blamed-hi-207963.html" style="color:#2563eb; font-weight:600;">MrBeast Burger trial begins as MrBeast tells court fans...</a>)</span></p>
+<p>Industry observers note that we sent 1,000 streaming calls at the same moment through three self-hosted LLM gateways: the Langfuse AI Gateway, the LiteLLM proxy and AcruxCore. Each gateway was limited to 2 CPUs. As shipped, Langfuse finished 261 of the 1,000 streams and LiteLLM finished 403. Neither failure came from the gateway's own code.</p>
+<p>Langfuse's failures came from Linux's open-file limit, which Docker sets to 1,024 by default. LiteLLM had that problem too, plus a second one: an empty key cache sent hundreds of database lookups at once, and the ones that waited longer than 10 seconds were rejected. This article shows how each failure looked, how we traced it to its cause, and the settings that fixed it.</p>
 <p>This benchmark measured the resource consumption of three LLM gateways under scaling concurrent streaming loads.</p>
 <p>Full latency, memory, and feature results are available in the Langfuse vs LiteLLM vs AcruxCore benchmark.</p>
 <p>It has been revealed that first-token times are medians of the streams that succeeded. Up to 250 streams, every gateway succeeded. Then the errors started, and they did not look alike:.</p>
@@ -208,16 +208,16 @@
             📰 #195714. How Much Latency Does a Self-Hosted LLM Gateway Add? Langfuse vs LiteLLM vs AcruxCore
         </a>
         
+        <a href="qwen-incidents-show-self-hosted-ai-models-need-stronger-steering-207288.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207288. Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering
+        </a>
+        
         <a href="prefill-and-decode-for-concurrent-requests-optimizing-llm-perform-195752.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #195752. Prefill and Decode for Concurrent Requests - Optimizing LLM Performance
         </a>
         
-        <a href="show-hn-self-hosted-docker-image-registry-one-container-two-simpl-188647.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #188647. Show HN: Self-hosted Docker image registry. One container, two simple accounts
-        </a>
-        
-        <a href="qwen-incidents-show-self-hosted-ai-models-need-stronger-steering-183946.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #183946. Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering
+        <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-207973.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207973. Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
         </a>
         
     </div>

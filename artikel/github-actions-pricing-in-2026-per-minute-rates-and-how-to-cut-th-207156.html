@@ -153,11 +153,11 @@ GitHub Actions runner pricing and plan allowances, actions/setup-node v7.1.0, ac
 <p id="sec-start-207156">In a recent development, gitHub Actions bills private-repo CI per minute once your initiative's included compute runs out: as of October 2026, $0.006 for a Linux 2-core runner, $0.010 for Windows, $0.062 for macOS. Public repos on standard runners and self-hosted runners pay nothing per minute. Most surprising bills trace back to one thing: a macOS matrix leg nobody questioned.</p>
 <p>To estimate your own bill from minutes, runner OS and strategy, plug them into our free GitHub Actions cost calculator; the rest of this page explains where each number comes from.</p>
 <p>It has been revealed that verified against:
-GitHub Actions runner pricing and plan allowances, actions/setup-node v7.1.0, actions/upload-artifact v7.0.2, against GitHub's billing docs, the 2026 Actions pricing-changes page and the actions release pages. Checked October 2026. <span style="font-size:13px;">(Related: <a href="tech-report-congresss-big-changes-to-environmental-laws-207991.html" style="color:#2563eb; font-weight:600;">Tech Report: Congress’s big changes to environmental la...</a>)</span></p>
-<p>The usual shape: a bill that triples with the same commit volume, traced to one workflow running a macOS matrix on every push to every branch. <span style="font-size:13px;">(Related: <a href="5-ai-tools-for-creating-audio-led-music-videos-a-practical-workfl-207970.html" style="color:#2563eb; font-weight:600;">5 AI Tools for Creating Audio-Led Music Videos: A Pract...</a>)</span></p>
+GitHub Actions runner pricing and plan allowances, actions/setup-node v7.1.0, actions/upload-artifact v7.0.2, against GitHub's billing docs, the 2026 Actions pricing-changes page and the actions release pages. Checked October 2026.</p>
+<p>The usual shape: a bill that triples with the same commit volume, traced to one workflow running a macOS matrix on every push to every branch. <span style="font-size:13px;">(Related: <a href="latest-update-stop-treating-agents-as-one-off-projects-and-start--219533.html" style="color:#2563eb; font-weight:600;">Latest Update: Stop treating agents as one-off projects...</a>)</span></p>
 <p>GitHub now states each blueprint's included usage as a dollar amount, not a fixed minute count. The minute figures below are that dollar amount divided by the Linux 2-core rate:.</p>
 <p>Rates are GitHub's published list prices as of October 2026, after the January 1, 2026 cut of "up to 39%" on hosted runners. Public repos run on standard hosted runners for free and don't touch the allowance, which is worth remembering when you decide what to open-source.</p>
-<p>Sources indicate that the OS is the real multiplier. Because the allowance is dollars, a macOS minute drains it about 10x faster than a Linux minute ($0.062 vs $0.006) and Windows about 1.7x. A modest macOS test suite can exhaust a Pro allowance before the month is half over.</p>
+<p>Sources indicate that the OS is the real multiplier. Because the allowance is dollars, a macOS minute drains it about 10x faster than a Linux minute ($0.062 vs $0.006) and Windows about 1.7x. A modest macOS test suite can exhaust a Pro allowance before the month is half over. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-219529.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
 <p>Larger runners cost more again: a Linux 4-core is $0.012/min, 8-core $0.022, 16-core $0.042, with Arm64 versions cheaper ($0.008, $0.014, $0.026). They are only available on Team and Enterprise Cloud, where they can draw from included compute, and GitHub's billing docs are explicit that "larger runners are billed for public repositories". There is also a Linux 1-core option at $0.002/min for lightweight jobs.</p>
 <p>Then there is storage, which people forget entirely. Artifacts are billed per GB against the small allowance in the table.</p>
 <p>Sources indicate that self-hosted runners flip the model. GitHub's billing docs list them as free and say they don't reduce included usage. What you pay for instead is the infrastructure underneath: the EC2 instance, the on-prem box, the patching. For heavy sustained workloads that math often wins, but it is not free, just billed by someone else.</p>
@@ -202,20 +202,20 @@ GitHub Actions runner pricing and plan allowances, actions/setup-node v7.1.0, ac
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="tech-report-how-to-cut-your-cell-phone-bill-by-1100-a-year-withou-217562.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #217562. Tech Report: How to Cut Your Cell Phone Bill by $1,100 a Year (Without Sacrificing Coverage)
+        </a>
+        
+        <a href="republicans-search-for-consensus-on-last-minute-stock-trading-bil-214807.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #214807. Republicans search for consensus on last-minute stock-trading bill
+        </a>
+        
         <a href="buildkite-vs-github-actions-hybrid-ci-compared-207154.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #207154. Buildkite vs GitHub Actions: Hybrid CI Compared
         </a>
         
-        <a href="how-to-cut-your-cell-phone-bill-by-1100-a-year-without-sacrificin-205913.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #205913. How to Cut Your Cell Phone Bill by $1,100 a Year (Without Sacrificing Coverage)
-        </a>
-        
-        <a href="republicans-search-for-consensus-on-last-minute-stock-trading-bil-203113.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #203113. Republicans search for consensus on last-minute stock-trading bill
-        </a>
-        
-        <a href="bitcoin-mining-revenue-fell-short-of-the-antminer-s21s-power-bill-202281.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #202281. Bitcoin mining revenue fell short of the Antminer S21’s power bill at 6 cents per kWh
+        <a href="introducing-our-fresh-pricing-219390.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219390. Introducing our fresh pricing
         </a>
         
     </div>

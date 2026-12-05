@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-207140">Recent findings suggest that while a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the "brain" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and runs in 40-50% less time with half the memory. Most importantly, it fits on an off-the-shelf edge computer, where the original, as released, runs out of memory.</p>
-<p>Models: Ash-Droid and Ash-Libero.</p>
-<p>In a recent development, * With stock PyTorch and TensorRT on JetPack 6.2.1, at full precision. See the speed section for details.</p>
-<p>According to recent reports, benchmark scores are from our own runs of both models. The parameter count of π0.5 is that of its released checkpoint. Latency is with TensorRT; where the original has two values, they are its DROID and LIBERO versions. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-207974.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
-<p>According to recent reports, A language model can live in a data center. A robot model usually cannot. It has to answer several times per second, on the computer inside the robot, next to the cameras and the motors. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-207973.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Users: Ollama, LM Studio...</a>)</span></p>
+<p>Models: Ash-Droid and Ash-Libero. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-219529.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
+<p>In a recent development, * With stock PyTorch and TensorRT on JetPack 6.2.1, at full precision. See the speed section for details. <span style="font-size:13px;">(Related: <a href="hugging-face-on-pytorch-xla-tpus-219521.html" style="color:#2563eb; font-weight:600;">Hugging Face on PyTorch / XLA TPUs...</a>)</span></p>
+<p>According to recent reports, benchmark scores are from our own runs of both models. The parameter count of π0.5 is that of its released checkpoint. Latency is with TensorRT; where the original has two values, they are its DROID and LIBERO versions.</p>
+<p>According to recent reports, A language model can live in a data center. A robot model usually cannot. It has to answer several times per second, on the computer inside the robot, next to the cameras and the motors.</p>
 <p>The best open robot models were built on large GPUs. π0.5, released by Physical Intelligence, has 3.62 billion parameters in its released checkpoint. That is a lot to fit on embedded hardware, and every parameter costs memory and time in the control loop.</p>
 <p>Making the model smaller is the obvious answer. So we set ourselves three questions. Can the model lose more than half its size and keep its behaviour? Once it is small, can it still be trained to do better? And what does the smaller model buy on real hardware?</p>
 <p>Terms used in this post. A vision-language-action model (VLA) takes camera images and a written instruction and outputs robot movements. Task success is the share of attempts in which the robot completes the task. A decision is one run of the model, which produces a short sequence of movements. The frontier in our charts is the best score available at each model size.</p>
@@ -211,20 +211,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="paligemma-googles-cutting-edge-open-vision-language-model-219147.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219147. PaliGemma – Google's Cutting-Edge Open Vision Language Model
+        </a>
+        
+        <a href="latest-update-multiverse-shrinks-a-leading-robot-ai-model-to-run--211978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #211978. Latest Update: Multiverse shrinks a leading robot AI model to run on an 8GB board
+        </a>
+        
         <a href="breaking-multiverse-computing-releases-compact-ash-models-for-8-g-207345.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #207345. Breaking: Multiverse Computing Releases Compact Ash Models for 8 GB Edge Boards
         </a>
         
-        <a href="multiverse-shrinks-a-leading-robot-ai-model-to-run-on-an-8gb-boar-200342.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #200342. Multiverse shrinks a leading robot AI model to run on an 8GB board
-        </a>
-        
-        <a href="mistrals-latest-ai-model-is-built-to-simulate-car-crashes-200236.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #200236. Mistral’s Latest AI Model Is Built to Simulate Car Crashes
-        </a>
-        
-        <a href="industry-news-paligemma-googles-cutting-edge-open-vision-language-195948.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #195948. Industry News: PaliGemma – Google's Cutting-Edge Open Vision Language Model
+        <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219532. How to train a upcoming language model from scratch using Transformers and Tokenizers
         </a>
         
     </div>

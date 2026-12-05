@@ -177,7 +177,7 @@ Emscripten, along with a bit of glue JavaScript to
 present a more friendly interface. Due to the efforts of the Emscripten
 developers, and the fact that Futhark produces pretty straightforward and
 portable C code, this backend actually supports the entire Futhark language. Through Emscriptenâs support for POSIX threads, even multithreaded execution is
-possible through the wasm-multicore backend. <span style="font-size:13px;">(Related: <a href="the-real-cost-of-trumps-support-for-jensen-huang-207984.html" style="color:#2563eb; font-weight:600;">The real cost of Trump’s support for Jensen Huang...</a>)</span></p>
+possible through the wasm-multicore backend. <span style="font-size:13px;">(Related: <a href="latest-update-stop-treating-agents-as-one-off-projects-and-start--219533.html" style="color:#2563eb; font-weight:600;">Latest Update: Stop treating agents as one-off projects...</a>)</span></p>
 <p>Recent findings suggest that yet while Futhark is intended to run everywhere, and a CPU is certainly part of
 everywhere, it is pretty clear that our main focus has always been GPU
 execution. Browsers have supported various GPU programming APIs over the years,
@@ -191,7 +191,7 @@ to test it, in particular by creating a rather elaborate setup for how our
 futhark test tool could talk to code running within a browser. At the
 conclusion of Sebastianâs project, the bones were in place, but only a very
 small part of Futhark could be handled, and it was not usable for most
-interesting programs. <span style="font-size:13px;">(Related: <a href="the-fort-hood-gunman-faces-execution-families-must-decide-whether-207979.html" style="color:#2563eb; font-weight:600;">The Fort Hood gunman faces execution. Families must dec...</a>)</span></p>
+interesting programs.</p>
 <p>The following year, Caleb Andreasen continued the work in his BSc
 thesis, which
 mainly consisted of addressing a rather ad-hoc list of limitations. Among the
@@ -200,7 +200,7 @@ infinities and NaNs) and atomic updates.</p>
 <p>Industry observers note that this year, I then spent some time working on it myself, mostly by trying to
 systematically determine the limitations and setting up some reliable testing. In particular, I set up reliable non-browser testing using Node.js and CPU-based
 implementation of WebGPU. Despite many remaining limitations, discussed below, I
-think it is good enough for light use.</p>
+think it is good enough for light use. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
 <p>Industry observers note that the basic idea of the WebGPU backend is similar to the WASM backends: generate
 some C code with calls to the WebGPU API, and compile it with Emscripten, which
 turns the CPU code into WebAssembly, but does not touch any embedded GPU code. Interacting with WebGPU from C is surprisingly well documented, and while there
@@ -405,20 +405,20 @@ building something nice on top of it.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-sizing-gpu-memory-for-a-rag-service-kv-cache-contex-207969.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207969. Latest Update: Sizing GPU Memory for a RAG Service: KV Cache, Context and Concurrency
+        <a href="latest-update-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-g-219343.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219343. Latest Update: Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU
         </a>
         
-        <a href="a-practical-guide-to-browser-developer-tools-for-debugging-and-im-207892.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207892. A Practical Guide to Browser Developer Tools for Debugging and Improving Websites
+        <a href="industry-news-run-a-chatgpt-like-chatbot-on-a-single-gpu-with-roc-219319.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219319. Industry News: Run a Chatgpt-like Chatbot on a Single GPU with ROCm
         </a>
         
-        <a href="this-sub-900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-w-207863.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207863. This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display
+        <a href="hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-219300.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219300. Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms
         </a>
         
-        <a href="industry-news-upcoming-open-source-linux-nvidia-gpu-driver-unlock-207843.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207843. Industry News: Upcoming open-source Linux Nvidia GPU driver unlocks hidden performance and features
+        <a href="gradio-lite-serverless-gradio-running-entirely-in-your-browser-219238.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219238. Gradio-Lite: Serverless Gradio Running Entirely in Your Browser
         </a>
         
     </div>

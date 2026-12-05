@@ -167,9 +167,9 @@ Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags.</
 									
 									2
 									min read.</p>
-<p>Uber has used AutoClean, an agentic system for removing stale feature flag code, to clean up more than 16,000 flags and over 1 million lines of code across its monorepos. The system combines AI agents with deterministic code transformations, continuous integration (CI), and independent validation to prepare changes for human review. <span style="font-size:13px;">(Related: <a href="tech-report-congresss-big-changes-to-environmental-laws-207991.html" style="color:#2563eb; font-weight:600;">Tech Report: Congress’s big changes to environmental la...</a>)</span></p>
+<p>Uber has used AutoClean, an agentic system for removing stale feature flag code, to clean up more than 16,000 flags and over 1 million lines of code across its monorepos. The system combines AI agents with deterministic code transformations, continuous integration (CI), and independent validation to prepare changes for human review. <span style="font-size:13px;">(Related: <a href="latest-update-stop-treating-agents-as-one-off-projects-and-start--219533.html" style="color:#2563eb; font-weight:600;">Latest Update: Stop treating agents as one-off projects...</a>)</span></p>
 <p>Feature flags allow teams to gradually enable functionality or roll back changes. Once a rollout is complete, however, conditional branches, configuration fields, function parameters, and tests can remain in the codebase. Uber states this residue complicates maintenance and testing, and increases the code AI agents must inspect when working on related tasks.</p>
-<p>AutoClean connects to Uber’s feature flag management system to identify flags considered safe to remove. Its cleanup agent searches and edits the code, then uses PolyglotPiranha, Uber’s structural code transformation engine, through the Model Context Protocol. The agent replaces a flag with its permanent value and traces that value through callers, parameters, and conditionals. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-207974.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>AutoClean connects to Uber’s feature flag management system to identify flags considered safe to remove. Its cleanup agent searches and edits the code, then uses PolyglotPiranha, Uber’s structural code transformation engine, through the Model Context Protocol. The agent replaces a flag with its permanent value and traces that value through callers, parameters, and conditionals. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
 <p>Uber describes the division of work:.</p>
 <p>Static tools handle deterministic rewrites well; AI is most useful for propagation decisions.</p>
 <p>PolyglotPiranha handles boolean and conditional simplification deterministically, rather than leaving potentially behavior-changing rewrites entirely to the language model.</p>
@@ -206,20 +206,20 @@ Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags.</
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="tiny-agents-in-python-a-mcp-powered-agent-in-70-lines-of-code-218940.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #218940. Tiny Agents in Python: a MCP-powered agent in ~70 lines of code
+        </a>
+        
+        <a href="ebay-removes-100-million-gamestop-auction-over-policy-violation-211753.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #211753. EBay Removes $100 Million GameStop Auction Over Policy Violation
+        </a>
+        
+        <a href="meta-removes-18-million-suspected-sextortion-accounts-208209.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #208209. Meta removes 1.8 million suspected sextortion accounts
+        </a>
+        
         <a href="tiny-agents-an-mcp-powered-agent-in-50-lines-of-code-207681.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #207681. Tiny Agents: an MCP-powered agent in 50 lines of code
-        </a>
-        
-        <a href="ebay-removes-100-million-gamestop-auction-over-policy-violation-200055.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #200055. EBay Removes $100 Million GameStop Auction Over Policy Violation
-        </a>
-        
-        <a href="meta-removes-18-million-suspected-sextortion-accounts-196524.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196524. Meta removes 1.8 million suspected sextortion accounts
-        </a>
-        
-        <a href="tech-report-tiny-agents-in-python-a-mcp-powered-agent-in-70-lines-195730.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #195730. Tech Report: Tiny Agents in Python: a MCP-powered agent in ~70 lines of code
         </a>
         
     </div>

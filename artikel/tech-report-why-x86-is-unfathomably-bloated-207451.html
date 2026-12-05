@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-207451">According to recent reports, wouldn’t it be interesting to count the percentage of the x86 ISA that a program uses? Well, first of all, we need to define what the term “instruction” even means when it comes to the behemoth that is x86. For a detailed explanation, I highly recommend reading Fabian “ryg” Giesen’s article.1 In this post, I’ll follow XED’s2 definition of an instruction, which is: “Intel® XED classifies instructions as iclasses (ADD, SUB, MUL, etc.) of type xed_iclass_enum_t”.3 All of these “iclasses” are defined inside xed-iclass-enum.h, turns out there are 1974 of them at the time of writing this post (ignoring XED_ICLASS_INVALID and XED_ICLASS_LAST).</p>
-<p>Now, all we need to do is build XED, give it an executable and count the number of unique iclasses. The results below were attained using the following script (by default, XED decodes at most 100 million instructions, make sure to increase that limit if decoding a large file):. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-207980.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
-<p>Turns out very few x86 instructions are actually used, to the point where even something as massive as LLVM only uses 259 out of 1974 instructions. This explains why x86 is so power-hungry compared to ARM or RISC-V. <span style="font-size:13px;">(Related: <a href="latest-update-what-is-the-best-ui-design-tool-8-tools-compared-by-207981.html" style="color:#2563eb; font-weight:600;">Latest Update: What Is the Best UI design Tool? 8 Tools...</a>)</span></p>
+<p>Now, all we need to do is build XED, give it an executable and count the number of unique iclasses. The results below were attained using the following script (by default, XED decodes at most 100 million instructions, make sure to increase that limit if decoding a large file):. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>Turns out very few x86 instructions are actually used, to the point where even something as massive as LLVM only uses 259 out of 1974 instructions. This explains why x86 is so power-hungry compared to ARM or RISC-V.</p>
 <p id="sec-mid-207451">https://fgiesen.wordpress.com/2016/08/25/how-many-x86-instructions-are-there ↩︎.</p>
 <p>https://github.com/intelxed/xed ↩︎.</p>
 <p id="sec-end-207451">https://intelxed.github.io/ref-manual/group__IFORM.html ↩︎.</p>
@@ -178,20 +178,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-congresss-big-changes-to-environmental-laws-207991.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207991. Tech Report: Congress’s big changes to environmental laws
+        <a href="tech-report-hugging-face-reads-feb-2021-long-range-transformers-219518.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219518. Tech Report: Hugging Face Reads, Feb. 2021 - Long-range Transformers
         </a>
         
-        <a href="tech-report-is-kling-40-the-right-ai-video-generator-for-your-pro-207975.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207975. Tech Report: Is Kling 4.0 the Right AI Video Generator for Your Project?
+        <a href="tech-report-my-journey-to-a-serverless-transformers-pipeline-on-g-219516.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219516. Tech Report: My Journey to a serverless transformers pipeline on Google Cloud
         </a>
         
-        <a href="tech-report-what-is-bio-tagging-and-how-to-use-it-for-document-ai-207964.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207964. Tech Report: What Is BIO Tagging and How to Use It for Document AI Training Data
+        <a href="tech-report-introducing-accelerate-219512.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219512. Tech Report: Introducing 🤗 Accelerate
         </a>
         
-        <a href="tech-report-popular-youtuber-wrestling-bios-warns-channel-could-b-207930.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207930. Tech Report: Popular YouTuber Wrestling Bios warns channel could be terminated over WWE copyright strikes
+        <a href="tech-report-deep-learning-over-the-internet-training-language-mod-219505.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219505. Tech Report: Deep Learning over the Internet: Training Language Models Collaboratively
         </a>
         
     </div>

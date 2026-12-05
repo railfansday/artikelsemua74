@@ -150,13 +150,13 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-207426">It has been revealed that I wrote about power tuning my ThinkPad T480 on FreeBSD last year. That was the article you write when a laptop is still a project: get the graphics driver loaded, persuade the wireless card to connect, measure battery drain, repeat. My T14s later became my main writing machine, but the T480 stayed on my desk. Recently I brought it back into regular use.</p>
-<p>The short version: FreeBSD 15.1-RELEASE-p4, Xfce 4.20, Intel graphics, an AX210 Wi-Fi card, and an idle CPU-package reading around 3 W in powermon. It is a perfectly usable laptop for what I do, and it has been crazily stable. <span style="font-size:13px;">(Related: <a href="latest-update-story-first-tools-second-a-practical-workflow-for-a-207956.html" style="color:#2563eb; font-weight:600;">Latest Update: Story First, Tools Second: A Practical W...</a>)</span></p>
+<p>The short version: FreeBSD 15.1-RELEASE-p4, Xfce 4.20, Intel graphics, an AX210 Wi-Fi card, and an idle CPU-package reading around 3 W in powermon. It is a perfectly usable laptop for what I do, and it has been crazily stable.</p>
 <p>Sources indicate that that is not new hardware. It does not need to be. The keyboard, ports and repairability are still good reasons to keep a T480 around, and the four-core Intel CPU remains plenty for browsers, terminals, writing and development.</p>
-<p>These are the relevant installed packages, grouped by job rather than copied from the machine’s several-hundred-line pkg info output:. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-207973.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Users: Ollama, LM Studio...</a>)</span></p>
+<p>These are the relevant installed packages, grouped by job rather than copied from the machine’s several-hundred-line pkg info output:. <span style="font-size:13px;">(Related: <a href="the-age-of-machine-learning-as-code-has-arrived-219498.html" style="color:#2563eb; font-weight:600;">The Age of Machine Learning As Code Has Arrived...</a>)</span></p>
 <p>According to recent reports, the OpenPGP Card tools are not in that list: on this machine they live under ~/.cargo/bin. More on those below.</p>
 <p>According to recent reports, the Intel GPU is the useful one here. The MX150 appears on the PCI bus, but my Xfce session runs on the UHD 620 with i915kms. The installed drm-latest-kmod and matching Intel Kaby Lake firmware provide the kernel side. The relevant part of /etc/rc.conf is:.</p>
 <p>seatd is installed and enabled because I also keep a Wayland session available. This Xfce desktop is X11. Xorg has a short Intel device file under /usr/local/etc/X11/xorg.conf.d/20-modesetting.conf:.</p>
-<p>Sources indicate that there is a separate libinput file for touchpad tapping and natural scrolling. Those are preferences, not prerequisites for FreeBSD graphics. The FreeBSD Handbook’s Xorg chapter is the better starting point for a fresh installation. Use the driver and kernel-module packages that match your release. In particular, do not paste my entire kld_list into a fresh system: nullfs, cuse and the CPU modules have jobs specific to my setup.</p>
+<p>Sources indicate that there is a separate libinput file for touchpad tapping and natural scrolling. Those are preferences, not prerequisites for FreeBSD graphics. The FreeBSD Handbook’s Xorg chapter is the better starting point for a fresh installation. Use the driver and kernel-module packages that match your release. In particular, do not paste my entire kld_list into a fresh system: nullfs, cuse and the CPU modules have jobs specific to my setup. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-219526.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
 <p>In a recent development, one boot setting deserves its own warning. My /boot/loader.conf contains:.</p>
 <p>Industry observers note that the Intel display power-well value is retained because it has been necessary for reliable display and suspend behavior on this laptop. The PCI settings are an established, fairly aggressive policy for unclaimed devices, not general T480 defaults. I would test one change at a time on another machine and keep a boot environment before experimenting with loader settings. Notice what is absent: I do not load i915kms twice from both loader and rc.conf, and NVMe is already in this GENERIC kernel.</p>
 <p>The wireless card is an AX210. Its firmware comes from wifi-firmware-iwlwifi-kmod-ax210, and the package also owns a small file under /boot/loader.conf.d/. I leave that package-owned file alone. My network setup in /etc/rc.conf is:.</p>
@@ -223,20 +223,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="a-practical-guide-to-browser-developer-tools-for-debugging-and-im-207892.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207892. A Practical Guide to Browser Developer Tools for Debugging and Improving Websites
+        <a href="gradio-lite-serverless-gradio-running-entirely-in-your-browser-219238.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219238. Gradio-Lite: Serverless Gradio Running Entirely in Your Browser
         </a>
         
-        <a href="this-sub-900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-w-207863.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207863. This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display
+        <a href="goodbye-cold-boot-how-we-made-lora-inference-300-faster-219226.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219226. Goodbye cold boot - how we made LoRA Inference 300% faster
         </a>
         
-        <a href="canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-k-207816.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207816. Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm
+        <a href="latest-update-a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-219178.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219178. Latest Update: A Chatbot on your Laptop: Phi-2 on Intel Meteor Lake
         </a>
         
-        <a href="google-anthropic-openai-more-back-joint-statement-in-a-push-for-u-207709.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207709. Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption
+        <a href="putting-rl-back-in-rlhf-219131.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219131. Putting RL back in RLHF
         </a>
         
     </div>

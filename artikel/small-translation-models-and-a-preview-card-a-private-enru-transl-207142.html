@@ -160,20 +160,20 @@ Core i7-10510U, 16 GB each.</p>
 <p>The result is xlate, now open source under Apache-2.0:
 https://github.com/oleg-kukharenko/xlate. It is a personal tool, published as
 is, without support. This article describes the decisions behind it, the
-numbers I measured, and what did not work. <span style="font-size:13px;">(Related: <a href="the-real-cost-of-trumps-support-for-jensen-huang-207984.html" style="color:#2563eb; font-weight:600;">The real cost of Trump’s support for Jensen Huang...</a>)</span></p>
-<p>xlate is a Linux desktop tool with two windows. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-207974.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+numbers I measured, and what did not work.</p>
+<p>xlate is a Linux desktop tool with two windows.</p>
 <p>Industry observers note that A Rust daemon (xlated) does the work and exposes a D-Bus API. The GNOME
 Shell extension and the GJS/GTK 4 windows are thin clients with no logic. Translation runs on the work laptop. The local LLM (Gemma 4 E4B in a
 llama.cpp server) and a small knowledge base (multilingual-e5-small
 embeddings, SQLite with sqlite-vec) run on the second laptop, behind a
 firewall, connected by a direct cable. The split exists so that the LLM does
-not take CPU away from translation.</p>
+not take CPU away from translation. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-219526.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
 <p>The obvious choice today would be to translate with an LLM. I measured it on
 the target laptops: Qwen2.5-3B as a translator was 14 times slower than the
 dedicated model EN→RU and 5.5 times slower RU→EN. It also had a worse
 failure mode: it sometimes executed the text instead of translating it, for
 example answering a question it was given to translate. A half-second
-translation while typing is not possible with a CPU LLM.</p>
+translation while typing is not possible with a CPU LLM. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
 <p>In a recent development, NLLB was the other candidate. On these laptops it was 3–4 times slower than
 Opus-MT tc-massive. It was less accurate EN→RU on my set (chrF++ 62.2 against
 66.2) and slightly more accurate RU→EN (69.6 against 68.0); speed decided.</p>
@@ -292,20 +292,20 @@ back-translation work the same.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-hugging-face-and-amd-partner-on-accelerating-state--196101.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #196101. Industry News: Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms
+        <a href="hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-219300.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219300. Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms
         </a>
         
-        <a href="industry-news-investing-in-performance-fine-tune-small-models-wit-195847.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #195847. Industry News: Investing in Performance: Fine-tune small models with LLM insights  - a CFM case study
+        <a href="investing-in-performance-fine-tune-small-models-with-llm-insights-219046.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219046. Investing in Performance: Fine-tune small models with LLM insights  - a CFM case study
         </a>
         
-        <a href="industry-news-building-email-integrations-apis-webhooks-automatio-207978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207978. Industry News: Building Email Integrations: APIs, Webhooks, Automation, and Deliverability
+        <a href="block-sparse-matrices-for-smaller-and-faster-language-models-219529.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219529. Block Sparse Matrices for Smaller and Faster Language Models
         </a>
         
-        <a href="gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unoffici-207920.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207920. GTA 6 PC release gets a fresh update as Take-Two targets unofficial port
+        <a href="transformer-based-encoder-decoder-models-219528.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219528. Transformer-based Encoder-Decoder Models
         </a>
         
     </div>

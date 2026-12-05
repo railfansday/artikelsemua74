@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-12-04T21:26:30.297133",
-  "totalArticles": 12640,
+  "generatedAt": "2026-12-05T07:55:03.950801",
+  "totalArticles": 12543,
   "categoryBreakdown": {
-    "General": 10376,
-    "Business & Policy": 546,
-    "Gadgets": 328,
-    "AI & Tech": 1015,
-    "Hardware & Chips": 193,
+    "General": 10267,
+    "AI & Tech": 983,
+    "Hardware & Chips": 213,
+    "Business & Policy": 568,
+    "Gadgets": 330,
     "EV & Auto": 182
   },
   "topSources": {
-    "Hugging Face": 924,
-    "Co": 896,
+    "Hugging Face": 927,
+    "Co": 895,
     "Sciencedaily": 213,
     "Eschoolnews": 200,
     "Cbssports": 170,
-    "Electrek": 149,
     "Dw": 149,
-    "Yahoo": 142,
-    "Dailymail": 134,
-    "Realworkfromanywhere": 121
+    "Electrek": 148,
+    "Yahoo": 147,
+    "Dailymail": 135,
+    "Realworkfromanywhere": 123
   },
   "latestHeadlines": [
     {
-      "id": 207991,
-      "title": "Tech Report: Congress’s big changes to environmental laws",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-congresss-big-changes-to-environmental-laws-207991.html",
+      "id": 219534,
+      "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt--219534.html",
       "category": "General"
     },
     {
-      "id": 207990,
-      "title": "Breaking: Congressional Black Caucus elects Rep. Troy Carter as fresh chair",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-congressional-black-caucus-elects-rep-troy-carter-as-fre-207990.html",
+      "id": 219533,
+      "title": "Latest Update: Stop treating agents as one-off projects and start running them as a continuous discipline",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-stop-treating-agents-as-one-off-projects-and-start--219533.html",
       "category": "General"
     },
     {
-      "id": 207989,
-      "title": "Supreme Court appears skeptical that bans on AR-15 rifles are constitutional",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/supreme-court-appears-skeptical-that-bans-on-ar-15-rifles-are-con-207989.html",
+      "id": 219532,
+      "title": "How to train a upcoming language model from scratch using Transformers and Tokenizers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html",
       "category": "General"
     },
     {
-      "id": 207988,
-      "title": "G-20 Summit will shut down huge swath of main Florida highway, state warns",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/g-20-summit-will-shut-down-huge-swath-of-main-florida-highway-sta-207988.html",
+      "id": 219531,
+      "title": "Breaking: How to generate text: using different decoding methods for language generation with Transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-how-to-generate-text-using-different-decoding-methods-fo-219531.html",
       "category": "General"
     },
     {
-      "id": 207987,
-      "title": "Latest Update: Trump calls Schumer to congratulate him on election as Senate majority leader",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-trump-calls-schumer-to-congratulate-him-on-election-207987.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 207986,
-      "title": "Chicago’s U.S. attorney says he has ‘nothing to hide’ amid misconduct inquiry",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/chicagos-us-attorney-says-he-has-nothing-to-hide-amid-misconduct--207986.html",
+      "id": 219530,
+      "title": "The Reformer - Pushing the limits of language modeling",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-219530.html",
       "category": "General"
     },
     {
-      "id": 207985,
-      "title": "What a fresh definition of ‘ultra-processed’ means for your food",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/what-a-fresh-definition-of-ultra-processed-means-for-your-food-207985.html",
+      "id": 219529,
+      "title": "Block Sparse Matrices for Smaller and Faster Language Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-219529.html",
       "category": "General"
     },
     {
-      "id": 207984,
-      "title": "The real cost of Trump’s support for Jensen Huang",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-real-cost-of-trumps-support-for-jensen-huang-207984.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 207983,
-      "title": "Best Ecommerce Platforms for Developers: Six Options and the Layers Each Leaves to You",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/best-ecommerce-platforms-for-developers-six-options-and-the-layer-207983.html",
+      "id": 219528,
+      "title": "Transformer-based Encoder-Decoder Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-219528.html",
       "category": "General"
     },
     {
-      "id": 207982,
-      "title": "Show, Don't Certify: How to Prepare for Your First Data Analyst Job",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/show-dont-certify-how-to-prepare-for-your-first-data-analyst-job-207982.html",
+      "id": 219527,
+      "title": "Breaking: Hyperparameter Search with Transformers and Ray Tune",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-hyperparameter-search-with-transformers-and-ray-tune-219527.html",
+      "category": "General"
+    },
+    {
+      "id": 219526,
+      "title": "Porting fairseq wmt19 translation system to transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-219526.html",
+      "category": "General"
+    },
+    {
+      "id": 219525,
+      "title": "Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-219525.html",
       "category": "General"
     }
   ]

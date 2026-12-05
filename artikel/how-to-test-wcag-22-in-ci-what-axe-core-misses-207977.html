@@ -151,13 +151,13 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-207977">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
 <p>Sources indicate that weekly. Free. One click to leave.</p>
-<p>In a recent development, 7 Day Free Trial. Cancel Anytime. <span style="font-size:13px;">(Related: <a href="mrbeast-burger-trial-begins-as-mrbeast-tells-court-fans-blamed-hi-207963.html" style="color:#2563eb; font-weight:600;">MrBeast Burger trial begins as MrBeast tells court fans...</a>)</span></p>
-<p>Your accessibility check in CI is green. axe-core ran, zero violations, and the badge in the README looks great. Your site can still fail WCAG 2.2. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-207965.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>In a recent development, 7 Day Free Trial. Cancel Anytime.</p>
+<p>Your accessibility check in CI is green. axe-core ran, zero violations, and the badge in the README looks great. Your site can still fail WCAG 2.2.</p>
 <p>According to recent reports, that isn't a bug in axe. WCAG 2.2 became a W3C Recommendation in October 2023. It added nine success criteria and dropped one (4.1.1 Parsing), and most of the new ones can't be judged by reading the DOM. Deque said as much when it shipped the first WCAG 2.2 support in axe-core 4.5: the target-size rule would probably be the only new-criterion rule they added, because the others can't be automated without a lot of false positives.</p>
-<p>It has been revealed that so the rest is on you. This article covers the one criterion axe can check and three it can't (focus not obscured, dragging movements, accessible authentication), with Playwright tests you can drop into a project. I ran all of them against a small test page that fails every criterion on purpose, and against a fixed version of the same page. If you want a plain-language rundown of every change first, WCAG 2.2 vs 2.1 goes through them. Here I only care about what you can put in a pipeline.</p>
+<p>It has been revealed that so the rest is on you. This article covers the one criterion axe can check and three it can't (focus not obscured, dragging movements, accessible authentication), with Playwright tests you can drop into a project. I ran all of them against a small test page that fails every criterion on purpose, and against a fixed version of the same page. If you want a plain-language rundown of every change first, WCAG 2.2 vs 2.1 goes through them. Here I only care about what you can put in a pipeline. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
 <p>Level A and AA are what most contracts and laws point at, so those are the ones that matter first. The AAA criteria are still worth knowing about.</p>
 <p>That's four AA criteria with something you can script, one of which axe already handles. The rest of this article goes through those four.</p>
-<p>According to recent reports, the AA rule is smaller than most people expect: a pointer target should be at least 24 by 24 CSS pixels, or sit far enough from its neighbours that a 24px circle centred on it wouldn't overlap another target or that target's own circle. There are exceptions, including inline links in a sentence, and targets whose size the browser controls.</p>
+<p>According to recent reports, the AA rule is smaller than most people expect: a pointer target should be at least 24 by 24 CSS pixels, or sit far enough from its neighbours that a 24px circle centred on it wouldn't overlap another target or that target's own circle. There are exceptions, including inline links in a sentence, and targets whose size the browser controls. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-219529.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
 <p>Recent findings suggest that axe-core has a target-size rule for this. One catch: it isn't part of a default run. In my setup (axe-core 4.14.1 through @axe-core/playwright 4.14.0), a plain analyze() on the broken page reported nothing at all. The rule only showed up once I asked for it:.</p>
 <p>On the broken page this lists the three 16px toolbar buttons by selector. On the fixed page, with 32px buttons, it passes. If you've been running axe for years and never seen a target-size result, this is why.</p>
 <p>Some context on how common the problem is. In the scan data behind my last SitePoint article, 34.5% of the 1,025 sites had controls below a stricter 44px threshold. That is a tougher standard than the 24px that AA asks for, so don't read it as "a third of sites fail 2.5.8". Plenty of those would pass. But it does show how many production sites ship tiny controls.</p>
@@ -203,20 +203,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="a-classic-brain-test-exposed-ais-biggest-weakness-207928.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207928. A classic brain test exposed AI's biggest weakness
+        <a href="putting-ethical-principles-at-the-core-of-the-research-lifecycle-219451.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219451. Putting ethical principles at the core of the research lifecycle
         </a>
         
-        <a href="intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-207857.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207857. Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4
+        <a href="using-stable-diffusion-with-core-ml-on-apple-silicon-219379.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219379. Using Stable Diffusion with Core ML on Apple Silicon
         </a>
         
-        <a href="test-your-applications-against-aws-locally-with-aws-emulator-207514.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207514. Test your applications against AWS locally with AWS Emulator
+        <a href="faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-219297.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219297. Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac
         </a>
         
-        <a href="e2e-runs-agent-test-steps-through-your-own-claude-code-or-codex-l-207408.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #207408. e2e: Runs Agent Test Steps through Your Own Claude Code or Codex Login over ACP
+        <a href="stable-diffusion-xl-on-mac-with-advanced-core-ml-quantization-219277.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219277. Stable Diffusion XL on Mac with Advanced Core ML Quantization
         </a>
         
     </div>

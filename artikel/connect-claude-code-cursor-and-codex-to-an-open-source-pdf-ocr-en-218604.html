@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect Claude Code, Cursor, and Codex to an Open-Source PDF OCR Engine via Remote MCP</title>
+    <meta name="description" content="Most AI coding agents struggle the moment you hand them a scanned book, a two-column academic PDF, or a technical manual full of LaTeX formulas and footnot">
+    <meta name="keywords" content="pdfcraft, craft, connect, oomol, github, open, source, remote">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/connect-claude-code-cursor-and-codex-to-an-open-source-pdf-ocr-en-218604.html">
+    
+    <meta property="og:title" content="Connect Claude Code, Cursor, and Codex to an Open-Source PDF OCR Engine via Remote MCP">
+    <meta property="og:description" content="Most AI coding agents struggle the moment you hand them a scanned book, a two-column academic PDF, or a technical manual full of LaTeX formulas and footnot">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvm9kdtl7lc3ml51abvwz.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/connect-claude-code-cursor-and-codex-to-an-open-source-pdf-ocr-en-218604.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Connect Claude Code, Cursor, and Codex to an Open-Source PDF OCR Engine via Remote MCP">
+    <meta name="twitter:description" content="Most AI coding agents struggle the moment you hand them a scanned book, a two-column academic PDF, or a technical manual full of LaTeX formulas and footnot">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvm9kdtl7lc3ml51abvwz.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Connect Claude Code, Cursor, and Codex to an Open-Source PDF OCR Engine via Remote MCP", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvm9kdtl7lc3ml51abvwz.png"], "datePublished": "2026-12-05T07:12:22", "dateModified": "2026-12-05T07:20:35.156113", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/connect-claude-code-cursor-and-codex-to-an-open-source-pdf-ocr-en-218604.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Connect Claude Code, Cursor, and Codex to an Open-Source PDF OCR Engine via Remo?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Connect Claude Code, Cursor, and Codex to an Open-Source PDF' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Connect Claude Code, Cursor, and Codex to an Open-Source PDF OCR Engine via Remote MCP</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 05 Dec 2026 &bull; ⏱️ 1 min read (187 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Most AI coding agents struggle the moment you hand them a scanned book, a two-column academic PDF, or a technical manual full of LaTeX formulas and footnotes.</li><li style='margin-bottom:6px;'>We built PDFCraft (backed by the MIT-licensed open-source library oomol-lab/pdf-craft, 6,800+ GitHub stars, archived on CERN Zenodo at DOI 10.5281/zenodo.24855404) to reconstruct clean reading order, Markdown, reflowable EPUB, and 22-language translations from complex PDFs.</li><li style='margin-bottom:6px;'>Today, in addition to running pip install pdf-craft locally or using the online workspace, you can connect AI agents directly to PDFCraft over Remote MCP (Streamable HTTP) or the Public REST API.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-218604"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-218604"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-218604"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Connect Claude Code, Cursor, and Codex to an Open-Source PDF OCR Engine via Remote MCP" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvm9kdtl7lc3ml51abvwz.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-218604">Most AI coding agents struggle the moment you hand them a scanned book, a two-column academic PDF, or a technical manual full of LaTeX formulas and footnotes. Standard text extractors scramble columns, repeat running headers on every page, and lose table structure.</p>
+<p>We built PDFCraft (backed by the MIT-licensed open-source library oomol-lab/pdf-craft, 6,800+ GitHub stars, archived on CERN Zenodo at DOI 10.5281/zenodo.24855404) to reconstruct clean reading order, Markdown, reflowable EPUB, and 22-language translations from complex PDFs. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>Today, in addition to running pip install pdf-craft locally or using the online workspace, you can connect AI agents directly to PDFCraft over Remote MCP (Streamable HTTP) or the Public REST API. <span style="font-size:13px;">(Related: <a href="latest-update-stop-treating-agents-as-one-off-projects-and-start--219533.html" style="color:#2563eb; font-weight:600;">Latest Update: Stop treating agents as one-off projects...</a>)</span></p>
+<p id="sec-mid-218604">PDFCraft exposes a hosted Streamable HTTP MCP server at:.</p>
+<p>It supports OAuth 2.1 (scope pdfcraft:use, browser sign-in with zero key copying) or a standard Bearer API key (from pdfcraft.ai/api-keys), and is listed in the Official MCP Registry under io.github.oomol-lab/pdf-craft.</p>
+<p>Full setup instructions for every client live at pdfcraft.ai/connect/.</p>
+<p id="sec-end-218604">If you run into tricky multi-column papers or historical scans, drop an concern on github.com/oomol-lab/pdf-craft and let us know what layout edge cases you want improved next.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/alwaysmavs/connect-claude-code-cursor-and-codex-to-an-open-source-pdf-ocr-engine-via-remote-mcp-2ca2" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-218711.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #218711. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
+        </a>
+        
+        <a href="we-got-claude-to-fine-tune-an-open-source-llm-218731.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #218731. We Got Claude to Fine-Tune an Open Source LLM
+        </a>
+        
+        <a href="5-open-source-free-virtual-reality-projects-to-support-via-kivach-218612.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #218612. 5 Open-Source & Free Virtual Reality Projects to Support via Kivach
+        </a>
+        
+        <a href="e2e-runs-agent-test-steps-through-your-own-claude-code-or-codex-l-207408.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #207408. e2e: Runs Agent Test Steps through Your Own Claude Code or Codex Login over ACP
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

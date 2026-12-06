@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Nextcloud Docker install: the 5 checks it leaves red</title>
+    <meta name="description" content="Recent findings suggest that I rebuilt my Nextcloud stack from an empty directory on 2 December. docker compose up -d at 04:34 UTC, the app container runni">
+    <meta name="keywords" content="nextcloud, compose, page, recent, docker, container, file, image">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/breaking-nextcloud-docker-install-the-5-checks-it-leaves-red-230177.html">
+    
+    <meta property="og:title" content="Breaking: Nextcloud Docker install: the 5 checks it leaves red">
+    <meta property="og:description" content="Recent findings suggest that I rebuilt my Nextcloud stack from an empty directory on 2 December. docker compose up -d at 04:34 UTC, the app container runni">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7o5nec3s6reampvcs24h.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/breaking-nextcloud-docker-install-the-5-checks-it-leaves-red-230177.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Nextcloud Docker install: the 5 checks it leaves red">
+    <meta name="twitter:description" content="Recent findings suggest that I rebuilt my Nextcloud stack from an empty directory on 2 December. docker compose up -d at 04:34 UTC, the app container runni">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7o5nec3s6reampvcs24h.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Nextcloud Docker install: the 5 checks it leaves red", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7o5nec3s6reampvcs24h.png"], "datePublished": "2026-12-06T07:00:50", "dateModified": "2026-12-06T07:09:27.109037", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/breaking-nextcloud-docker-install-the-5-checks-it-leaves-red-230177.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Breaking: Nextcloud Docker install: the 5 checks it leaves red?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Breaking: Nextcloud Docker install: the 5 checks it leaves r' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Nextcloud Docker install: the 5 checks it leaves red</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 06 Dec 2026 &bull; ⏱️ 9 min read (1888 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that I rebuilt my Nextcloud stack from an empty directory on 2 December.</li><li style='margin-bottom:6px;'>Industry observers note that then I opened the admin Overview page and found a red box: "Last background job execution ran 56 years ago.</li><li style='margin-bottom:6px;'>That's the shape of every Nextcloud Docker install I've done.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-230177"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-230177"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-230177"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Breaking: Nextcloud Docker install: the 5 checks it leaves red" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7o5nec3s6reampvcs24h.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-230177">Recent findings suggest that I rebuilt my Nextcloud stack from an empty directory on 2 December. docker compose up -d at 04:34 UTC, the app container running two minutes nineteen seconds later, and occ status reporting installed: true before 04:37. No wizard to click through, no database to create by hand. The compose file does all of it.</p>
+<p>Industry observers note that then I opened the admin Overview page and found a red box: "Last background job execution ran 56 years ago. Something seems wrong.". <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-231015.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
+<p>That's the shape of every Nextcloud Docker install I've done. The webserver comes up so cleanly that you assume the work is finished. It isn't. Nextcloud 35 ships 68 setup checks, and my install still opened with five of them non-green, including the one that quietly decides whether files get indexed, shares expire and trash gets emptied. Here is the compose file I used, what it reported, and the changes that took the page from five non-green checks to none. <span style="font-size:13px;">(Related: <a href="working-with-eps-files-today-a-practical-guide-for-designers-and--230996.html" style="color:#2563eb; font-weight:600;">Working With EPS Files Today: A Practical Guide for Des...</a>)</span></p>
+<p>It has been revealed that three services. Nextcloud, MariaDB 11.4 and Redis, with named volumes so nothing lives inside a container that can be replaced.</p>
+<p>services:
+ db:
+ image: mariadb:11.4
+ command: --transaction-isolation=READ-COMMITTED --binlog-format=ROW
+ restart: unless-stopped
+ volumes:.</p>
+<p>redis:
+ image: redis:7-alpine
+ restart: unless-stopped.</p>
+<p>app:
+ image: nextcloud:apache
+ restart: unless-stopped
+ ports:.</p>
+<p>Recent findings suggest that environment variables are the part people skip. With NEXTCLOUD_ADMIN_USER and NEXTCLOUD_ADMIN_PASSWORD set, the entrypoint runs the installer by itself. With REDIS_HOST set, the image writes two keys into config.php that you can't add from the admin UI:.</p>
+<p>'memcache.local' =&gt; '\\OC\\Memcache\\APCu',
+ 'memcache.distributed' =&gt; '\\OC\\Memcache\\Redis',
+ 'memcache.locking' =&gt; '\\OC\\Memcache\\Redis',.</p>
+<p>Recent findings suggest that without that line there's no distributed cache and no lock backend, so file locking falls back to doing its work in the database. That is the setting behind the "no memory cache configured" warning on the Overview page.</p>
+<p>According to recent reports, images pulled: 2.13 GB for nextcloud:apache, 456 MB for MariaDB, 58.5 MB for Redis. The finished install put 6.4 MB of tables in the database.</p>
+<p>According to recent reports, two things in the generated config.php are worth knowing early. The image sets 'upgrade.disable-web' =&gt; true, so the upgrade button in the admin settings doesn't appear and upgrades happen by changing the image tag. And my trusted_domains array came back as localhost, localhost, 127.0.0.1, because the entrypoint adds localhost whether you list it or not. Neither is a problem. Both are reasons to stop editing that file by hand and use occ config:system:set.</p>
+<p>Industry observers note that I ran occ setupchecks --output=json and counted by severity. 55 passed, 8 were informational, 4 were warnings, 1 was an error.</p>
+<p>None of this stopped logins. All of it mattered within a day.</p>
+<p>In a recent development, A container ships with background jobs set to AJAX mode. That means jobs only run when somebody loads a page, and on a small instance nobody loads pages. File scanning stalls, share expiry never fires, and the trash keeps growing. One command changes the mode:.</p>
+<p>docker compose exec -u www-data app php occ background:cron.</p>
+<p>In a recent development, changing the mode is half the job. Something still has to execute the queue, and the image has /cron.sh at the root for exactly this. Add a fourth service that reuses the same image and runs it:.</p>
+<p>` cron:
+ image: nextcloud:apache
+ restart: unless-stopped
+ volumes:.</p>
+<p>My first manual run took 2 minutes 37 seconds. Almost all of it was one job, UpdateAvailableNotifications at 129,915 ms, because it was the first time it had ever run and it had months of app releases to look up. Later runs are seconds. If you set the cron interval to a minute and see runs finishing in 40ms, that's normal. It's only running the jobs that are due. The whole queue doesn't run again.</p>
+<p>Set the maintenance window while you're in there. Mine runs at 01:00 UTC, which is 06:30 in India and the quietest hour this box has:.</p>
+<p>docker compose exec -u www-data app php occ config:system:set maintenance_window_start --type=integer --value=1
+docker compose exec -u www-data app php occ maintenance:repair --include-expensive.</p>
+<p>Sources indicate that the repair run took 2.3 seconds on this empty instance and cleared the mimetype warning. On a real instance with a million files, budget an hour.</p>
+<p>If your users reach the box through a hostname that is not in trusted_domains, Nextcloud answers with HTTP 400 and a page that states "Access through untrusted domain". I hit it by sending a request with a Host header of files.example.com while the environment variable listed only localhost. The page gives no hint of which value it wanted, so the fix means knowing the setting exists.</p>
+<p id="sec-mid-230177">Industry observers note that behind nginx or Caddy, three more settings matter. Without trusted_proxies Nextcloud sees every request coming from the proxy's address, so the brute force throttler counts all your owners as one client and the security check reports that your remote address could not be determined.</p>
+<p>docker compose exec -u www-data app php occ config:system:set trusted_proxies 0 --value 172.18.0.1
+docker compose exec -u www-data app php occ config:system:set overwriteprotocol --value https
+docker compose exec -u www-data app php occ config:system:set overwrite.cli.url --value https://files.example.com
+docker compose exec -u www-data app php occ config:system:set default_phone_region --value=IN.</p>
+<p>In a recent development, use the proxy's address on the Docker network, or the whole subnet if the proxy container can change IP. Get these wrong and you get two things at once: links in share emails pointing at http://, and share links pointing at an internal hostname that means nothing to the person clicking it. The phone region line is separate and small. Without it, phone numbers in profiles are accepted unvalidated, and Nextcloud nags about it forever.</p>
+<p>The database warning was the interesting one, because occ db:info mentioned everything was fine while the Overview page still counted three advisor findings. Those two commands check different things. db:info prints six rows and grades them. The advisor behind the Overview page carries dozens of rules ported from phpMyAdmin, and three of them fire on a stock mariadb:11.4 container.</p>
+<p>I found them by reading the rule set on disk and matching it against the server variables. The one that becomes a warning is InnoDB's redo log. MariaDB 11.4 ships innodb_log_file_size at 96 MiB (100,663,296 bytes) and the rule wants at least 128 MiB. Two more are notices: the slow query log is off, and long_query_time is 10 seconds, so a query can crawl for nine seconds without being recorded.</p>
+<p>One line in the compose file fixes all three, plus the buffer pool, which defaults to 128 MB:.</p>
+<p>command: &gt;-
+ --transaction-isolation=READ-COMMITTED
+ --binlog-format=ROW
+ --innodb-buffer-pool-size=1G
+ --innodb-log-file-size=256M
+ --slow-query-log=1
+ --long-query-time=2
+ --tmp-table-size=64M
+ --max-heap-table-size=64M.</p>
+<p>Keep tmp_table_size and max_heap_table_size equal. When they differ, MySQL silently caps the smaller one, and you spend an evening wondering why your 64 MB setting never highlights up. Recreate the db container, and the database warning disappears. That gave me a page with 61 green checks, 7 informational, one warning left.</p>
+<p>The last check wants an HSTS header. You can add it in Apache inside the container, watch it go green, then lose it the next time the container is recreated. I mounted the file instead:.</p>
+<p>Header always set Strict-Transport-Security "max-age=15552000; includeSubDomains".</p>
+<p>Industry observers note that saved as ./hsts.conf and mounted at /etc/apache2/conf-enabled/hsts.conf:ro, a graceful Apache reload picked it up and curl -I highlighted the header on the login page. If you serve Nextcloud through nginx, put it there instead, once, and leave the app container alone.</p>
+<p>It has been revealed that page time after all this: 147ms to 544ms for the login page over localhost, first request warm. Not a benchmark, just proof the thing answers.</p>
+<p>I tore the stack down after measuring, so none of these numbers come from a used instance. I didn't test a bind mount, which is where ownership bites people: the container runs as uid 33, and a root-owned host directory gives you the "your data directory must be writable" error page. I didn't add SMTP either, so the email check stays informational. Object storage, external S3 and group folders were out of scope for the day. And I ran no load test at all: one admin user, 83 files in the file cache.</p>
+<p>In a recent development, that last number is why I'm not going to tell you this compose file is production ready for fifty people. It's a correct starting point that passes Nextcloud's own audit. Capacity is a different afternoon.</p>
+<p>How this was tested: a fresh three-service stack on an 8 vCPU VPS, Nextcloud 35.0.3, PHP 8.5.13, MariaDB 11.4.14, Redis 7, torn down after the checks were captured. I wrote it from the terminal output, with AI help on the editing pass.</p>
+<p>In a recent development, if you'd rather not spend that afternoon, I set up and tune Nextcloud for small teams, including the reverse proxy and the backup side of it. What I do is here, and if you are still deciding between paying for storage and running your own, the cost comparison is here.</p>
+<p>Two minutes nineteen seconds from docker compose up -d to a running app container, then under a minute for the installer. The first run is slower because nextcloud:apache is 2.13 GB to pull. The setup checks afterwards are where the hour goes.</p>
+<p>According to recent reports, the hostname in your browser is not in trusted_domains. Add it with occ config:system:set trusted_domains 1 --value=files.example.com, or list it in NEXTCLOUD_TRUSTED_DOMAINS before the first start. The error page never states which hostname it rejected.</p>
+<p>Recent findings suggest that logins work without it. With REDIS_HOST unset, the image writes no distributed cache and no lock backend, so file locking runs in MariaDB. Two consumers won't notice. Twenty will.</p>
+<p>Recent findings suggest that change the image tag and recreate the container, because the image sets 'upgrade.disable-web' =&gt; true and hides the web updater. Back up the database and the data volume first, then let the entrypoint run the migration.</p>
+<p>Originally published on SelfHost Pilot - practical self-hosted software and private AI, tested on a real server.</p>
+<p>This article was written with the help of AI (our own publishing automation) and reviewed by a human before posting.</p>
+<p id="sec-end-230177">SelfHost Pilot, the number that reframes this for me is not the 1 error — it is 55 passed on a system that had never run a background job. The only error, "last background job execution ran 56 years ago," is the epoch sentinel for never, and it still leaves 55 checks green, so the audit reads as mostly healthy on a stack that has done no work yet. Your first manual cron run makes the same point from the other side: 2 minutes 37 seconds, almost all of it one job, UpdateAvailableNotifications at 129,915 ms, because it had months of releases to catch up on — a one-off, not a steady state. But you tore the stack down after measuring, so the number I actually want is missing: what did the second cron run take, and did a re-run of occ setupchecks come back with zero warnings after the cron service, the 01:00 UTC maintenance window, and the MariaDB changes? That re-run is the proof the 5 red checks are fixed rather than just patched in the compose file. Did you capture it before tearing the stack down, or is that the next run to do?</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/selfhostpilot/nextcloud-docker-install-the-5-checks-it-leaves-red-57hm" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="docker-and-activestate-extending-secure-defaults-to-the-packages--230585.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230585. Docker and ActiveState Extending Secure Defaults to the Packages Developers Install
+        </a>
+        
+        <a href="apples-first-productred-collection-in-years-leaves-some-fans-want-223192.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #223192. Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More
+        </a>
+        
+        <a href="best-ecommerce-platforms-for-developers-six-options-and-the-layer-231018.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #231018. Best Ecommerce Platforms for Developers: Six Options and the Layers Each Leaves to You
+        </a>
+        
+        <a href="designing-apps-for-ai-glasses-6-checks-developers-should-make-bef-230986.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230986. Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-05T07:55:03.950801",
-  "totalArticles": 12543,
+  "generatedAt": "2026-12-06T07:39:00.489621",
+  "totalArticles": 12484,
   "categoryBreakdown": {
-    "General": 10267,
-    "AI & Tech": 983,
-    "Hardware & Chips": 213,
-    "Business & Policy": 568,
-    "Gadgets": 330,
-    "EV & Auto": 182
+    "General": 10264,
+    "AI & Tech": 965,
+    "Hardware & Chips": 184,
+    "Business & Policy": 549,
+    "EV & Auto": 183,
+    "Gadgets": 339
   },
   "topSources": {
     "Hugging Face": 927,
-    "Co": 895,
+    "Co": 809,
     "Sciencedaily": 213,
     "Eschoolnews": 200,
-    "Cbssports": 170,
-    "Dw": 149,
+    "Cbssports": 171,
+    "Yahoo": 149,
     "Electrek": 148,
-    "Yahoo": 147,
-    "Dailymail": 135,
-    "Realworkfromanywhere": 123
+    "Dw": 148,
+    "Dailymail": 138,
+    "Eurogamer": 115
   },
   "latestHeadlines": [
     {
-      "id": 219534,
-      "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt--219534.html",
+      "id": 231018,
+      "title": "Best Ecommerce Platforms for Developers: Six Options and the Layers Each Leaves to You",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/best-ecommerce-platforms-for-developers-six-options-and-the-layer-231018.html",
       "category": "General"
     },
     {
-      "id": 219533,
-      "title": "Latest Update: Stop treating agents as one-off projects and start running them as a continuous discipline",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-stop-treating-agents-as-one-off-projects-and-start--219533.html",
+      "id": 231017,
+      "title": "Tech Report: Show, Don't Certify: How to Prepare for Your First Data Analyst Job",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-show-dont-certify-how-to-prepare-for-your-first-data--231017.html",
       "category": "General"
     },
     {
-      "id": 219532,
-      "title": "How to train a upcoming language model from scratch using Transformers and Tokenizers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-upcoming-language-model-from-scratch-using-transfo-219532.html",
+      "id": 231016,
+      "title": "What Is the Best UI design Tool? 8 Tools Compared by the Job They Do (2026)",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--231016.html",
       "category": "General"
     },
     {
-      "id": 219531,
-      "title": "Breaking: How to generate text: using different decoding methods for language generation with Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-how-to-generate-text-using-different-decoding-methods-fo-219531.html",
+      "id": 231015,
+      "title": "Industry News: Build Live Video Chat With WebRTC: From First Call to Production Debugging",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-build-live-video-chat-with-webrtc-from-first-call-t-231015.html",
       "category": "General"
     },
     {
-      "id": 219530,
-      "title": "The Reformer - Pushing the limits of language modeling",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-219530.html",
+      "id": 231014,
+      "title": "Tech Report: Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-building-email-integrations-apis-webhooks-automation--231014.html",
       "category": "General"
     },
     {
-      "id": 219529,
-      "title": "Block Sparse Matrices for Smaller and Faster Language Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-219529.html",
+      "id": 231013,
+      "title": "Tech Report: How to Test WCAG 2.2 in CI: What axe-core Misses",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-to-test-wcag-22-in-ci-what-axe-core-misses-231013.html",
       "category": "General"
     },
     {
-      "id": 219528,
-      "title": "Transformer-based Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-219528.html",
-      "category": "General"
+      "id": 231012,
+      "title": "Latest Update: Hostinger VPS in 2026: Hands-On With the AI-Managed VPS",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-hostinger-vps-in-2026-hands-on-with-the-ai-managed--231012.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 219527,
-      "title": "Breaking: Hyperparameter Search with Transformers and Ray Tune",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-hyperparameter-search-with-transformers-and-ray-tune-219527.html",
-      "category": "General"
+      "id": 231011,
+      "title": "Is Kling 4.0 the Right AI Video Generator for Your Project?",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/is-kling-40-the-right-ai-video-generator-for-your-project-231011.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 219526,
-      "title": "Porting fairseq wmt19 translation system to transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-219526.html",
-      "category": "General"
+      "id": 231010,
+      "title": "How Consumer AI Companions Handle Context Windows, Persistent Memory, and Voice Latency",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-consumer-ai-companions-handle-context-windows-persistent-memo-231010.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 219525,
-      "title": "Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-219525.html",
-      "category": "General"
+      "id": 231009,
+      "title": "Serving a Local LLM to Several Customers: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/serving-a-local-llm-to-several-customers-ollama-lm-studio-llamacp-231009.html",
+      "category": "AI & Tech"
     }
   ]
 }

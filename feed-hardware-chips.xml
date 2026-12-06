@@ -4,97 +4,97 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua74/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 07:54:51 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:38:50 -0000</lastBuildDate>
     
             <item>
-                <title>Industry News: Scaling-up BERT Inference on CPU (Part 1)</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/industry-news-scaling-up-bert-inference-on-cpu-part-1-219511.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/industry-news-scaling-up-bert-inference-on-cpu-part-1-219511.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: Sizing GPU Memory for a RAG Service: KV Cache, Context and Concurrency</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/industry-news-sizing-gpu-memory-for-a-rag-service-kv-cache-contex-231005.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/industry-news-sizing-gpu-memory-for-a-rag-service-kv-cache-contex-231005.html</guid>
+                <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Recent findings suggest that weekly. Free. One click to leave. 7 Day Free Trial. Cancel Anytime. A retrieval-augmented generation (RAG) app is usually drawn as a language model plus a vector datab...</description>
             </item>
             <item>
-                <title>Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-219494.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-219494.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Brain-inspired chip runs near absolute zero and could transform quantum computing</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-230954.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-230954.html</guid>
+                <description>Researchers at the University of Hong Kong (HKU) have unveiled a significant advance in cryogenic electronics that could help overcome key challenges in quantum computing and support future deep space missions. The team, from HKU's Department of Electrical and Computer Engineerin...</description>
             </item>
             <item>
-                <title>Breaking: Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerating-pytorch-distributed-fine-tuning-with-intel--219493.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerating-pytorch-distributed-fine-tuning-with-intel--219493.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>New programmable photonic chip can control how fast light moves</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/new-programmable-photonic-chip-can-control-how-fast-light-moves-230934.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/new-programmable-photonic-chip-can-control-how-fast-light-moves-230934.html</guid>
+                <description>Researchers at Seoul National University and the University of Seoul have developed a programmable photonic integrated circuit that can slow light whenever needed. The team was led by Professors Namkyoo Park and Sunkyu Yu of the Department of Electrical and Computer Engineering a...</description>
             </item>
             <item>
-                <title>Industry News: Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/industry-news-intel-and-hugging-face-partner-to-democratize-machi-219442.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/industry-news-intel-and-hugging-face-partner-to-democratize-machi-219442.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>MIT’s new lidar chip could give self-driving cars a wider view</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/mits-new-lidar-chip-could-give-self-driving-cars-a-wider-view-230930.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/mits-new-lidar-chip-could-give-self-driving-cars-a-wider-view-230930.html</guid>
+                <description>Lidar technology uses pulses of infrared light to calculate distances and create detailed 3D maps of the surrounding environment. This allows autonomous vehicles to detect objects in their path and respond swiftly. However, conventional lidar sensors are often large and costly, a...</description>
             </item>
             <item>
-                <title>Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerate-your-models-with-optimum-intel-and-openvino-219393.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerate-your-models-with-optimum-intel-and-openvino-219393.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>New open-source Linux Nvidia GPU driver unlocks hidden performance and features</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performanc-230910.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performanc-230910.html</guid>
+                <description>Industry observers note that it's the age of software reverse-engineering and AI-assisted reimplementations, and now the time has come for the Nvidia Linux driver. A new challenger appeared, in the form of the Nvdriver project, only a handful of days old. The project is meant to ...</description>
             </item>
             <item>
-                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-219375.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-219375.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/save-730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-2479-230906.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/save-730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-2479-230906.html</guid>
+                <description>There's a serious deal to be had right now on a 4K-capable gaming rig from CyberPowerPC. You can pick up this CyberPowerPC Gamer Supreme gaming PC for $2,479.99. This rig ships with the powerhouse Nvidia GeForce RTX 5070 Ti GPU, along with 32GB of DDR5 RAM and 2TB of SSD storage,...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 2</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-219359.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-219359.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Tech Report: Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/tech-report-canadian-mounties-raid-home-of-unwitting-occupant-hos-230879.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/tech-report-canadian-mounties-raid-home-of-unwitting-occupant-hos-230879.html</guid>
+                <description>A British Columbia homeowner was thrown in jail for a day after a dozen Canadian Mounties tore through their apartment earlier this year, reports CBC. The seemingly unwitting townhouse owner was earning a fifth of the income stream from what turned out to be a North Korean (NK) l...</description>
             </item>
             <item>
-                <title>Latest Update: Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/latest-update-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-g-219343.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/latest-update-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-g-219343.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Nvidia made a secret agreement with the Chinese Communist Party, House Select claims</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-h-230875.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-h-230875.html</guid>
+                <description>In a recent development, congressional interviews with Nvidia chief executive Jensen Huang and general counsel Tim Teter this week raised many questions about the manufacturer's export control compliance, specifically, as well as its general attitude towards U.S. national securit...</description>
             </item>
             <item>
-                <title>Accelerating Stable Diffusion Inference on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-219338.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-219338.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/gamestops-14000-item-ebay-auction-of-gaming-memorabilia-reaches-1-230863.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/gamestops-14000-item-ebay-auction-of-gaming-memorabilia-reaches-1-230863.html</guid>
+                <description>GameStop, the gaming retailer that owned and ran the Game Informer magazine from 2000 to 2024, has announced that it's auctioning off a huge collection of gaming memorabilia. The sale of what it's calling the Game Informer Vault is available as a single collection via eBay, with ...</description>
             </item>
             <item>
-                <title>Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-219310.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-219310.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/save-90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-230854.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/save-90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-230854.html</guid>
+                <description>Black Friday and Cyber Monday are squarely in the rearview mirror. If you didn’t have a chance to buy some of the great deals we found, there’s still hope. While there aren’t any DDR5-based combos available right now, there are a couple of solid AM4-based options that are still p...</description>
             </item>
             <item>
-                <title>Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-219300.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-219300.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Latest Update: Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ notes Gregory Meeks</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/latest-update-congressman-accuses-nvidia-trump-of-violating-const-230840.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/latest-update-congressman-accuses-nvidia-trump-of-violating-const-230840.html</guid>
+                <description>Gregory Meeks, a high-ranking member of the United States House Committee on Foreign Affairs, is accusing the Trump administration of evading constitutional restrictions and Nvidia of a questionable contribution to Trump's White House ballroom project. He says that when the U.S. ...</description>
             </item>
             <item>
-                <title>Tech Report: Fine-tuning Stable Diffusion models on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/tech-report-fine-tuning-stable-diffusion-models-on-intel-cpus-219285.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/tech-report-fine-tuning-stable-diffusion-models-on-intel-cpus-219285.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Cambridge scientists create a $10 chip that could put a medical lab on your wrist</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-230837.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-230837.html</guid>
+                <description>A latest optical sensor costing just $10 could bring laboratory-level precision to wearable health monitors, potentially allowing people to track blood glucose without needles. The technology could also transform food testing, industrial quality control, and environmental monitor...</description>
             </item>
             <item>
-                <title>AMD + 🤗: Large Language Models Out-of-the-Box Acceleration with AMD GPU</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-219224.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-219224.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Score a huge $660 discount on this 1440p gaming PC with an RTX 5060 Ti 16GB, now $1,639</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/score-a-huge-660-discount-on-this-1440p-gaming-pc-with-an-rtx-506-230820.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/score-a-huge-660-discount-on-this-1440p-gaming-pc-with-an-rtx-506-230820.html</guid>
+                <description>It has been revealed that building a pre-built is the best value way to start PC gaming, and Best Buy has a deal to get you started. You can pick up this Skytech Gaming King95 machine with an RTX 5060 Ti 16GB GPU, giving you 1440p gaming power for only $1,639.99 right now, along ...</description>
             </item>
             <item>
-                <title>Latest Update: Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/latest-update-accelerate-starcoder-with-optimum-intel-on-xeon-q8q-219205.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/latest-update-accelerate-starcoder-with-optimum-intel-on-xeon-q8q-219205.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>US senators grill Jensen Huang on chip smuggling during brutal hearing</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-he-230794.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-he-230794.html</guid>
+                <description>Industry observers note that nvidia founder and CEO Jensen Huang faced the U.S. Senate yesterday and was brutally rebuked by lawmakers during the live hearing. The entire public testimony has been streamed via C-SPAN on YouTube, lasting a little over three hours, with multiple se...</description>
             </item>
             <item>
-                <title>CPU Optimized Embeddings with 🤗 Optimum Intel and fastRAG</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-219183.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-219183.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese--230791.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese--230791.html</guid>
+                <description>It has been revealed that an AMD chip very similar to that used in the Steam Deck has been found in Chinese brand Firebat's latest laptop release. Reports about the budget laptop from Notebook Check uncovered it on Chinese retailer JD.com, and it is spec'd out with a Ryzen 5 7525...</description>
             </item>
 </channel>
 </rss>

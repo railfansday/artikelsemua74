@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs Without Changing Their Logic</title>
+    <meta name="description" content="A practical PLC-to-cloud pattern - pick the right read route per controller, keep the gateway read-only, buffer through outages, and prove the numbers agai">
+    <meta name="keywords" content="read, gateway, data, route, controller, only, which, buffer">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/industry-news-how-to-read-data-from-siemens-allen-bradley-and-mod-230155.html">
+    
+    <meta property="og:title" content="Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs Without Changing Their Logic">
+    <meta property="og:description" content="A practical PLC-to-cloud pattern - pick the right read route per controller, keep the gateway read-only, buffer through outages, and prove the numbers agai">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83bclpkgryzmhskvxmt7.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/industry-news-how-to-read-data-from-siemens-allen-bradley-and-mod-230155.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs Without Changing Their Logic">
+    <meta name="twitter:description" content="A practical PLC-to-cloud pattern - pick the right read route per controller, keep the gateway read-only, buffer through outages, and prove the numbers agai">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83bclpkgryzmhskvxmt7.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs Without Changing Their Logic", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83bclpkgryzmhskvxmt7.png"], "datePublished": "2026-12-06T07:04:42", "dateModified": "2026-12-06T07:09:26.152785", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-how-to-read-data-from-siemens-allen-bradley-and-mod-230155.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs With?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Industry News: How to Read Data from Siemens, Allen-Bradley ' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs Without Changing Their Logic</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 06 Dec 2026 &bull; ⏱️ 3 min read (695 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A practical PLC-to-cloud pattern - pick the right read route per controller, keep the gateway read-only, buffer through outages, and prove the numbers against the line's own counters.</li><li style='margin-bottom:6px;'>Most factories already have the data they keep asking for.</li><li style='margin-bottom:6px;'>Sources indicate that the usual proposal is to standardise the controllers.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-230155"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-230155"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-230155"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs Without Changing Their Logic" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F83bclpkgryzmhskvxmt7.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-230155">A practical PLC-to-cloud pattern - pick the right read route per controller, keep the gateway read-only, buffer through outages, and prove the numbers against the line's own counters.</p>
+<p>Most factories already have the data they keep asking for. The filler's PLC knows when it stopped, which fault tripped it and how many bottles it made. So do the labeller, the packer and the CIP skid. The problem is that every machine came from a different supplier, at a different time, with its own controller and its own HMI. Nobody can see the whole line at once. <span style="font-size:13px;">(Related: <a href="breaking-think-ai-knows-what-its-doing-scientists-say-think-again-230980.html" style="color:#2563eb; font-weight:600;">Breaking: Think AI "knows" what it’s doing? Scientists ...</a>)</span></p>
+<p>Sources indicate that the usual proposal is to standardise the controllers. That turns a monitoring question into a controls project, with a shutdown, a re-commissioning and a budget that rarely gets approved. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-231011.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>There is a cheaper way, and it is the one we use most often as an IoT company in South Africa working with food and beverage plants. Monitoring and control are separate problems, so you can read a machine without changing what runs it. This post covers the read side: which route to use for which PLC, what the gateway loop looks like, and how to check the numbers before anyone relies on them.</p>
+<p>An edge gateway sits on the plant network next to the controllers. It reads an agreed list of tags over each PLC's own protocol, adds names and scaling, writes every reading to a local buffer, and then sends the buffer outward to the platform over an encrypted connection. The PLC program is never touched. The gateway never writes to it, and nothing outside the plant connects in.</p>
+<p>Be precise about the route. "We support Siemens" tells you very little.</p>
+<p>Two Siemens details catch people out most often.</p>
+<p>PUT/GET. Classic S7 reads (for example with python-snap7) on an S7-1200 or S7-1500 only work if Permit access with PUT/GET communication from remote partner is ticked in the CPU's protection settings, and the data blocks you read have Optimized block access turned off. Both are changes to the PLC project. If a monitoring vendor makes them without asking, that is a red flag.</p>
+<p>According to recent reports, OPC UA exposure. On the OPC UA route, every DB variable has Accessible from HMI/OPC UA and Writable from HMI/OPC UA attributes in TIA Portal. Expose what the gateway needs and clear Writable on those variables. The read-only guarantee then lives in the PLC configuration, not in a vendor's promise.</p>
+<p id="sec-mid-230155">If you are trying to decide between OPC UA, Modbus and MQTT, I wrote a longer comparison here: which industrial protocol for which PLC.</p>
+<p>It has been revealed that production gateways are usually purpose-built devices, not Python scripts. The loop underneath is still simple enough to sketch, and the sketch shows the two behaviours that matter: it only reads, and it never drops data when the link goes down.</p>
+<p>A few points the sketch makes concrete:.</p>
+<p>Sources indicate that for Allen-Bradley you would swap the OPC UA read for something like pycomm3's LogixDriver.read(), and for Modbus pymodbus's read_holding_registers(). The buffer and publish side stays the same.</p>
+<p>On many sites, especially in South Africa with scheduled power cuts, a link drop is not an edge case. A dashboard that highlights nothing while the link is down is misleading, because the gap looks like downtime.</p>
+<p>A read-only connection can still hurt a controller if it polls too hard. Before going live, agree three numbers with the plant's controls engineer:.</p>
+<p>The acceptance test is boring on purpose. Run the gateway alongside the line for several real shifts and compare:.</p>
+<p>Industry observers note that when the numbers agree, people stop arguing about the data and start arguing about the causes. That is the point of the exercise.</p>
+<p>Don't stream every tag the controller holds. Start with the question the plant already argues about:.</p>
+<p id="sec-end-230155">I work at addanode, a South African IoT manufacturer. We connect the PLCs and instruments plants already own to our industrial IoT platform. The full route-by-brand detail is on our PLC to cloud monitoring page. The code above is a teaching sketch, not our gateway firmware. Questions about a specific controller are welcome in the comments.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/quanzhongguo/how-to-read-data-from-siemens-allen-bradley-and-modbus-plcs-without-changing-their-logic-4lhk" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-spacex-wants-to-build-ai-data-centers-in-space-will-230951.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230951. Industry News: SpaceX wants to build AI data centers in space. Will it work?
+        </a>
+        
+        <a href="industry-news-nasa-just-used-satellites-and-debris-to-navigate-wi-230911.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230911. Industry News: NASA just used satellites and debris to navigate without GPS
+        </a>
+        
+        <a href="industry-news-beyond-llms-why-scalable-enterprise-ai-adoption-dep-230651.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230651. Industry News: Beyond LLMs: Why Scalable Enterprise AI Adoption Depends on Agent Logic
+        </a>
+        
+        <a href="getting-plc-data-to-the-cloud-without-a-vpn-an-outbound-only-desi-230150.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230150. Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks</title>
+    <meta name="description" content="According to recent reports, A dashboard doesn't need a door into the plant. How to get PLC data out with one outbound, encrypted connection, enforce read-">
+    <meta name="keywords" content="recent, connection, data, design, door, plant, read, access">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/getting-plc-data-to-the-cloud-without-a-vpn-an-outbound-only-desi-230150.html">
+    
+    <meta property="og:title" content="Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks">
+    <meta property="og:description" content="According to recent reports, A dashboard doesn't need a door into the plant. How to get PLC data out with one outbound, encrypted connection, enforce read-">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2rfrln5p62e84qwozcmy.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/getting-plc-data-to-the-cloud-without-a-vpn-an-outbound-only-desi-230150.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks">
+    <meta name="twitter:description" content="According to recent reports, A dashboard doesn't need a door into the plant. How to get PLC data out with one outbound, encrypted connection, enforce read-">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2rfrln5p62e84qwozcmy.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2rfrln5p62e84qwozcmy.png"], "datePublished": "2026-12-06T07:06:48", "dateModified": "2026-12-06T07:09:25.875896", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/getting-plc-data-to-the-cloud-without-a-vpn-an-outbound-only-desi-230150.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Net?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Getting PLC Data to the Cloud Without a VPN - An Outbound-On' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 06 Dec 2026 &bull; ⏱️ 3 min read (556 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, A dashboard doesn't need a door into the plant.</li><li style='margin-bottom:6px;'>Controls engineers rarely start by asking "can you read our PLCs?" They start by asking: "If we connect our machines, are we opening a door?".</li><li style='margin-bottom:6px;'>As a South African IoT manufacturer connecting plants to the cloud, we hear that question more than any other, and it is the right one.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-230150"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-230150"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-230150"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2rfrln5p62e84qwozcmy.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-230150">According to recent reports, A dashboard doesn't need a door into the plant. How to get PLC data out with one outbound, encrypted connection, enforce read-only at the protocol level, and segment the network so visibility never becomes a path to the process.</p>
+<p>Controls engineers rarely start by asking "can you read our PLCs?" They start by asking: "If we connect our machines, are we opening a door?".</p>
+<p>As a South African IoT manufacturer connecting plants to the cloud, we hear that question more than any other, and it is the right one. OT networks were historically safe because they were isolated. Connecting them for a dashboard makes the people responsible for uptime nervous, and the most common architecture for doing it gives them good reason to be. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-231011.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>A site-to-site VPN or a remote-access tunnel exists so that a person can reach into the plant network to program a controller, change a set-point or troubleshoot a sequence. That is a legitimate need, and it is a two-way door by design. <span style="font-size:13px;">(Related: <a href="what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--231016.html" style="color:#2563eb; font-weight:600;">What Is the Best UI design Tool? 8 Tools Compared by th...</a>)</span></p>
+<p>Industry observers note that A dashboard doesn't need a door. It needs a copy of the data.</p>
+<p>When a monitoring project reuses the remote-access architecture, it inherits everything security teams dislike about it:.</p>
+<p>In a recent development, so the first design decision is to keep the two apart. Monitoring is one connection in one direction. Maintenance access, if the plant wants it, is a separate decision with its own owner, approval and logging.</p>
+<p>Put the reading device inside the plant and let it initiate the connection.</p>
+<p>That is the whole trick, and it is simpler than a VPN.</p>
+<p id="sec-mid-230150">NIST SP 800-82r3 (Guide to OT Security) and IEC 62443 describe the same idea: defence in depth through zones and conduits. In practice, for a monitoring connection:.</p>
+<p>The firewall policy fits in one table:.</p>
+<p>In a recent development, if the cloud or the business network has a problem, it has no direct route to the control layer. The worst case is a compromised gateway, which is why the next section matters.</p>
+<p>"Read-only" is easy to promise and easy to get wrong. Enforce it as close to the controller as possible, so it holds even if the gateway itself is compromised.</p>
+<p>OPC UA (for example Siemens S7-1200 / S7-1500).</p>
+<p>Then write it into the scope: the platform has no write access to the control system. If a vendor resists putting that in writing, you have learned something useful.</p>
+<p>According to recent reports, not necessarily. "Air-gapped" often really means unmonitored and unpatched, with a shared SCADA password and a USB stick doing the data transfer. A designed connection with one direction, one owner, encryption and an audit log is easier to control than that.</p>
+<p>Recent findings suggest that it also gives you something isolation never did: you can see abnormal behaviour early. A machine stopping at an odd hour or a value drifting out of range becomes visible the moment it happens, instead of at next month's review.</p>
+<p id="sec-end-230150">I work at addanode, an IoT company in South Africa. This is the pattern we use to connect existing PLCs to our industrial IoT platform. There is a longer write-up on connecting without exposing your PLCs. Security design is site-specific, so agree it with your OT and IT owners. I'm happy to discuss edge cases in the comments.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/quanzhongguo/getting-plc-data-to-the-cloud-without-a-vpn-an-outbound-only-design-for-ot-networks-2god" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="using-light-dark-without-getting-caught-out-230608.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230608. Using light-dark() without getting caught out
+        </a>
+        
+        <a href="webworm-apt-slithers-into-networks-with-customized-softether-vpn-230297.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230297. Webworm APT Slithers Into Networks With Customized SoftEther VPN
+        </a>
+        
+        <a href="industry-news-how-to-read-data-from-siemens-allen-bradley-and-mod-230155.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #230155. Industry News: How to Read Data from Siemens, Allen-Bradley and Modbus PLCs Without Changing Their Logic
+        </a>
+        
+        <a href="efficient-table-pre-training-without-real-data-an-introduction-to-219448.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #219448. Efficient Table Pre-training without Real Data: An Introduction to TAPEX
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

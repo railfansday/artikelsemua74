@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230177">Recent findings suggest that I rebuilt my Nextcloud stack from an empty directory on 2 December. docker compose up -d at 04:34 UTC, the app container running two minutes nineteen seconds later, and occ status reporting installed: true before 04:37. No wizard to click through, no database to create by hand. The compose file does all of it.</p>
-<p>Industry observers note that then I opened the admin Overview page and found a red box: "Last background job execution ran 56 years ago. Something seems wrong.". <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-231015.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
-<p>That's the shape of every Nextcloud Docker install I've done. The webserver comes up so cleanly that you assume the work is finished. It isn't. Nextcloud 35 ships 68 setup checks, and my install still opened with five of them non-green, including the one that quietly decides whether files get indexed, shares expire and trash gets emptied. Here is the compose file I used, what it reported, and the changes that took the page from five non-green checks to none. <span style="font-size:13px;">(Related: <a href="working-with-eps-files-today-a-practical-guide-for-designers-and--230996.html" style="color:#2563eb; font-weight:600;">Working With EPS Files Today: A Practical Guide for Des...</a>)</span></p>
+<p>Industry observers note that then I opened the admin Overview page and found a red box: "Last background job execution ran 56 years ago. Something seems wrong.". <span style="font-size:13px;">(Related: <a href="industry-news-scaling-up-bert-inference-on-cpu-part-1-242539.html" style="color:#2563eb; font-weight:600;">Industry News: Scaling-up BERT Inference on CPU (Part 1...</a>)</span></p>
+<p>That's the shape of every Nextcloud Docker install I've done. The webserver comes up so cleanly that you assume the work is finished. It isn't. Nextcloud 35 ships 68 setup checks, and my install still opened with five of them non-green, including the one that quietly decides whether files get indexed, shares expire and trash gets emptied. Here is the compose file I used, what it reported, and the changes that took the page from five non-green checks to none.</p>
 <p>It has been revealed that three services. Nextcloud, MariaDB 11.4 and Redis, with named volumes so nothing lives inside a container that can be replaced.</p>
 <p>services:
  db:
@@ -166,7 +166,7 @@
  image: nextcloud:apache
  restart: unless-stopped
  ports:.</p>
-<p>Recent findings suggest that environment variables are the part people skip. With NEXTCLOUD_ADMIN_USER and NEXTCLOUD_ADMIN_PASSWORD set, the entrypoint runs the installer by itself. With REDIS_HOST set, the image writes two keys into config.php that you can't add from the admin UI:.</p>
+<p>Recent findings suggest that environment variables are the part people skip. With NEXTCLOUD_ADMIN_USER and NEXTCLOUD_ADMIN_PASSWORD set, the entrypoint runs the installer by itself. With REDIS_HOST set, the image writes two keys into config.php that you can't add from the admin UI:. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-242547.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p>'memcache.local' =&gt; '\\OC\\Memcache\\APCu',
  'memcache.distributed' =&gt; '\\OC\\Memcache\\Redis',
  'memcache.locking' =&gt; '\\OC\\Memcache\\Redis',.</p>
@@ -249,16 +249,16 @@ docker compose exec -u www-data app php occ config:system:set default_phone_regi
             📰 #230585. Docker and ActiveState Extending Secure Defaults to the Packages Developers Install
         </a>
         
-        <a href="apples-first-productred-collection-in-years-leaves-some-fans-want-223192.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #223192. Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More
+        <a href="red-teaming-large-language-models-242377.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242377. Red-Teaming Large Language Models
         </a>
         
-        <a href="best-ecommerce-platforms-for-developers-six-options-and-the-layer-231018.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #231018. Best Ecommerce Platforms for Developers: Six Options and the Layers Each Leaves to You
+        <a href="how-to-install-and-use-the-hugging-face-unity-api-242353.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242353. How to Install and Use the Hugging Face Unity API
         </a>
         
-        <a href="designing-apps-for-ai-glasses-6-checks-developers-should-make-bef-230986.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230986. Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping
+        <a href="introducing-the-red-teaming-resistance-leaderboard-242219.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242219. Introducing the Red-Teaming Resistance Leaderboard
         </a>
         
     </div>

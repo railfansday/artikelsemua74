@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230161">I used to be the developer who hit Update-Package with reckless abandon. Every Monday morning, I'd open Visual Studio, see the little yellow badge on the NuGet tab, and think, "Sure, let's see what's latest." By Tuesday, I was usually reverting commits, digging through GitHub issues, and explaining to my PM why the staging environment was red. The turning point came when a transitive dependency of a transitive dependency decided to drop support for .NET Framework 4.7.2, and our legacy Windows service just stopped serializing JSON the way it used to. That was the day I started treating version pinning as a first-class engineering practice, not a chore.</p>
-<p>Recent findings suggest that this article is about the practical side of that change. I'll walk you through the workflows, the commands, and the failure modes I've hit over the last two years, specifically on Windows with PowerShell and .NET projects. But the principles apply to Node, Python, or anything else where "latest" is a moving target. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-231010.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
-<p>Let's get the terminology straight first, because half the confusion I see on Stack Overflow comes from people mixing these up. <span style="font-size:13px;">(Related: <a href="tech-report-show-dont-certify-how-to-prepare-for-your-first-data--231017.html" style="color:#2563eb; font-weight:600;">Tech Report: Show, Don't Certify: How to Prepare for Yo...</a>)</span></p>
+<p>Recent findings suggest that this article is about the practical side of that change. I'll walk you through the workflows, the commands, and the failure modes I've hit over the last two years, specifically on Windows with PowerShell and .NET projects. But the principles apply to Node, Python, or anything else where "latest" is a moving target. <span style="font-size:13px;">(Related: <a href="showcase-your-projects-in-spaces-using-gradio-242529.html" style="color:#2563eb; font-weight:600;">Showcase Your Projects in Spaces using Gradio...</a>)</span></p>
+<p>Let's get the terminology straight first, because half the confusion I see on Stack Overflow comes from people mixing these up. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-242547.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p>Recent findings suggest that direct pinning is when you explicitly set a version in your project file or manifest. For .NET, that looks like this in your .csproj:.</p>
 <p>According to recent reports, that's the easy part. The hard part is transitive pinning. Your project references MyCompany.Utilities, which references Serilog 2.x, which references System.Text.Json 4.7.0. You didn't choose those versions, but they're in your output folder. When the NuGet resolver decides to unify versions, it can pull in something you never explicitly approved.</p>
 <p>According to recent reports, the classic Windows failure mode here is the "NU1605" warning. I've seen it a dozen times:.</p>
@@ -199,20 +199,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="we-stopped-waiting-for-the-teacher-pipelinewe-built-our-own-227474.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #227474. We stopped waiting for the teacher pipeline–we built our own
+        <a href="we-stopped-waiting-for-the-teacher-pipelinewe-built-our-own-239026.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #239026. We stopped waiting for the teacher pipeline–we built our own
         </a>
         
-        <a href="industry-news-never-one-to-lag-behind-hsr-and-zzz-genshin-impact--224337.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #224337. Industry News: Never one to lag behind HSR and ZZZ, Genshin Impact will introduce its own new pink-haired animal-themed girl in Version Luna 6
+        <a href="never-one-to-lag-behind-hsr-and-zzz-genshin-impact-will-introduce-235820.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #235820. Never one to lag behind HSR and ZZZ, Genshin Impact will introduce its own newly introduced pink-haired animal-themed girl in Version Luna 6
         </a>
         
-        <a href="guilty-gear-strive-takes-a-leaf-out-of-street-fighter-6s-book-rei-223945.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #223945. Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'
+        <a href="latest-update-guilty-gear-strive-takes-a-leaf-out-of-street-fight-235386.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #235386. Latest Update: Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'
         </a>
         
-        <a href="why-the-agent-isnt-the-hard-part-where-developers-go-wrong-with-a-230959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230959. Why the Agent Isn’t the Hard Part: Where Developers Go Wrong With Agentic Workflows
+        <a href="personal-copilot-train-your-own-coding-assistant-242261.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242261. Personal Copilot: Train Your Own Coding Assistant
         </a>
         
     </div>

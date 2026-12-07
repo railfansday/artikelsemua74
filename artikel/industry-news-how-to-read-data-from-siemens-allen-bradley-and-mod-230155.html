@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230155">A practical PLC-to-cloud pattern - pick the right read route per controller, keep the gateway read-only, buffer through outages, and prove the numbers against the line's own counters.</p>
-<p>Most factories already have the data they keep asking for. The filler's PLC knows when it stopped, which fault tripped it and how many bottles it made. So do the labeller, the packer and the CIP skid. The problem is that every machine came from a different supplier, at a different time, with its own controller and its own HMI. Nobody can see the whole line at once. <span style="font-size:13px;">(Related: <a href="breaking-think-ai-knows-what-its-doing-scientists-say-think-again-230980.html" style="color:#2563eb; font-weight:600;">Breaking: Think AI "knows" what it’s doing? Scientists ...</a>)</span></p>
-<p>Sources indicate that the usual proposal is to standardise the controllers. That turns a monitoring question into a controls project, with a shutdown, a re-commissioning and a budget that rarely gets approved. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-231011.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
-<p>There is a cheaper way, and it is the one we use most often as an IoT company in South Africa working with food and beverage plants. Monitoring and control are separate problems, so you can read a machine without changing what runs it. This post covers the read side: which route to use for which PLC, what the gateway loop looks like, and how to check the numbers before anyone relies on them.</p>
+<p>Most factories already have the data they keep asking for. The filler's PLC knows when it stopped, which fault tripped it and how many bottles it made. So do the labeller, the packer and the CIP skid. The problem is that every machine came from a different supplier, at a different time, with its own controller and its own HMI. Nobody can see the whole line at once. <span style="font-size:13px;">(Related: <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-242559.html" style="color:#2563eb; font-weight:600;">Breaking: How to generate text: using different decodin...</a>)</span></p>
+<p>Sources indicate that the usual proposal is to standardise the controllers. That turns a monitoring question into a controls project, with a shutdown, a re-commissioning and a budget that rarely gets approved.</p>
+<p>There is a cheaper way, and it is the one we use most often as an IoT company in South Africa working with food and beverage plants. Monitoring and control are separate problems, so you can read a machine without changing what runs it. This post covers the read side: which route to use for which PLC, what the gateway loop looks like, and how to check the numbers before anyone relies on them. <span style="font-size:13px;">(Related: <a href="the-age-of-machine-learning-as-code-has-arrived-242526.html" style="color:#2563eb; font-weight:600;">The Age of Machine Learning As Code Has Arrived...</a>)</span></p>
 <p>An edge gateway sits on the plant network next to the controllers. It reads an agreed list of tags over each PLC's own protocol, adds names and scaling, writes every reading to a local buffer, and then sends the buffer outward to the platform over an encrypted connection. The PLC program is never touched. The gateway never writes to it, and nothing outside the plant connects in.</p>
 <p>Be precise about the route. "We support Siemens" tells you very little.</p>
 <p>Two Siemens details catch people out most often.</p>
@@ -191,20 +191,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-spacex-wants-to-build-ai-data-centers-in-space-will-230951.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230951. Industry News: SpaceX wants to build AI data centers in space. Will it work?
+        <a href="industry-news-efficient-table-pre-training-without-real-data-an-i-242476.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242476. Industry News: Efficient Table Pre-training without Real Data: An Introduction to TAPEX
         </a>
         
-        <a href="industry-news-nasa-just-used-satellites-and-debris-to-navigate-wi-230911.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230911. Industry News: NASA just used satellites and debris to navigate without GPS
+        <a href="industry-news-dabstep-data-agent-benchmark-for-multi-step-reasoni-242037.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242037. Industry News: DABStep: Data Agent Benchmark for Multi-step Reasoning
         </a>
         
-        <a href="industry-news-beyond-llms-why-scalable-enterprise-ai-adoption-dep-230651.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230651. Industry News: Beyond LLMs: Why Scalable Enterprise AI Adoption Depends on Agent Logic
+        <a href="tech-report-logging-ai-prompts-and-responses-in-java-without-leak-241918.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241918. Tech Report: Logging AI Prompts and Responses in Java Without Leaking Sensitive Data
         </a>
         
-        <a href="getting-plc-data-to-the-cloud-without-a-vpn-an-outbound-only-desi-230150.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230150. Getting PLC Data to the Cloud Without a VPN - An Outbound-Only Design for OT Networks
+        <a href="industry-news-millions-of-plcs-at-risk-from-40-fresh-codesys-bugs-241597.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241597. Industry News: Millions of PLCs At Risk From 40 Fresh CODESYS Bugs
         </a>
         
     </div>

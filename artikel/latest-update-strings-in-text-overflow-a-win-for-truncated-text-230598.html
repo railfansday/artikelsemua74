@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230598">Chrome 157 implemented text-overflow:  following Firefox 9, which was released in, uhhh… 2011. Safari 27.3 Beta has also shipped it, so we can expect it to be Baseline soon.</p>
-<p>According to recent reports, but what does text-overflow:  do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. This is unlike text-overflow: clip (the default value), which adds nothing. <span style="font-size:13px;">(Related: <a href="breaking-rockstar-confirms-gta-6-almost-had-3-main-characters-as--230995.html" style="color:#2563eb; font-weight:600;">Breaking: Rockstar confirms GTA 6 almost had 3 main cha...</a>)</span></p>
-<p>Industry observers note that first, the text must overflow a block container in its inline direction. That’s why I’ve declared inline-size: 170px in that last example, which, assuming that the writing-mode computes to horizontal-tb, determines the width. <span style="font-size:13px;">(Related: <a href="tech-report-show-dont-certify-how-to-prepare-for-your-first-data--231017.html" style="color:#2563eb; font-weight:600;">Tech Report: Show, Don't Certify: How to Prepare for Yo...</a>)</span></p>
+<p>According to recent reports, but what does text-overflow:  do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. This is unlike text-overflow: clip (the default value), which adds nothing.</p>
+<p>Industry observers note that first, the text must overflow a block container in its inline direction. That’s why I’ve declared inline-size: 170px in that last example, which, assuming that the writing-mode computes to horizontal-tb, determines the width. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-242557.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
 <p>Next, white-space: nowrap prevents text wrapping, causing overflow whenever there’s no room for the text in the inline direction. Yes, this means that text-overflow is for single-line text (for multi-line text, you want line-clamp).</p>
 <p>The overflow must be set to anything but visible.</p>
 <p>And finally, text-overflow: "—" adds an em dash (—) to the end of the line box while truncating however many characters it takes up.</p>
@@ -167,7 +167,7 @@
 <p>It has been revealed that elements that are being scrolled or focused elements with editable content fall back to text-overflow: clip so that users can see the text in full when trying to interact with it. However, this behavior can differ between browsers.</p>
 <p>According to recent reports, text-overflow:  enables us to look beyond ellipses, towards custom strings that indicate why the text was truncated. Also, the single-value syntax respects direction, so it’s logical too.</p>
 <p>In a recent development, but that’s not all; we also have text-overflow: fade() and] fade on the way. text-overflow: fade(1em) would begin fading the line 1em from the end of the line box whereas text-overflow: fade(10%) would begin fading it 10% from the end, and in any case be completely transparent by the end. text-overflow: fade does the same thing but allows the user agent to determine the value.</p>
-<p>Industry observers note that the line-clamp property is essentially the same as text-overflow, except that it’s for multi-line text. It can, however, only truncate the last line (not the first line), and it doesn’t seem as if it’ll support either fade() or fade.</p>
+<p>Industry observers note that the line-clamp property is essentially the same as text-overflow, except that it’s for multi-line text. It can, however, only truncate the last line (not the first line), and it doesn’t seem as if it’ll support either fade() or fade. <span style="font-size:13px;">(Related: <a href="industry-news-scaling-up-bert-inference-on-cpu-part-1-242539.html" style="color:#2563eb; font-weight:600;">Industry News: Scaling-up BERT Inference on CPU (Part 1...</a>)</span></p>
 <p id="sec-end-230598">Either way, once all of their features are supported by web browsers, I think text-overflow and line-clamp will become quite useful. We’ve been playing with line-clamping for a long while now and it’s nice to have fresh tricks for it.</p>
 <p style="margin-top: 25px;">
 <a href="https://css-tricks.com/css-text-overflow-strings/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
@@ -192,20 +192,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="real-life-horse-behind-umamusumes-win-variation-dies-aged-18-230862.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230862. Real-life horse behind Umamusume’s Win Variation dies aged 18
+        <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-242559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242559. Breaking: How to generate text: using different decoding methods for language generation with Transformers
         </a>
         
-        <a href="open-tts-leaderboard-scalable-evaluation-for-multilingual-text-to-230446.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230446. Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning
+        <a href="industry-news-guiding-text-generation-with-constrained-beam-searc-242504.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242504. Industry News: Guiding Text Generation with Constrained Beam Search in 🤗 Transformers
         </a>
         
-        <a href="marinate-your-hot-dogs-with-3-ingredients-to-win-summer-230075.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230075. Marinate Your Hot Dogs With 3 Ingredients To Win Summer
+        <a href="tech-report-faster-text-generation-with-tensorflow-and-xla-242456.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242456. Tech Report: Faster Text Generation with TensorFlow and XLA
         </a>
         
-        <a href="hyatt-category-1-hotels-the-easiest-points-win-229694.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #229694. Hyatt Category 1 Hotels — The Easiest Points Win
+        <a href="mteb-massive-text-embedding-benchmark-242425.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242425. MTEB: Massive Text Embedding Benchmark
         </a>
         
     </div>

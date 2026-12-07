@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230498">Recent findings suggest that I wrote about power tuning my ThinkPad T480 on FreeBSD last year. That was the article you write when a laptop is still a project: get the graphics driver loaded, persuade the wireless card to connect, measure battery drain, repeat. My T14s later became my main writing machine, but the T480 stayed on my desk. Recently I brought it back into regular use.</p>
-<p>In a recent development, the short version: FreeBSD 15.1-RELEASE-p4, Xfce 4.20, Intel graphics, an AX210 Wi-Fi card, and an idle CPU-package reading around 3 W in powermon. It is a perfectly usable laptop for what I do, and it has been crazily stable. <span style="font-size:13px;">(Related: <a href="story-first-tools-second-a-practical-workflow-for-ai-generated-sh-230998.html" style="color:#2563eb; font-weight:600;">Story First, Tools Second: A Practical Workflow for AI-...</a>)</span></p>
-<p>According to recent reports, that is not newly introduced hardware. It does not need to be. The keyboard, ports and repairability are still good reasons to keep a T480 around, and the four-core Intel CPU remains plenty for browsers, terminals, writing and development. <span style="font-size:13px;">(Related: <a href="gabe-newell-wanted-to-sell-physical-counter-strike-knives-on-stea-230994.html" style="color:#2563eb; font-weight:600;">Gabe Newell wanted to sell physical Counter-Strike kniv...</a>)</span></p>
-<p>These are the relevant installed packages, grouped by job rather than copied from the machine’s several-hundred-line pkg info output:.</p>
+<p>In a recent development, the short version: FreeBSD 15.1-RELEASE-p4, Xfce 4.20, Intel graphics, an AX210 Wi-Fi card, and an idle CPU-package reading around 3 W in powermon. It is a perfectly usable laptop for what I do, and it has been crazily stable. <span style="font-size:13px;">(Related: <a href="accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-242521.html" style="color:#2563eb; font-weight:600;">Accelerating PyTorch distributed fine-tuning with Intel...</a>)</span></p>
+<p>According to recent reports, that is not newly introduced hardware. It does not need to be. The keyboard, ports and repairability are still good reasons to keep a T480 around, and the four-core Intel CPU remains plenty for browsers, terminals, writing and development.</p>
+<p>These are the relevant installed packages, grouped by job rather than copied from the machine’s several-hundred-line pkg info output:. <span style="font-size:13px;">(Related: <a href="the-age-of-machine-learning-as-code-has-arrived-242526.html" style="color:#2563eb; font-weight:600;">The Age of Machine Learning As Code Has Arrived...</a>)</span></p>
 <p>The OpenPGP Card tools are not in that list: on this machine they live under ~/.cargo/bin. More on those below.</p>
 <p>The Intel GPU is the useful one here. The MX150 appears on the PCI bus, but my Xfce session runs on the UHD 620 with i915kms. The installed drm-latest-kmod and matching Intel Kaby Lake firmware provide the kernel side. The relevant part of /etc/rc.conf is:.</p>
 <p>Industry observers note that seatd is installed and enabled because I also keep a Wayland session available. This Xfce desktop is X11. Xorg has a short Intel device file under /usr/local/etc/X11/xorg.conf.d/20-modesetting.conf:.</p>
@@ -223,20 +223,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-a-practical-guide-to-browser-developer-tools-for-de-230940.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230940. Industry News: A Practical Guide to Browser Developer Tools for Debugging and Improving Websites
+        <a href="latest-update-gradio-lite-serverless-gradio-running-entirely-in-y-242266.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242266. Latest Update: Gradio-Lite: Serverless Gradio Running Entirely in Your Browser
         </a>
         
-        <a href="tech-report-canadian-mounties-raid-home-of-unwitting-occupant-hos-230879.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230879. Tech Report: Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm
+        <a href="goodbye-cold-boot-how-we-made-lora-inference-300-faster-242254.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242254. Goodbye cold boot - how we made LoRA Inference 300% faster
         </a>
         
-        <a href="carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back--230839.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230839. Carly Rae Jepsen plays GTA 6 after game sends her 2015 song back up the charts
+        <a href="a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-242204.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242204. A Chatbot on your Laptop: Phi-2 on Intel Meteor Lake
         </a>
         
-        <a href="google-anthropic-openai-more-back-joint-statement-in-a-push-for-u-230786.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230786. Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption
+        <a href="putting-rl-back-in-rlhf-242157.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242157. Putting RL back in RLHF
         </a>
         
     </div>

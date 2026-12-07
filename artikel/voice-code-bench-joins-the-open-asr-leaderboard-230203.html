@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230203">What happens when a voice agent gets your email or member ID wrong?</p>
-<p>Industry observers note that word Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account identifiers, URLs, dates, file paths, dollar amounts, product codes, and measurements, downstream systems need the exact value to act on. <span style="font-size:13px;">(Related: <a href="industry-news-build-live-video-chat-with-webrtc-from-first-call-t-231015.html" style="color:#2563eb; font-weight:600;">Industry News: Build Live Video Chat With WebRTC: From ...</a>)</span></p>
-<p>Sources indicate that besimple built Voice Code Bench to measure these errors. It’s now part of the English short-form results on Hugging Face’s Open ASR Leaderboard. The benchmark contains 300 human-recorded English workplace clips with 1,482 annotated values, including command-line flags, file paths, and phone numbers. The leaderboard reports Critical Token Entity Match alongside word error rate (WER), so you can see how often a transcript preserves the exact values a workflow depends on. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-231010.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>Industry observers note that word Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account identifiers, URLs, dates, file paths, dollar amounts, product codes, and measurements, downstream systems need the exact value to act on. <span style="font-size:13px;">(Related: <a href="industry-news-scaling-up-bert-inference-on-cpu-part-1-242539.html" style="color:#2563eb; font-weight:600;">Industry News: Scaling-up BERT Inference on CPU (Part 1...</a>)</span></p>
+<p>Sources indicate that besimple built Voice Code Bench to measure these errors. It’s now part of the English short-form results on Hugging Face’s Open ASR Leaderboard. The benchmark contains 300 human-recorded English workplace clips with 1,482 annotated values, including command-line flags, file paths, and phone numbers. The leaderboard reports Critical Token Entity Match alongside word error rate (WER), so you can see how often a transcript preserves the exact values a workflow depends on. <span style="font-size:13px;">(Related: <a href="faster-tensorflow-models-in-hugging-face-transformers-242550.html" style="color:#2563eb; font-weight:600;">Faster TensorFlow models in Hugging Face Transformers...</a>)</span></p>
 <p id="sec-mid-230203">In a recent development, on Voice Code Bench, Whisper large-v3 and NVIDIA Parakeet TDT 0.6B v3 both landed near 10% WER. Their Entity Match scores were 87.31% and 78.81%, respectively. That’s an 8.5 percentage-point gap between two models with nearly the same word error rate on the same recordings.</p>
 <p>To score an Entity Match, we use a pinned checkpoint of the open-weight Qwen3.8-27B as a judge. A value gets credit when it can be recovered from the transcript, whether it’s written as --dry-run or spelled out unambiguously. The model weights, dataset revision, and scoring code are public, so anyone can inspect the rubric, rerun the evaluation, or suggest improvements.</p>
 <p id="sec-end-230203">If your voice application acts on what people say, test the exact values it needs to get right. You can start by sorting the English short-form results by VoiceCodeBench Entity Match.</p>
@@ -178,6 +178,10 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="open-asr-leaderboard-trends-and-insights-with-newly-introduced-mu-241754.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241754. Open ASR Leaderboard: Trends and Insights with Newly introduced Multilingual & Long-Form Tracks
+        </a>
+        
         <a href="adding-benchmaxxer-repellant-to-the-open-asr-leaderboard-230673.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #230673. Adding Benchmaxxer Repellant to the Open ASR Leaderboard
         </a>
@@ -188,10 +192,6 @@
         
         <a href="open-tts-leaderboard-scalable-evaluation-for-multilingual-text-to-230446.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #230446. Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning
-        </a>
-        
-        <a href="egyptian-and-nigerian-english-join-the-open-asr-leaderboard-230338.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230338. Egyptian and Nigerian English join the Open ASR Leaderboard
         </a>
         
     </div>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Day 31: Finding Maximum, Minimum and Sorting Lists</title>
+    <meta name="description" content="Problem: Find the largest number from a given list. Key: Why do we initialize maximum = l[0] instead of maximum = 0? If we initialize maximum = 0, none of ">
+    <meta name="keywords" content="list, maximum, problem, largest, elements, find, second, first">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/python-day-31-finding-maximum-minimum-and-sorting-lists-241580.html">
+    
+    <meta property="og:title" content="Python Day 31: Finding Maximum, Minimum and Sorting Lists">
+    <meta property="og:description" content="Problem: Find the largest number from a given list. Key: Why do we initialize maximum = l[0] instead of maximum = 0? If we initialize maximum = 0, none of ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy04jw6znt1e51u7nj8d3.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/python-day-31-finding-maximum-minimum-and-sorting-lists-241580.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Python Day 31: Finding Maximum, Minimum and Sorting Lists">
+    <meta name="twitter:description" content="Problem: Find the largest number from a given list. Key: Why do we initialize maximum = l[0] instead of maximum = 0? If we initialize maximum = 0, none of ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy04jw6znt1e51u7nj8d3.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Python Day 31: Finding Maximum, Minimum and Sorting Lists", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy04jw6znt1e51u7nj8d3.png"], "datePublished": "2026-12-07T07:36:41", "dateModified": "2026-12-07T07:44:39.887571", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/python-day-31-finding-maximum-minimum-and-sorting-lists-241580.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Python Day 31: Finding Maximum, Minimum and Sorting Lists?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Python Day 31: Finding Maximum, Minimum and Sorting Lists' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Python Day 31: Finding Maximum, Minimum and Sorting Lists</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 1 min read (272 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Problem: Find the largest number from a given list.</li><li style='margin-bottom:6px;'>Key: Why do we initialize maximum = l[0] instead of maximum = 0?</li><li style='margin-bottom:6px;'>If we initialize maximum = 0, none of the list elements will be greater than zero.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-241580"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-241580"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-241580"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Python Day 31: Finding Maximum, Minimum and Sorting Lists" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy04jw6znt1e51u7nj8d3.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-241580">Problem: Find the largest number from a given list.</p>
+<p>Key: Why do we initialize maximum = l[0] instead of maximum = 0?</p>
+<p>If we initialize maximum = 0, none of the list elements will be greater than zero. So the result will incorrectly be 0.</p>
+<p>By initializing with l[0], the code works for both positive and negative numbers.</p>
+<p>Problem: Find the second-largest distinct number in a list.</p>
+<p>First Maximum: 70
+Second Maximum: 50.</p>
+<p>Problem: Find the smallest and second-smallest distinct numbers from a list.</p>
+<p>First Minimum: 10
+Second Minimum: 40.</p>
+<p>Problem: Reverse the elements of a list without using the built-in reverse() method. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-242560.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
+<p>Here, [::-1] uses a step of -1, which reads the list from the last element to the first element. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-242546.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
+<p id="sec-mid-241580">Bubble Sort is a simple sorting algorithm.</p>
+<p>It compares two adjacent elements and swaps them if they are in the wrong order.</p>
+<p>Step 1: Compare adjacent elements.</p>
+<p>After one pass, the largest element reaches the last position.</p>
+<p>Step 2: Using a while loop for one pass.</p>
+<p>Notable: We use len(l) - 1 because we compare l[i] with l[i + 1]. If we use i &lt; len(l), the last comparison will try to access an index outside the list and cause an IndexError.</p>
+<p>Step 3: Complete Bubble Sort using nested while loops.</p>
+<p>Industry observers note that one pass is not enough to sort the entire list. We need multiple passes.</p>
+<p>Understanding the nested loops:.</p>
+<p>Problem: Find the Kth largest number from a list.</p>
+<p id="sec-end-241580">According to recent reports, this version sorts in descending order. After k passes, the first k positions contain the k largest elements in order.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/vasanthakumari_n/python-day-31-finding-maximum-minimum-and-sorting-lists-47mb" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="getting-started-with-sentiment-analysis-using-python-242507.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242507. Getting Started with Sentiment Analysis using Python
+        </a>
+        
+        <a href="latest-update-releasing-outlines-core-010-structured-generation-i-242094.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242094. Latest Update: Releasing Outlines-core 0.1.0: structured generation in Rust and Python
+        </a>
+        
+        <a href="fastrtc-the-real-time-communication-library-for-python-242022.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242022. FastRTC: The Real-Time Communication Library for Python
+        </a>
+        
+        <a href="industry-news-tiny-agents-in-python-a-mcp-powered-agent-in-70-lin-241971.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241971. Industry News: Tiny Agents in Python: a MCP-powered agent in ~70 lines of code
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

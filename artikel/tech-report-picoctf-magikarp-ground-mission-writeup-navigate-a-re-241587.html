@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navigate a Remote Filesystem over SSH</title>
+    <meta name="description" content="SSH in with the credentials from the challenge page. The flag is split into three files: the first is in your starting directory, the second in /, the thir">
+    <meta name="keywords" content="directory, picoctf, filesystem, challenge, flag, three, home, password">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-picoctf-magikarp-ground-mission-writeup-navigate-a-re-241587.html">
+    
+    <meta property="og:title" content="Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navigate a Remote Filesystem over SSH">
+    <meta property="og:description" content="SSH in with the credentials from the challenge page. The flag is split into three files: the first is in your starting directory, the second in /, the thir">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy7dq0gwf1qitvmcbieku.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/tech-report-picoctf-magikarp-ground-mission-writeup-navigate-a-re-241587.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navigate a Remote Filesystem over SSH">
+    <meta name="twitter:description" content="SSH in with the credentials from the challenge page. The flag is split into three files: the first is in your starting directory, the second in /, the thir">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy7dq0gwf1qitvmcbieku.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navigate a Remote Filesystem over SSH", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy7dq0gwf1qitvmcbieku.png"], "datePublished": "2026-12-07T07:36:09", "dateModified": "2026-12-07T07:44:40.204695", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-picoctf-magikarp-ground-mission-writeup-navigate-a-re-241587.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navigate a Remote Filesys?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navig' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navigate a Remote Filesystem over SSH</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 1 min read (232 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>SSH in with the credentials from the challenge page.</li><li style='margin-bottom:6px;'>In a recent development, this challenge launches a small remote machine and gives you SSH credentials.</li><li style='margin-bottom:6px;'>Provided: an SSH command with a host, port and password (generated per instance).</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-241587"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-241587"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-241587"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Tech Report: PicoCTF Magikarp Ground Mission Writeup — Navigate a Remote Filesystem over SSH" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy7dq0gwf1qitvmcbieku.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-241587">SSH in with the credentials from the challenge page. The flag is split into three files: the first is in your starting directory, the second in /, the third in your home directory ~. Each part's instructions file tells you where to go next.</p>
+<p>In a recent development, this challenge launches a small remote machine and gives you SSH credentials. It's a guided tour of moving around a Linux filesystem. <span style="font-size:13px;">(Related: <a href="fine-tuning-clip-with-remote-sensing-satellite-images-and-caption-242527.html" style="color:#2563eb; font-weight:600;">Fine tuning CLIP with Remote Sensing (Satellite) images...</a>)</span></p>
+<p>Provided: an SSH command with a host, port and password (generated per instance).</p>
+<p>Start the instance and use the exact command and password shown on the challenge page — the port changes every launch:. <span style="font-size:13px;">(Related: <a href="latest-update-course-launch-community-event-242523.html" style="color:#2563eb; font-weight:600;">Latest Update: Course Launch Community Event...</a>)</span></p>
+<p>Type yes to accept the host key the first time, then enter the password (nothing is echoed while you type).</p>
+<p>List the current directory and read both files:.</p>
+<p>cd / moves to the root of the filesystem:.</p>
+<p id="sec-mid-241587">The instructions point you to your home directory, written ~.</p>
+<p>cd ~ (or just cd) goes back to your home directory:.</p>
+<p>Join the three pieces in order — 1, 2, 3 — into a single picoCTF{...} string with no spaces.</p>
+<p>🚩 picoCTF{ flag intentionally hidden }.</p>
+<p>The flag is deliberately hidden — follow the method, you've earned it. 💪.</p>
+<p>Three commands cover most of moving around a Linux box:.</p>
+<p id="sec-end-241587">Originally published on CTFdojo — join the CTFdojo Discord to discuss writeups and get notified about new ones.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/ctfdojo/picoctf-magikarp-ground-mission-writeup-navigate-a-remote-filesystem-over-ssh-5746" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-robotics-mobility-and-spatial-design-find-common-grou-240980.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #240980. Tech Report: robotics, mobility, and spatial design find common ground at hongik university’s graduation exhibition
+        </a>
+        
+        <a href="tech-report-aecom-structural-practice-lead-data-centers-remote-us-239467.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #239467. Tech Report: AECOM: Structural Practice Lead, Data Centers - Remote (U.S.)
+        </a>
+        
+        <a href="tech-report-gta-6-mission-buck-me-236066.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #236066. Tech Report: GTA 6 Mission: Buck Me
+        </a>
+        
+        <a href="tech-report-tim-cook-touts-apples-us-chip-production-as-tsmc-brea-234899.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #234899. Tech Report: Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

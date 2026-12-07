@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estimate AWS Workload Costs With AI Before Deployment</title>
+    <meta name="description" content="Originally published on Naveed Ahmed's Engineering Blog. You can build a beautiful AWS architecture diagram and still miss half the things that will appear">
+    <meta name="keywords" content="estimate, architecture, original, workload, costs, agent, article, pricing">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/estimate-aws-workload-costs-with-ai-before-deployment-241603.html">
+    
+    <meta property="og:title" content="Estimate AWS Workload Costs With AI Before Deployment">
+    <meta property="og:description" content="Originally published on Naveed Ahmed's Engineering Blog. You can build a beautiful AWS architecture diagram and still miss half the things that will appear">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F87kuvhwmqvjcvfvgs0ot.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/estimate-aws-workload-costs-with-ai-before-deployment-241603.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Estimate AWS Workload Costs With AI Before Deployment">
+    <meta name="twitter:description" content="Originally published on Naveed Ahmed's Engineering Blog. You can build a beautiful AWS architecture diagram and still miss half the things that will appear">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F87kuvhwmqvjcvfvgs0ot.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Estimate AWS Workload Costs With AI Before Deployment", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F87kuvhwmqvjcvfvgs0ot.png"], "datePublished": "2026-12-07T07:34:14", "dateModified": "2026-12-07T07:44:41.130690", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/estimate-aws-workload-costs-with-ai-before-deployment-241603.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Estimate AWS Workload Costs With AI Before Deployment?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Estimate AWS Workload Costs With AI Before Deployment' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Estimate AWS Workload Costs With AI Before Deployment</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 2 min read (426 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Originally published on Naveed Ahmed's Engineering Blog.</li><li style='margin-bottom:6px;'>You can build a beautiful AWS architecture diagram and still miss half the things that will appear on your bill.</li><li style='margin-bottom:6px;'>Here's a practical way to estimate costs before you deploy.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-241603"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-241603"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-241603"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Estimate AWS Workload Costs With AI Before Deployment" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F87kuvhwmqvjcvfvgs0ot.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-241603">Originally published on Naveed Ahmed's Engineering Blog.</p>
+<p>You can build a beautiful AWS architecture diagram and still miss half the things that will appear on your bill.</p>
+<p>Compute is usually easy to identify.</p>
+<p>Here's a practical way to estimate costs before you deploy. <span style="font-size:13px;">(Related: <a href="breaking-deploy-hugging-face-models-easily-with-amazon-sagemaker-242535.html" style="color:#2563eb; font-weight:600;">Breaking: Deploy Hugging Face models easily with Amazon...</a>)</span></p>
+<p>Imagine you're planning an AWS application with:.</p>
+<p>The list isn't enough to calculate a meaningful bill.</p>
+<p>If those inputs aren't available, document a realistic range rather than pretending the values are known. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-242546.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
+<p>AWS provides Agent Toolkit for AWS, which brings AWS-specific skills and MCP capabilities into supported AI coding agents.</p>
+<p>Your original article uses the estimating-aws-workload-costs skill to translate an architecture description into pricing inputs.</p>
+<p>The skill installation example is:.</p>
+<p>Check the current Agent Toolkit documentation for installation options and version-specific syntax.</p>
+<p>The important part is not asking an LLM to recall AWS prices from memory.</p>
+<p>Use a pricing-backed tool and inspect the assumptions behind its results.</p>
+<p>The sample is a planning input, not a claim that these settings produce any particular bill.</p>
+<p>For each architecture, explicitly investigate:.</p>
+<p>Don't add a NAT Gateway charge automatically if the architecture doesn't actually require one. The agent should validate the traffic path.</p>
+<p>If your estimated logging volume is somewhere between 20 GB and 50 GB a day, record both assumptions.</p>
+<p id="sec-mid-241603">A Low/Mid/High output should reflect different plausible inputs.</p>
+<p>It shouldn't be three arbitrary discounts applied to one guessed number.</p>
+<p>Your original article includes an illustrative example with a Mid estimate of approximately $2,015 per month, where CloudWatch Logs form the largest cost component.</p>
+<p>That demonstrates why the per-service breakdown matters more than the headline total.</p>
+<p>AWS provides GetUsageLinesEstimatedCost for estimating known usage lines.</p>
+<p>Your usage-lines file must contain valid billing line identifiers and amounts.</p>
+<p>Check the response for unpriced errors as well as the total.</p>
+<p>If three lines were requested but only two were priced, the total is not a complete estimate.</p>
+<p>A CI budget gate should reject incomplete pricing results rather than treating them as cheap infrastructure.</p>
+<p>Use Pricing Calculator to proposal a upcoming workload.</p>
+<p>After deployment, use actual billing and usage data to understand real spending.</p>
+<p>Compare the first measured billing period with the assumptions in the original estimate.</p>
+<p>Then adjust the model for the next architecture review.</p>
+<p>The original article includes installation guidance, the complete AI estimation prompt, a sample cost breakdown, hidden-charge checklist and CI validation workflow.</p>
+<p>Read Estimate AWS Workload Costs With an AI Agent.</p>
+<p>What's the AWS cost you most frequently see missing from early architecture estimates?</p>
+<p id="sec-end-241603">Written by Naveed Ahmed — DevOps &amp; Platform Engineering.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/naveedkumbhar/estimate-aws-workload-costs-with-ai-before-deployment-1icj" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-accelerate-bert-inference-with-hugging-face-transfo-242502.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242502. Industry News: Accelerate BERT inference with Hugging Face Transformers and AWS Inferentia
+        </a>
+        
+        <a href="breaking-hugging-face-and-aws-partner-to-make-ai-more-accessible-242380.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242380. Breaking: Hugging Face and AWS partner to make AI more accessible
+        </a>
+        
+        <a href="fetch-consolidates-ai-tools-and-saves-30-development-time-with-hu-242379.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242379. Fetch Consolidates AI Tools and Saves 30% Development Time with Hugging Face on AWS
+        </a>
+        
+        <a href="accelerating-hugging-face-transformers-with-aws-inferentia2-242359.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242359. Accelerating Hugging Face Transformers with AWS Inferentia2
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

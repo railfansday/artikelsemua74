@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230515">Sources indicate that most interesting AI apps are pipelines. You generate an image, then cut out its background if you want to, or edit it into something upcoming. You write a script, then generate a voice for it, or swap the voice while keeping the script the same. We usually wire these steps together in Python, and the moment something looks off we go back to print-debugging to find which step produced the odd value.</p>
-<p>According to recent reports, gr.Workflow, built right into Gradio, makes the pipeline the interface. You describe your steps as a graph of typed nodes, and Gradio serves a drag-and-drop canvas where every node is runnable and every intermediate result is visible. The same graph is also a REST API and a one-command deploy to Hugging Face Spaces. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-231011.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
-<p>In a recent development, the best way to get the idea is to see a few workflows in action. Every app below is a live Huggingface Space you can open, run, and duplicate.</p>
+<p>According to recent reports, gr.Workflow, built right into Gradio, makes the pipeline the interface. You describe your steps as a graph of typed nodes, and Gradio serves a drag-and-drop canvas where every node is runnable and every intermediate result is visible. The same graph is also a REST API and a one-command deploy to Hugging Face Spaces. <span style="font-size:13px;">(Related: <a href="faster-tensorflow-models-in-hugging-face-transformers-242550.html" style="color:#2563eb; font-weight:600;">Faster TensorFlow models in Hugging Face Transformers...</a>)</span></p>
+<p>In a recent development, the best way to get the idea is to see a few workflows in action. Every app below is a live Huggingface Space you can open, run, and duplicate. <span style="font-size:13px;">(Related: <a href="retrieval-augmented-generation-with-huggingface-transformers-and--242548.html" style="color:#2563eb; font-weight:600;">Retrieval Augmented Generation with Huggingface Transfo...</a>)</span></p>
 <p>Recent findings suggest that upload an image, type an edit ("turn it into a snowy winter scene", "add sunglasses", "make the car red"), and get the edited photo back. The whole app is a single node calling Qwen-Image-Edit on Hugging Face Inference Providers.</p>
-<p>👉 Try the Image Editor Pipeline. <span style="font-size:13px;">(Related: <a href="tech-report-your-ai-pipeline-works-but-can-you-trust-it-231003.html" style="color:#2563eb; font-weight:600;">Tech Report: Your AI Pipeline Works. But Can You Trust ...</a>)</span></p>
+<p>👉 Try the Image Editor Pipeline.</p>
 <p>Sources indicate that one graph, three pipelines. Start with a prompt and generate an image with FLUX, then pass it to a background-removal Gradio Space to turn it into a sticker. A topic becomes a voiceover through a text-to-speech Gradio Space, while the same topic becomes a catchy episode title through an LLM call.</p>
 <p>That’s one canvas, two model calls through Hugging Face Inference Providers, and two calls to Gradio Spaces.</p>
 <p>According to recent reports, since this is a workflow, each of the three outputs also gets its own REST endpoint: /sticker, /voiceover, and /episode_title. You can call any of them directly from code without opening the UI. See Call it from code below for a runnable example.</p>
@@ -195,20 +195,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="run-comfyui-workflows-for-free-with-gradio-on-hugging-face-spaces-219214.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #219214. Run ComfyUI workflows for free with Gradio on Hugging Face Spaces
+        <a href="industry-news-run-comfyui-workflows-for-free-with-gradio-on-huggi-242242.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242242. Industry News: Run ComfyUI workflows for free with Gradio on Hugging Face Spaces
         </a>
         
-        <a href="why-the-agent-isnt-the-hard-part-where-developers-go-wrong-with-a-230959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230959. Why the Agent Isn’t the Hard Part: Where Developers Go Wrong With Agentic Workflows
+        <a href="latest-update-using-mixing-hugging-face-models-with-gradio-20-242538.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242538. Latest Update: Using & Mixing Hugging Face Models with Gradio 2.0
         </a>
         
-        <a href="any-custom-frontend-with-gradios-backend-230700.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230700. Any Custom Frontend with Gradio's Backend
+        <a href="breaking-deploy-hugging-face-models-easily-with-amazon-sagemaker-242535.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242535. Breaking: Deploy Hugging Face models easily with Amazon SageMaker
         </a>
         
-        <a href="latest-update-run-a-vllm-server-on-hf-jobs-in-one-command-230613.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230613. Latest Update: Run a vLLM Server on HF Jobs in One Command
+        <a href="showcase-your-projects-in-spaces-using-gradio-242529.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242529. Showcase Your Projects in Spaces using Gradio
         </a>
         
     </div>

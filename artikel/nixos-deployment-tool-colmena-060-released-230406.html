@@ -150,12 +150,12 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-230406">Your best NixOS deployment tool’s got an patch!</p>
-<p>This release mainly contains bug fixes and removes legacy code paths. We plan to stay on 0.6.x for a while, and we expect all upcoming changes to stay fully backward compatible. In the coming months, we plan to go through all open issues and PRs. If you have opened an glitch or PR, please test the fresh release and check whether it still applies or needs a rebase. In the near future, we hope to bring nix-darwin support (#319), automatic rollback on deployment failure (#38), detached activation (#343), better node/tag selectors (#151), staged deployments (#254, #374), plain nixosConfigurations support (#60) and more. <span style="font-size:13px;">(Related: <a href="tech-report-what-to-check-before-adding-a-tripo-model-to-a-websit-231001.html" style="color:#2563eb; font-weight:600;">Tech Report: What to Check Before Adding a Tripo Model ...</a>)</span></p>
+<p>This release mainly contains bug fixes and removes legacy code paths. We plan to stay on 0.6.x for a while, and we expect all upcoming changes to stay fully backward compatible. In the coming months, we plan to go through all open issues and PRs. If you have opened an glitch or PR, please test the fresh release and check whether it still applies or needs a rebase. In the near future, we hope to bring nix-darwin support (#319), automatic rollback on deployment failure (#38), detached activation (#343), better node/tag selectors (#151), staged deployments (#254, #374), plain nixosConfigurations support (#60) and more. <span style="font-size:13px;">(Related: <a href="large-language-models-a-upcoming-moores-law-242524.html" style="color:#2563eb; font-weight:600;">Large Language Models: A Upcoming Moore's Law?...</a>)</span></p>
 <p>Recent findings suggest that we have dropped support for x86_64-darwin in this release (following nixpkgs 26.11). Colmena 0.5.0 is the last release with x86_64-darwin support and has been backported to nixpkgs 26.05.</p>
 <p id="sec-mid-230406">In the nixpkgs packaging of Colmena, we now directly expose colmena.lib.makeHive as pkgs.colmena.makeHive on master (NixOS/nixpkgs#597178) and 26.11/26.05 (NixOS/nixpkgs#597697, NixOS/nixpkgs#597710). This requires import from derivation. The idea came from #420 by @arunoruto.</p>
 <p>The progress spinner now draws braille patterns by default. The idea came from #146 by @AgathaSorceress. To get the original clock emoji back, pass --spinner emoji, or --spinner ascii for plain ASCII.</p>
-<p>In a recent development, colmena repl and colmena eval --instantiate now work on flake hives (#408), and a missing eval file or a command run outside a hive reports an error instead of panicking (#411). With the example above:. <span style="font-size:13px;">(Related: <a href="breaking-rockstar-confirms-gta-6-almost-had-3-main-characters-as--230995.html" style="color:#2563eb; font-weight:600;">Breaking: Rockstar confirms GTA 6 almost had 3 main cha...</a>)</span></p>
-<p id="sec-end-230406">Recent findings suggest that legacy flake evaluation is now removed (#409), all flake-based configurations must now expose colmenaHive in outputs. The old flags --legacy-flake-eval and --experimental-flake-eval are now rejected as unknown arguments. Same as the old migration guide, old colmena output attribute can be wrapped:.</p>
+<p>In a recent development, colmena repl and colmena eval --instantiate now work on flake hives (#408), and a missing eval file or a command run outside a hive reports an error instead of panicking (#411). With the example above:.</p>
+<p id="sec-end-230406">Recent findings suggest that legacy flake evaluation is now removed (#409), all flake-based configurations must now expose colmenaHive in outputs. The old flags --legacy-flake-eval and --experimental-flake-eval are now rejected as unknown arguments. Same as the old migration guide, old colmena output attribute can be wrapped:. <span style="font-size:13px;">(Related: <a href="transformer-based-encoder-decoder-models-242556.html" style="color:#2563eb; font-weight:600;">Transformer-based Encoder-Decoder Models...</a>)</span></p>
 <p style="margin-top: 25px;">
 <a href="https://discourse.nixos.org/t/colmena-0-6-0-released/81681" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
                         → Read original article
@@ -183,16 +183,16 @@
             📰 #230374. NixOS 26.11 released
         </a>
         
-        <a href="what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--231016.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #231016. What Is the Best UI design Tool? 8 Tools Compared by the Job They Do (2026)
+        <a href="introducing-the-data-measurements-tool-an-interactive-tool-for-lo-242520.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242520. Introducing the Data Measurements Tool: an Interactive Tool for Looking at Datasets
         </a>
         
-        <a href="latest-update-glasses-app-from-google-companion-released-on-andro-230817.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230817. Latest Update: ‘Glasses app from Google’ companion released on Android and iOS
+        <a href="tool-use-unified-242125.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242125. Tool Use, Unified
         </a>
         
-        <a href="my-monitoring-tool-mentioned-0-events-6-times-in-a-row-it-was-lyi-230766.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230766. My Monitoring Tool Mentioned "0 Events" 6 Times in a Row. It Was Lying Every Time.
+        <a href="industry-news-hugging-face-and-friendliai-partner-to-supercharge--242049.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242049. Industry News: Hugging Face and FriendliAI partner to supercharge model deployment on the Hub
         </a>
         
     </div>

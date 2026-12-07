@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Lovable Apps Pass tsc and Crash in Production — Auditing 157 Files Locally</title>
+    <meta name="description" content="TypeScript compiles cleanly (0 errors, vite build passes 1,907 modules). Then a user loads your Lovable-built app with a stale localStorage entry or clicks">
+    <meta name="keywords" content="catch, supabase, error, lovable, localstorage, exact, runtime, without">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/why-lovable-apps-pass-tsc-and-crash-in-production-auditing-157-fi-241578.html">
+    
+    <meta property="og:title" content="Why Lovable Apps Pass tsc and Crash in Production — Auditing 157 Files Locally">
+    <meta property="og:description" content="TypeScript compiles cleanly (0 errors, vite build passes 1,907 modules). Then a user loads your Lovable-built app with a stale localStorage entry or clicks">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgfq9a0ketvi4kwgb9xp.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/why-lovable-apps-pass-tsc-and-crash-in-production-auditing-157-fi-241578.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Why Lovable Apps Pass tsc and Crash in Production — Auditing 157 Files Locally">
+    <meta name="twitter:description" content="TypeScript compiles cleanly (0 errors, vite build passes 1,907 modules). Then a user loads your Lovable-built app with a stale localStorage entry or clicks">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgfq9a0ketvi4kwgb9xp.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Why Lovable Apps Pass tsc and Crash in Production — Auditing 157 Files Locally", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgfq9a0ketvi4kwgb9xp.png"], "datePublished": "2026-12-07T07:38:06", "dateModified": "2026-12-07T07:44:39.787552", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/why-lovable-apps-pass-tsc-and-crash-in-production-auditing-157-fi-241578.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Why Lovable Apps Pass tsc and Crash in Production — Auditing 157 Files Locally?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Why Lovable Apps Pass tsc and Crash in Production — Auditing' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚠️ Warning</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Why Lovable Apps Pass tsc and Crash in Production — Auditing 157 Files Locally</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 1 min read (289 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>TypeScript compiles cleanly (0 errors, vite build passes 1,907 modules).</li><li style='margin-bottom:6px;'>Here is a real local audit of a public 157-file Lovable + Supabase repository (gsm-fullweb/careconnect) showing the exact 4 runtime bugs TypeScript missed, plus how to catch and fix them deterministically without re-prompting AI into breaking your UI layout.</li><li style='margin-bottom:6px;'>Running npx xapbug --no-self-heal src/ locally across all 157 files (0 source bytes sent over the network) flagged 4 runtime bugs across 3 pages:.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-241578"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-241578"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-241578"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Why Lovable Apps Pass tsc and Crash in Production — Auditing 157 Files Locally" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgfq9a0ketvi4kwgb9xp.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-241578">TypeScript compiles cleanly (0 errors, vite build passes 1,907 modules). Then a user loads your Lovable-built app with a stale localStorage entry or clicks submit while a Supabase refresh is still pending — and hits a blank white screen.</p>
+<p>Here is a real local audit of a public 157-file Lovable + Supabase repository (gsm-fullweb/careconnect) showing the exact 4 runtime bugs TypeScript missed, plus how to catch and fix them deterministically without re-prompting AI into breaking your UI layout.</p>
+<p>Running npx xapbug --no-self-heal src/ locally across all 157 files (0 source bytes sent over the network) flagged 4 runtime bugs across 3 pages:.</p>
+<p>Industry observers note that line 465 called JSON.parse() directly on localStorage.getItem(...) with no try/catch and no Array.isArray() check. Any corrupted JSON in storage crashes the dashboard on mount:. <span style="font-size:13px;">(Related: <a href="industry-news-scaling-up-bert-inference-on-cpu-part-1-242539.html" style="color:#2563eb; font-weight:600;">Industry News: Scaling-up BERT Inference on CPU (Part 1...</a>)</span></p>
+<p>And at line 532 inside handleSubmitDepoimento, loadMeusDepoimentos() was invoked without await inside a try/catch block, letting setLoading(false) and form resets race ahead of the Supabase refresh:. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-242557.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
+<p id="sec-mid-241578">The post-signup thank-you screen parsed localStorage.getItem("fallback_user") outside try/catch and read userData.name without verifying userData or typeof userData.name === "string".</p>
+<p>catch (error: any) interpolated error.message directly even if a rejected value wasn't an Error object.</p>
+<p>When you paste one runtime error back into a prompt, generative models rewrite whole components — silently altering working Tailwind classes, modal handlers, or unrelated Supabase queries.</p>
+<p>A deterministic Pure-AST + WebAssembly check only touches the exact AST contract boundary (try/catch, type guard, missing await), leaving every line of JSX and CSS untouched:.</p>
+<p>After applying the patch cleanly:.</p>
+<p id="sec-end-241578">Never guess with prompts — inspect the exact diff (Preview Fix), heal to ΣQ = 0 across XapBug's detection categories, or revert any change anytime with 1-Click ↩ Undo / ↪ Redo (or .xapbug/snapshots/ backups in CLI).</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/hyoahn/why-lovable-apps-pass-tsc-and-crash-in-production-auditing-157-files-locally-2mpl" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="why-your-api-works-locally-but-fails-in-production-241576.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241576. Why Your API Works Locally but Fails in Production
+        </a>
+        
+        <a href="making-automatic-speech-recognition-work-on-large-files-with-wav2-242508.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242508. Making automatic speech recognition work on large files with Wav2Vec2 in 🤗 Transformers
+        </a>
+        
+        <a href="deploy-livebook-notebooks-as-apps-to-hugging-face-spaces-242326.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242326. Deploy Livebook notebooks as apps to Hugging Face Spaces
+        </a>
+        
+        <a href="latest-update-optimizing-your-llm-in-production-242280.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242280. Latest Update: Optimizing your LLM in production
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

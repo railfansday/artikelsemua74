@@ -153,12 +153,12 @@
 <p>Recent findings suggest that nix is beautiful and immutable. Once built, nothing changes. Any small change you make cascades up through the dependency graph, triggering rebuilds of everything that depends on it, like some fractal pattern unfolding through the store.</p>
 <p>Despite this lovely property, most software is not designed to take advantage of it.</p>
 <p>Nixpkgs is Wine for FHS software.</p>
-<p>In a recent development, despite the largess of packages in Nixpkgs, most of them still rely on the compatibility layer to function correctly within the store-model. They are written for a filesystem with /usr/lib and /etc, where files get replaced underneath you, and we run them on Nix through a compatibility layer. <span style="font-size:13px;">(Related: <a href="tech-report-what-to-check-before-adding-a-tripo-model-to-a-websit-231001.html" style="color:#2563eb; font-weight:600;">Tech Report: What to Check Before Adding a Tripo Model ...</a>)</span></p>
+<p>In a recent development, despite the largess of packages in Nixpkgs, most of them still rely on the compatibility layer to function correctly within the store-model. They are written for a filesystem with /usr/lib and /etc, where files get replaced underneath you, and we run them on Nix through a compatibility layer. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-242560.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
 <p>We need to stop writing software WITH Nix but rather FOR Nix.</p>
-<p>What is the Wine compatibility layer for FHS software? It is the substituteInPlace, wrapProgram, patchShebangs, and patchelf tools that adapt software expecting a mutable filesystem to the immutable Nix store. <span style="font-size:13px;">(Related: <a href="what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--231016.html" style="color:#2563eb; font-weight:600;">What Is the Best UI design Tool? 8 Tools Compared by th...</a>)</span></p>
+<p>What is the Wine compatibility layer for FHS software? It is the substituteInPlace, wrapProgram, patchShebangs, and patchelf tools that adapt software expecting a mutable filesystem to the immutable Nix store.</p>
 <p>According to recent reports, we ported the software with Nix. Nobody ported it for Nix.</p>
 <p>Sources indicate that why am I making such a distinction? The difference between “with” and “for” Nix can be profound.</p>
-<p>Software written for Nix can assume immutability, predictable paths, and a fully known dependency graph. It can skip the compatibility layer entirely, leading to faster startup times, simpler code, and fewer runtime surprises.</p>
+<p>Software written for Nix can assume immutability, predictable paths, and a fully known dependency graph. It can skip the compatibility layer entirely, leading to faster startup times, simpler code, and fewer runtime surprises. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-242557.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
 <p>Let’s look at one real program first: ansible from nixpkgs.</p>
 <p>According to recent reports, in order to run ansible, Nixpkgs builds a wrapper script that sets up the environment correctly. It prepends 18 directories to PATH and performs other necessary environment adjustments before invoking the real entry point.</p>
 <p>That “entry point” is the upstream Python script with one line injected by wrap-python.nix:.</p>
@@ -202,20 +202,20 @@ Python already has the fix: PEP 552 defines an unchecked hash mode for sources t
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="microsoft-ignite-2026-whats-fresh-in-azure-the-platform-purpose-b-218953.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #218953. Microsoft Ignite 2026: What’s fresh in Azure, the platform purpose-built for AI
+        <a href="tech-report-microsoft-ignite-2026-whats-newly-introduced-in-azure-241934.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241934. Tech Report: Microsoft Ignite 2026: What’s newly introduced in Azure, the platform purpose-built for AI
         </a>
         
-        <a href="latest-update-this-magnetic-wallet-for-google-pixel-has-android-f-230915.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230915. Latest Update: This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]
+        <a href="the-software-industry-was-built-on-a-capability-gap-that-no-longe-234895.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #234895. The software industry was built on a capability gap that no longer exists
         </a>
         
-        <a href="costcos-co-founder-built-a-440-billion-retail-giant-thanks-to-a-s-230784.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230784. Costco’s co-founder built a $440 billion retail giant thanks to a substantial lesson from his first boss
+        <a href="jack-of-all-trades-master-of-some-a-multi-purpose-transformer-age-242184.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242184. Jack of All Trades, Master of Some, a Multi-Purpose Transformer Agent
         </a>
         
-        <a href="tech-report-xboxs-next-halo-game-is-being-built-by-fortnite-and-c-230763.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230763. Tech Report: Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans
+        <a href="breaking-azure-cobalt-200-vms-now-available-proven-on-real-worklo-242043.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #242043. Breaking: Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era
         </a>
         
     </div>

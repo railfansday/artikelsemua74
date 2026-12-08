@@ -151,12 +151,12 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-241729">llama.cpp server now ships with router mode, which lets you dynamically load, unload, and switch between multiple models without restarting.</p>
 <p>Reminder: llama.cpp server is a lightweight, OpenAI-compatible HTTP server for running LLMs locally.</p>
-<p>This feature was a popular request to bring Ollama-style model management to llama.cpp. It uses a multi-process architecture where each model runs in its own process, so if one model crashes, others remain unaffected. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-242560.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
-<p>Start the server in router mode by not specifying a model:. <span style="font-size:13px;">(Related: <a href="leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-242553.html" style="color:#2563eb; font-weight:600;">Leveraging Pre-trained Language Model Checkpoints for E...</a>)</span></p>
+<p>This feature was a popular request to bring Ollama-style model management to llama.cpp. It uses a multi-process architecture where each model runs in its own process, so if one model crashes, others remain unaffected.</p>
+<p>Start the server in router mode by not specifying a model:.</p>
 <p>This auto-discovers models from your llama.cpp cache (LLAMA_CACHE or ~/.cache/llama.cpp). If you've previously downloaded models via llama-server -hf user/model, they'll be available automatically.</p>
 <p>You can also point to a local directory of GGUF files:.</p>
-<p>On the first request, the server automatically loads the model into memory (loading time depends on model size). Subsequent requests to the same model are instant since it's already loaded.</p>
-<p>Returns all discovered models with their status (loaded, loading, or unloaded).</p>
+<p>On the first request, the server automatically loads the model into memory (loading time depends on model size). Subsequent requests to the same model are instant since it's already loaded. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-254086.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
+<p>Returns all discovered models with their status (loaded, loading, or unloaded). <span style="font-size:13px;">(Related: <a href="newly-discovered-dragon-dinosaur-species-gets-its-name-from-the-h-254083.html" style="color:#2563eb; font-weight:600;">Newly discovered “dragon” dinosaur species gets its nam...</a>)</span></p>
 <p>All model instances inherit settings from the router:.</p>
 <p>In a recent development, all loaded models will use 8192 context and full GPU offload. You can also define per-model settings using presets:.</p>
 <p>The built-in web UI also supports model switching. Just select a model from the dropdown and it loads automatically.</p>
@@ -200,20 +200,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-254047.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #254047. Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
+        </a>
+        
+        <a href="transformers-now-runs-llamacpp-quants-253586.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253586. Transformers now runs llama.cpp quants
+        </a>
+        
+        <a href="introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-253373.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253373. Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
+        </a>
+        
         <a href="h-manufacturers-upcoming-holo2-model-takes-the-lead-in-ui-localiz-241679.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #241679. H Manufacturer's upcoming Holo2 model takes the lead in UI Localization
-        </a>
-        
-        <a href="industry-news-ggml-and-llamacpp-join-hf-to-ensure-the-long-term-p-241649.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241649. Industry News: GGML and llama.cpp join HF to ensure the long-term progress of Local AI
-        </a>
-        
-        <a href="serving-a-local-llm-to-several-customers-ollama-lm-studio-llamacp-231009.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #231009. Serving a Local LLM to Several Customers: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
-        </a>
-        
-        <a href="transformers-now-runs-llamacpp-quants-230462.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230462. Transformers now runs llama.cpp quants
         </a>
         
     </div>

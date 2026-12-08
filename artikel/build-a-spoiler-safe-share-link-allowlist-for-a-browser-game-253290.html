@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build a spoiler-safe share-link allowlist for a browser game</title>
+    <meta name="description" content="A share button should publish a route, not accidentally publish the state that led someone there. According to recent reports, for a daily puzzle, a copied">
+    <meta name="keywords" content="share, should, route, public, example, browser, button, publish">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/build-a-spoiler-safe-share-link-allowlist-for-a-browser-game-253290.html">
+    
+    <meta property="og:title" content="Build a spoiler-safe share-link allowlist for a browser game">
+    <meta property="og:description" content="A share button should publish a route, not accidentally publish the state that led someone there. According to recent reports, for a daily puzzle, a copied">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0nfyqlctu088lm5m249u.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/build-a-spoiler-safe-share-link-allowlist-for-a-browser-game-253290.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Build a spoiler-safe share-link allowlist for a browser game">
+    <meta name="twitter:description" content="A share button should publish a route, not accidentally publish the state that led someone there. According to recent reports, for a daily puzzle, a copied">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0nfyqlctu088lm5m249u.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Build a spoiler-safe share-link allowlist for a browser game", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0nfyqlctu088lm5m249u.png"], "datePublished": "2026-12-08T01:52:08", "dateModified": "2026-12-08T01:59:24.990989", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/build-a-spoiler-safe-share-link-allowlist-for-a-browser-game-253290.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Build a spoiler-safe share-link allowlist for a browser game?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Build a spoiler-safe share-link allowlist for a browser game' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Build a spoiler-safe share-link allowlist for a browser game</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 3 min read (580 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A share button should publish a route, not accidentally publish the state that led someone there.</li><li style='margin-bottom:6px;'>According to recent reports, for a daily puzzle, a copied address can contain an answer in a query string.</li><li style='margin-bottom:6px;'>Sources indicate that I maintain several small browser-game and reference projects.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-253290"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-253290"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-253290"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Build a spoiler-safe share-link allowlist for a browser game" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0nfyqlctu088lm5m249u.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-253290">A share button should publish a route, not accidentally publish the state that led someone there.</p>
+<p>According to recent reports, for a daily puzzle, a copied address can contain an answer in a query string. For an account-based tool, it might contain an edit key. Even an entirely public page can have a fragment that jumps directly to a spoiler. These are different problems from preventing an XSS payload, and a generic “valid URL” check does not express the product rule. <span style="font-size:13px;">(Related: <a href="forensics-student-who-copied-dexter-tv-show-to-murder-woman-sente-254087.html" style="color:#2563eb; font-weight:600;">Forensics student who copied Dexter TV show to murder w...</a>)</span></p>
+<p>Sources indicate that I maintain several small browser-game and reference projects. This is a standalone JavaScript example for reviewing their sharing boundaries, not a claim that the same implementation is deployed on every linked site. I ran the twelve assertions below locally.</p>
+<p>For this example, the button may publish only an HTTPS URL on an explicitly allowed origin and an exact public path. It drops every query parameter and fragment. It rejects embedded credentials, alternate ports, other hosts, and unknown paths. It does not fetch the URL or establish whether a route exists.</p>
+<p>Recent findings suggest that this is deliberately narrower than accepting every URL a browser can open. If a future feature needs a public puzzle identifier, it should get an explicit parser and a separately reviewed rule. Do not keep an arbitrary query string merely because one parameter looks useful.</p>
+<p>Sources indicate that the base URL, origin set, and route set are trusted application configuration. They must not come from the text being validated. <span style="font-size:13px;">(Related: <a href="borderlands-3-is-being-used-by-scientists-to-research-bowel-disea-254089.html" style="color:#2563eb; font-weight:600;">Borderlands 3 is being used by scientists to research b...</a>)</span></p>
+<p>In a recent development, using the URL parser matters. A prefix check such as raw.startsWith("https://poople.run") also accepts a lookalike host ending in .evil.example. Comparing url.origin avoids that mistake and includes the port in the comparison. Checking username and password separately rejects credential-bearing URLs even when their parsed host is allowed.</p>
+<p id="sec-mid-253290">Sources indicate that path normalization happens before the allowlist check. A route containing ../admin/ resolves to an administrative path and fails the exact match. Encoded separators and trailing-slash variants are not silently accepted here. If your router intentionally supports variants, list and test them explicitly rather than expanding the validator with a broad prefix rule.</p>
+<p>It has been revealed that all twelve assertions passed with Node's built-in assertion module. That verifies the example's stated transformations; it is not an audit of a production application, its router, or its authentication.</p>
+<p>These are the concrete product contexts I use to decide which information belongs in a public link:.</p>
+<p>These examples describe boundaries to review, not a claim that any of those sites at the moment leaks the information discussed.</p>
+<p>Render the accepted address with the DOM API or your framework's normal escaped attributes. Do not build an HTML string from the original input. If you use the Clipboard API, announce “Copied” only after the promise resolves, and provide a selectable text fallback if copying fails.</p>
+<p>A rejected value should leave the share button disabled or show a clear error. Falling back to the unvalidated original defeats the policy. Falling back to the homepage can be reasonable, but it changes what the player shares and should be an explicit product decision.</p>
+<p id="sec-end-253290">Industry observers note that finally, dropping a token from a copied URL does not revoke that token or remove it from server logs, history, analytics, screenshots, or an existing message. Authentication, authorization, referrer handling, and secret rotation remain separate work. This helper is a narrow publication boundary: it decides which address the share control is allowed to hand to another person.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/_ed179994b6c24a61b5e3db/build-a-spoiler-safe-share-link-allowlist-for-a-browser-game-b3j" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-mindseye-mission-about-the-games-alleged-saboteurs-quiet-247131.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #247131. Breaking: MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims
+        </a>
+        
+        <a href="find-orphan-pages-and-buried-content-build-an-internal-link-graph-241942.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241942. Find Orphan Pages and Buried Content: Build an Internal Link Graph for Your Site
+        </a>
+        
+        <a href="free-browser-game-challenges-players-to-save-just-one-video-game--241883.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241883. Free browser game challenges players to save just one video game from every year
+        </a>
+        
+        <a href="steam-game-lets-you-build-your-own-gpu-from-scratch-241773.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #241773. Steam game lets you build your own GPU from scratch
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

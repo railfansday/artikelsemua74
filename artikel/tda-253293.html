@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tda</title>
+    <meta name="description" content="How to publish a Rust program to the AUR: the PKGBUILD, the .SRCINFO and the packaging checks that a five-line hello world still needs. Yeah it's literally">
+    <meta name="keywords" content="package, rust, program, pkgbuild, cargo, recent, packaging, build">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/tda-253293.html">
+    
+    <meta property="og:title" content="tda">
+    <meta property="og:description" content="How to publish a Rust program to the AUR: the PKGBUILD, the .SRCINFO and the packaging checks that a five-line hello world still needs. Yeah it's literally">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm1wmapcotefxgjafm2t3.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/tda-253293.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="tda">
+    <meta name="twitter:description" content="How to publish a Rust program to the AUR: the PKGBUILD, the .SRCINFO and the packaging checks that a five-line hello world still needs. Yeah it's literally">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm1wmapcotefxgjafm2t3.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "tda", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm1wmapcotefxgjafm2t3.png"], "datePublished": "2026-12-08T01:52:02", "dateModified": "2026-12-08T01:59:25.299420", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/tda-253293.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding tda?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'tda' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>tda</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 5 min read (915 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>How to publish a Rust program to the AUR: the PKGBUILD, the .SRCINFO and the packaging checks that a five-line hello world still needs.</li><li style='margin-bottom:6px;'>Yeah it's literally just a Rust program that prints "TheDarkArtist" to the console, plus a link to this website.</li><li style='margin-bottom:6px;'>The AUR is where Arch Linux users share packages, and I wanted to understand the entire pipeline: writing a PKGBUILD, submitting it, making it installable via yay.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-253293"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-253293"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-253293"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="tda" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm1wmapcotefxgjafm2t3.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-253293">How to publish a Rust program to the AUR: the PKGBUILD, the .SRCINFO and the packaging checks that a five-line hello world still needs.</p>
+<p>Yeah it's literally just a Rust program that prints "TheDarkArtist" to the console, plus a link to this website. That's the whole program. In March 2024 I used it to learn how to publish a Rust program to the AUR, the Arch User Repository. Five lines of Rust, and a surprising amount of paperwork wrapped around them. <span style="font-size:13px;">(Related: <a href="spotify-confirms-your-wrapped-audio-twin-is-a-real-person-and-exp-254098.html" style="color:#2563eb; font-weight:600;">Spotify confirms your Wrapped Audio Twin is a real pers...</a>)</span></p>
+<p>The point was getting something into the AUR.</p>
+<p>The AUR is where Arch Linux users share packages, and I wanted to understand the entire pipeline: writing a PKGBUILD, submitting it, making it installable via yay. The finish line was one command. <span style="font-size:13px;">(Related: <a href="this-ai-knew-the-answers-but-didnt-understand-the-questions-254104.html" style="color:#2563eb; font-weight:600;">This AI knew the answers but didn’t understand the ques...</a>)</span></p>
+<p>Doing that with something this small strips the problem down to the packaging itself, which is exactly the thing I wanted to see. A hello world teaches you a language. A hello world in a package repository teaches you how software reaches other people, and that is a different skill.</p>
+<p>Less than you'd fear, more than you'd guess. A PKGBUILD is a shell script with a fixed shape: metadata at the top, a source to download, and functions that say how to build the thing and where to put the result.</p>
+<p>build() compiles. package() copies the finished binary into a staging directory that mirrors the real filesystem, so makepkg can wrap it into an archive and pacman can later unpack it into /usr/bin. The Rust side is a Cargo.toml with an empty dependency list and a main.rs with two println! calls.</p>
+<p>Industry observers note that twenty-odd lines of packaging around five lines of code. Bureaucracy, as ever, undefeated. But that ratio is the whole lesson: in a small project, the code is the cheap part.</p>
+<p>Most of the PKGBUILD is a promise to the person installing it.</p>
+<p>According to recent reports, the checksum is the first one. sha256sums=('SKIP') tells makepkg not to verify the download, which is wrong for a release archive other people install. A trustworthy package pins the hash, so the file you built is provably the file the author released.</p>
+<p>According to recent reports, then there are the two dependency lists, which are easy to mix up. makedepends is what you need to build, which for a Rust program means Cargo. depends is what the finished program needs at runtime, which for a small binary with no crates and no shell-outs comes down to the system libraries it links against. Get either list wrong and the package works on the author's machine, where everything is already installed, and nowhere else. Convenient, isn't it?</p>
+<p id="sec-mid-253293">The third promise is that the version, the source URL, the lock file and the generated metadata all agree. --locked makes Cargo enforce its share of that: if Cargo.lock disagrees with Cargo.toml, the build stops instead of quietly rewriting it.</p>
+<p>You don't upload a built package. Following the AUR submission guidelines, you push a git repository over SSH, and the AUR builds its page and search entry from what's inside. Two files matter: the PKGBUILD, and a .SRCINFO, a machine-readable summary of it that makepkg --printsrcinfo generates for you.</p>
+<p>In a recent development, so the setup is an SSH key, a git remote, and a rule to follow every time: change the PKGBUILD, regenerate the summary. Versioning lives in the same two files, so a version bump means touching both.</p>
+<p>According to recent reports, the AUR's own record lists this package, tda, as first submitted on 28 March 2024 and last modified on 14 July 2024, version 1.1.0-1, MIT licensed. My package, in the AUR. The GitHub repository, tda-aur-cli, holds the packaging files and a small CI workflow that runs cargo build and cargo test on pushes and pull requests to master. For a five-line program that is either diligence or comedy, depending on your mood.</p>
+<p>Recent findings suggest that not on your own machine. Your machine has the Rust toolchain, git, your dotfiles and a long history of accidental state. So what exactly does "it builds" prove there? Almost nothing.</p>
+<p>According to recent reports, arch has the right tools for this. namcap lints a PKGBUILD and the finished archive for common problems, like missing dependencies. And a clean chroot build, using the devtools package, builds your package in a bare system containing only the base development tools and what you declared. If something is missing from makedepends, the chroot is the place that tells you, loudly and immediately.</p>
+<p>In a recent development, that is the actual shape of the work. The program is the easy part. Proving it installs for someone who is not you is the craft.</p>
+<p>It has been revealed that the packaging knowledge is what matters, and that's exactly what I took into ipclip, a Rust CLI that does something useful. It went up on the AUR on 14 July 2024.</p>
+<p>Industry observers note that that's the case for building tiny tools on purpose. A bigger Rust project like RustRecon has enough going on that Rust problems and packaging problems blur together. Two lines of output remove the ambiguity. If you've ever wondered how a package manager decides what is allowed to go where, the pacman and apt resolver post is the same story from the other side of the counter.</p>
+<p>Think of this as the "hello world" of package distribution. Everyone writes a hello world program. Not everyone publishes it to a package repository.</p>
+<p id="sec-end-253293">Originally published at https://www.thedarkartist.in/projects/tda-aur-cli.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/thedarkartist/tda-54p1" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-quantum-ai-just-got-shockingly-good-at-predicting-c-254108.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #254108. Industry News: Quantum AI just got shockingly good at predicting chaos
+        </a>
+        
+        <a href="think-ai-knows-what-its-doing-scientists-say-think-again-254107.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #254107. Think AI "knows" what it’s doing? Scientists say think again
+        </a>
+        
+        <a href="artificial-neurons-successfully-communicate-with-living-brain-cel-254106.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #254106. Artificial neurons successfully communicate with living brain cells
+        </a>
+        
+        <a href="ai-swarms-could-hijack-democracy-without-anyone-noticing-254105.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #254105. AI swarms could hijack democracy without anyone noticing
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

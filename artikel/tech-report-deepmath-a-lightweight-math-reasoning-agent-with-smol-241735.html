@@ -150,14 +150,14 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-241735">DeepMath is an aligned math reasoning agent built on Qwen3-4B Thinking and fine-tuned with GRPO (Group Relative Policy Optimization). Instead of verbose text, the model emits tiny Python snippets for intermediate steps, runs them in a secure sandbox, and folds the results back into its reasoning, reducing errors and output length. The agent is implemented using the smolagents library.</p>
-<p>We evaluate DeepMath on four math datasets: MATH500, AIME, HMMT, and HLE, and show that:. <span style="font-size:13px;">(Related: <a href="hosting-your-models-and-datasets-on-hugging-face-spaces-using-str-242528.html" style="color:#2563eb; font-weight:600;">Hosting your Models and Datasets on Hugging Face Spaces...</a>)</span></p>
+<p>We evaluate DeepMath on four math datasets: MATH500, AIME, HMMT, and HLE, and show that:.</p>
 <p>🤖 The math agent alone reduces output lengths by up to 66%, while often improving accuracy.</p>
-<p>⚡ GRPO training improves the agent performance even further, in almost all benchmarks. <span style="font-size:13px;">(Related: <a href="distributed-training-train-bartt5-for-summarization-using-transfo-242541.html" style="color:#2563eb; font-weight:600;">Distributed Training: Train BART/T5 for Summarization u...</a>)</span></p>
+<p>⚡ GRPO training improves the agent performance even further, in almost all benchmarks.</p>
 <p>👉 Code and evaluation scripts: https://github.com/IntelLabs/DeepMath 👉 Model: https://huggingface.co/Intel/deepmath-v1.</p>
-<p>Large language models (LLMs) have advanced reasoning capabilities, but mathematical problem-solving remains challenging; chain-of-thought traces can be lengthy and prone to arithmetic mistakes. Recent works[^1][^2] demonstrate that small models can reach strong performance, and other studies[^3] investigate tool use to improve reliability. What those papers generally do not emphasize is reducing trace verbosity or explicitly training models to prefer short, computation-oriented traces executed in a constrained, auditable environment.</p>
+<p>Large language models (LLMs) have advanced reasoning capabilities, but mathematical problem-solving remains challenging; chain-of-thought traces can be lengthy and prone to arithmetic mistakes. Recent works[^1][^2] demonstrate that small models can reach strong performance, and other studies[^3] investigate tool use to improve reliability. What those papers generally do not emphasize is reducing trace verbosity or explicitly training models to prefer short, computation-oriented traces executed in a constrained, auditable environment. <span style="font-size:13px;">(Related: <a href="latest-update-upcoming-quantum-algorithm-solves-impossible-materi-254101.html" style="color:#2563eb; font-weight:600;">Latest Update: Upcoming quantum algorithm solves “impos...</a>)</span></p>
 <p>Offload deterministic computation to a safe executor.</p>
 <p>Train models to prefer concise, computation-oriented traces over verbose text.</p>
-<p>Industry observers note that deepMath tackles this by combining a small Python executor with a fine-tuned LLM, enabling concise, computation-driven reasoning. The model learns to generate short Python snippets, which are executed in a sandbox and reintegrated into the context. GRPO fine-tuning encourages this behavior by rewarding correctness and encouraging shorter outputs.</p>
+<p>Industry observers note that deepMath tackles this by combining a small Python executor with a fine-tuned LLM, enabling concise, computation-driven reasoning. The model learns to generate short Python snippets, which are executed in a sandbox and reintegrated into the context. GRPO fine-tuning encourages this behavior by rewarding correctness and encouraging shorter outputs. <span style="font-size:13px;">(Related: <a href="industry-news-quantum-ai-just-got-shockingly-good-at-predicting-c-254108.html" style="color:#2563eb; font-weight:600;">Industry News: Quantum AI just got shockingly good at p...</a>)</span></p>
 <p>Figure 1: The vLLM client and server were modified to use the DeepMath agent in generating the candidates, while using the vLLM backend.</p>
 <p>Agent Interface: During inference, the model can output normal tokens or special agent calls containing Python snippets.</p>
 <p>Execution: Snippets run in a sandboxed environment with strict safety constraints (no file I/O, no network, timeouts).</p>
@@ -213,20 +213,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-dabstep-data-agent-benchmark-for-multi-step-reasoni-242037.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242037. Industry News: DABStep: Data Agent Benchmark for Multi-step Reasoning
+        <a href="tech-report-from-files-to-cited-answers-in-one-api-call-managed-i-253643.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253643. Tech Report: From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval
         </a>
         
-        <a href="tech-report-your-voice-agent-is-slow-because-it-waits-its-turn-241648.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241648. Tech Report: Your Voice Agent Is Slow Because It Waits Its Turn
+        <a href="tech-report-russian-national-indicted-for-acting-as-a-foreign-age-251089.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #251089. Tech Report: Russian National Indicted for Acting as a Foreign Agent of Russia to Target Silicon Valley Technology and Defense Firm
         </a>
         
-        <a href="tech-report-the-techbeat-deepseeks-super-agent-moves-the-attentio-241630.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241630. Tech Report: The TechBeat: DeepSeek's Super-Agent Moves the Attention Bottleneck From Your Feed to Your Agents (12/6/2026)
+        <a href="tech-report-former-us-border-patrol-agent-sentenced-to-federal-pr-251065.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #251065. Tech Report: Former U.S. Border Patrol Agent Sentenced to Federal Prison for Defrauding Taxpayers
         </a>
         
-        <a href="tech-report-russian-national-indicted-for-acting-as-a-foreign-age-239743.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #239743. Tech Report: Russian National Indicted for Acting as a Foreign Agent of Russia to Target Silicon Valley Technology and Defense Tech giant
+        <a href="tech-report-4-ways-to-turn-math-fears-into-math-cheers-250872.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #250872. Tech Report: 4 ways to turn math fears into math cheers
         </a>
         
     </div>

@@ -151,13 +151,13 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-241672">Sources indicate that I wanted to compare two laptops on different GPU operations, related to deep learning. The two laptops I compared are:.</p>
 <p>To be honest, I expected both machines to be roughly equal, with a slight advantage for the MacBook Air M2… but that was not the case.</p>
-<p>Sources indicate that both machines run the same PyTorch benchmark script, but the device backend differs: the Yoga uses XPU and the MacBook uses MPS (Metal Performance Shaders). I wanted to benchmark different parts, so I measured:. <span style="font-size:13px;">(Related: <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-242559.html" style="color:#2563eb; font-weight:600;">Breaking: How to generate text: using different decodin...</a>)</span></p>
+<p>Sources indicate that both machines run the same PyTorch benchmark script, but the device backend differs: the Yoga uses XPU and the MacBook uses MPS (Metal Performance Shaders). I wanted to benchmark different parts, so I measured:.</p>
 <p>The shapes are shown next to each line, and TFLOPS assume the standard 2·N³ FLOPs for an N×N matmul. I benchmarked both float32 and bfloat16 (bf16). At that time I forgot float16 (or f16), but I included this format later in this post.</p>
 <p>For those experiments, I unplugged both laptops, and put the battery mode to ‘balanced’ on the Lenovo Yoga, and to ‘standard (no battery saver)’ on the MacBook.</p>
 <p>This is the output for the Lenovo Yoga:.</p>
 <p>I made this table as a better comparison view:.</p>
-<p>The Mac wins attention and the training step. The Yoga wins every matmul tested here (fp32, bf16) and the MLP forward pass. The bf16 matmul gap is enormous: 13.8x, or 109.59 ms vs 7.94 ms per iteration. On the M2, bf16 is also 1.8x slower than fp32. The MLP, attention, and training rows are single numbers, not per-format. <span style="font-size:13px;">(Related: <a href="understanding-bigbirds-block-sparse-attention-242542.html" style="color:#2563eb; font-weight:600;">Understanding BigBird's Block Sparse Attention...</a>)</span></p>
-<p>Recent findings suggest that at first, I was confused by the results. How is it possible that bfloat16 operations were so slow on the MacBook?</p>
+<p>The Mac wins attention and the training step. The Yoga wins every matmul tested here (fp32, bf16) and the MLP forward pass. The bf16 matmul gap is enormous: 13.8x, or 109.59 ms vs 7.94 ms per iteration. On the M2, bf16 is also 1.8x slower than fp32. The MLP, attention, and training rows are single numbers, not per-format. <span style="font-size:13px;">(Related: <a href="doordash-warns-hackers-stole-customer-data-including-delivery-add-254081.html" style="color:#2563eb; font-weight:600;">DoorDash warns hackers stole customer data including de...</a>)</span></p>
+<p>Recent findings suggest that at first, I was confused by the results. How is it possible that bfloat16 operations were so slow on the MacBook? <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-254086.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
 <p>First, let’s explore what is bfloat16, and how it compares to float16 and float32 formats.</p>
 <p>According to recent reports, bfloat16 stands for Brain Floating Point, a 16-bit format developed by Google Brain. Like float16, it halves memory usage compared to float32, but it trades precision for range.</p>
 <p>Industry observers note that bfloat16 has the same range of values as float32 using half as many bits. That drops decimal precision from ~7 significant digits in float32 to 2 to 3 significant digits in bfloat16, which makes it an interesting format for deep learning experiments.</p>
@@ -196,20 +196,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-releasing-swift-transformers-run-on-device-llms-in-ap-242298.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242298. Tech Report: Releasing Swift Transformers: Run On-Device LLMs in Apple Devices
+        <a href="tech-report-apples-new-all-day-long-film-celebrates-parents-with--251620.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #251620. Tech Report: Apple’s New ‘All Day Long’ Film Celebrates Parents with Disabilities
         </a>
         
-        <a href="tech-report-text-generation-pipeline-on-intel-gaudi-2-ai-accelera-242214.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242214. Tech Report: Text-Generation Pipeline on Intel® Gaudi® 2 AI Accelerator
+        <a href="the-tech-that-died-in-2026from-ask-jeeves-to-the-apple-mac-pro-247752.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #247752. The tech that died in 2026—from Ask Jeeves to the Apple Mac Pro
         </a>
         
-        <a href="tech-report-building-cost-efficient-enterprise-rag-applications-w-242177.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242177. Tech Report: Building Cost-Efficient Enterprise RAG applications with Intel Gaudi 2 and Intel Xeon
+        <a href="tech-report-this-apple-watch-is-a-lifehacker-gift-of-the-year-win-247143.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #247143. Tech Report: This Apple Watch Is a Lifehacker 'Gift of the Year' Winner, and It's $50 Off for Cyber Monday
         </a>
         
-        <a href="tech-report-intel-hyper-threading-bug-in-multiple-core-cpu-genera-241675.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241675. Tech Report: Intel Hyper-Threading bug in multiple Core CPU generations
+        <a href="tech-report-ios-27-gives-apple-mail-a-convenient-upgrade-with-thi-246791.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #246791. Tech Report: iOS 27 gives Apple Mail a convenient upgrade with this new setting
         </a>
         
     </div>

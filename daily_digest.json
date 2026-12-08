@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-07T08:15:32.056041",
-  "totalArticles": 12542,
+  "generatedAt": "2026-12-08T02:41:39.648075",
+  "totalArticles": 12548,
   "categoryBreakdown": {
-    "General": 10318,
-    "AI & Tech": 1001,
-    "Hardware & Chips": 193,
-    "Business & Policy": 523,
-    "Gadgets": 322,
-    "EV & Auto": 185
+    "AI & Tech": 999,
+    "General": 10264,
+    "Hardware & Chips": 198,
+    "Gadgets": 311,
+    "Business & Policy": 558,
+    "EV & Auto": 218
   },
   "topSources": {
-    "Hugging Face": 927,
-    "Co": 811,
-    "Sciencedaily": 214,
+    "Hugging Face": 928,
+    "Co": 844,
+    "Sciencedaily": 215,
     "Eschoolnews": 200,
-    "Cbssports": 173,
+    "Cbssports": 169,
     "Dw": 149,
     "Electrek": 148,
-    "Yahoo": 148,
-    "Dailymail": 136,
-    "Eurogamer": 116
+    "Yahoo": 143,
+    "Dailymail": 138,
+    "Eurogamer": 115
   },
   "latestHeadlines": [
     {
-      "id": 242560,
-      "title": "How to train a new language model from scratch using Transformers and Tokenizers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-new-language-model-from-scratch-using-transformers-242560.html",
+      "id": 254108,
+      "title": "Industry News: Quantum AI just got shockingly good at predicting chaos",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-quantum-ai-just-got-shockingly-good-at-predicting-c-254108.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 254107,
+      "title": "Think AI \"knows\" what it’s doing? Scientists say think again",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/think-ai-knows-what-its-doing-scientists-say-think-again-254107.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 254106,
+      "title": "Artificial neurons successfully communicate with living brain cells",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/artificial-neurons-successfully-communicate-with-living-brain-cel-254106.html",
       "category": "General"
     },
     {
-      "id": 242559,
-      "title": "Breaking: How to generate text: using different decoding methods for language generation with Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-how-to-generate-text-using-different-decoding-methods-fo-242559.html",
+      "id": 254105,
+      "title": "AI swarms could hijack democracy without anyone noticing",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/ai-swarms-could-hijack-democracy-without-anyone-noticing-254105.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 254104,
+      "title": "This AI knew the answers but didn’t understand the questions",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/this-ai-knew-the-answers-but-didnt-understand-the-questions-254104.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 254103,
+      "title": "Tech Report: AI lets chemists design molecules by simply describing them",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-ai-lets-chemists-design-molecules-by-simply-describin-254103.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 254102,
+      "title": "Your “um” and pauses could reveal early dementia risk",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/your-um-and-pauses-could-reveal-early-dementia-risk-254102.html",
       "category": "General"
     },
     {
-      "id": 242558,
-      "title": "The Reformer - Pushing the limits of language modeling",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-242558.html",
+      "id": 254101,
+      "title": "Latest Update: Upcoming quantum algorithm solves “impossible” materials problem in seconds",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-upcoming-quantum-algorithm-solves-impossible-materi-254101.html",
       "category": "General"
     },
     {
-      "id": 242557,
-      "title": "Block Sparse Matrices for Smaller and Faster Language Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-242557.html",
-      "category": "General"
+      "id": 254100,
+      "title": "NASA’s new AI space chip could let spacecraft think for themselves",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/nasas-new-ai-space-chip-could-let-spacecraft-think-for-themselves-254100.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 242556,
-      "title": "Transformer-based Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-242556.html",
-      "category": "General"
-    },
-    {
-      "id": 242555,
-      "title": "Hyperparameter Search with Transformers and Ray Tune",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-242555.html",
-      "category": "General"
-    },
-    {
-      "id": 242554,
-      "title": "Porting fairseq wmt19 translation system to transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-242554.html",
-      "category": "General"
-    },
-    {
-      "id": 242553,
-      "title": "Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-242553.html",
-      "category": "General"
-    },
-    {
-      "id": 242552,
-      "title": "How we sped up transformer inference 100x for 🤗 API customers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-242552.html",
-      "category": "General"
-    },
-    {
-      "id": 242551,
-      "title": "Fit More and Train Faster With ZeRO via DeepSpeed and FairScale",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-242551.html",
-      "category": "General"
+      "id": 254099,
+      "title": "Tech Report: Forget electrons, this breakthrough uses light-matter particles to power AI",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-forget-electrons-this-breakthrough-uses-light-matter--254099.html",
+      "category": "AI & Tech"
     }
   ]
 }

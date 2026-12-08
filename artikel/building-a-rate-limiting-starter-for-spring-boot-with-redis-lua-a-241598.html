@@ -151,12 +151,12 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-241598">I wanted rate limiting in Spring Boot to be one annotation, so I built an open-source starter: ratelimit-spring-boot-starter.</p>
 <p>Over the limit, the client gets 429 Too Many Requests with a Retry-After header.</p>
-<p>An AOP aspect intercepts annotated methods, resolves the key with SpEL, and calls a RateLimiter interface with two implementations:. <span style="font-size:13px;">(Related: <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-242559.html" style="color:#2563eb; font-weight:600;">Breaking: How to generate text: using different decodin...</a>)</span></p>
+<p>An AOP aspect intercepts annotated methods, resolves the key with SpEL, and calls a RateLimiter interface with two implementations:.</p>
 <p>A rate limiter that takes your API down is worse than no limiter, so the behaviour is configurable:.</p>
 <p>According to recent reports, fail-open is the default. Keep your Redis timeouts short, or a dead Redis will make every request slow before the fallback applies.</p>
-<p id="sec-mid-241598">The Lua script is the heart of the library, so I tested it against a real Redis with Testcontainers, including a concurrency test where 500 parallel calls are allowed exactly 100 times.</p>
+<p id="sec-mid-241598">The Lua script is the heart of the library, so I tested it against a real Redis with Testcontainers, including a concurrency test where 500 parallel calls are allowed exactly 100 times. <span style="font-size:13px;">(Related: <a href="doordash-warns-hackers-stole-customer-data-including-delivery-add-254081.html" style="color:#2563eb; font-weight:600;">DoorDash warns hackers stole customer data including de...</a>)</span></p>
 <p>50 concurrent owners, k6, app and Redis on one laptop (i7-8750H, 16 GB):.</p>
-<p>Industry observers note that that's about 2 ms of average overhead, one Redis round trip. Everything ran on one machine, so treat the numbers as relative. <span style="font-size:13px;">(Related: <a href="industry-news-scaling-up-bert-inference-on-cpu-part-1-242539.html" style="color:#2563eb; font-weight:600;">Industry News: Scaling-up BERT Inference on CPU (Part 1...</a>)</span></p>
+<p>Industry observers note that that's about 2 ms of average overhead, one Redis round trip. Everything ran on one machine, so treat the numbers as relative. <span style="font-size:13px;">(Related: <a href="industry-news-quantum-ai-just-got-shockingly-good-at-predicting-c-254108.html" style="color:#2563eb; font-weight:600;">Industry News: Quantum AI just got shockingly good at p...</a>)</span></p>
 <p>Recent findings suggest that it uses a fixed window, so bursts around window edges are possible. A sliding window, eviction in the in-memory limiter and a global filter are open issues, and some are labelled good first problem.</p>
 <p id="sec-end-241598">Install instructions (Maven and Gradle via JitPack) are in the README. Feedback and PRs are welcome.</p>
 <p style="margin-top: 25px;">
@@ -186,16 +186,16 @@
             📰 #241906. Securing FastAPI Applications: JWT Authentication and Rate Limiting with Redis
         </a>
         
-        <a href="simple-considerations-for-simple-people-building-fancy-neural-net-242547.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242547. Simple considerations for simple people building fancy neural networks
+        <a href="building-email-integrations-apis-webhooks-automation-and-delivera-254077.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #254077. Building Email Integrations: APIs, Webhooks, Automation, and Deliverability
         </a>
         
-        <a href="building-a-playlist-generator-with-sentence-transformers-242461.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242461. Building a Playlist Generator with Sentence Transformers
+        <a href="connecticut-online-casinos-set-657-million-record-in-first-month--253855.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253855. Connecticut online casinos set $65.7 million record in first month at 20% tax rate
         </a>
         
-        <a href="tech-report-building-an-ai-webtv-242310.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242310. Tech Report: Building an AI WebTV
+        <a href="building-blocks-for-foundation-model-training-and-inference-on-aw-253770.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253770. Building Blocks for Foundation Model Training and Inference on AWS
         </a>
         
     </div>

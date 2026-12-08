@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Sending on Solana with 0 SOL: how Ghost Gas notes work, and the fine print most posts skip</title>
+    <meta name="description" content="In a recent development, disclosure: I wrote this as an entry to the Ghost Labs Creator Contest ($1,000 USDC pool). I haven't used the Ghost app with real ">
+    <meta name="keywords" content="ghost, wallet, recent, usdc, solana, development, token, chain">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/tech-report-sending-on-solana-with-0-sol-how-ghost-gas-notes-work-253271.html">
+    
+    <meta property="og:title" content="Tech Report: Sending on Solana with 0 SOL: how Ghost Gas notes work, and the fine print most posts skip">
+    <meta property="og:description" content="In a recent development, disclosure: I wrote this as an entry to the Ghost Labs Creator Contest ($1,000 USDC pool). I haven't used the Ghost app with real ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg1ug0s6psvac7qq3yso1.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/tech-report-sending-on-solana-with-0-sol-how-ghost-gas-notes-work-253271.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Sending on Solana with 0 SOL: how Ghost Gas notes work, and the fine print most posts skip">
+    <meta name="twitter:description" content="In a recent development, disclosure: I wrote this as an entry to the Ghost Labs Creator Contest ($1,000 USDC pool). I haven't used the Ghost app with real ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg1ug0s6psvac7qq3yso1.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Sending on Solana with 0 SOL: how Ghost Gas notes work, and the fine print most posts skip", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg1ug0s6psvac7qq3yso1.png"], "datePublished": "2026-12-08T01:54:16", "dateModified": "2026-12-08T01:59:24.219380", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-sending-on-solana-with-0-sol-how-ghost-gas-notes-work-253271.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Tech Report: Sending on Solana with 0 SOL: how Ghost Gas notes work, and the fin?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Tech Report: Sending on Solana with 0 SOL: how Ghost Gas not' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Sending on Solana with 0 SOL: how Ghost Gas notes work, and the fine print most posts skip</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 5 min read (959 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, disclosure: I wrote this as an entry to the Ghost Labs Creator Contest ($1,000 USDC pool).</li><li style='margin-bottom:6px;'>It has been revealed that every Solana user has hit this at least once: a wallet full of USDC that won't send anything, because there's no SOL in it for the fee.</li><li style='margin-bottom:6px;'>In a recent development, ghost Labs is an early-stage Solana project built around exactly that annoyance.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-253271"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-253271"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-253271"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Tech Report: Sending on Solana with 0 SOL: how Ghost Gas notes work, and the fine print most posts skip" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg1ug0s6psvac7qq3yso1.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-253271">In a recent development, disclosure: I wrote this as an entry to the Ghost Labs Creator Contest ($1,000 USDC pool). I haven't used the Ghost app with real funds. Everything below comes from reading Ghost's litepaper, docs, blog and open-source repo, plus a read-only check of the token on-chain. My opinions are my own.</p>
+<p>It has been revealed that every Solana user has hit this at least once: a wallet full of USDC that won't send anything, because there's no SOL in it for the fee. The fix is always the same. You send a bit of SOL from your main wallet, and that small top-up becomes a permanent public link between the two wallets.</p>
+<p>In a recent development, ghost Labs is an early-stage Solana project built around exactly that annoyance. I spent some time in its litepaper, docs and GitHub repo to see what it actually does, and I found a few details you won't see in most promotional threads, including one inconsistency in its own fee documentation. <span style="font-size:13px;">(Related: <a href="your-um-and-pauses-could-reveal-early-dementia-risk-254102.html" style="color:#2563eb; font-weight:600;">Your “um” and pauses could reveal early dementia risk...</a>)</span></p>
+<p>Ghost's docs describe it with two wallets. X1 is your main wallet, which holds the money. X2 is the second wallet you actually want to send from, but it has tokens and zero SOL. To make X2 work, X1 sends it SOL. From then on, anyone looking at a block explorer can see that X1 funded X2. <span style="font-size:13px;">(Related: <a href="ai-swarms-could-hijack-democracy-without-anyone-noticing-254105.html" style="color:#2563eb; font-weight:600;">AI swarms could hijack democracy without anyone noticin...</a>)</span></p>
+<p>Most privacy tools work on hiding the transfer itself. Ghost's argument, from its "Building Ghost" post, is that hiding a transfer doesn't help if the wallet had to be funded in public first.</p>
+<p>Instead of sending SOL to X2, X1 deposits USDC with Ghost and gets back a gas note. The note is a text string that starts with ghost-gas:v1:…. It's prepaid credit for network fees.</p>
+<p>Then X2 uses the note to send tokens:.</p>
+<p>It has been revealed that the result is that the tokens go straight from X2 to the recipient. Ghost never holds them. X2 never receives SOL from X1, so that visible SOL link never exists.</p>
+<p>This is the part I haven't seen anyone mention.</p>
+<p>The flat fee and the cost-plus fee are not the same pricing model. They also haven't announced which one the app uses today. It's a small thing, but if you're integrating Ghost, ask them to confirm.</p>
+<p>In a recent development, there's also a real edge case in the cost-plus model: creating a new token account for the recipient. On Solana that costs roughly 0.002 SOL in rent, far more than a 5,000-lamport signature fee. The litepaper itself puts the relayer's cost for a standard send at about $0.001 at a SOL price of $200. Ghost lists "rent-aware pricing" as unfinished work in "Our first week on mainnet".</p>
+<p>In a recent development, ghost Shield is separate. It's a private USDC pool with one fixed amount, 1 USDC. You deposit exactly 1 USDC with a commitment. Later you prove, with a Groth16 zero-knowledge proof generated in your browser, that you own some deposit, without revealing which one. You then withdraw 0.99 USDC to a fresh address. The 1% fee is enforced on-chain.</p>
+<p id="sec-mid-253271">According to recent reports, the pool holds at most 1,024 deposits (a Merkle tree of depth 10). So the biggest anonymity set you can get is 1,024. Amounts are fixed on purpose, because odd amounts act like fingerprints.</p>
+<p>On-chain, the pool program (69gepJRrDXGgaKExaUHWmDjtLe4LHxTrNiGVzBGoTczR) enforces exact deposits, unique commitments, single-use nullifiers, and a fee cap of 10%.</p>
+<p>Industry observers note that to Ghost's credit, their own pages are blunt about this. From "Is Ghost Labs safe?":.</p>
+<p>On-chain verification with alt_bn128, a multi-party setup and an audit are all on the roadmap, "intends, not promises," as they put it.</p>
+<p>According to recent reports, my read: for Gas, the risk is mostly about the credit you prepaid. Your tokens move only with your signature. For Shield, the risk is the pool itself, so treat any deposit there as money you could lose until proof verification moves on-chain and an audit happens.</p>
+<p>In a recent development, ghost wrote its own comparison with Kora, the Solana Foundation's fee-relayer infrastructure. The difference is simple. With Kora, the wallet that signs usually pays the fee in a token inside the same transaction. That's simple and atomic, but the paying wallet and the signing wallet are the same one. Ghost separates them, and that's the privacy point.</p>
+<p>Sources indicate that on the privacy side, Ghost's comparison post notes that Privacy Cash is more established, with arbitrary amounts, several assets and, per its own docs, 14 audits on Solana. Ghost is newer and USDC-only.</p>
+<p>In a recent development, ghost started as a privacy suite at BNB Hack Bengaluru (27 Feb 2026), where it took 2nd place, and was later rebuilt for USDC on Solana. The team page lists co-founders Arnab Bhowmik and Amaan Sayyad, plus core developers and advisors from BNB Chain (Lucas Liao and Vlad). The code is MIT-licensed on GitHub.</p>
+<p>Then there's the token, $GHOSTLHQ, launched on pump.fun on 5 Dec 2026. Here's what I checked myself (read-only, 8 Dec 2026, around 01:30 WIB):.</p>
+<p>According to recent reports, the idea behind Ghost Gas is genuinely useful and easy to explain. Separating the wallet that pays from the wallet that sends solves a real leak, and the narrow instruction allowlist is a sensible design choice. The team's willingness to publish its own weak spots, like the trusted relayer and the missing audit, is a good sign.</p>
+<p>But this is an early mainnet pilot. There's no audit, the relayer is trusted for proofs and credit, the fee documentation contradicts itself, and the token is very small and fresh. I'd follow the progress. I wouldn't put meaningful funds into Shield yet.</p>
+<p id="sec-end-253271">Ghost Labs on X: @ghostlabshq · #GhostLabs
+Token CA: iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/zidanpratama_kin/sending-on-solana-with-0-sol-how-ghost-gas-notes-work-and-the-fine-print-most-posts-skip-4eon" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="beyond-lora-can-you-beat-the-most-popular-fine-tuning-technique-253735.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253735. Beyond LoRA: Can you beat the most popular fine-tuning technique?
+        </a>
+        
+        <a href="tech-workers-say-ai-means-more-work-more-stress-253564.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253564. Tech workers say AI means more work, more stress
+        </a>
+        
+        <a href="tech-report-the-definitive-fine-tuning-guide-for-3d-generation-mo-253441.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253441. Tech Report: The Definitive Fine-Tuning Guide for 3D Generation Models
+        </a>
+        
+        <a href="tech-report-most-frequently-asked-questions-about-affiliate-marke-253295.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253295. Tech Report: Most Frequently Asked Questions About Affiliate Marketing
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

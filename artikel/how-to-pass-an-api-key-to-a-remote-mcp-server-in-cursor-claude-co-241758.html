@@ -152,13 +152,13 @@
 <p id="sec-start-241758">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
 <p>Recent findings suggest that weekly. Free. One click to leave.</p>
 <p>7 Day Free Trial. Cancel Anytime.</p>
-<p>It has been revealed that A remote MCP server that needs an API key almost always expects it in an HTTP header, usually Authorization: Bearer . Every client lets you set that header, but each one uses its own config file and its own syntax for reading the key from an environment variable. Get the syntax slightly wrong and the client sends an empty or literal value, the server answers 401, and the client only tells you the connection failed. <span style="font-size:13px;">(Related: <a href="fine-tuning-clip-with-remote-sensing-satellite-images-and-caption-242527.html" style="color:#2563eb; font-weight:600;">Fine tuning CLIP with Remote Sensing (Satellite) images...</a>)</span></p>
+<p>It has been revealed that A remote MCP server that needs an API key almost always expects it in an HTTP header, usually Authorization: Bearer . Every client lets you set that header, but each one uses its own config file and its own syntax for reading the key from an environment variable. Get the syntax slightly wrong and the client sends an empty or literal value, the server answers 401, and the client only tells you the connection failed. <span style="font-size:13px;">(Related: <a href="this-ai-knew-the-answers-but-didnt-understand-the-questions-254104.html" style="color:#2563eb; font-weight:600;">This AI knew the answers but didn’t understand the ques...</a>)</span></p>
 <p>The rest of this guide walks through each client, the mistakes that produce a 401, and what to do with the key once it works.</p>
 <p>Sources indicate that the examples connect to a placeholder Streamable HTTP server at https://mcp.example.com/mcp that authenticates with a bearer key, which is how most hosted MCP servers work. Swap in your own server's URL and header name if it differs. Some servers use X-API-Key instead of Authorization; the client syntax stays the same.</p>
-<p>It has been revealed that when a client fails to connect, you can't tell whether the key is wrong or the client never sent it. Take the client out of the picture first. Export the key in your shell and send an initialize request with curl:.</p>
+<p>It has been revealed that when a client fails to connect, you can't tell whether the key is wrong or the client never sent it. Take the client out of the picture first. Export the key in your shell and send an initialize request with curl:. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-254086.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
 <p>A JSON-RPC result with the server's name and capabilities means the key works. Two kinds of error are worth recognizing, because you'll see the same causes in every client:.</p>
 <p>Servers word their errors differently, but most distinguish "no credentials" from "bad credentials" in the same way.</p>
-<p>According to recent reports, cursor reads MCP servers from ~/.cursor/mcp.json for every project and from .cursor/mcp.json for the current one. A remote server needs url and headers:. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-242546.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
+<p>According to recent reports, cursor reads MCP servers from ~/.cursor/mcp.json for every project and from .cursor/mcp.json for the current one. A remote server needs url and headers:.</p>
 <p>Cursor resolves ${env:NAME} in command, args, env, url and headers, so the file contains a reference rather than the key and is safe to commit to a project.</p>
 <p>Three mistakes cause most Cursor failures:.</p>
 <p>Claude Code gives you three ways to attach the header, and the right one depends on whether the config is shared.</p>
@@ -207,20 +207,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-building-an-mcp-server-for-seo-data-query-googlebot-l-230634.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #230634. Tech Report: Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client
+        <a href="building-an-mcp-server-for-seo-data-query-googlebot-logs-from-cla-253695.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253695. Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client
         </a>
         
-        <a href="how-to-build-an-mcp-server-with-gradio-241985.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241985. How to Build an MCP Server with Gradio
+        <a href="tiny-agents-an-mcp-powered-agent-in-50-lines-of-code-253822.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253822. Tiny Agents: an MCP-powered agent in 50 lines of code
         </a>
         
-        <a href="industry-news-tiny-agents-in-python-a-mcp-powered-agent-in-70-lin-241971.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241971. Industry News: Tiny Agents in Python: a MCP-powered agent in ~70 lines of code
+        <a href="how-to-use-docker-sandboxes-with-zed-and-claude-code-253647.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253647. How to use Docker Sandboxes with Zed and Claude Code
         </a>
         
-        <a href="building-the-hugging-face-mcp-server-241938.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241938. Building the Hugging Face MCP Server
+        <a href="industry-news-claude-code-access-raised-project-starts-without-cl-253422.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #253422. Industry News: Claude Code Access Raised Project Starts Without Clear Paper Gains
         </a>
         
     </div>

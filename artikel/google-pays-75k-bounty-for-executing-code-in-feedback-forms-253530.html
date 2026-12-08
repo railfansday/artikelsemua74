@@ -150,16 +150,16 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-253530">Better to cough up a hefty bounty than deal with the fallout from an exploited flaw.</p>
-<p>A security researcher has earned a $75,000 reward from Google after discovering that its web form service interpreted user input as template code, ultimately enabling remote code execution.</p>
+<p>A security researcher has earned a $75,000 reward from Google after discovering that its web form service interpreted user input as template code, ultimately enabling remote code execution. <span style="font-size:13px;">(Related: <a href="my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-265805.html" style="color:#2563eb; font-weight:600;">My Journey to a serverless transformers pipeline on Goo...</a>)</span></p>
 <p>The Chocolate Factory's mistake, known as server-side template injection, allowed the researcher to exploit other weaknesses in the application.</p>
-<p>Austrian security researcher Simon Koeck explained in a post on Monday how he stumbled upon the bug, which could potentially have given him access to internal Google services. <span style="font-size:13px;">(Related: <a href="ai-swarms-could-hijack-democracy-without-anyone-noticing-254105.html" style="color:#2563eb; font-weight:600;">AI swarms could hijack democracy without anyone noticin...</a>)</span></p>
-<p>Recent findings suggest that koeck's investigation began when he spotted a form submission URL in the content security policy for the YouTube blog. The URL pointed to a separate App Engine application running Google's Formbox service, which turned out to be vulnerable to template injection. <span style="font-size:13px;">(Related: <a href="latest-update-worlds-first-superconducting-quantum-heat-engine-co-254069.html" style="color:#2563eb; font-weight:600;">Latest Update: World’s first superconducting quantum he...</a>)</span></p>
+<p>Austrian security researcher Simon Koeck explained in a post on Monday how he stumbled upon the bug, which could potentially have given him access to internal Google services.</p>
+<p>Recent findings suggest that koeck's investigation began when he spotted a form submission URL in the content security policy for the YouTube blog. The URL pointed to a separate App Engine application running Google's Formbox service, which turned out to be vulnerable to template injection.</p>
 <p>Recent findings suggest that discovering the vulnerability took some trying, as the form's error page correctly escaped HTML special characters. However, Koeck found that the page still evaluated Django template expressions supplied by consumers, and discovered another weakness that allowed him to proceed.</p>
 <p id="sec-mid-253530">“The form's error page treated submitted answers as Django template code instead of plain text,” Koeck explained in an email to The Register. “Formbox also ran stored form definitions through Python's eval, which turned database write access into code execution.”.</p>
 <p>A one-two punch, there: Not only was he able to get errors to turn into Django templates, but he was also able to sneak commands into Python's eval() function.</p>
 <p>Sources indicate that to see how well his discovery worked, Koeck built a script to snag an access token, which he was able to do. With the token, he further found credentials for a Google service account that had privileged access to a number of Formbox-linked services.</p>
 <p>That wasn’t all, though. As Koeck points out, Google’s Formbox deployment is a first-party setup, so all those forms and their associated modules live inside an internal Google source tree. You may be able to see where this is going.</p>
-<p>In a recent development, “Internal Google App Engine deployments like this often have access to Stubby, Google’s internal remote procedure call system,” Koeck explained. In other words, code that runs in Formbox could directly call any number of internal Google services well beyond what the account’s actual permissions allow.</p>
+<p>In a recent development, “Internal Google App Engine deployments like this often have access to Stubby, Google’s internal remote procedure call system,” Koeck explained. In other words, code that runs in Formbox could directly call any number of internal Google services well beyond what the account’s actual permissions allow. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-265815.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
 <p>Koeck said he decided not to go any further once he made this discovery, as nothing further was needed to prove the bug he had found.</p>
 <p id="sec-end-253530">Koeck admitted to The Register that he did have some AI assistance with some of the work, but told us the exploit chain and all the steps involved in working it out were all him. Google fixed the bug in late November and, as mentioned above, paid him $75,000 for his discovery.</p>
 <p style="margin-top: 25px;">
@@ -185,20 +185,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="codegemma-an-official-google-release-for-code-llms-242194.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #242194. CodeGemma - an official Google release for code LLMs
+        <a href="codegemma-an-official-google-release-for-code-llms-265455.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265455. CodeGemma - an official Google release for code LLMs
         </a>
         
-        <a href="this-magnetic-wallet-for-google-pixel-has-android-find-hub-built--253965.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253965. This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]
+        <a href="my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-265805.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265805. My Journey to a serverless transformers pipeline on Google Cloud
         </a>
         
-        <a href="tech-report-whats-newly-introduced-in-androids-november-2026-goog-253959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253959. Tech Report: What’s newly introduced in Android’s November 2026 Google System Updates [U]
+        <a href="the-age-of-machine-learning-as-code-has-arrived-265787.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265787. The Age of Machine Learning As Code Has Arrived
         </a>
         
-        <a href="fixed-google-authenticator-update-crashes-on-ios-while-upcoming-t-253958.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253958. [Fixed] Google Authenticator update crashes on iOS, while upcoming Translate icon rolls out
+        <a href="illustrating-reinforcement-learning-from-human-feedback-rlhf-265666.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265666. Illustrating Reinforcement Learning from Human Feedback (RLHF)
         </a>
         
     </div>

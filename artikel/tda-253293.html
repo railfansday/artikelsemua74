@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-253293">How to publish a Rust program to the AUR: the PKGBUILD, the .SRCINFO and the packaging checks that a five-line hello world still needs.</p>
-<p>Yeah it's literally just a Rust program that prints "TheDarkArtist" to the console, plus a link to this website. That's the whole program. In March 2024 I used it to learn how to publish a Rust program to the AUR, the Arch User Repository. Five lines of Rust, and a surprising amount of paperwork wrapped around them. <span style="font-size:13px;">(Related: <a href="spotify-confirms-your-wrapped-audio-twin-is-a-real-person-and-exp-254098.html" style="color:#2563eb; font-weight:600;">Spotify confirms your Wrapped Audio Twin is a real pers...</a>)</span></p>
+<p>Yeah it's literally just a Rust program that prints "TheDarkArtist" to the console, plus a link to this website. That's the whole program. In March 2024 I used it to learn how to publish a Rust program to the AUR, the Arch User Repository. Five lines of Rust, and a surprising amount of paperwork wrapped around them.</p>
 <p>The point was getting something into the AUR.</p>
-<p>The AUR is where Arch Linux users share packages, and I wanted to understand the entire pipeline: writing a PKGBUILD, submitting it, making it installable via yay. The finish line was one command. <span style="font-size:13px;">(Related: <a href="this-ai-knew-the-answers-but-didnt-understand-the-questions-254104.html" style="color:#2563eb; font-weight:600;">This AI knew the answers but didn’t understand the ques...</a>)</span></p>
-<p>Doing that with something this small strips the problem down to the packaging itself, which is exactly the thing I wanted to see. A hello world teaches you a language. A hello world in a package repository teaches you how software reaches other people, and that is a different skill.</p>
+<p>The AUR is where Arch Linux users share packages, and I wanted to understand the entire pipeline: writing a PKGBUILD, submitting it, making it installable via yay. The finish line was one command. <span style="font-size:13px;">(Related: <a href="my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-265805.html" style="color:#2563eb; font-weight:600;">My Journey to a serverless transformers pipeline on Goo...</a>)</span></p>
+<p>Doing that with something this small strips the problem down to the packaging itself, which is exactly the thing I wanted to see. A hello world teaches you a language. A hello world in a package repository teaches you how software reaches other people, and that is a different skill. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
 <p>Less than you'd fear, more than you'd guess. A PKGBUILD is a shell script with a fixed shape: metadata at the top, a source to download, and functions that say how to build the thing and where to put the result.</p>
 <p>build() compiles. package() copies the finished binary into a staging directory that mirrors the real filesystem, so makepkg can wrap it into an archive and pacman can later unpack it into /usr/bin. The Rust side is a Cargo.toml with an empty dependency list and a main.rs with two println! calls.</p>
 <p>Industry observers note that twenty-odd lines of packaging around five lines of code. Bureaucracy, as ever, undefeated. But that ratio is the whole lesson: in a small project, the code is the cheap part.</p>
@@ -194,20 +194,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-quantum-ai-just-got-shockingly-good-at-predicting-c-254108.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254108. Industry News: Quantum AI just got shockingly good at predicting chaos
+        <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265821. How to train a new language model from scratch using Transformers and Tokenizers
         </a>
         
-        <a href="think-ai-knows-what-its-doing-scientists-say-think-again-254107.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254107. Think AI "knows" what it’s doing? Scientists say think again
+        <a href="how-to-generate-text-using-different-decoding-methods-for-languag-265820.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265820. How to generate text: using different decoding methods for language generation with Transformers
         </a>
         
-        <a href="artificial-neurons-successfully-communicate-with-living-brain-cel-254106.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254106. Artificial neurons successfully communicate with living brain cells
+        <a href="the-reformer-pushing-the-limits-of-language-modeling-265819.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265819. The Reformer - Pushing the limits of language modeling
         </a>
         
-        <a href="ai-swarms-could-hijack-democracy-without-anyone-noticing-254105.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254105. AI swarms could hijack democracy without anyone noticing
+        <a href="block-sparse-matrices-for-smaller-and-faster-language-models-265818.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265818. Block Sparse Matrices for Smaller and Faster Language Models
         </a>
         
     </div>

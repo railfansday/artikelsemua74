@@ -150,13 +150,13 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-253250">When you run a programmatic content site backed by PostgreSQL, your biggest threats rarely come from users. They come from bots exhausting your connection pool, search engines choking on your own sitemap, and SEO spammers gaming your community submission form.</p>
-<p>Over the past two weeks on Noted It Here (where we index 8,000+ recurring problems and 114,000+ community-verified workarounds), we hit all three at once.</p>
-<p>Here is what broke, the exact production numbers, and the TypeScript/SQL fixes that stabilized everything. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-254086.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
-<p>We noticed intermittent HTTP 500s during cold-cache SSR renders—even though our VPS CPU was sitting at 10%. <span style="font-size:13px;">(Related: <a href="tech-report-us-senators-grill-jensen-huang-on-chip-smuggling-duri-254071.html" style="color:#2563eb; font-weight:600;">Tech Report: US senators grill Jensen Huang on chip smu...</a>)</span></p>
+<p>Over the past two weeks on Noted It Here (where we index 8,000+ recurring problems and 114,000+ community-verified workarounds), we hit all three at once. <span style="font-size:13px;">(Related: <a href="industry-news-course-launch-community-event-265784.html" style="color:#2563eb; font-weight:600;">Industry News: Course Launch Community Event...</a>)</span></p>
+<p>Here is what broke, the exact production numbers, and the TypeScript/SQL fixes that stabilized everything.</p>
+<p>We noticed intermittent HTTP 500s during cold-cache SSR renders—even though our VPS CPU was sitting at 10%.</p>
 <p>In a recent development, the culprit was pg.Pool in web/lib/db.ts. A single problem detail page fires multiple parallel read queries on a cold cache (problem metadata, workarounds, community contributions, related pgvector neighbors, and venue counts). When OAI-SearchBot, ExaSearchBot, and Googlebot hit uncached routes simultaneously, a max: 5 read pool queued up and threw:.</p>
 <p>Even worse, if your read and write endpoints share the same pool, a burst of POST reactions or form submissions can starve page rendering completely.</p>
 <p>Our fix was splitting read and write pools and sizing the read pool for cold-cache concurrency (max: 20 read, max: 2 write against Postgres max_connections = 100):.</p>
-<p>Result: 0 HTTP 500s across 4+ consecutive days of production logs, even with 75%+ of our 25,000+ sampled requests coming from AI and search crawlers.</p>
+<p>Result: 0 HTTP 500s across 4+ consecutive days of production logs, even with 75%+ of our 25,000+ sampled requests coming from AI and search crawlers. <span style="font-size:13px;">(Related: <a href="hyperparameter-search-with-transformers-and-ray-tune-265816.html" style="color:#2563eb; font-weight:600;">Hyperparameter Search with Transformers and Ray Tune...</a>)</span></p>
 <p>According to recent reports, fixing 500s wasn't enough. When we audited Google Search Console (GSC), we saw a classic programmatic SEO contraction:.</p>
 <p>When a site with modest domain authority hands Googlebot 12,655 URLs in sitemap.xml—including thousands of thin topic tags with only 2–5 problems and early-stage problem pages—Googlebot burns its crawl budget on low-signal pages and stops indexing the rest.</p>
 <p id="sec-mid-253250">Instead of begging Googlebot to crawl everything, we concentrated sitemap.xml down to our top 16% highest-consensus URLs:.</p>
@@ -193,20 +193,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-baldurs-gate-3-boss-states-well-do-our-utter-best-t-247661.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #247661. Industry News: Baldur's Gate 3 boss states "we'll do our utter best" to make Larian's next RPG Divinity "something special"
+        <a href="our-first-look-at-diablo-4s-warlock-and-the-games-next-season-arr-259120.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #259120. Our first look at Diablo 4's Warlock and the game's next season arrive in today's livestream - watch it here
         </a>
         
-        <a href="our-first-look-at-diablo-4s-warlock-and-the-games-next-season-arr-247591.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #247591. Our first look at Diablo 4's Warlock and the game's next season arrive in today's livestream - watch it here
+        <a href="introducing-snowball-fight-our-first-ml-agents-environment-265779.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265779. Introducing Snowball Fight ☃️, our first ML-Agents environment
         </a>
         
-        <a href="tiny-nanolaser-could-cut-computer-energy-use-in-half-254040.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254040. Tiny nanolaser could cut computer energy use in half
+        <a href="tech-report-introducing-our-latest-pricing-265680.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265680. Tech Report: Introducing our latest pricing
         </a>
         
-        <a href="18-ways-leaders-turn-year-end-reflection-into-a-better-next-year-253926.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253926. 18 ways leaders turn year-end reflection into a better next year
+        <a href="hugging-face-and-ibm-partner-on-watsonxai-the-next-generation-ent-265602.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265602. Hugging Face and IBM partner on watsonx.ai, the next-generation enterprise studio for AI builders
         </a>
         
     </div>

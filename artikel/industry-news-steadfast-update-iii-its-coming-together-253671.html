@@ -165,7 +165,7 @@ included, in order to facilitate working with ASTs.</li></ul>
 which presented the Steadfast.rewrite tool and how it can be used for
 rewriting Ruby ASTs, further progress has been made, including an implementation
 of quote/unquote, an API for generating code by writing, well, code. Following
-is a discussion of my work on Steadfast in the last two weeks. <span style="font-size:13px;">(Related: <a href="doordash-warns-hackers-stole-customer-data-including-delivery-add-254081.html" style="color:#2563eb; font-weight:600;">DoorDash warns hackers stole customer data including de...</a>)</span></p>
+is a discussion of my work on Steadfast in the last two weeks.</p>
 <p>Industry observers note that when I started working on Steadfast, sketching use cases and trying to imagine
 how it will be used, it became obvious to me that some utilities will need to be
 included, in order to facilitate working with ASTs. In previous updates I
@@ -174,7 +174,7 @@ and returns its AST. We can then manipulate the AST by rewriting it, or even
 synthesizing a new method or proc around some part of the original AST. But
 we’ll also need some tool that allows us to actually run the code represented by
 the rewritten AST. This is what Steadfast.eval_ast does. It takes an AST,
-converts it to source code, and evaluates the code:. <span style="font-size:13px;">(Related: <a href="industry-news-quantum-ai-just-got-shockingly-good-at-predicting-c-254108.html" style="color:#2563eb; font-weight:600;">Industry News: Quantum AI just got shockingly good at p...</a>)</span></p>
+converts it to source code, and evaluates the code:. <span style="font-size:13px;">(Related: <a href="industry-news-how-we-sped-up-transformer-inference-100x-for-api-c-265813.html" style="color:#2563eb; font-weight:600;">Industry News: How we sped up transformer inference 100...</a>)</span></p>
 <p>So, eval_ast can be regarded as a wrapper around eval. But actually, it has
 a few more tricks up its sleeve. For example, you can pass a receiver: option
 in order to perform an instance_eval:.</p>
@@ -185,7 +185,7 @@ expression.</p>
 <p>Sources indicate that another capability of eval_ast is source mapping. When executing modified
 ASTs, any exception raised within the generated code may include incorrect or
 non-sensical backtrace entries. Here’s a simple example, where we raise an
-exception in a bit of synthesized code:.</p>
+exception in a bit of synthesized code:. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-265808.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p>The backtrace will look something like this:.</p>
 <p>Because the expression that raises the exception is synthesized (converted to
 AST, then to source code, then evaled), and because rewritten ASTs can contain
@@ -327,20 +327,20 @@ Steadfast requires Ruby 4.1, which is due to be released on Christmas day!).</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-battlefield-labs-is-coming-back-for-a-short-session-247997.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #247997. Industry News: Battlefield Labs is coming back for a short session to test out next week's Battlefield 6 upgrade, and you can expect more tests in the future, too
+        <a href="industry-news-buttons-are-back-subscriptions-are-out-car-trends-c-262793.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #262793. Industry News: Buttons Are Back, Subscriptions Are Out: Car Trends Coming and Going in 2027
         </a>
         
-        <a href="industry-news-these-15-latest-features-are-coming-to-ios-273-246534.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #246534. Industry News: These 15 Latest Features Are Coming to iOS 27.3
+        <a href="industry-news-sonic-the-hedgehog-4-official-clip-released-full-tr-258879.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #258879. Industry News: Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow
         </a>
         
-        <a href="industry-news-cristiano-ronaldos-final-career-dream-could-father--245023.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #245023. Industry News: Cristiano Ronaldo's final career dream: Could father and son play together before the end of the season?
+        <a href="industry-news-the-same-physics-that-holds-matter-together-could-b-254684.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #254684. Industry News: The same physics that holds matter together could be driving the universe apart
         </a>
         
-        <a href="industry-news-rio-ngumoha-dazzles-on-coming-of-age-night-in-europ-244432.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #244432. Industry News: Rio Ngumoha dazzles on coming-of-age night in Europe
+        <a href="industry-news-how-we-sped-up-transformer-inference-100x-for-api-c-265813.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265813. Industry News: How we sped up transformer inference 100x for 🤗 API customers
         </a>
         
     </div>

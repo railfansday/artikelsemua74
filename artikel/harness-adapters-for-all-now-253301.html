@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-253301">Recent findings suggest that the community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to train an adapter for your own model and harness.</p>
-<p>According to recent reports, harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently. When an open-weight model has had little practice with your harness, it can spend more time figuring out how to use its tools by trial and error. <span style="font-size:13px;">(Related: <a href="what-is-the-best-ui-design-tool-8-tools-compared-by-the-job-they--254090.html" style="color:#2563eb; font-weight:600;">What Is the Best UI design Tool? 8 Tools Compared by th...</a>)</span></p>
-<p>Industry observers note that for example, on Terminal-Bench 2.1, the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at least one of three attempts, compared with 56.2% for the base model. Both used Pi at high reasoning effort with a one-hour limit per attempt. <span style="font-size:13px;">(Related: <a href="industry-news-quantum-ai-just-got-shockingly-good-at-predicting-c-254108.html" style="color:#2563eb; font-weight:600;">Industry News: Quantum AI just got shockingly good at p...</a>)</span></p>
+<p>According to recent reports, harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently. When an open-weight model has had little practice with your harness, it can spend more time figuring out how to use its tools by trial and error. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
+<p>Industry observers note that for example, on Terminal-Bench 2.1, the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at least one of three attempts, compared with 56.2% for the base model. Both used Pi at high reasoning effort with a one-hour limit per attempt. <span style="font-size:13px;">(Related: <a href="breaking-leveraging-pre-trained-language-model-checkpoints-for-en-265814.html" style="color:#2563eb; font-weight:600;">Breaking: Leveraging Pre-trained Language Model Checkpo...</a>)</span></p>
 <p>In a recent development, the training recipes are available to try. Community members are already building their own, including Hermes Agent adapters and 3D coding models, and you can browse ~200 published runs under the harness-adapter tag on the Hub.</p>
 <p>To see where to start, it helps to look at what the adapter learns during training.</p>
 <p>It’s common to try the same model in Pi and Codex CLI and get different results. Each harness gives the model different prompts, tools, and ways to work through the task. In our harness adapter experiments, we kept the harness loop in place and trained a small set of extra weights, called a LoRA, while keeping the base weights frozen. At inference, you can load the adapter alongside the base model and use the harness it trained in. You can also merge the weights and serve a single model to simplify deployment.</p>
@@ -258,20 +258,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="aawireless-new-android-auto-carplay-adapters-are-tiny-now-availab-265005.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265005. AAWireless’ new Android Auto & CarPlay adapters are tiny, now available for $69.99
+        </a>
+        
         <a href="introducing-harness-adapters-adapt-your-favorite-model-to-your-ha-253398.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #253398. Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
         </a>
         
-        <a href="ex-nasa-worker-stole-40k-space-wheel-to-sell-on-facebook-and-now--254094.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254094. Ex-NASA worker stole $40k space wheel to sell on Facebook and now faces years in prison
+        <a href="efficient-controllable-generation-for-sdxl-with-t2i-adapters-265545.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265545. Efficient Controllable Generation for SDXL with T2I-Adapters
         </a>
         
-        <a href="quantum-mechanics-once-baffled-scientists-now-its-changing-the-wo-254084.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254084. Quantum mechanics once baffled scientists. Now it's changing the world
-        </a>
-        
-        <a href="tech-report-save-412-on-an-1080p-gaming-pc-with-a-rtx-5060-and-32-253966.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253966. Tech Report: Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187
+        <a href="latest-update-azure-cobalt-200-vms-now-available-proven-on-real-w-265371.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265371. Latest Update: Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era
         </a>
         
     </div>

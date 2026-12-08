@@ -159,16 +159,16 @@ and deserialization were many times slower in production than in any benchmark I
 could run locally, and it was jeopardizing the entire project,1
 but it turned out that the serialization library was only a minor part of the
 problem. Once we figured out that we were seeing symptoms of contention for the
-global allocator, one of the most impactful fixes ended up being very simple. <span style="font-size:13px;">(Related: <a href="ai-swarms-could-hijack-democracy-without-anyone-noticing-254105.html" style="color:#2563eb; font-weight:600;">AI swarms could hijack democracy without anyone noticin...</a>)</span></p>
+global allocator, one of the most impactful fixes ended up being very simple. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-265808.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p>With a two-line change to replace the system allocator (glibc's malloc, since
 we run on Linux) with tikv-jemallocator, we were able to
 cut serialization and deserialization time by more than half at the median and
-by about 40% at p99.</p>
+by about 40% at p99. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-265815.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
 <p>Hourly server-side latency percentiles for the identity operation, which is almost entirely serialization and deserialization. Switching the global allocator to jemalloc cut latency by more than half at the median and by about 40% at p99, and it stayed there.</p>
 <p>If you have a concurrent Rust application and allocator frames are noticeable in
 your flame graph, one of the first steps you should consider is changing the
 global allocator. Though it was not the only fix we
-needed, it was a simple change with a high payoff. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-254086.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
+needed, it was a simple change with a high payoff.</p>
 <p>This problem is not caused by Tokio, nor is it unique to Tokio. It can happen
 whenever many heap allocations are passed or shared between threads, whether
 you use Tokio, Rayon, std::thread, or anything else that runs work on
@@ -379,20 +379,20 @@ many architectures. ↩.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="ahrefs-vs-semrush-which-seo-tool-should-you-use-253340.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253340. Ahrefs vs SEMrush: Which SEO Tool Should You Use?
+        <a href="ask-dr-paola-help-should-i-use-an-allergen-neutralizing-spray-nov-263111.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #263111. Ask Dr. Paola – HELP! Should I Use An Allergen-Neutralizing Spray? (November 2, 2026)
         </a>
         
-        <a href="top-11-ai-marketing-tools-you-should-use-updated-2022-253288.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253288. TOP 11 AI MARKETING TOOLS YOU SHOULD USE (Updated 2022)
+        <a href="7-surfaces-you-should-never-use-ice-melt-on-262840.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #262840. 7 Surfaces You Should Never Use Ice Melt On
         </a>
         
-        <a href="extract-vs-emulsion-vs-paste-what-should-you-use-to-flavor-your-b-253193.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253193. Extract vs. emulsion vs. paste: What should you use to flavor your baking?  : How to choose your vanilla and almond flavorings
+        <a href="tech-report-should-you-use-a-torch-to-melt-snow-off-your-driveway-262800.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #262800. Tech Report: Should You Use a Torch to Melt Snow Off Your Driveway? Here’s the Verdict
         </a>
         
-        <a href="ask-dr-paola-help-should-i-use-an-allergen-neutralizing-spray-nov-251459.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #251459. Ask Dr. Paola – HELP! Should I Use An Allergen-Neutralizing Spray? (November 2, 2026)
+        <a href="industry-news-5-questions-every-school-district-should-ask-about--262059.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #262059. Industry News: 5 questions every school district should ask about AI use
         </a>
         
     </div>

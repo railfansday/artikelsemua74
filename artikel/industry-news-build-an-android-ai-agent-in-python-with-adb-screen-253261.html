@@ -152,11 +152,11 @@ You want a script to do something on an Android phone: flip a setting, walk thro
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-253261">https://dev.to/upcoming
 You want a script to do something on an Android phone: flip a setting, walk through an app's onboarding, check a screen in an app that has no API. The usual options are painful. Hard-coded coordinates break the moment the layout shifts. View-tree tools miss custom views, web views and games. And sending every frame to a major general-purpose vision model is slow and adds up fast.</p>
-<p>In a recent development, this guide builds a small agent loop that avoids all three. ADB is the eyes and hands. A phone-use model decides the next step from the pixels alone. The whole thing is one Python file using only the standard library. <span style="font-size:13px;">(Related: <a href="doordash-warns-hackers-stole-customer-data-including-delivery-add-254081.html" style="color:#2563eb; font-weight:600;">DoorDash warns hackers stole customer data including de...</a>)</span></p>
+<p>In a recent development, this guide builds a small agent loop that avoids all three. ADB is the eyes and hands. A phone-use model decides the next step from the pixels alone. The whole thing is one Python file using only the standard library. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
 <p>By the end you'll have a script that takes a goal like "Turn on dark theme", works through it step by step on a real phone, and stops on its own when it is done or unsure.</p>
-<p>Every step is the same four moves:. <span style="font-size:13px;">(Related: <a href="newly-introduced-programmable-photonic-chip-can-control-how-fast--254075.html" style="color:#2563eb; font-weight:600;">Newly introduced programmable photonic chip can control...</a>)</span></p>
+<p>Every step is the same four moves:.</p>
 <p>A few facts from the API docs that shape the design:.</p>
-<p>/v1/act is built to follow a short numbered blueprint, one action per line. You write it once per task (by hand, or with any LLM you already use), and the model tracks which line it is on from the screenshot. For a repeatable flow, a fixed plan costs nothing extra to "plan".</p>
+<p>/v1/act is built to follow a short numbered blueprint, one action per line. You write it once per task (by hand, or with any LLM you already use), and the model tracks which line it is on from the screenshot. For a repeatable flow, a fixed plan costs nothing extra to "plan". <span style="font-size:13px;">(Related: <a href="breaking-leveraging-pre-trained-language-model-checkpoints-for-en-265814.html" style="color:#2563eb; font-weight:600;">Breaking: Leveraging Pre-trained Language Model Checkpo...</a>)</span></p>
 <p>Two kinds of steps need a little help from you. The model tells you when to open an app (OPEN) or type (TYPE), but your code supplies which app and what text. We'll keep that in two small dictionaries keyed by strategy step.</p>
 <p id="sec-mid-253261">Run it with the phone unlocked:.</p>
 <p>Industry observers note that each line prints the operation, the blueprint step the model matched, its confidence and the server latency, so you can see exactly why it did what it did. On a phone where "Display" sits below the fold, you should see a SWIPE_UP before the tap; the model reads that from the screen, not from your plan.</p>
@@ -188,20 +188,20 @@ You want a script to do something on an Android phone: flip a setting, walk thro
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-tiny-agents-in-python-a-mcp-powered-agent-in-70-lin-241971.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #241971. Industry News: Tiny Agents in Python: a MCP-powered agent in ~70 lines of code
+        <a href="latest-update-tiny-agents-in-python-a-mcp-powered-agent-in-70-lin-265186.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265186. Latest Update: Tiny Agents in Python: a MCP-powered agent in ~70 lines of code
         </a>
         
-        <a href="december-android-drop-tap-to-share-expands-with-google-photos-gma-253909.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253909. December Android Drop: Tap to Share expands (with Google Photos), Gmail comes to Gemini on Auto, more
+        <a href="industry-news-how-to-build-ai-agents-with-python-fastapi-and-ente-265021.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265021. Industry News: How to Build AI Agents With Python, FastAPI, and Enterprise APIs
         </a>
         
-        <a href="what-an-ai-marketing-agent-actually-does-and-how-to-build-a-guard-253890.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253890. What an AI Marketing Agent Actually Does, and How to Build a Guarded One
+        <a href="industry-news-jack-of-all-trades-master-of-some-a-multi-purpose-t-265445.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265445. Industry News: Jack of All Trades, Master of Some, a Multi-Purpose Transformer Agent
         </a>
         
-        <a href="industry-news-youtube-finally-starts-rolling-out-for-android-auto-253854.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253854. Industry News: YouTube finally starts rolling out for Android Auto
+        <a href="industry-news-introducing-the-synthetic-data-generator-build-data-265326.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265326. Industry News: Introducing the Synthetic Data Generator - Build Datasets with Natural Language
         </a>
         
     </div>

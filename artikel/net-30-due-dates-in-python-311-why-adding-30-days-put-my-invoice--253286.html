@@ -150,14 +150,14 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-253286">I rebuilt our little invoicing script last month. Nothing grand, just one Python file that reads a CSV of problem dates and prints a due date for each client. We bill net-30. "Add 30 days," the spec mentioned. So I did.</p>
-<p>The first invoice came back due on a Saturday. My customer's accounts-payable team doesn't work weekends. Neither does mine, apparently, because nobody caught it until the client emailed. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-254086.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
-<p>That email is why this guide exists. Adding days is easy. Getting a business due date right — one a human will actually honor — takes a few more lines and a couple of hard-won decisions. <span style="font-size:13px;">(Related: <a href="scientists-discovered-the-brain-doesnt-make-decisions-the-way-we--254082.html" style="color:#2563eb; font-weight:600;">Scientists discovered the brain doesn't make decisions ...</a>)</span></p>
+<p>The first invoice came back due on a Saturday. My customer's accounts-payable team doesn't work weekends. Neither does mine, apparently, because nobody caught it until the client emailed.</p>
+<p>That email is why this guide exists. Adding days is easy. Getting a business due date right — one a human will actually honor — takes a few more lines and a couple of hard-won decisions.</p>
 <p>Here's the first thing I wrote, in Python 3.11:.</p>
 <p>Thirty days after 11 April is 11 May. The arithmetic is correct. The date is useless. A payment landing on Saturday won't be processed until Monday at the earliest, and a strict contract may ding you for the gap.</p>
 <p>I wanted two things: the true calendar span for the contract wording, and a due date that rolls forward off any weekend.</p>
 <p>According to recent reports, date.weekday() returns 0 for Monday and 6 for Sunday. Anything at 5 or above is a weekend. A small loop handles it:.</p>
-<p>Two different problem dates collapse onto the same Monday. That surprised me at first, then I checked the calendar: 11 May was a Saturday, 12 May a Sunday. Both correctly push to Monday the 13th.</p>
-<p>It has been revealed that this is the version I ship now. It's four lines, has no dependencies, and reads like the business rule it implements. The Python datetime docs spell out the weekday() and timedelta behavior if you want the exact semantics.</p>
+<p>Two different problem dates collapse onto the same Monday. That surprised me at first, then I checked the calendar: 11 May was a Saturday, 12 May a Sunday. Both correctly push to Monday the 13th. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-265820.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
+<p>It has been revealed that this is the version I ship now. It's four lines, has no dependencies, and reads like the business rule it implements. The Python datetime docs spell out the weekday() and timedelta behavior if you want the exact semantics. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-265807.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
 <p>It has been revealed that one caveat: this rolls over Saturdays and Sundays only. It knows nothing about public holidays. More on that in a moment.</p>
 <p>Sometimes the contract says "30 business days" instead of 30 calendar days. That's a different question, and numpy answers it in one call. I tested this on numpy 2.3.5:.</p>
 <p>It has been revealed that those two numbers answer different questions. busday_offset gives the next working day after a Sunday. busday_count reports 8 working days between 1 May and 13 May, and it excludes the end date — the same half-open convention Python's slice math uses.</p>
@@ -197,20 +197,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="how-developers-can-detect-fake-payment-gateways-and-build-secure--254003.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254003. How Developers Can Detect Fake Payment Gateways and Build Secure Checkout Integrations
+        <a href="getting-started-with-sentiment-analysis-using-python-265768.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265768. Getting Started with Sentiment Analysis using Python
         </a>
         
-        <a href="cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-254001.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254001. Cambridge scientists create a $10 chip that could put a medical lab on your wrist
+        <a href="breaking-ai-for-game-development-creating-a-farming-game-in-5-day-265659.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265659. Breaking: AI for Game Development: Creating a Farming Game in 5 Days. Part 2
         </a>
         
-        <a href="what-to-check-before-adding-a-tripo-model-to-a-website-253995.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253995. What to Check Before Adding a Tripo Model to a Website
+        <a href="releasing-outlines-core-010-structured-generation-in-rust-and-pyt-265355.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265355. Releasing Outlines-core 0.1.0: structured generation in Rust and Python
         </a>
         
-        <a href="googles-family-link-is-adding-a-chatbot-to-better-explain-your-ki-253918.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253918. Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits
+        <a href="your-ssl-certificates-can-now-last-200-days-at-most-the-real-risk-265279.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265279. Your SSL certificates can now last 200 days at most: The real risk isn’t renewal
         </a>
         
     </div>

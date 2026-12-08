@@ -154,9 +154,9 @@
 <p>In a recent development, 7 Day Free Trial. Cancel Anytime.</p>
 <p>Picture a keyboard user shopping for leggings. They tab through 40 product tiles, press "See more" twice, and open the 63rd item. It isn't quite right, so they press Back.</p>
 <p>In a recent development, A mouse user lands roughly where they left off. The keyboard user's focus is back at the top of the page, on the skip link or the logo. A screen reader user hears the page title and starts over from the header. To get back to tile 63, they have to tab past the navigation, the filters, and 62 products, and only if the "See more" content is still there.</p>
-<p>Recent findings suggest that this happens on most product listing pages (PLPs), and an automated scanner won't flag it. Every element on the page passes. What's missing is the journey. This post explains why it happens and how to fix it with a small, framework-agnostic pattern. <span style="font-size:13px;">(Related: <a href="spotify-confirms-your-wrapped-audio-twin-is-a-real-person-and-exp-254098.html" style="color:#2563eb; font-weight:600;">Spotify confirms your Wrapped Audio Twin is a real pers...</a>)</span></p>
+<p>Recent findings suggest that this happens on most product listing pages (PLPs), and an automated scanner won't flag it. Every element on the page passes. What's missing is the journey. This post explains why it happens and how to fix it with a small, framework-agnostic pattern. <span style="font-size:13px;">(Related: <a href="my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-265805.html" style="color:#2563eb; font-weight:600;">My Journey to a serverless transformers pipeline on Goo...</a>)</span></p>
 <p>In a recent development, browsers handle Back by restoring scroll position, which is a purely visual cue. Keyboard focus and a screen reader's reading position aren't reliably restored. Which one breaks depends on how the page was built:.</p>
-<p>• Multi-page apps (classic server-rendered PLPs). A Back that misses the back/forward cache (bfcache) reloads the page from scratch. Scroll may come back, but focus starts at the document. A bfcache hit keeps the DOM, but browsers and screen readers still vary in where focus and the virtual cursor land. <span style="font-size:13px;">(Related: <a href="tech-report-a-classic-brain-test-exposed-ais-biggest-weakness-254095.html" style="color:#2563eb; font-weight:600;">Tech Report: A classic brain test exposed AI's biggest ...</a>)</span></p>
+<p>• Multi-page apps (classic server-rendered PLPs). A Back that misses the back/forward cache (bfcache) reloads the page from scratch. Scroll may come back, but focus starts at the document. A bfcache hit keeps the DOM, but browsers and screen readers still vary in where focus and the virtual cursor land. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
 <p>Sources indicate that •  Single-page apps (React, Next.js, Vue). The router re-renders the grid on popstate. The old tile element no longer exists, so the focus that was on it is gone and moves to body.</p>
 <p>Recent findings suggest that •  "See more" and infinite scroll. Tiles loaded by a click exist only in memory. After Back, the page often renders just the first batch, so the tile the user opened isn't in the DOM at all. Scroll restoration fails too, and focus has nowhere to go.</p>
 <p>Recent findings suggest that A sighted mouse user can scan the grid and find their place again. A keyboard or screen reader user can only find it by moving through every element before it.</p>
@@ -289,20 +289,20 @@ next.firstLink?.focus(); // move focus to the first new tile
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-back-to-testing-shiba-inus-shytoshi-kusama-goes-qui-248537.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #248537. Latest Update: Back to Testing? Shiba Inu’s Shytoshi Kusama Goes Quiet After Brief X Return
+        <a href="industry-news-back-to-testing-shiba-inus-shytoshi-kusama-goes-qui-260209.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #260209. Industry News: Back to Testing? Shiba Inu’s Shytoshi Kusama Goes Quiet After Brief X Return
         </a>
         
-        <a href="warriors-steph-curry-to-start-against-pelicans-in-return-from-inj-245932.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #245932. Warriors' Steph Curry to start against Pelicans in return from injury: ‘Superman comes back'
+        <a href="bringing-serverless-gpu-inference-to-hugging-face-users-265460.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265460. Bringing serverless GPU inference to Hugging Face users
         </a>
         
-        <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-254047.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254047. Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
+        <a href="breaking-putting-rl-back-in-rlhf-265417.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265417. Breaking: Putting RL back in RLHF
         </a>
         
-        <a href="carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back--254039.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #254039. Carly Rae Jepsen plays GTA 6 after game sends her 2015 song back up the charts
+        <a href="from-deepspeed-to-fsdp-and-back-again-with-hugging-face-accelerat-265416.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265416. From DeepSpeed to FSDP and Back Again with Hugging Face Accelerate
         </a>
         
     </div>

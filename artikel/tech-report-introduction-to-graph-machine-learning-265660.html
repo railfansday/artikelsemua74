@@ -150,16 +150,16 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-265660">In this blog post, we cover the basics of graph machine learning.</p>
-<p>It has been revealed that we first study what graphs are, why they are used, and how best to represent them. We then cover briefly how people learn on graphs, from pre-neural methods (exploring graph features at the same time) to what are commonly called Graph Neural Networks. Lastly, we peek into the world of Transformers for graphs. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
+<p>It has been revealed that we first study what graphs are, why they are used, and how best to represent them. We then cover briefly how people learn on graphs, from pre-neural methods (exploring graph features at the same time) to what are commonly called Graph Neural Networks. Lastly, we peek into the world of Transformers for graphs. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-277443.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
 <p>In its essence, a graph is a description of items linked by relations.</p>
-<p>It has been revealed that examples of graphs include social networks (Twitter, Mastodon, any citation networks linking papers and authors), molecules, knowledge graphs (such as UML diagrams, encyclopedias, and any website with hyperlinks between its pages), sentences expressed as their syntactic trees, any 3D mesh, and more! It is, therefore, not hyperbolic to say that graphs are everywhere. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-265808.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
+<p>It has been revealed that examples of graphs include social networks (Twitter, Mastodon, any citation networks linking papers and authors), molecules, knowledge graphs (such as UML diagrams, encyclopedias, and any website with hyperlinks between its pages), sentences expressed as their syntactic trees, any 3D mesh, and more! It is, therefore, not hyperbolic to say that graphs are everywhere.</p>
 <p>Recent findings suggest that the items of a graph (or network) are called its nodes (or vertices), and their connections its edges (or links). For example, in a social network, nodes are users and edges their connections; in a molecule, nodes are atoms and edges their molecular bond.</p>
 <p>If you want to use your data, you must first consider its best characterisation (homogeneous/heterogeneous, directed/undirected, and so on).</p>
 <p>Let's look at a panel of possible tasks we can do on graphs.</p>
 <p>At the graph level, the main tasks are:.</p>
 <p>Sources indicate that at the node level, it's usually a node property prediction. For example, Alphafold uses node property prediction to predict the 3D coordinates of atoms given the overall graph of the molecule, and therefore predict how molecules get folded in 3D space, a hard bio-chemistry problem.</p>
 <p>At the edge level, it's either edge property prediction or missing edge prediction. Edge property prediction helps drug side effect prediction predict adverse side effects given a pair of drugs. Missing edge prediction is used in recommendation systems to predict whether two nodes in a graph are related.</p>
-<p>Industry observers note that it is also possible to work at the sub-graph level on community detection or subgraph property prediction. Social networks use community detection to determine how people are connected. Subgraph property prediction can be found in itinerary systems (such as Google Maps) to predict estimated times of arrival.</p>
+<p>Industry observers note that it is also possible to work at the sub-graph level on community detection or subgraph property prediction. Social networks use community detection to determine how people are connected. Subgraph property prediction can be found in itinerary systems (such as Google Maps) to predict estimated times of arrival. <span style="font-size:13px;">(Related: <a href="industry-news-the-case-for-a-younger-senate-277456.html" style="color:#2563eb; font-weight:600;">Industry News: The case for a younger Senate...</a>)</span></p>
 <p>Working on these tasks can be done in two ways.</p>
 <p>Sources indicate that when you want to predict the evolution of a specific graph, you work in a transductive setting, where everything (training, validation, and testing) is done on the same single graph. If this is your setup, be careful! Creating train/eval/test datasets from a single graph is not trivial. However, a lot of the work is done using different graphs (separate train/eval/test splits), which is called an inductive setting.</p>
 <p>The common ways to represent a graph to process and operate it are either:.</p>
@@ -219,20 +219,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="tech-report-director-of-machine-learning-insights-part-2-saas-edi-277168.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277168. Tech Report: Director of Machine Learning Insights [Part 2: SaaS Edition]
+        </a>
+        
+        <a href="tech-report-a-hrefhttpswwwfiercehealthcarecomai-and-machine-learn-272178.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #272178. Tech Report: <a href="https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence" hreflang="en">Medscape expands clinical AI to help doctors navigate conflicting evidence</a>
+        </a>
+        
         <a href="tech-report-we-raised-100-million-for-open-collaborative-machine--265747.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #265747. Tech Report: We Raised $100 Million for Open & Collaborative Machine Learning 🚀
         </a>
         
-        <a href="the-age-of-machine-learning-as-code-has-arrived-265787.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265787. The Age of Machine Learning As Code Has Arrived
-        </a>
-        
-        <a href="machine-learning-experts-margaret-mitchell-265760.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265760. Machine Learning Experts - Margaret Mitchell
-        </a>
-        
-        <a href="machine-learning-experts-lewis-tunstall-265756.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265756. Machine Learning Experts - Lewis Tunstall
+        <a href="breaking-director-of-machine-learning-insights-277170.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277170. Breaking: Director of Machine Learning Insights
         </a>
         
     </div>

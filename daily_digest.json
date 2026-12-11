@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-08T19:16:22.806168",
-  "totalArticles": 12713,
+  "generatedAt": "2026-12-11T09:58:38.447878",
+  "totalArticles": 12643,
   "categoryBreakdown": {
-    "General": 10368,
-    "AI & Tech": 1048,
-    "Hardware & Chips": 186,
-    "Business & Policy": 584,
-    "Gadgets": 325,
-    "EV & Auto": 202
+    "Business & Policy": 557,
+    "General": 10339,
+    "Hardware & Chips": 179,
+    "AI & Tech": 1033,
+    "EV & Auto": 212,
+    "Gadgets": 323
   },
   "topSources": {
-    "Hugging Face": 929,
-    "Co": 849,
-    "Sciencedaily": 211,
+    "Hugging Face": 933,
+    "Co": 837,
+    "Sciencedaily": 213,
     "Eschoolnews": 200,
     "Cbssports": 170,
-    "Dw": 150,
-    "Yahoo": 149,
-    "Electrek": 148,
+    "Yahoo": 150,
+    "Electrek": 149,
+    "Dw": 144,
     "Dailymail": 138,
-    "Realworkfromanywhere": 116
+    "Realworkfromanywhere": 120
   },
   "latestHeadlines": [
     {
-      "id": 265821,
-      "title": "How to train a new language model from scratch using Transformers and Tokenizers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html",
+      "id": 277464,
+      "title": "Republican who battled Trump for past two years makes his last stand",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/republican-who-battled-trump-for-past-two-years-makes-his-last-st-277464.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 277463,
+      "title": "How AOC’s Senate decision threatens the progressive path to the presidency",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-aocs-senate-decision-threatens-the-progressive-path-to-the-pr-277463.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 277462,
+      "title": "Latest Update: Trump berates Fed governors ahead of likely interest-rate hike",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-trump-berates-fed-governors-ahead-of-likely-interes-277462.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 277461,
+      "title": "Andrew Clyde elected chair of House Freedom Caucus",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/andrew-clyde-elected-chair-of-house-freedom-caucus-277461.html",
       "category": "General"
     },
     {
-      "id": 265820,
-      "title": "How to generate text: using different decoding methods for language generation with Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-generate-text-using-different-decoding-methods-for-languag-265820.html",
-      "category": "General"
+      "id": 277460,
+      "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/congress-rejects-trumps-department-of-war-rebrand-in-pentagon-pol-277460.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 265819,
-      "title": "The Reformer - Pushing the limits of language modeling",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-265819.html",
-      "category": "General"
+      "id": 277459,
+      "title": "Latest Update: White House nods to ‘The Apprentice’ in display about Trump’s successor",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-white-house-nods-to-the-apprentice-in-display-about-277459.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 265818,
-      "title": "Block Sparse Matrices for Smaller and Faster Language Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-265818.html",
-      "category": "General"
+      "id": 277458,
+      "title": "Some progressive activists pivot to Ro Khanna in 2028 as AOC eyes Senate",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/some-progressive-activists-pivot-to-ro-khanna-in-2028-as-aoc-eyes-277458.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 265817,
-      "title": "Transformer-based Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-265817.html",
-      "category": "General"
+      "id": 277457,
+      "title": "Tech Report: Tracking who Trump is appointing to fill key administration roles",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-tracking-who-trump-is-appointing-to-fill-key-administ-277457.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 265816,
-      "title": "Hyperparameter Search with Transformers and Ray Tune",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-265816.html",
-      "category": "General"
+      "id": 277456,
+      "title": "Industry News: The case for a younger Senate",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-the-case-for-a-younger-senate-277456.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 265815,
-      "title": "Porting fairseq wmt19 translation system to transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-265815.html",
-      "category": "General"
-    },
-    {
-      "id": 265814,
-      "title": "Breaking: Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-leveraging-pre-trained-language-model-checkpoints-for-en-265814.html",
-      "category": "General"
-    },
-    {
-      "id": 265813,
-      "title": "Industry News: How we sped up transformer inference 100x for 🤗 API customers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-how-we-sped-up-transformer-inference-100x-for-api-c-265813.html",
-      "category": "General"
-    },
-    {
-      "id": 265812,
-      "title": "Fit More and Train Faster With ZeRO via DeepSpeed and FairScale",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-265812.html",
-      "category": "General"
+      "id": 277455,
+      "title": "Mike Pence indicates Jensen Huang should have ‘stayed gone,’ lambastes Trump over Nvidia",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/mike-pence-indicates-jensen-huang-should-have-stayed-gone-lambast-277455.html",
+      "category": "Hardware & Chips"
     }
   ]
 }

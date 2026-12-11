@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-265644">Hugging Face recently launched Inference Endpoints; which as they put it: solves transformers in production. Inference Endpoints is a managed service that allows you to:.</p>
-<p>According to recent reports, the models that we have switched over to Inference Endpoints were previously managed internally and were running on AWS Elastic Container Service (ECS) backed by AWS Fargate. This gives you a serverless cluster which can run container based tasks. Our process was as follows:. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-265818.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
-<p>Now, you can reasonably argue that ECS was not the best approach to serving ML models, but it served us up until now, and also allowed ML models to sit alongside other container based services, so it reduced cognitive load. <span style="font-size:13px;">(Related: <a href="transformer-based-encoder-decoder-models-265817.html" style="color:#2563eb; font-weight:600;">Transformer-based Encoder-Decoder Models...</a>)</span></p>
+<p>According to recent reports, the models that we have switched over to Inference Endpoints were previously managed internally and were running on AWS Elastic Container Service (ECS) backed by AWS Fargate. This gives you a serverless cluster which can run container based tasks. Our process was as follows:. <span style="font-size:13px;">(Related: <a href="hostinger-vps-in-2026-hands-on-with-the-ai-managed-vps-277440.html" style="color:#2563eb; font-weight:600;">Hostinger VPS in 2026: Hands-On With the AI-Managed VPS...</a>)</span></p>
+<p>Now, you can reasonably argue that ECS was not the best approach to serving ML models, but it served us up until now, and also allowed ML models to sit alongside other container based services, so it reduced cognitive load. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-277437.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
 <p>With Inference Endpoints, our flow looks like this:.</p>
 <p>So this is significantly easier. We could also use another managed service such as SageMaker, Seldon, or Bento ML, etc., but since we are already uploading our model to Hugging Face hub to act as a model registry, and we’re pretty invested in Hugging Face’s other tools (like transformers, and AutoTrain) using Inference Endpoints makes a lot of sense for us.</p>
 <p>Before switching to Inference Endpoints we tested different CPU endpoints types using ab.</p>
@@ -190,6 +190,10 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="how-hugging-face-inference-endpoints-jobs-and-buckets-power-searc-276925.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #276925. How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code
+        </a>
+        
         <a href="getting-started-with-hugging-face-inference-endpoints-265687.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #265687. Getting Started with Hugging Face Inference Endpoints
         </a>
@@ -200,10 +204,6 @@
         
         <a href="deploy-embedding-models-with-hugging-face-inference-endpoints-265523.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #265523. Deploy Embedding Models with Hugging Face Inference Endpoints
-        </a>
-        
-        <a href="powerful-asr-diarization-speculative-decoding-with-hugging-face-i-265441.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265441. Powerful ASR + diarization + speculative decoding with Hugging Face Inference Endpoints
         </a>
         
     </div>

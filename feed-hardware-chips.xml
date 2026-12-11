@@ -4,97 +4,96 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua74/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 19:16:12 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:58:28 -0000</lastBuildDate>
     
             <item>
-                <title>Tech Report: Scaling-up BERT Inference on CPU (Part 1)</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/tech-report-scaling-up-bert-inference-on-cpu-part-1-265800.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/tech-report-scaling-up-bert-inference-on-cpu-part-1-265800.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Mike Pence indicates Jensen Huang should have ‘stayed gone,’ lambastes Trump over Nvidia</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/mike-pence-indicates-jensen-huang-should-have-stayed-gone-lambast-277455.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/mike-pence-indicates-jensen-huang-should-have-stayed-gone-lambast-277455.html</guid>
+                <description>The former vice president criticized the president’s second-term policies, including his increasingly conciliatory approach to Beijing. → Read original article...</description>
             </item>
             <item>
-                <title>Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-265783.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-265783.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Sizing GPU Memory for a RAG Service: KV Cache, Context and Concurrency</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-277432.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-277432.html</guid>
+                <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Weekly. Free. One click to leave. Recent findings suggest that 7 Day Free Trial. Cancel Anytime. Recent findings suggest that A retrieval-augmented generation (RAG) app is usually drawn as a langu...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-265782.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-265782.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Brain-inspired chip runs near absolute zero and could transform quantum computing</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-277364.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-277364.html</guid>
+                <description>Researchers at the University of Hong Kong (HKU) have unveiled a significant advance in cryogenic electronics that could help overcome key challenges in quantum computing and support future deep space missions. The team, from HKU's Department of Electrical and Computer Engineerin...</description>
             </item>
             <item>
-                <title>Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-265732.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-265732.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: New programmable photonic chip can control how fast light moves</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/breaking-new-programmable-photonic-chip-can-control-how-fast-ligh-277345.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/breaking-new-programmable-photonic-chip-can-control-how-fast-ligh-277345.html</guid>
+                <description>Researchers at Seoul National University and the University of Seoul have developed a programmable photonic integrated circuit that can slow light whenever needed. The team was led by Professors Namkyoo Park and Sunkyu Yu of the Department of Electrical and Computer Engineering a...</description>
             </item>
             <item>
-                <title>Industry News: Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/industry-news-accelerate-your-models-with-optimum-intel-and-openv-265683.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/industry-news-accelerate-your-models-with-optimum-intel-and-openv-265683.html</guid>
-                <description>Last July, we declared that Intel and Hugging Face would collaborate on building state-of-the-art yet simple hardware acceleration tools for Transformer models. ​
-Today, we are very happy to announce that we added Intel OpenVINO to Optimum Intel. You can now easily perform infere...</description>
+                <title>Gaming regularly could make you a better athlete, according to latest study</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/gaming-regularly-could-make-you-a-better-athlete-according-to-lat-277343.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/gaming-regularly-could-make-you-a-better-athlete-according-to-lat-277343.html</guid>
+                <description>Researchers have found that regularly playing video games is linked to stronger visual skills that could benefit athletes when playing sports. Video games have long been associated with skills such as hand-eye coordination and reaction times, particularly in competitive titles th...</description>
             </item>
             <item>
-                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-265665.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-265665.html</guid>
-                <description>In this article, you will learn how to use Habana® Gaudi®2 to accelerate model training and inference, and train bigger models with 🤗 Optimum Habana. Then, we present several benchmarks including BERT pre-training, Stable Diffusion inference and T5-3B fine-tuning, to assess the p...</description>
+                <title>MIT’s latest lidar chip could give self-driving cars a wider view</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/mits-latest-lidar-chip-could-give-self-driving-cars-a-wider-view-277341.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/mits-latest-lidar-chip-could-give-self-driving-cars-a-wider-view-277341.html</guid>
+                <description>It has been revealed that lidar technology uses pulses of infrared light to calculate distances and create detailed 3D maps of the surrounding environment. This allows autonomous vehicles to detect objects in their path and respond promptly. However, conventional lidar sensors ar...</description>
             </item>
             <item>
-                <title>Tech Report: Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 2</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/tech-report-accelerating-pytorch-transformers-with-intel-sapphire-265649.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/tech-report-accelerating-pytorch-transformers-with-intel-sapphire-265649.html</guid>
-                <description>According to recent reports, in a recent post, we introduced you to the fourth generation of Intel Xeon CPUs, code-named Sapphire Rapids, and its latest Advanced Matrix Extensions (AMX) instruction set. Combining a cluster of Sapphire Rapids servers running on Amazon EC2 and Inte...</description>
+                <title>Cambridge scientists create a $10 chip that could put a medical lab on your wrist</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-277276.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-277276.html</guid>
+                <description>According to recent reports, A upcoming optical sensor costing just $10 could bring laboratory-level precision to wearable health monitors, potentially allowing people to track blood glucose without needles. The technology could also transform food testing, industrial quality con...</description>
             </item>
             <item>
-                <title>Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-265632.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-265632.html</guid>
-                <description>We are excited to officially release the integration of trl with peft to make Large Language Model (LLM) fine-tuning with Reinforcement Learning more accessible to anyone! In this post, we explain why this is a competitive alternative to existing fine-tuning approaches. Note peft...</description>
+                <title>Nvidia is hiring a chief compliance officer. Is it too little, too late?</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/nvidia-is-hiring-a-chief-compliance-officer-is-it-too-little-too--277229.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/nvidia-is-hiring-a-chief-compliance-officer-is-it-too-little-too--277229.html</guid>
+                <description>It has been revealed that nvidia is hiring a chief compliance officer for the first time ever, Bloomberg reported this week. The move comes on the heels of CEO Jensen Huang’s highly publicized affair and subsequent questioning from Congress over the powerful leader’s judgment. Wi...</description>
             </item>
             <item>
-                <title>Breaking: Accelerating Stable Diffusion Inference on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerating-stable-diffusion-inference-on-intel-cpus-265627.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerating-stable-diffusion-inference-on-intel-cpus-265627.html</guid>
-                <description>Recently, we introduced the latest generation of Intel Xeon CPUs (code name Sapphire Rapids), its newly introduced hardware features for deep learning acceleration, and how to use them to accelerate distributed fine-tuning and inference for natural language processing Transformer...</description>
+                <title>Why Nvidia slashing Jensen Huang’s salary to $1 is largely meaningless</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/why-nvidia-slashing-jensen-huangs-salary-to-1-is-largely-meaningl-277226.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/why-nvidia-slashing-jensen-huangs-salary-to-1-is-largely-meaningl-277226.html</guid>
+                <description>For most people, having your yearly salary reduced to $1 would be a pretty severe punishment. But for one of the richest people in the world, it’s little more than a public relations gesture. On Wednesday, Nvidia disclosed in a regulatory filing that it had reduced CEO Jensen Hua...</description>
             </item>
             <item>
-                <title>Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-265599.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-265599.html</guid>
-                <description>According to recent reports, latent Diffusion models are game changers when it comes to solving text-to-image generation problems. Stable Diffusion is one of the most famous examples that got wide adoption in the community and industry. The idea behind the Stable Diffusion model ...</description>
+                <title>Latest Update: 64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/latest-update-64-nvidia-b300-servers-routed-through-japan-for-smu-277214.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/latest-update-64-nvidia-b300-servers-routed-through-japan-for-smu-277214.html</guid>
+                <description>Sources indicate that the Taiwanese indictment of nine individuals for smuggling 130 Nvidia B300 AI servers into China revealed that some of the servers were routed to Japan before making their way to Hong Kong and China. According to Korean outfit Chosun Biz [machine translated]...</description>
             </item>
             <item>
-                <title>Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-265589.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-265589.html</guid>
-                <description>Whether language models, large language models, or foundation models, transformers require significant computation for pre-training, fine-tuning, and inference. To help developers and organizations get the most performance bang for their infrastructure bucks, Hugging Face has lon...</description>
+                <title>Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megas-277211.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megas-277211.html</guid>
+                <description>As questions around the links between Nvidia, Megaspeed, and the bypassing of export restrictions on advanced AI hardware continue to swirl, a new indictment alleges the CEO of a third firm is involved in the conspiracy. Shuwei “Sam” Shao, the CEO and owner of a Chinese electroni...</description>
             </item>
             <item>
-                <title>Fine-tuning Stable Diffusion models on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-265573.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-265573.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: Save $470 on this 1080p gaming PC with an RTX 5060 and 32GB DDR5, now $1,329</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/industry-news-save-470-on-this-1080p-gaming-pc-with-an-rtx-5060-a-277187.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/industry-news-save-470-on-this-1080p-gaming-pc-with-an-rtx-5060-a-277187.html</guid>
+                <description>There's a $470 saving to be had right now on a budget-friendly gaming PC for 1080p gaming. Newegg have slashed the price of one of its own ABS Cyclone Aqua gaming PCs down to $1,329.99, netting you a rig with a current-gen Nvidia GeForce RTX 5060 and 32GB of DDR5 RAM. You'll need...</description>
             </item>
             <item>
-                <title>AMD + 🤗: Large Language Models Out-of-the-Box Acceleration with AMD GPU</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-265512.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-265512.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/nvidia-finally-releases-reflex-2-to-reduce-latency-on-all-geforce-277186.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/nvidia-finally-releases-reflex-2-to-reduce-latency-on-all-geforce-277186.html</guid>
+                <description>Reflex 2 is only available in The Finals at launch today. Reflex 2 is only available in The Finals at launch today. It has been revealed that nvidia is finally releasing its newly introduced latency-reducing technology, Reflex 2, almost two years after first announcing it. While ...</description>
             </item>
             <item>
-                <title>Breaking: Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-265493.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-265493.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-sc-277183.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-sc-277183.html</guid>
+                <description>Following Nvidia CEO Jensen Huang's grilling by the House and Senate for his company’s involvement in alleged AI chip smuggling into China, U.S. officials say that multiple Megaspeed executives have also been in contact with China’s Ministry of State Security (MSS). According to ...</description>
             </item>
             <item>
-                <title>CPU Optimized Embeddings with 🤗 Optimum Intel and fastRAG</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-265470.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-265470.html</guid>
+                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-277165.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-277165.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
 </channel>

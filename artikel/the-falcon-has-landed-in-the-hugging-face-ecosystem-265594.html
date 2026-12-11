@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-265594">Sources indicate that falcon is a new family of state-of-the-art language models created by the Technology Innovation Institute in Abu Dhabi, and released under the Apache 2.0 license. Notably, Falcon-40B is the first “truly open” model with capabilities rivaling many current closed-source models. This is fantastic news for practitioners, enthusiasts, and industry, as it opens the door for many exciting use cases.</p>
-<p>Note: Few months after this release, the Falcon team released a larger model of 180 billion parameters. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
-<p>In this blog, we will be taking a deep dive into the Falcon models: first discussing what makes them unique and then showcasing how easy it is to build on top of them (inference, quantization, finetuning, and more) with tools from the Hugging Face ecosystem. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-265818.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
-<p>Sources indicate that the Falcon family is composed of two base models: Falcon-40B and its little brother Falcon-7B. The 40B parameter model was at the top of the Open LLM Leaderboard at the time of its release, while the 7B model was the best in its weight class.</p>
+<p>Note: Few months after this release, the Falcon team released a larger model of 180 billion parameters.</p>
+<p>In this blog, we will be taking a deep dive into the Falcon models: first discussing what makes them unique and then showcasing how easy it is to build on top of them (inference, quantization, finetuning, and more) with tools from the Hugging Face ecosystem. <span style="font-size:13px;">(Related: <a href="republican-who-battled-trump-for-past-two-years-makes-his-last-st-277464.html" style="color:#2563eb; font-weight:600;">Republican who battled Trump for past two years makes h...</a>)</span></p>
+<p>Sources indicate that the Falcon family is composed of two base models: Falcon-40B and its little brother Falcon-7B. The 40B parameter model was at the top of the Open LLM Leaderboard at the time of its release, while the 7B model was the best in its weight class. <span style="font-size:13px;">(Related: <a href="breaking-house-votes-to-ban-lawmakers-and-top-federal-officials-f-277448.html" style="color:#2563eb; font-weight:600;">Breaking: House votes to ban lawmakers and top federal ...</a>)</span></p>
 <p>Note: the performance scores shown in the table below have been updated to account for the fresh methodology introduced in November 2023, which added new benchmarks. More details in this post.</p>
 <p>Falcon-40B requires ~90GB of GPU memory — that’s a lot, but still less than LLaMA-65B, which Falcon outperforms. On the other hand, Falcon-7B only needs ~15GB, making inference and finetuning accessible even on consumer hardware. (Later in this blog, we will discuss how we can leverage quantization to make Falcon-40B accessible even on cheaper GPUs!).</p>
 <p>Industry observers note that TII has also made available instruct versions of the models, Falcon-7B-Instruct and Falcon-40B-Instruct. These experimental variants have been finetuned on instructions and conversational data; they thus lend better to popular assistant-style tasks. If you are just looking to quickly play with the models they are your best shot. It’s also possible to build your own custom instruct version, based on the plethora of datasets built by the community—keep reading for a step-by-step tutorial!</p>
@@ -224,16 +224,16 @@ Advanced configuration -&gt; Serving Container -&gt; Int-8 Quantization. Note: Y
             📰 #265572. Open-Source Text Generation & LLM Ecosystem at Hugging Face
         </a>
         
-        <a href="breaking-faster-tensorflow-models-in-hugging-face-transformers-265811.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265811. Breaking: Faster TensorFlow models in Hugging Face Transformers
+        <a href="train-ai-models-with-unsloth-and-hugging-face-jobs-for-free-277128.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277128. Train AI models with Unsloth and Hugging Face Jobs for FREE
         </a>
         
-        <a href="hugging-face-on-pytorch-xla-tpus-265810.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265810. Hugging Face on PyTorch / XLA TPUs
+        <a href="introducing-storage-buckets-on-the-hugging-face-hub-277110.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277110. Introducing Storage Buckets on the Hugging Face Hub
         </a>
         
-        <a href="hugging-face-reads-feb-2021-long-range-transformers-265807.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265807. Hugging Face Reads, Feb. 2021 - Long-range Transformers
+        <a href="state-of-open-source-on-hugging-face-spring-2026-277107.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277107. State of Open Source on Hugging Face: Spring 2026
         </a>
         
     </div>

@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-264940">Recent findings suggest that recently we implemented a latest boot setup for an embedded Linux system based on Debian. The target was a bit uncommon. It was x86-based and had no UEFI support, so we had to implement classic BIOS boot.</p>
-<p>Sources indicate that the build system had to produce a ready-to-flash image for the SD card. That’s a common requirement, but it came with a catch: we had to install the bootloader into that image without root permissions. Modern build systems should never require root, especially when you plan to run them in a CI/CD pipeline. <span style="font-size:13px;">(Related: <a href="porting-fairseq-wmt19-translation-system-to-transformers-265815.html" style="color:#2563eb; font-weight:600;">Porting fairseq wmt19 translation system to transformer...</a>)</span></p>
-<p>In a recent development, we picked Syslinux1. It’s a bit old, but it still works and has served us well in the past. It also has a boot-once feature, which we knew from an older project. Boot-once lets you implement an revision concept with a fallback to the old known-good system.</p>
-<p>According to recent reports, the syslinux man page documents a --once flag for this. But on our Debian-based system the command refused to work on the FAT-formatted /boot partition. So where did the flag go? Finding it felt like a game of whack-a-mole: every answer we found raised the next question. <span style="font-size:13px;">(Related: <a href="transformer-based-encoder-decoder-models-265817.html" style="color:#2563eb; font-weight:600;">Transformer-based Encoder-Decoder Models...</a>)</span></p>
+<p>Sources indicate that the build system had to produce a ready-to-flash image for the SD card. That’s a common requirement, but it came with a catch: we had to install the bootloader into that image without root permissions. Modern build systems should never require root, especially when you plan to run them in a CI/CD pipeline. <span style="font-size:13px;">(Related: <a href="mike-pence-indicates-jensen-huang-should-have-stayed-gone-lambast-277455.html" style="color:#2563eb; font-weight:600;">Mike Pence indicates Jensen Huang should have ‘stayed g...</a>)</span></p>
+<p>In a recent development, we picked Syslinux1. It’s a bit old, but it still works and has served us well in the past. It also has a boot-once feature, which we knew from an older project. Boot-once lets you implement an revision concept with a fallback to the old known-good system. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-277439.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>According to recent reports, the syslinux man page documents a --once flag for this. But on our Debian-based system the command refused to work on the FAT-formatted /boot partition. So where did the flag go? Finding it felt like a game of whack-a-mole: every answer we found raised the next question.</p>
 <p>Syslinux can boot from ext4 as well as from FAT (and many other filesystems), so why did we pick FAT for /boot?</p>
 <p>According to recent reports, the installer for ext2/3/4 is extlinux. It installs the bootloader into a directory of a mounted filesystem. Mounting a filesystem needs root, so extlinux can’t install into a disk image during an unprivileged build.</p>
 <p>It has been revealed that the installer for FAT is syslinux. The packaged variant uses mtools2, which reads and writes a FAT filesystem straight inside an image file. Nothing has to be mounted, and so nobody has to be root:.</p>
@@ -209,20 +209,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-what-weve-been-playing-it-is-2014-and-a-woman-on-a--265168.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265168. Latest Update: What we've been playing - "It is 2014 and a woman on a bus calls me disgusting and a charlatan"
+        <a href="the-fcc-has-failed-to-whack-djis-latest-mole-265921.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #265921. The FCC has failed to whack DJI’s latest mole
         </a>
         
-        <a href="latest-update-twitchs-next-ceo-indicates-playing-video-games-taug-260251.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #260251. Latest Update: Twitch’s next CEO indicates playing video games taught him ‘valuable skills’ for business—and it’s straight out of Elon Musk’s playbook
+        <a href="what-weve-been-playing-it-was-deliriously-ridiculous-in-a-way-tha-277315.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277315. What we've been playing - "it was deliriously ridiculous in a way that reminded me sharply of TV series 24"
         </a>
         
-        <a href="is-your-dualsense-running-low-playing-gta-vi-259328.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #259328. Is Your DualSense Running Low Playing GTA VI?
+        <a href="researchers-trick-offensive-ai-agents-into-playing-video-games-276607.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #276607. Researchers Trick Offensive AI Agents Into Playing Video Games
         </a>
         
-        <a href="zenelss-zone-zero-version-26-has-you-playing-as-an-event-planner--259213.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #259213. Zenelss Zone Zero Version 2.6 has you playing as an event planner and social media manager for an idol group
+        <a href="774-qa-im-47-worth-2-million-and-live-with-my-parents-am-i-playin-275290.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #275290. #774: Q&A: I’m 47, Worth $2 Million, and Live With My Parents. Am I Playing It Too Safe?
         </a>
         
     </div>

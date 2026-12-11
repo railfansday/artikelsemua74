@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-265629">ControlNet is a neural network structure that allows fine-grained control of diffusion models by adding extra conditions. The technique debuted with the paper Adding Conditional Control to Text-to-Image Diffusion Models, and quickly took over the open-source diffusion community author's release of 8 different conditions to control Stable Diffusion v1-5, including pose estimations, depth maps, canny edges, sketches, and more.</p>
-<p>In this blog post we will go over each step in detail on how we trained the Uncanny Faces model - a model on face poses based on 3D synthetic faces (the uncanny faces was an unintended consequence actually, stay tuned to see how it came through). <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
-<p>Training your own ControlNet requires 3 steps:. <span style="font-size:13px;">(Related: <a href="latest-update-distributed-training-train-bartt5-for-summarization-265802.html" style="color:#2563eb; font-weight:600;">Latest Update: Distributed Training: Train BART/T5 for ...</a>)</span></p>
+<p>In this blog post we will go over each step in detail on how we trained the Uncanny Faces model - a model on face poses based on 3D synthetic faces (the uncanny faces was an unintended consequence actually, stay tuned to see how it came through). <span style="font-size:13px;">(Related: <a href="christmas-event-organizers-respond-to-viral-backlash-as-families--277431.html" style="color:#2563eb; font-weight:600;">Christmas event organizers respond to viral backlash as...</a>)</span></p>
+<p>Training your own ControlNet requires 3 steps:.</p>
 <p>Planning your condition: ControlNet is flexible enough to tame Stable Diffusion towards many tasks. The pre-trained models showcase a wide-range of conditions, and the community has built others, such as conditioning on pixelated color palettes.</p>
-<p>Industry observers note that building your dataset: Once a condition is decided, it is time to build your dataset. For that, you can either construct a dataset from scratch, or use a sub-set of an existing dataset. You need three columns on your dataset to train the model: a ground truth image, a conditioning_image and a prompt.</p>
+<p>Industry observers note that building your dataset: Once a condition is decided, it is time to build your dataset. For that, you can either construct a dataset from scratch, or use a sub-set of an existing dataset. You need three columns on your dataset to train the model: a ground truth image, a conditioning_image and a prompt. <span style="font-size:13px;">(Related: <a href="industry-news-the-case-for-a-younger-senate-277456.html" style="color:#2563eb; font-weight:600;">Industry News: The case for a younger Senate...</a>)</span></p>
 <p>Training the model: Once your dataset is ready, it is time to train the model. This is the easiest part thanks to the diffusers training script. You'll need a GPU with at least 8GB of VRAM.</p>
 <p>To strategy your condition, it is useful to think of two questions:.</p>
 <p>In a recent development, for our example, we thought about using a facial landmarks conditioning. Our reasoning was: 1. the general landmarks conditioned ControlNet works well. 2. Facial landmarks are a widespread enough technique, and there are multiple models that calculate facial landmarks on regular pictures 3. Could be fun to tame Stable Diffusion to follow a certain facial landmark or imitate your own facial expression.</p>
@@ -204,16 +204,16 @@
             📰 #265635. ControlNet in 🧨 Diffusers
         </a>
         
-        <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265821. How to train a new language model from scratch using Transformers and Tokenizers
+        <a href="classic-windows-games-like-minesweeper-were-secretly-used-to-trai-277180.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277180. Classic Windows games like Minesweeper were secretly used to train owners on its operating system, legendary developer reveals
         </a>
         
-        <a href="fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-265812.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265812. Fit More and Train Faster With ZeRO via DeepSpeed and FairScale
+        <a href="latest-update-diffusers-welcomes-stable-diffusion-3-277154.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277154. Latest Update: Diffusers welcomes Stable Diffusion 3
         </a>
         
-        <a href="latest-update-distributed-training-train-bartt5-for-summarization-265802.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265802. Latest Update: Distributed Training: Train BART/T5 for Summarization using 🤗 Transformers and Amazon SageMaker
+        <a href="train-ai-models-with-unsloth-and-hugging-face-jobs-for-free-277128.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277128. Train AI models with Unsloth and Hugging Face Jobs for FREE
         </a>
         
     </div>

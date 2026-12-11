@@ -141,8 +141,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p>Enterprise AI usually starts with a human in a chat window, where every request carries a human identity. The bigger operational unlock happens when agents move into the background, called automatically by IT ticketing workflows, CI/CD pipelines, Cloud Run services, or orchestrator agents across clouds.</p>
-<p>Moving from human chat to autonomous machine-to-machine (M2M) workflows raises an immediate security question: how do you control each workload's blast radius? A single Gemini Enterprise app often hosts specialized agents across IT, Finance, HR, and Legal. An incident-triage bot shouldn't be able to query sensitive finance or compensation agents just because they live in the same app. Because the Gemini Enterprise UI doesn't assign per-agent permissions to machine identities, teams often fall back on risky shortcuts: opening agents to All consumers, granting broad project roles, or exporting static Service Account keys. <span style="font-size:13px;">(Related: <a href="the-age-of-machine-learning-as-code-has-arrived-265787.html" style="color:#2563eb; font-weight:600;">The Age of Machine Learning As Code Has Arrived...</a>)</span></p>
-<p>In a recent development, you don't have to trade isolation for automation. By combining Gemini Enterprise's per-agent Cloud IAM policies with Google Cloud's keyless identity primitives, you can keep sensitive agents restricted and grant least-privilege access to individual services or external workloads. In this post, we walk through three production M2M authentication patterns that you can deploy and verify using our companion GitHub repository. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-265821.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
+<p>Moving from human chat to autonomous machine-to-machine (M2M) workflows raises an immediate security question: how do you control each workload's blast radius? A single Gemini Enterprise app often hosts specialized agents across IT, Finance, HR, and Legal. An incident-triage bot shouldn't be able to query sensitive finance or compensation agents just because they live in the same app. Because the Gemini Enterprise UI doesn't assign per-agent permissions to machine identities, teams often fall back on risky shortcuts: opening agents to All consumers, granting broad project roles, or exporting static Service Account keys. <span style="font-size:13px;">(Related: <a href="tech-report-tracking-who-trump-is-appointing-to-fill-key-administ-277457.html" style="color:#2563eb; font-weight:600;">Tech Report: Tracking who Trump is appointing to fill k...</a>)</span></p>
+<p>In a recent development, you don't have to trade isolation for automation. By combining Gemini Enterprise's per-agent Cloud IAM policies with Google Cloud's keyless identity primitives, you can keep sensitive agents restricted and grant least-privilege access to individual services or external workloads. In this post, we walk through three production M2M authentication patterns that you can deploy and verify using our companion GitHub repository. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-277443.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
 <p>To isolate agents inside a shared Gemini Enterprise app, set each sensitive agent's sharing scope to Restricted. Every programmatic request from a machine caller then passes through two independent Cloud IAM checks:.</p>
 <p style="margin-top: 25px;">
 <a href="https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
@@ -167,20 +167,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="industry-news-give-sandboxed-agents-live-web-access-with-the-fire-276947.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #276947. Industry News: Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes
+        </a>
+        
+        <a href="industry-news-what-happened-when-12-agents-got-access-to-every-bu-272056.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #272056. Industry News: What happened when 12 agents got access to every builder in town
+        </a>
+        
         <a href="industry-news-how-to-build-ai-agents-with-python-fastapi-and-ente-265021.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #265021. Industry News: How to Build AI Agents With Python, FastAPI, and Enterprise APIs
         </a>
         
         <a href="netwrix-1secure-beta-maps-what-enterprise-ai-agents-can-access-264836.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #264836. Netwrix 1Secure Beta Maps What Enterprise AI Agents Can Access
-        </a>
-        
-        <a href="industry-news-how-to-handle-user-connector-and-agent-auth-in-gemi-253708.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253708. Industry News: How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI
-        </a>
-        
-        <a href="industry-news-ai-agents-zip-from-flaw-discovery-to-root-access-in-253458.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #253458. Industry News: AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes
         </a>
         
     </div>

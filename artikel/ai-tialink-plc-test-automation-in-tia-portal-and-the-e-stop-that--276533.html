@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI + TiaLink: PLC test automation in TIA Portal, and the e-stop that didn't stop the outputs</title>
+    <meta name="description" content="Project: PLC_SCADA_HMI from a multi-robot painting line example (TIA Portal V19, S7-1500 CPU 1513F-1 PN, MIT-licensed) Tools: TiaLink (Openness gateway) + ">
+    <meta name="keywords" content="stop, test, project, agent, program, every, outputs, read">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/ai-tialink-plc-test-automation-in-tia-portal-and-the-e-stop-that--276533.html">
+    
+    <meta property="og:title" content="AI + TiaLink: PLC test automation in TIA Portal, and the e-stop that didn't stop the outputs">
+    <meta property="og:description" content="Project: PLC_SCADA_HMI from a multi-robot painting line example (TIA Portal V19, S7-1500 CPU 1513F-1 PN, MIT-licensed) Tools: TiaLink (Openness gateway) + ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.hubwiz.com%2Fblog%2Fcontent%2Fimages%2F2026%2F12%2Fai-plc-test-emergency-stop-output-hold-cover-800.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/ai-tialink-plc-test-automation-in-tia-portal-and-the-e-stop-that--276533.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI + TiaLink: PLC test automation in TIA Portal, and the e-stop that didn't stop the outputs">
+    <meta name="twitter:description" content="Project: PLC_SCADA_HMI from a multi-robot painting line example (TIA Portal V19, S7-1500 CPU 1513F-1 PN, MIT-licensed) Tools: TiaLink (Openness gateway) + ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.hubwiz.com%2Fblog%2Fcontent%2Fimages%2F2026%2F12%2Fai-plc-test-emergency-stop-output-hold-cover-800.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "AI + TiaLink: PLC test automation in TIA Portal, and the e-stop that didn't stop the outputs", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.hubwiz.com%2Fblog%2Fcontent%2Fimages%2F2026%2F12%2Fai-plc-test-emergency-stop-output-hold-cover-800.jpg"], "datePublished": "2026-12-11T09:18:04", "dateModified": "2026-12-11T09:21:44.398887", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/ai-tialink-plc-test-automation-in-tia-portal-and-the-e-stop-that--276533.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding AI + TiaLink: PLC test automation in TIA Portal, and the e-stop that didn't stop?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'AI + TiaLink: PLC test automation in TIA Portal, and the e-s' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>AI + TiaLink: PLC test automation in TIA Portal, and the e-stop that didn't stop the outputs</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 11 Dec 2026 &bull; ⏱️ 10 min read (2062 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Project: PLC_SCADA_HMI from a multi-robot painting line example (TIA Portal V19, S7-1500 CPU 1513F-1 PN, MIT-licensed)
+Tools: TiaLink (Openness gateway) + S7-PLCSIM Advanced 6.0 + an AI agent
+Constraint: test only — do not modify the PLC program, do not save the project.</li><li style='margin-bottom:6px;'>Sources indicate that 200 complete cycles, 0 failures, 0 alarms; the counter went from 1 to 100 and reset exactly on the 100th.</li><li style='margin-bottom:6px;'>If you press the e-stop right now, does a running output stop?</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-276533"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-276533"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-276533"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="AI + TiaLink: PLC test automation in TIA Portal, and the e-stop that didn't stop the outputs" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.hubwiz.com%2Fblog%2Fcontent%2Fimages%2F2026%2F12%2Fai-plc-test-emergency-stop-output-hold-cover-800.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-276533">Project: PLC_SCADA_HMI from a multi-robot painting line example (TIA Portal V19, S7-1500 CPU 1513F-1 PN, MIT-licensed)
+Tools: TiaLink (Openness gateway) + S7-PLCSIM Advanced 6.0 + an AI agent
+Constraint: test only — do not modify the PLC program, do not save the project.</p>
+<p>Sources indicate that 200 complete cycles, 0 failures, 0 alarms; the counter went from 1 to 100 and reset exactly on the 100th. Then we asked a question the first round had not asked:. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-277443.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
+<p>If you press the e-stop right now, does a running output stop? <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-277439.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>With ES101=1, the raw Q bits of CV-101, RB-101 and RB-102 were still 1. Release the e-stop, and they are still 1. The reason is simple: in Main, the e-stop is only a normally-closed contact in the call condition of Auto_mode / Manu_mode. The contact opens, the function block stops being executed, and the set/reset coils and ordinary coils inside it keep their last value — no rung clears them.</p>
+<p>Sources indicate that 200 cycles prove nothing about this, because the coverage matrix never had an "e-stop → output" row. What follows is how we turned PLC testing into something that can be interrogated row by row, and how that hole was found and filled.</p>
+<p>PLC programs have three properties that make the usual "interface test" approach a poor fit:.</p>
+<p>According to recent reports, so automated testing cannot just be "write variables in bulk". It needs to know what is in the project (blocks, tags, addresses, call relationships); download the program to a virtual PLC and run it; read and write I/Q/M per scan cycle; persist inputs, outputs and timestamps for every step; and return to a clean state to reproduce a failure. The first parts come from the simulator API. The last two come from process — that is human work. The agent just executes it faster.</p>
+<p>The agent is not tied to a specific product: swap in any client that can call MCP or HTTP and the same test suite runs, because the interface lives at the gateway layer, not the agent layer.</p>
+<p>The gateway exposes five groups of capability, ordered by what a test needs:.</p>
+<p>In a recent development, the interface is deliberately narrow and deep: it does not decide right or wrong for you, but it does turn the PLC into a programmable object. For how PLCSIM Advanced itself starts instances and how the virtual NIC is configured, see PLCSIM Advanced: 5 tips to get started; for how other teams wire a test table plus a simulator API into CI, compare Siemens PLC program testing with PLCSIM Advanced.</p>
+<p>Industry observers note that record the project name, device count and dirty flag; export Main, Auto_mode, Manu_mode and the two instance DBs to XML and hash each with SHA-256; compile once to confirm zero errors. The point is not ceremony — every later assertion can be traced to this exact version of the project. If someone edits the program mid-run, the hashes will not match.</p>
+<p>This is the most important step and the easiest to be lazy about. We were lazy in round one: we saw "manual button" and assumed the output would be set/latched; we saw SIM_* and assumed a "simulation bypass"; we saw ALM_* and assumed the PLC sets it. After the first round produced a pile of "failures", reading the ladder again showed:.</p>
+<p>Expected values must come from the requirement or from the code — never from guessing at names. An agent can read the ladder for you, but the expectations it produces still need human review.</p>
+<p>Recent findings suggest that the order is: create instance → power on → download → run → refresh tags. Two traps:.</p>
+<p>Sources indicate that the symbolic tag tells you "what the program thinks". The raw Q area tells you "what the output image is". Only when both agree is the conclusion solid.</p>
+<p>This was the most painful lesson of the round. S/R coils, sequence bits and counters remember the previous run. If you do not clear between cases, you get failures that look like defects but are leftovers. The routine became five steps:.</p>
+<p>According to recent reports, note: writing Q outputs does not reliably clear latched outputs — the write returns success and reads back 1. Clearing Q needs stop → run, or a fresh instance. Interlock bits must be set before the stimulus, otherwise an output that is already on will not be turned off.</p>
+<p>In a recent development, finally delete the instance, clear storage, confirm the instance list is empty. The project is not saved unless the customer explicitly asks for it.</p>
+<p>Recent findings suggest that people assume test cases are "thought up". In this project a more accurate description is: they are reverse-engineered from the ladder's outputs and conditions.</p>
+<p>Industry observers note that open Auto_mode / Manu_mode and list every ordinary coil, set coil and reset coil, every pulse/delay timer, every counter. Each output is a candidate scenario:.</p>
+<p>List outputs first because almost all assertions are about outputs. Inputs are only the means.</p>
+<p>For each output, walk back through the SimaticML Wires: series is AND, an O box is OR, Negated is NOT; for timers look at IN/PT, for counters at CU/PV/R. One more easy mistake: several coils can share the same rung condition — you cannot treat the previous coil's state as the next coil's condition. Write it as one line of pseudocode:.</p>
+<p>Once this is done the scenarios almost surface themselves: every path, every interlock, every negated condition is a point that needs verification.</p>
+<p id="sec-mid-276533">Sources indicate that this is not a full cross-product of 51 variables. It is finding the meaningful equivalence classes, boundaries and exceptions inside the condition structure.</p>
+<p>A scenario is "what to verify", a case is "how exactly to combine it", an assertion is "what counts as passing". Do not collapse the three into one number, or you will not be able to say what you actually tested.</p>
+<p>Assertions must be observable and decidable: symbolic value plus raw Q double read; timing tolerance (±2 scan cycles + 100 ms); invariants (ES=1 → all Q=0, counter value monotonic); state transitions (WP102 → WP103 legal, WP104 → WP101 illegal).</p>
+<p>According to recent reports, then list every coil/branch as a row, fill in the cases, and mark "covered / partial / not covered". This is exactly how ES101 surfaced: in Main it is only a normally-closed contact in a call condition, and the first-round matrix had no row for it. Once the extension round added it, the "e-stop does not stop the outputs" behaviour revealed up.</p>
+<p>How to define pass criteria is the same question as how to accept AI-written PLC code: criteria first, evidence second.</p>
+<p>Automatic mode is a four-station sequence:.</p>
+<p>In a recent development, that sequence ran 200 times without a problem. The e-stop corresponds to two variables: ES101 (physical e-stop input, %I0.4) and HMI_ES101 (HMI e-stop bit, %M6.2). They appear in the call conditions of Auto_mode / Manu_mode as normally-closed contacts — 0 in normal operation, contact closed, function block called; 1 when pressed, contact open, function block not called.</p>
+<p>It has been revealed that the problem is in the words "not called". Once the extension round added the "e-stop during run" scenario, the result was direct:.</p>
+<p>Reproduced twice (physical/HMI × auto/manual), with symbolic values and raw Q area agreeing. The e-stop only prevents new starts; it does not stop outputs that are already running.</p>
+<p>Sources indicate that if the machine has no independent hardwired safety circuit, this is a safety defect that must be fixed first. We recorded it as S1. One caveat that has to be stated clearly: this is behaviour in a simulated environment on this one example project, no safety validation was performed, and the conclusion cannot be extrapolated to a real line. F-programs, hardwired e-stop circuits and real I/O faults were out of scope for this round.</p>
+<p>The agent did a lot: read the LAD XML and organise coils, timers, counters and call conditions; generate test steps and bulk read/write scripts; drive the simulation instance, download and run; parse responses, decide pass/fail, write evidence and reports; when it found an anomaly, start a fresh instance and reproduce to rule out test pollution.</p>
+<p>Humans set goals, risk and pass criteria; the agent executes, collects evidence, extends coverage and writes the report. The AI is not an oracle. It is a test operator plus analyst, not a safety sign-off.</p>
+<p>Other traps: after a memory reset, the tag list is marked "not updated", and everything errors out until you refresh; a memory reset does not guarantee timer/counter DBs are cleared, so a fresh instance is safer for repeat tests; measuring timers by HTTP polling the wall clock includes host and gateway stalls, so it cannot be used as PLC timing accuracy.</p>
+<p>Fits: regression runs of the same scenarios after a program change; automating the branches nobody wants to click through manually; boundary tests (99/100/101, 4.9/5.0/5.1 s); evidence retention where every assertion has input, output and timestamp; surfacing safety issues early at the simulation stage.</p>
+<p>Does not fit: replacing safety validation; replacing process validation (when expected values come from the ladder, you prove consistency with the implementation, not compliance with the process requirement); replacing HMI and on-site commissioning; "click around at random" with no pass criteria — that is operation, not testing.</p>
+<p>The process, the criteria and the 15 classes of traps from this round are packaged as an agent skill, tialink-plc-test. Install it and you can say "use tialink-plc-test to write a test strategy for this project":.</p>
+<p>It is also on SkillHub. It is not a "one-click test" script; it fixes the defaults: test only, do not modify; expected values must come from the requirement or the ladder, never guessed from tag names; clear state and read back before every case; set interlocks before stimulus; double-read key conclusions; the e-stop must be verified down to outputs being 0; long runs need a watchdog, and a cold-reset stall is recorded rather than blindly retried; reports distinguish "original failure / retest pass / final verdict". The skill is agent-agnostic: the interface is at the gateway, not in the agent, so any client runs the same process.</p>
+<p>The same project also went through one more exercise — rebuilding this data as a clickable, rotatable single-file 3D scene with three.js, see AI + TiaLink: a TIA Portal project becomes a 3D scene in 80 minutes.</p>
+<p>A project that has passed 200 cycles — why would you say it is fine? Because of a coverage matrix: each row is an output in the program, each column is a combination of conditions. While the e-stop row was empty, 200 smooth cycles meant nothing.</p>
+<p>Sources indicate that take over a PLC program that has to be delivered, and you still have to answer three questions: where do the expected values for this logic come from, which paths did I actually cover, and can I get back to a clean state to reproduce a failure. The first two come from exporting the ladder and building the matrix; the third comes from starting a fresh instance in simulation.</p>
+<p>According to recent reports, on that chain, reading and writing, compiling, downloading to PLCSIM Advanced and reading results back is what TiaLink does: it lets an agent actually operate TIA Portal — connecting through Openness on the machine where TIA Portal is installed, to the project you already have open; reading and writing program blocks and tag tables; import/export; compile; download to the simulated PLC; read results back. A dry run rehearses first, changes land only after compile and simulation pass, errors roll back automatically, and project files never leave the intranet. It supports PLCSIM Advanced directly, so "design cases → deploy → read back → judge" can be handed to an agent end to end, and a failure must name the step and the actual value. No TIA Portal installed? Program-level simulation supports SCL and ladder (LadDoc), per scan cycle, PASS/FAIL per scenario. Two boundaries go with it: it cannot replace whole-machine behaviour, communication and hardware configuration (those still need PLCSIM Advanced), and program fragments go to the cloud — confidential production projects stay on your machine.</p>
+<p>It has been revealed that compiled by the Hubwiz team. Repost with attribution.</p>
+<p id="sec-end-276533">Disclosure: I work on TiaLink — the Openness gateway and the agent harness are my team's tools.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/tiaforge/ai-tialink-plc-test-automation-in-tia-portal-and-the-e-stop-that-didnt-stop-the-outputs-2ab2" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-building-email-integrations-apis-webhooks-automation-and-277442.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277442. Breaking: Building Email Integrations: APIs, Webhooks, Automation, and Deliverability
+        </a>
+        
+        <a href="how-to-test-wcag-22-in-ci-what-axe-core-misses-277441.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277441. How to Test WCAG 2.2 in CI: What axe-core Misses
+        </a>
+        
+        <a href="breaking-comedian-bobby-lee-reveals-he-didnt-get-paid-very-much-f-277400.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277400. Breaking: Comedian Bobby Lee reveals he didn’t get paid very much for his GTA 6 role
+        </a>
+        
+        <a href="breaking-this-ai-knew-the-answers-but-didnt-understand-the-questi-277386.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #277386. Breaking: This AI knew the answers but didn’t understand the questions
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

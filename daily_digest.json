@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-12-12T06:28:33.029571",
-  "totalArticles": 12738,
+  "generatedAt": "2026-12-12T22:44:09.097598",
+  "totalArticles": 12496,
   "categoryBreakdown": {
-    "General": 10374,
-    "Business & Policy": 601,
-    "AI & Tech": 1050,
-    "Hardware & Chips": 151,
-    "Gadgets": 339,
-    "EV & Auto": 223
+    "General": 10220,
+    "AI & Tech": 999,
+    "Hardware & Chips": 142,
+    "Business & Policy": 577,
+    "Gadgets": 337,
+    "EV & Auto": 221
   },
   "topSources": {
-    "Hugging Face": 936,
-    "Co": 888,
-    "Sciencedaily": 217,
-    "Eschoolnews": 200,
-    "Cbssports": 175,
+    "Hugging Face": 934,
+    "Co": 843,
+    "Sciencedaily": 215,
+    "Eschoolnews": 199,
+    "Cbssports": 174,
     "Electrek": 149,
-    "Yahoo": 146,
-    "Dw": 144,
-    "Dailymail": 135,
-    "Realworkfromanywhere": 121
+    "Dw": 145,
+    "Yahoo": 143,
+    "Dailymail": 134,
+    "Realworkfromanywhere": 117
   },
   "latestHeadlines": [
     {
-      "id": 289202,
-      "title": "Plans for Biden presidential center hit snag, as library objects",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/plans-for-biden-presidential-center-hit-snag-as-library-objects-289202.html",
+      "id": 300698,
+      "title": "Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/building-email-integrations-apis-webhooks-automation-and-delivera-300698.html",
       "category": "General"
     },
     {
-      "id": 289201,
-      "title": "Democrats renew push for CBO to provide analysis of major bills by race and income",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-renew-push-for-cbo-to-provide-analysis-of-major-bills-b-289201.html",
+      "id": 300697,
+      "title": "Latest Update: How to Test WCAG 2.2 in CI: What axe-core Misses",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-how-to-test-wcag-22-in-ci-what-axe-core-misses-300697.html",
       "category": "General"
     },
     {
-      "id": 289200,
-      "title": "Outgoing Rep. Scott Perry to lead hybrid PAC that fundraises for Freedom Caucus",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/outgoing-rep-scott-perry-to-lead-hybrid-pac-that-fundraises-for-f-289200.html",
-      "category": "General"
-    },
-    {
-      "id": 289199,
-      "title": "Industry News: Inside the national Washington Post-Ipsos poll",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-inside-the-national-washington-post-ipsos-poll-289199.html",
-      "category": "General"
-    },
-    {
-      "id": 289198,
-      "title": "Industry News: Mitch McConnell makes his first floor remarks since his return to the Senate",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-mitch-mcconnell-makes-his-first-floor-remarks-since-289198.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 289197,
-      "title": "Google renames California landmarks after John Wayne on its maps",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/google-renames-california-landmarks-after-john-wayne-on-its-maps-289197.html",
+      "id": 300696,
+      "title": "Hostinger VPS in 2026: Hands-On With the AI-Managed VPS",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/hostinger-vps-in-2026-hands-on-with-the-ai-managed-vps-300696.html",
       "category": "AI & Tech"
     },
     {
-      "id": 289196,
-      "title": "What to know if lawmakers can’t avert a government shutdown",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/what-to-know-if-lawmakers-cant-avert-a-government-shutdown-289196.html",
+      "id": 300695,
+      "title": "Is Kling 4.0 the Right AI Video Generator for Your Project?",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/is-kling-40-the-right-ai-video-generator-for-your-project-300695.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 300694,
+      "title": "How Consumer AI Companions Handle Context Windows, Persistent Memory, and Voice Latency",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-consumer-ai-companions-handle-context-windows-persistent-memo-300694.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 300693,
+      "title": "Serving a Local LLM to Several Owners: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/serving-a-local-llm-to-several-owners-ollama-lm-studio-llamacpp-a-300693.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 300692,
+      "title": "Latest Update: 5 Things Most Developers Get Wrong When Turning Images into HTML",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-5-things-most-developers-get-wrong-when-turning-ima-300692.html",
       "category": "General"
     },
     {
-      "id": 289195,
-      "title": "Top Democrat indicates he will call Rubio to testify before House committee",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/top-democrat-indicates-he-will-call-rubio-to-testify-before-house-289195.html",
+      "id": 300691,
+      "title": "Retail Merchandising Principles for Web Designers and Developers: Display Design, Ranking Rules and Measurement",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/retail-merchandising-principles-for-web-designers-and-developers--300691.html",
       "category": "General"
     },
     {
-      "id": 289194,
-      "title": "Why you should pay attention to Trump’s ‘third country’ deportations",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/why-you-should-pay-attention-to-trumps-third-country-deportations-289194.html",
-      "category": "Business & Policy"
+      "id": 300690,
+      "title": "Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/fine-tune-xlsr-wav2vec2-for-low-resource-asr-with-transformers-300690.html",
+      "category": "General"
     },
     {
-      "id": 289193,
-      "title": "Rubio’s dreams for the White House and Cuba are on a collision course",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/rubios-dreams-for-the-white-house-and-cuba-are-on-a-collision-cou-289193.html",
+      "id": 300689,
+      "title": "Director of Machine Learning Insights",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/director-of-machine-learning-insights-300689.html",
       "category": "General"
     }
   ]

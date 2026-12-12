@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-288211">Imagine a lead engineer at a mid-sized startup responsible for a React Native mobile app and a Next.js web dashboard. They are presently using the traditional openapi-generator-cli (the Java-based one) to generate their TypeScript clients.</p>
-<p>According to recent reports, during a Friday afternoon deployment, the mobile app began crashing on boot for a subset of users. The culprit was a "Java-style" class-based API client that had generated 1.2MB of code for a relatively simple schema. This massive file caused an Out-of-Memory (OOM) error during the JavaScript bundle evaluation on older Android devices. Furthermore, because the generator didn't handle oneOf or anyOf schemas correctly, it had defaulted several critical fields to any, allowing a breaking backend change—renaming user_id to userId—to pass through CI undetected. <span style="font-size:13px;">(Related: <a href="transformer-based-encoder-decoder-models-289181.html" style="color:#2563eb; font-weight:600;">Transformer-based Encoder-Decoder Models...</a>)</span></p>
-<p>The cost was six hours of downtime for mobile customers, a rolled-back release, and two days of manual refactoring to patch the type holes. <span style="font-size:13px;">(Related: <a href="how-we-sped-up-transformer-inference-100x-for-api-customers-289177.html" style="color:#2563eb; font-weight:600;">How we sped up transformer inference 100x for 🤗 API cus...</a>)</span></p>
-<p>The documentation for OpenAPI tools often suggests that any generator will do. In production, the choice between a type-only generator like openapi-typescript and a full-service orchestrator like Kubb determines whether your frontend remains synchronised with your backend or becomes a source of silent failures.</p>
+<p>According to recent reports, during a Friday afternoon deployment, the mobile app began crashing on boot for a subset of users. The culprit was a "Java-style" class-based API client that had generated 1.2MB of code for a relatively simple schema. This massive file caused an Out-of-Memory (OOM) error during the JavaScript bundle evaluation on older Android devices. Furthermore, because the generator didn't handle oneOf or anyOf schemas correctly, it had defaulted several critical fields to any, allowing a breaking backend change—renaming user_id to userId—to pass through CI undetected. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-300695.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>The cost was six hours of downtime for mobile customers, a rolled-back release, and two days of manual refactoring to patch the type holes.</p>
+<p>The documentation for OpenAPI tools often suggests that any generator will do. In production, the choice between a type-only generator like openapi-typescript and a full-service orchestrator like Kubb determines whether your frontend remains synchronised with your backend or becomes a source of silent failures. <span style="font-size:13px;">(Related: <a href="5-ai-tools-for-creating-audio-led-music-videos-a-practical-workfl-300688.html" style="color:#2563eb; font-weight:600;">5 AI Tools for Creating Audio-Led Music Videos: A Pract...</a>)</span></p>
 <p>According to recent reports, the industry is moving away from the "Heavy Client" model. Legacy generators produce classes with internal state, private methods, and complex inheritance. This approach is antithetical to modern tree-shaking. If you generate a 5MB client but only use three endpoints in your landing page, a legacy generator often forces the browser to download and parse the entire 5MB.</p>
 <p>According to recent reports, in 2026, the standard has shifted toward "Functional Clients" and "Type-First" generation. We now prioritise:.</p>
 <p>Choosing a tool depends on your architectural constraints.</p>
@@ -202,20 +202,20 @@ npm install @kubb/core @kubb/swagger @kubb/swagger-zod.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="how-we-sped-up-transformer-inference-100x-for-api-customers-289177.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #289177. How we sped up transformer inference 100x for 🤗 API customers
+        <a href="how-to-shut-down-a-nodejs-api-without-dropping-requests-300559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300559. How to Shut Down a Node.js API Without Dropping Requests
         </a>
         
-        <a href="tech-report-few-shot-learning-in-practice-gpt-neo-and-the-acceler-289162.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #289162. Tech Report: Few-shot learning in practice: GPT-Neo and the 🤗 Accelerated Inference API
+        <a href="the-major-gta-6-interview-how-rockstar-games-made-a-modern-classi-300496.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300496. The major GTA 6 interview: how Rockstar Games made a modern classic
         </a>
         
-        <a href="latest-update-scaling-up-bert-like-model-inference-on-modern-cpu--289147.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #289147. Latest Update: Scaling up BERT-like model Inference on modern CPU  - Part 2
+        <a href="experimenting-with-the-proposed-cross-origin-storage-api-in-trans-300456.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300456. Experimenting with the proposed Cross-Origin Storage API in Transformers.js
         </a>
         
-        <a href="case-study-millisecond-latency-using-hugging-face-infinity-and-mo-289136.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #289136. Case Study: Millisecond Latency using Hugging Face Infinity and modern CPUs
+        <a href="industry-news-how-to-build-api-health-checks-that-dont-lie-300455.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300455. Industry News: How to Build API Health Checks That Don't Lie
         </a>
         
     </div>

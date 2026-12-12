@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?</title>
+    <meta name="description" content="Today I learnt about the NS_ERROR_INVALID_CONTENT_ENCODING error (or “Content Encoding Error”) in Firefox, which started popping up in my Network tab while">
+    <meta name="keywords" content="dictionary, chatgpt, server, firefox, while, content, http, brotli">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/wtf-is-nserrorinvalidcontentencoding-300192.html">
+    
+    <meta property="og:title" content="WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?">
+    <meta property="og:description" content="Today I learnt about the NS_ERROR_INVALID_CONTENT_ENCODING error (or “Content Encoding Error”) in Firefox, which started popping up in my Network tab while">
+    <meta property="og:image" content="https://joshua.hu/assets/img/social/chatgpt-fail-loading-firefox.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/wtf-is-nserrorinvalidcontentencoding-300192.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?">
+    <meta name="twitter:description" content="Today I learnt about the NS_ERROR_INVALID_CONTENT_ENCODING error (or “Content Encoding Error”) in Firefox, which started popping up in my Network tab while">
+    <meta name="twitter:image" content="https://joshua.hu/assets/img/social/chatgpt-fail-loading-firefox.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?", "image": ["https://joshua.hu/assets/img/social/chatgpt-fail-loading-firefox.png"], "datePublished": "2026-01-16T00:00:00+11:00", "dateModified": "2026-12-12T22:10:21.525842", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/wtf-is-nserrorinvalidcontentencoding-300192.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding WTF Is NS_ERROR_INVALID_CONTENT_ENCODING??", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Joshua."}}, {"@type": "Question", "name": "Which category does 'WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?</h1>
+        <div class="meta-line">🌐 Source: <strong>Joshua</strong> &bull; 📅 16 Jan 2026 &bull; ⏱️ 3 min read (656 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Today I learnt about the NS_ERROR_INVALID_CONTENT_ENCODING error (or “Content Encoding Error”) in Firefox, which started popping up in my Network tab while trying to access ChatGPT.</li><li style='margin-bottom:6px;'>If you’re looking for a fix for Firefox, your best bet is to simply open about:config and setting network.http.dictionaries.enable to false.</li><li style='margin-bottom:6px;'>If you’re interested in the technical details, read on.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-300192"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-300192"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-300192"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?" loading="lazy" src="https://joshua.hu/assets/img/social/chatgpt-fail-loading-firefox.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-300192">Today I learnt about the NS_ERROR_INVALID_CONTENT_ENCODING error (or “Content Encoding Error”) in Firefox, which started popping up in my Network tab while trying to access ChatGPT. Indeed, while having access to ChatGPT has allowed me to keep up the charade that I actually know what I’m doing in (life|work|security|etc), the service became completely inoperable in Firefox a few days ago. I couldn’t find any analysis online, so I dug into it myself.</p>
+<p>If you’re looking for a fix for Firefox, your best bet is to simply open about:config and setting network.http.dictionaries.enable to false.</p>
+<p>If you’re interested in the technical details, read on.</p>
+<p>The ultimate cause of the problem is a “State Mismatch” where ChatGPT’s HTTP server is:.</p>
+<p>I hadn’t heard of dcb (Dictionary-Compressed Brotli) before, so I had to actually read something myself (instead of asking my personal assistant ChatGPT). It goes something like this. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-300672.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>Standard Brotli is a compression algorithm that uses a pre-defined dictionary of around 13,500 common strings which show up in standard pages viewed on the internet. Because both the server and the browser (which have Brotli support) have knowledge of this static dictionary, they can represent otherwise large amounts of text with a compressed form of that text. <span style="font-size:13px;">(Related: <a href="community-evals-because-were-done-trusting-black-box-leaderboards-300669.html" style="color:#2563eb; font-weight:600;">Community Evals: Because we're done trusting black-box ...</a>)</span></p>
+<p>For example, the string http-equiv=\"Content-Type is in that dictionary; instead of using 24-bytes for the whole string, it can use less than 1-byte to represent it (the dictionary reference for that string). Brotli in general is a bit more complicated than this (for example, it also uses the LZ77 algorithm to compress strings that reoccur in a data), but the notable part today is this pre-defined dictionary.</p>
+<p id="sec-mid-300192">Sources indicate that dictionary-Compressed Brotli is a step up from this: It allows the server to use previous content from your browser’s cache as the dictionary. Effectively, it turns a file update into a patch. The browser sends a request like:.</p>
+<p>This tells the server: “I have version 1 (lbmvrwb8eacezld4) of this file in my cache. Use it as a custom dictionary and just send me the differences!” If the server obliges and sends a delta (difference) it MUST respond with content-encoding: dcb in its HTTP response headers. The problem with ChatGPT is that it isn’t doing this.</p>
+<p>When I captured the raw response with curl, I saw ChatGPT’s server was responding with:.</p>
+<p>Sources indicate that the data following these headers was actually standard, readable Javascript – not a delta. The server had ignored the dictionary I offered and sent the full file, while also responding with the use-as-dictionary header despite the fact it refuses to actually obey my request for using dcb – also note the content-encoding: br, indicating that the content was actually encoded with typical Brotli. So why did only Firefox choke on this and error out?</p>
+<p>Within Firefox’s HTTP transaction validation logic, the code checks the Vary header. Per RFC 9842 (the RFC for Compression Dictionary Transport), if a dictionary is being established or used, the server MUST include available-dictionary in the Vary header. Since ChatGPT only sends Vary: Accept-Encoding while sending use-as-dictionary, Firefox flags the response as establishing a dictionary, while incorrectly missing use-as-dictionary from the Vary header, resulting in the response being dropped. Chromium and friends ignore this requirement, for whatever reason, while Firefox throws NS_ERROR_INVALID_CONTENT_ENCODING.</p>
+<p>According to recent reports, an astute reader may also notice that the match and id values in the use-as-dictionary response header differ: match="/cdn/assets/.. versus id="assets/. So what’s the deal with that? To be honest, I have no idea. But this mismatch suggests that the origin of this bug in ChatGPT’s server is a configuration error in the proxies or CDNs serving ChatGPT’s Javascript. One layer of the stack thinks the dictionary is at one path, while another layer expects a different one, leading to this buggy “half-dictionary” response.</p>
+<p>For now, the solution is to disable HTTP compression dictionaries in Firefox:.</p>
+<p id="sec-end-300192">That’s even the quick fix that Mozilla went with, here.</p>
+<p style="margin-top: 25px;">
+<a href="https://joshua.hu/chatgpt-fail-loading-firefox" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="building-email-integrations-apis-webhooks-automation-and-delivera-300698.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300698. Building Email Integrations: APIs, Webhooks, Automation, and Deliverability
+        </a>
+        
+        <a href="latest-update-how-to-test-wcag-22-in-ci-what-axe-core-misses-300697.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300697. Latest Update: How to Test WCAG 2.2 in CI: What axe-core Misses
+        </a>
+        
+        <a href="hostinger-vps-in-2026-hands-on-with-the-ai-managed-vps-300696.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300696. Hostinger VPS in 2026: Hands-On With the AI-Managed VPS
+        </a>
+        
+        <a href="is-kling-40-the-right-ai-video-generator-for-your-project-300695.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300695. Is Kling 4.0 the Right AI Video Generator for Your Project?
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

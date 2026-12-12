@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>write() kept returning false and every byte still landed: measuring what drain actually asks for</title>
+    <meta name="description" content="A log shipper I wrote used a write stream and a loop that called write() for every line it read from a socket. It worked for weeks, then a burst of traffic">
+    <meta name="keywords" content="stream, write, false, loop, bytes, drain, same, mark">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/write-kept-returning-false-and-every-byte-still-landed-measuring--299917.html">
+    
+    <meta property="og:title" content="write() kept returning false and every byte still landed: measuring what drain actually asks for">
+    <meta property="og:description" content="A log shipper I wrote used a write stream and a loop that called write() for every line it read from a socket. It worked for weeks, then a burst of traffic">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyumv176x1vkk3j3ymuo7.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/write-kept-returning-false-and-every-byte-still-landed-measuring--299917.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="write() kept returning false and every byte still landed: measuring what drain actually asks for">
+    <meta name="twitter:description" content="A log shipper I wrote used a write stream and a loop that called write() for every line it read from a socket. It worked for weeks, then a burst of traffic">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyumv176x1vkk3j3ymuo7.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "write() kept returning false and every byte still landed: measuring what drain actually asks for", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyumv176x1vkk3j3ymuo7.png"], "datePublished": "2026-12-12T22:03:27", "dateModified": "2026-12-12T22:10:05.139693", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/write-kept-returning-false-and-every-byte-still-landed-measuring--299917.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding write() kept returning false and every byte still landed: measuring what drain a?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'write() kept returning false and every byte still landed: me' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>write() kept returning false and every byte still landed: measuring what drain actually asks for</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 12 Dec 2026 &bull; ⏱️ 5 min read (942 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A log shipper I wrote used a write stream and a loop that called write() for every line
+it read from a socket.</li><li style='margin-bottom:6px;'>write() returns a boolean, and that boolean is not "did it work".</li><li style='margin-bottom:6px;'>A byte stream buffers up to 64 KiB before it asks you to slow down.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-299917"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-299917"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-299917"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="write() kept returning false and every byte still landed: measuring what drain actually asks for" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyumv176x1vkk3j3ymuo7.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-299917">A log shipper I wrote used a write stream and a loop that called write() for every line
+it read from a socket. It worked for weeks, then a burst of traffic pushed the process from
+90 MB of memory to 1.2 GB in under a minute, and the container was killed. The file it
+produced was complete every time. Nothing was lost, nothing was corrupt, and that is what
+made it hard to believe: the bug was not a failed write, it was a queue nobody was
+watching.</p>
+<p>write() returns a boolean, and that boolean is not "did it work". It is "am I still below
+my buffer mark". Here is what that means in bytes, measured on Node 22.14.0.</p>
+<p>A byte stream buffers up to 64 KiB before it asks you to slow down. Writing 16 KiB chunks
+in a tight loop shows when the request arrives:. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-300672.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>The fourth write took the buffer to exactly the mark and returned false. The bytes of
+that write were accepted all the same. In the same run, 400 writes of 16 KiB produced a
+file of 6,553,600 bytes with 397 of the 400 calls returning false. Every byte arrived. false is a request to stop pushing, never a rejection.</p>
+<p>Sources indicate that my first measurement looked wrong: zero drain events. The reason is the event loop. A
+synchronous loop that calls write() 400 times never returns to the loop, so the stream
+cannot flush and cannot emit anything. drain is an event, and events wait for the loop. <span style="font-size:13px;">(Related: <a href="latest-update-5-things-most-developers-get-wrong-when-turning-ima-300692.html" style="color:#2563eb; font-weight:600;">Latest Update: 5 Things Most Developers Get Wrong When ...</a>)</span></p>
+<p>Sources indicate that that run produced 100 false returns, 100 waits for drain, and a first wait of 0.86 ms. The longest wait was 4.20 ms, and the whole 6,553,600 bytes went through in 87.7 ms. The
+stream was never blocked for long; it was asking for a turn of the event loop, and the loop
+gave it one.</p>
+<p>Recent findings suggest that the interesting number is not the time, it is the queue. A custom Writable with a 64 KiB
+mark, fed 2,000 chunks of 64 KiB without waiting, ended with writableLength at
+131,072,000 bytes. That is 125 MiB of pending data inside one stream object, and the
+process RSS went from 46.2 MB before the loop to 171.7 MB at its peak, an increase of about
+125 MB. The chunks were still being written to disk in the background; the queue was simply
+growing faster than the disk could take it.</p>
+<p>After 1.5 seconds all 131,072,000 bytes had been written and writableLength was back to.</p>
+<p id="sec-mid-299917">Industry observers note that piping behaves better for a reason worth knowing: pipe() reads the return value and pauses
+the source. Sending a 10 MB file through a slow Writable in 16 KiB reads peaked at
+16,384 bytes of buffered data, one chunk, over 156.8 ms. That is the same mechanism the
+await drain loop implements by hand.</p>
+<p>The last one is worth stating because it is the only case in this list that is an actual
+mistake in your code. It is also easy to reproduce: create the stream, call end(), wait
+for close, then call write() with a callback and read the error.</p>
+<p>A stream created with objectMode: true has a high water mark of 16, and the unit is
+objects. Writing 20 small objects to a slow object-mode writable returned false on the
+sixteenth write, with writableLength at 16, and ended the loop with 20 objects queued. All
+20 tiny objects are harmless. Twenty objects that each hold a 10 MB buffer are 200 MB of
+queue under the same mark, and the stream has no idea, because it is not counting bytes in
+object mode. If your producer emits variable-sized payloads, the safe bound is your own
+byte counter, not the stream's return value.</p>
+<p>Sources indicate that cork() and uncork() are the other half of the same mechanism. Writes between the two
+calls are buffered without being sent: two small writes left writableLength at 2, and
+uncork() delivered both in order. It is the same queue that drain watches, used
+deliberately to batch.</p>
+<p>It has been revealed that after the fourth write returned false, s.writableNeedDrain became true and stayed true
+until the buffer emptied. Before any write it was false, and on the three writes under the
+mark it was also false. That property is the check to use when the false return value has
+already been discarded by a helper: a wrapper can read writableNeedDrain before queueing the
+next chunk and get the same answer without threading the boolean through three call sites.</p>
+<p>Recent findings suggest that node exposes both defaults so you can check the assumption instead of remembering it:
+stream.getDefaultHighWaterMark(false) returned 65536 and
+stream.getDefaultHighWaterMark(true) returned 16 on this build. Those two numbers are the
+whole reason a byte stream and an object stream behave differently under load, and printing
+them once in a startup log is cheaper than guessing during an incident.</p>
+<p>One more measurement that surprised me: the same 400 writes with no drain handling still
+produced all 6,553,600 bytes and the process stayed at a modest RSS, because the fs stream
+flushed to disk as fast as the loop filled it. The runaway only appears when the consumer
+is slower than the producer, which is exactly the traffic burst case. A local test on a fast
+disk will not show the bug, and that is why it shipped to production without any complaint
+until the first busy minute of the day.</p>
+<p id="sec-end-299917">If you want the numbers again on your own machine, the file the article points at has the
+table and the exact commands:
+https://autocatsol.com/qa/node-writable-write-false-drain.html.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/autocatsol/write-kept-returning-false-and-every-byte-still-landed-measuring-what-drain-actually-asks-for-1gj" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="social-features-in-web-development-building-testing-and-measuring-300426.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300426. Social Features in Web Development: Building, Testing, and Measuring What Users Actually Use
+        </a>
+        
+        <a href="benchmirt-what-are-llm-benchmarks-actually-measuring-300290.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300290. BenchMIRT: What are LLM benchmarks actually measuring?
+        </a>
+        
+        <a href="latest-update-a-key-signal-in-the-search-for-alien-life-may-actua-292991.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #292991. Latest Update: A Key Signal in the Search for Alien Life May Actually Be a False Alarm
+        </a>
+        
+        <a href="lerobot-v050-scaling-every-dimension-300650.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300650. LeRobot v0.5.0: Scaling Every Dimension
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-288611">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
-<p>In a recent development, weekly. Free. One click to leave.</p>
-<p>In a recent development, 7 Day Free Trial. Cancel Anytime.</p>
+<p>In a recent development, weekly. Free. One click to leave. <span style="font-size:13px;">(Related: <a href="ai-for-game-development-creating-a-farming-game-in-5-days-part-1-300683.html" style="color:#2563eb; font-weight:600;">AI for Game Development: Creating a Farming Game in 5 D...</a>)</span></p>
+<p>In a recent development, 7 Day Free Trial. Cancel Anytime. <span style="font-size:13px;">(Related: <a href="tech-report-3d-asset-generation-ai-for-game-development-3-300682.html" style="color:#2563eb; font-weight:600;">Tech Report: 3D Asset Generation: AI for Game Developme...</a>)</span></p>
 <p>A mobile app sends POST /orders. The server creates the order, but the response is lost when the phone switches from Wi-Fi to 4G. The app sees a timeout and retries. Now the customer has two orders, and your support team has a refund to process.</p>
-<p>Retrying is the right thing for a client to do. The problem is that POST is not idempotent: RFC 9110 defines GET, PUT and DELETE as idempotent methods, but not POST or PATCH. Repeating a POST can repeat its side effects. <span style="font-size:13px;">(Related: <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-289184.html" style="color:#2563eb; font-weight:600;">Breaking: How to generate text: using different decodin...</a>)</span></p>
-<p>An idempotency key fixes this. The client generates a unique key for each logical operation and sends it with every attempt. The server does the work once, stores the response against the key, and returns the stored response for any retry. The IETF HTTPAPI working group is standardizing this pattern as the Idempotency-Key HTTP header field, and this tutorial follows its recommendations. <span style="font-size:13px;">(Related: <a href="introducing-the-upcoming-microsoft-iq-putting-your-organizations--289186.html" style="color:#2563eb; font-weight:600;">Introducing the upcoming Microsoft IQ: Putting your org...</a>)</span></p>
+<p>Retrying is the right thing for a client to do. The problem is that POST is not idempotent: RFC 9110 defines GET, PUT and DELETE as idempotent methods, but not POST or PATCH. Repeating a POST can repeat its side effects.</p>
+<p>An idempotency key fixes this. The client generates a unique key for each logical operation and sends it with every attempt. The server does the work once, stores the response against the key, and returns the stored response for any retry. The IETF HTTPAPI working group is standardizing this pattern as the Idempotency-Key HTTP header field, and this tutorial follows its recommendations.</p>
 <p>It has been revealed that we'll build it with Node.js, Express 5 and PostgreSQL. By the end you'll have a table that stores keys, a function that safely claims a key under concurrent requests, an Express route that replays stored responses, and a client that retries without creating duplicates.</p>
 <p>According to recent reports, the client's job is simple: generate a key, usually a UUID, and send the same key on every retry of the same operation. The draft defines the header value as a quoted string:.</p>
 <p>The server's job is harder, because every request falls into one of five cases:.</p>
@@ -210,20 +210,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="how-to-shut-down-a-nodejs-api-without-dropping-requests-277222.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #277222. How to Shut Down a Node.js API Without Dropping Requests
+        <a href="how-to-shut-down-a-nodejs-api-without-dropping-requests-300559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300559. How to Shut Down a Node.js API Without Dropping Requests
         </a>
         
-        <a href="how-we-sped-up-transformer-inference-100x-for-api-customers-289177.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #289177. How we sped up transformer inference 100x for 🤗 API customers
+        <a href="how-to-add-ai-facial-expression-editing-to-your-video-pipeline-20-300656.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300656. How to Add AI Facial Expression Editing to Your Video Pipeline (2026)
         </a>
         
-        <a href="tech-report-few-shot-learning-in-practice-gpt-neo-and-the-acceler-289162.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #289162. Tech Report: Few-shot learning in practice: GPT-Neo and the 🤗 Accelerated Inference API
+        <a href="nodejs-hosting-between-serverless-and-vps-predictable-costs-witho-300569.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300569. Node.js Hosting Between Serverless and VPS: Predictable Costs Without Cold Starts
         </a>
         
-        <a href="tech-report-how-to-install-and-use-the-hugging-face-unity-api-288978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #288978. Tech Report: How to Install and Use the Hugging Face Unity API
+        <a href="experimenting-with-the-proposed-cross-origin-storage-api-in-trans-300456.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #300456. Experimenting with the proposed Cross-Origin Storage API in Transformers.js
         </a>
         
     </div>

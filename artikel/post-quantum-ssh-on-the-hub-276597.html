@@ -150,16 +150,16 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-276597">Edit (December 9, 2026): with OpenSSH older than 10.6, do not add the ssh-mldsa44-ed25519 lines to your known_hosts file: ssh-keygen -R and ssh-keygen -H then refuse the whole file, for every host. We updated the commands below to skip these lines on older clients. If you already added them, remove them from your known_hosts file. Thanks to the reader who reported it!</p>
-<p>Recent findings suggest that on Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account. <span style="font-size:13px;">(Related: <a href="industry-news-roburbia-codes-december-2026-277429.html" style="color:#2563eb; font-weight:600;">Industry News: Roburbia codes (December 2026)...</a>)</span></p>
+<p>Recent findings suggest that on Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account.</p>
 <p>You are affected if you connect to the Hub over SSH, on your machine or in CI:.</p>
 <p>Tokens and HTTPS access are not affected.</p>
 <p>On December 9, 2026 at 09:00 UTC:.</p>
-<p>Recent findings suggest that RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected.</p>
+<p>Recent findings suggest that RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected. <span style="font-size:13px;">(Related: <a href="industry-news-mitch-mcconnell-makes-his-first-floor-remarks-since-289198.html" style="color:#2563eb; font-weight:600;">Industry News: Mitch McConnell makes his first floor re...</a>)</span></p>
 <p>Your Ed25519, ECDSA and RSA keys keep working.</p>
 <p>After the rotation, your next git pull or git push over SSH, or your next SSH connection to a Space or a Job, will stop with:.</p>
-<p>Install the official keys first, then connect with strict checking:. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-277443.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
+<p>Install the official keys first, then connect with strict checking:.</p>
 <p>In a recent development, if you use another known_hosts file, add -f  to ssh-keygen -R. If you connect through an alias in ~/.ssh/config, or on a custom port, use the name that is in your known_hosts file.</p>
-<p>Industry observers note that if you prefer to accept the key when SSH asks, compare the key type and the full SHA256 fingerprint with the list below. If anything does not match, stop, and contact us at security@huggingface.co.</p>
+<p>Industry observers note that if you prefer to accept the key when SSH asks, compare the key type and the full SHA256 fingerprint with the list below. If anything does not match, stop, and contact us at security@huggingface.co. <span style="font-size:13px;">(Related: <a href="industry-news-inside-the-national-washington-post-ipsos-poll-289199.html" style="color:#2563eb; font-weight:600;">Industry News: Inside the national Washington Post-Ipso...</a>)</span></p>
 <p>If you pin our host keys in CI, in a Docker image or in a deploy script:.</p>
 <p>During the cutover, which takes a few minutes, a connection can still reach a server with the old keys. With both sets in your file, it works either way.</p>
 <p>Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. If your CI image runs OpenSSH older than 10.6 (for example Ubuntu 24.04 or Debian 12), leave out the ssh-mldsa44-ed25519 lines, as explained below. Do not use ssh-keyscan to fill it: its output is not authenticated.</p>
@@ -214,20 +214,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="docker-and-the-move-to-post-quantum-cryptography-276935.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276935. Docker and the move to post-quantum cryptography
+        <a href="is-post-quantum-cryptography-still-unhackable-284935.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #284935. Is post-quantum cryptography still 'unhackable'?
         </a>
         
-        <a href="post-quantum-mls-276820.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276820. Post-quantum MLS
+        <a href="industry-news-tempo-forms-28-firm-post-quantum-group-with-stripe--283724.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #283724. Industry News: Tempo forms 28-firm post-quantum group with Stripe and Coinbase for Q1 2027
         </a>
         
-        <a href="is-post-quantum-cryptography-still-unhackable-273117.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #273117. Is post-quantum cryptography still 'unhackable'?
+        <a href="the-price-of-post-quantum-agility-what-starknet-gives-up-to-leave-283615.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #283615. The Price of Post-Quantum Agility: What Starknet Gives Up to Leave Ethereum
         </a>
         
-        <a href="latest-update-nine-bitcoin-core-devs-pledge-post-quantum-proposal-272445.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #272445. Latest Update: Nine Bitcoin Core Devs Pledge Post-Quantum Proposals by End of January 2027
+        <a href="block-xyz-speeds-up-post-quantum-security-work-notes-it-is-evalua-283341.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #283341. Block (XYZ) Speeds Up Post-Quantum Security Work, Notes It Is Evaluating Bitcoin Developers’ Upgrade Design
         </a>
         
     </div>

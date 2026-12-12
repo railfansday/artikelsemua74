@@ -151,12 +151,12 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-276566">According to recent reports, A space in a URL can be %20, +, or a literal space that the browser fixes before sending. All three are valid in some context, none of them is valid in every context, and the function that produces each one is also the function that produces the other encodings you were not thinking about.</p>
 <p>I ran one string through the three encoders I see most often in pull requests and put the outputs side by side. The input is deliberately unfriendly:.</p>
-<p>Read those three lines carefully, because each one is a different answer to the same question.</p>
+<p>Read those three lines carefully, because each one is a different answer to the same question. <span style="font-size:13px;">(Related: <a href="breaking-how-to-generate-text-using-different-decoding-methods-fo-289184.html" style="color:#2563eb; font-weight:600;">Breaking: How to generate text: using different decodin...</a>)</span></p>
 <p>According to recent reports, encodeURI leaves &amp;, =, /, ?, #, + and ' alone. It is designed for a whole address, where those characters are structure. Put user text through it and the &amp; in the text becomes a parameter separator, which is exactly the bug the function's name invites.</p>
 <p>Sources indicate that encodeURIComponent escapes the structural characters and leaves ~ * ' ( ) alone. That is the set RFC 3986 still allows unescaped in a component, with one historical exception: ' is not in the unreserved list, but the algorithm kept it for compatibility with older JavaScript.</p>
 <p>URLSearchParams takes a fourth position. It encodes a space as +, and it escapes ~ ' ( ) that the other two leave as they are. So a b becomes a+b and ~*() becomes %7E*%28%29.</p>
-<p>According to recent reports, the + for space is not a URL rule; it is an HTML form rule from application/x-www-form-urlencoded that browsers and servers inherited. Two consequences follow, and they point in opposite directions. <span style="font-size:13px;">(Related: <a href="industry-news-record-breaking-shark-found-that-weighs-over-2000-l-277425.html" style="color:#2563eb; font-weight:600;">Industry News: Record-breaking shark found that weighs ...</a>)</span></p>
-<p>First, decodeURIComponent("a+b") gives back a+b, because that function never adopted the form rule. So if you build ?q=a+b and decode it with decodeURIComponent, you get a plus sign where a space was. The pair has to match: URLSearchParams to build, searchParams to read. <span style="font-size:13px;">(Related: <a href="build-live-video-chat-with-webrtc-from-first-call-to-production-d-277443.html" style="color:#2563eb; font-weight:600;">Build Live Video Chat With WebRTC: From First Call to P...</a>)</span></p>
+<p>According to recent reports, the + for space is not a URL rule; it is an HTML form rule from application/x-www-form-urlencoded that browsers and servers inherited. Two consequences follow, and they point in opposite directions.</p>
+<p>First, decodeURIComponent("a+b") gives back a+b, because that function never adopted the form rule. So if you build ?q=a+b and decode it with decodeURIComponent, you get a plus sign where a space was. The pair has to match: URLSearchParams to build, searchParams to read. <span style="font-size:13px;">(Related: <a href="industry-news-mitch-mcconnell-makes-his-first-floor-remarks-since-289198.html" style="color:#2563eb; font-weight:600;">Industry News: Mitch McConnell makes his first floor re...</a>)</span></p>
 <p>Second, the parser does know the rule, in the query only:.</p>
 <p>Both spellings converge when read through searchParams, which is the argument for never reading a query with split("&amp;") and split("="): you will keep the plus, and your comparison against the stored value will fail for every user who typed a space.</p>
 <p id="sec-mid-276566">Sources indicate that the same plus behaves differently in a path, where it is just a plus. encodeURI("/a b/c") produces /a%20b/c, and a server that splits the path on + is broken. The rule is scoped to the query string, and only because form encoding said so.</p>
@@ -193,20 +193,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="ab-testing-explained-three-methods-one-082-point-retention-drop-276745.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276745. A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop
+        <a href="three-cats-one-rabies-outbreak-what-happens-next-286452.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #286452. Three Cats, One Rabies Outbreak: What Happens Next?
         </a>
         
-        <a href="three-cats-one-rabies-outbreak-what-happens-next-274672.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #274672. Three Cats, One Rabies Outbreak: What Happens Next?
+        <a href="resident-evil-director-shinji-mikami-unveils-his-latest-project-a-281919.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #281919. Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his newly introduced studio
         </a>
         
-        <a href="resident-evil-director-shinji-mikami-unveils-his-latest-project-a-270278.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #270278. Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio
+        <a href="one-house-three-owners-the-ballooning-cost-of-the-american-dream-280959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #280959. One House, Three Owners: The Ballooning Cost of the American Dream
         </a>
         
-        <a href="tech-report-one-house-three-owners-the-ballooning-cost-of-the-ame-269369.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #269369. Tech Report: One House, Three Owners: The Ballooning Cost of the American Dream
+        <a href="middlesbrough-player-ratings-vs-west-ham-with-one-9-and-three-8s--280139.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #280139. Middlesbrough player ratings vs West Ham with one 9 and three 8s after brave away win
         </a>
         
     </div>

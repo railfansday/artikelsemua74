@@ -151,8 +151,8 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-277185">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
 <p>According to recent reports, weekly. Free. One click to leave.</p>
-<p>Industry observers note that 7 Day Free Trial. Cancel Anytime. <span style="font-size:13px;">(Related: <a href="industry-news-the-case-for-a-younger-senate-277456.html" style="color:#2563eb; font-weight:600;">Industry News: The case for a younger Senate...</a>)</span></p>
-<p>In an earlier piece, I wrote about building an open-source tool that automates SOC 2 evidence collection from AWS and GitHub for small teams who can't afford Vanta or Drata. That version had two collectors, a dashboard, and real validated results, including a genuine bug in the GitHub collector that only revealed up when testing against a personal account instead of an org. <span style="font-size:13px;">(Related: <a href="breaking-building-email-integrations-apis-webhooks-automation-and-277442.html" style="color:#2563eb; font-weight:600;">Breaking: Building Email Integrations: APIs, Webhooks, ...</a>)</span></p>
+<p>Industry observers note that 7 Day Free Trial. Cancel Anytime. <span style="font-size:13px;">(Related: <a href="industry-news-inside-the-national-washington-post-ipsos-poll-289199.html" style="color:#2563eb; font-weight:600;">Industry News: Inside the national Washington Post-Ipso...</a>)</span></p>
+<p>In an earlier piece, I wrote about building an open-source tool that automates SOC 2 evidence collection from AWS and GitHub for small teams who can't afford Vanta or Drata. That version had two collectors, a dashboard, and real validated results, including a genuine bug in the GitHub collector that only revealed up when testing against a personal account instead of an org. <span style="font-size:13px;">(Related: <a href="building-the-next-generation-of-multimodal-ai-experiences-with-fa-289187.html" style="color:#2563eb; font-weight:600;">Building the next generation of multimodal AI experienc...</a>)</span></p>
 <p>Since then I've added four things: continuous monitoring, AI-assisted remediation guidance, broader compliance-criteria coverage, and a real test suite with CI. This piece is about a second bug I found while building those, one considerably more dangerous than the first, and the design decisions that came out of fixing it.</p>
 <p>In a recent development, continuous monitoring works by polling AWS CloudTrail for activity relevant to the tool's compliance checks, then triggering a targeted re-check only when something actually happened. I tested it by deleting a test IAM user and watching the dashboard. It should have caught the DeleteUser event on the next poll.</p>
 <p>My first reaction was that it was broken. The useful part wasn't that reaction; it was not stopping there. I checked whether the event had actually occurred, then checked the permissions on the IAM user running the tool. It didn't have CloudTrail:LookupEvents, so every lookup_events call was throwing an AccessDeniedClientError.</p>
@@ -212,20 +212,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-spurs-win-three-in-row-for-first-time-in-616-days-to--267895.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #267895. Tech Report: Spurs win three in row for first time in 616 days to pile pressure on Sage
+        <a href="tech-report-the-games-featured-in-secret-level-season-2-have-been-282092.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #282092. Tech Report: The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo
         </a>
         
-        <a href="tech-report-mrbeast-responds-to-report-claiming-he-holds-47-peopl-277422.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #277422. Tech Report: MrBeast responds to report claiming he holds 4.7 people in “captivity” every day
+        <a href="tech-report-fastrtc-the-real-time-communication-library-for-pytho-288651.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288651. Tech Report: FastRTC: The Real-Time Communication Library for Python
         </a>
         
-        <a href="tech-report-spotify-adds-10000-audiobooks-with-unlimited-listenin-277411.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #277411. Tech Report: Spotify adds 10,000 audiobooks with unlimited listening after complaints over time limits
+        <a href="real-time-ai-sound-generation-on-arm-a-personal-tool-for-creative-288562.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288562. Real-Time AI Sound Generation on Arm: A Personal Tool for Creative Freedom
         </a>
         
-        <a href="tech-report-scientists-tracked-kids-for-8-years-the-screen-time-r-277334.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #277334. Tech Report: Scientists tracked kids for 8 years — the screen time result was unexpected
+        <a href="tech-report-back-to-the-future-evaluating-ai-agents-on-predicting-288514.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288514. Tech Report: Back to The Future: Evaluating AI Agents on Predicting Future Events
         </a>
         
     </div>

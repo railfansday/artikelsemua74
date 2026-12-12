@@ -152,11 +152,11 @@
 <p id="sec-start-277222">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
 <p>In a recent development, weekly. Free. One click to leave.</p>
 <p>Recent findings suggest that 7 Day Free Trial. Cancel Anytime.</p>
-<p>Every deploy, autoscaling event and node drain ends the same way for a running Node.js process: the platform sends it SIGTERM and waits. What happens next decides whether your consumers notice the deploy. <span style="font-size:13px;">(Related: <a href="christmas-event-organizers-respond-to-viral-backlash-as-families--277431.html" style="color:#2563eb; font-weight:600;">Christmas event organizers respond to viral backlash as...</a>)</span></p>
+<p>Every deploy, autoscaling event and node drain ends the same way for a running Node.js process: the platform sends it SIGTERM and waits. What happens next decides whether your consumers notice the deploy. <span style="font-size:13px;">(Related: <a href="stop-treating-agents-as-one-off-projects-and-start-running-them-a-289189.html" style="color:#2563eb; font-weight:600;">Stop treating agents as one-off projects and start runn...</a>)</span></p>
 <p>If the process has no handler for that signal, it exits on the spot. Any request that was halfway through, say a report that takes three seconds of database work, never gets a response. Here is what that looks like with a plain Express app and no signal handling:.</p>
 <p>Recent findings suggest that exit code 143 is 128 plus 15, the number of SIGTERM: the process was killed by the signal rather than exiting on its own. The client gets an empty reply, and if that request was writing data, nobody knows whether the write finished.</p>
-<p>Sources indicate that A graceful shutdown fixes this by draining the process: it stops taking new work, finishes what it already started, closes its connections and then exits. This tutorial builds that sequence for an Express 5 API backed by PostgreSQL, tests it against a real database, and covers the container and Kubernetes details that decide whether the signal ever reaches your code.</p>
-<p>The order of operations matters more than any single line of code. A process that receives SIGTERM should go through four steps:. <span style="font-size:13px;">(Related: <a href="mike-pence-indicates-jensen-huang-should-have-stayed-gone-lambast-277455.html" style="color:#2563eb; font-weight:600;">Mike Pence indicates Jensen Huang should have ‘stayed g...</a>)</span></p>
+<p>Sources indicate that A graceful shutdown fixes this by draining the process: it stops taking new work, finishes what it already started, closes its connections and then exits. This tutorial builds that sequence for an Express 5 API backed by PostgreSQL, tests it against a real database, and covers the container and Kubernetes details that decide whether the signal ever reaches your code. <span style="font-size:13px;">(Related: <a href="what-to-know-if-lawmakers-cant-avert-a-government-shutdown-289196.html" style="color:#2563eb; font-weight:600;">What to know if lawmakers can’t avert a government shut...</a>)</span></p>
+<p>The order of operations matters more than any single line of code. A process that receives SIGTERM should go through four steps:.</p>
 <p>In a recent development, the first step is the one most implementations skip. If the server closes immediately, requests that the load balancer routes in the next second or two get connection errors, which is exactly what graceful shutdown was supposed to prevent.</p>
 <p>Create an ES module project and install Express 5 and node-postgres:.</p>
 <p>Industry observers note that two timings drive the whole sequence. DRAIN_DELAY_MS is how long the process keeps serving after it fails readiness. It should be longer than your load balancer's health-check interval multiplied by its failure threshold. SHUTDOWN_TIMEOUT_MS is the hard deadline for the whole shutdown, and it must be shorter than the time your platform waits before sending SIGKILL.</p>
@@ -199,20 +199,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-nodejs-hosting-between-serverless-and-vps-predictab-277228.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #277228. Industry News: Node.js Hosting Between Serverless and VPS: Predictable Costs Without Cold Starts
+        <a href="how-to-add-idempotency-keys-to-a-nodejs-api-with-postgresql-288611.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288611. How to Add Idempotency Keys to a Node.js API with PostgreSQL
         </a>
         
-        <a href="gemini-decisions-api-answers-questions-on-multimodal-inputs-in-mi-276806.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276806. Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text
+        <a href="cms-is-moving-to-shut-down-organ-procurement-groups-after-years-o-283658.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #283658. CMS is moving to shut down organ procurement groups after years of scrutiny
         </a>
         
-        <a href="pennsylvania-exotic-car-dealership-shut-down-after-bank-reports-6-271377.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #271377. Pennsylvania Exotic Car Dealership Shut Down After Bank Reports 60 Vehicles Missing
+        <a href="scientists-discover-a-hidden-switch-that-could-shut-down-arthriti-282565.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #282565. Scientists discover a hidden switch that could shut down arthritis pain
         </a>
         
-        <a href="scientists-discover-a-hidden-switch-that-could-shut-down-arthriti-270852.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #270852. Scientists discover a hidden switch that could shut down arthritis pain
+        <a href="making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkhe-282204.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #282204. "Making games is incredibly hard": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes
         </a>
         
     </div>

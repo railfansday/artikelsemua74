@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-276833">LFM2.5-24B-A2B is a 24B-parameter reasoning model with just 2B active parameters, built for fast, private agents on-device. It thinks before it answers, calls tools, and works through multi-step tasks inside popular agent harnesses. Because only 2B parameters are active per token, each reasoning token is cheap, so you can run agents continuously on your own hardware.</p>
-<p>LFM2.5-24B-A2B builds on LFM2-24B-A2B and keeps its architecture: 40 layers, 64 experts per MoE block with top-4 routing, and the same hybrid of gated short convolutions and GQA. The context window grows from 32K to 131K tokens, and an in-place tokenizer expansion doubles the vocabulary from 65K to 128K tokens for better non-Latin tokenization. Unlike its predecessor, it is a reasoning-only model that produces an explicit chain of thought before its final answer. <span style="font-size:13px;">(Related: <a href="industry-news-house-tables-democratic-lawmakers-final-effort-to-i-277451.html" style="color:#2563eb; font-weight:600;">Industry News: House tables Democratic lawmaker’s final...</a>)</span></p>
-<p>In a recent development, pre-training was scaled up from ~17T to ~33T tokens. Mid-training then adds 2T tokens at 32K context, weighted toward reasoning, math, code, instruction following, and multilingual text, and 300B tokens at 131K context, weighted toward long-context data. Tool calls and multi-turn trajectories appear throughout both phases. Post-training turns the base model into an agent in five stages:. <span style="font-size:13px;">(Related: <a href="top-senators-unveil-strategy-to-move-us-toward-medicare-for-all-277454.html" style="color:#2563eb; font-weight:600;">Top senators unveil strategy to move U.S. toward Medica...</a>)</span></p>
+<p>LFM2.5-24B-A2B builds on LFM2-24B-A2B and keeps its architecture: 40 layers, 64 experts per MoE block with top-4 routing, and the same hybrid of gated short convolutions and GQA. The context window grows from 32K to 131K tokens, and an in-place tokenizer expansion doubles the vocabulary from 65K to 128K tokens for better non-Latin tokenization. Unlike its predecessor, it is a reasoning-only model that produces an explicit chain of thought before its final answer. <span style="font-size:13px;">(Related: <a href="outgoing-rep-scott-perry-to-lead-hybrid-pac-that-fundraises-for-f-289200.html" style="color:#2563eb; font-weight:600;">Outgoing Rep. Scott Perry to lead hybrid PAC that fundr...</a>)</span></p>
+<p>In a recent development, pre-training was scaled up from ~17T to ~33T tokens. Mid-training then adds 2T tokens at 32K context, weighted toward reasoning, math, code, instruction following, and multilingual text, and 300B tokens at 131K context, weighted toward long-context data. Tool calls and multi-turn trajectories appear throughout both phases. Post-training turns the base model into an agent in five stages:. <span style="font-size:13px;">(Related: <a href="introducing-the-upcoming-microsoft-iq-putting-your-organizations--289186.html" style="color:#2563eb; font-weight:600;">Introducing the upcoming Microsoft IQ: Putting your org...</a>)</span></p>
 <p>We evaluated LFM2.5-24B-A2B against Qwen3.6-35B-A3B, Gemma-4-26B-A4B-it, and Nemotron-3.5-Lightning on 16 benchmarks covering tool use and agentic workflows, knowledge, instruction following, math, and coding. It is the smallest model in the group, yet it is competitive with MoEs with ~50% more total and active parameters.</p>
 <p>*All the models were evaluated with vLLM, using each benchmark's recommended generation parameters.</p>
 <p>For your app, the strengths are tool use and instruction following. LFM2.5-24B-A2B leads or matches the competition on five of the eight tool-use and agentic benchmarks (AutomationBench, BFCLv4, ToolSandbox, LiveClaw, and τ³-Bench Banking), and on AutomationBench it scores more than three times the next-best model. It also leads on all three instruction-following benchmarks. Larger models keep an edge on knowledge-heavy benchmarks like GPQA Diamond, HLE, and AA-Omniscience, and on coding benchmarks like SWE-Bench Verified (OpenCode) and SciCode, so pair LFM2.5-24B-A2B with retrieval or web search for knowledge-heavy workloads.</p>
@@ -189,20 +189,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="releasing-swift-transformers-run-on-device-llms-in-apple-devices-288923.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288923. Releasing Swift Transformers: Run On-Device LLMs in Apple Devices
+        </a>
+        
+        <a href="llama-can-now-see-and-run-on-your-device-welcome-llama-32-288737.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288737. Llama can now see and run on your device - welcome Llama 3.2
+        </a>
+        
         <a href="tech-report-holo31-fast-local-computer-use-agents-277041.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #277041. Tech Report: Holo3.1: Fast & Local Computer Use Agents
         </a>
         
-        <a href="apple-work-podcast-hexnodes-apu-pavithran-on-trusting-ai-agents-t-270060.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #270060. Apple @ Work Podcast: Hexnode’s Apu Pavithran on trusting AI agents to run IT
-        </a>
-        
-        <a href="tech-report-releasing-swift-transformers-run-on-device-llms-in-ap-265559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265559. Tech Report: Releasing Swift Transformers: Run On-Device LLMs in Apple Devices
-        </a>
-        
-        <a href="tech-report-llama-can-now-see-and-run-on-your-device-welcome-llam-265369.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #265369. Tech Report: Llama can now see and run on your device - welcome Llama 3.2
+        <a href="stop-treating-agents-as-one-off-projects-and-start-running-them-a-289189.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #289189. Stop treating agents as one-off projects and start running them as a continuous discipline
         </a>
         
     </div>

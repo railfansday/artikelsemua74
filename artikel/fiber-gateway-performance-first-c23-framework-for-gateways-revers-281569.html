@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies</title>
+    <meta name="description" content="A performance-first, batteries-included C++23 coroutine framework for gateways, reverse proxies, and asynchronous network services. Fiber Gateway implement">
+    <meta name="keywords" content="core, fiber, gateway, http, under, boringssl, reverse, full">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/fiber-gateway-performance-first-c23-framework-for-gateways-revers-281569.html">
+    
+    <meta property="og:title" content="Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies">
+    <meta property="og:description" content="A performance-first, batteries-included C++23 coroutine framework for gateways, reverse proxies, and asynchronous network services. Fiber Gateway implement">
+    <meta property="og:image" content="https://opengraph.githubassets.com/096605d8760a87d0a3e234c5169c265580b4bbabda265259fdad60aa831280e8/fiber-net-gateway/fiber-gateway-cpp">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/fiber-gateway-performance-first-c23-framework-for-gateways-revers-281569.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies">
+    <meta name="twitter:description" content="A performance-first, batteries-included C++23 coroutine framework for gateways, reverse proxies, and asynchronous network services. Fiber Gateway implement">
+    <meta name="twitter:image" content="https://opengraph.githubassets.com/096605d8760a87d0a3e234c5169c265580b4bbabda265259fdad60aa831280e8/fiber-net-gateway/fiber-gateway-cpp">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies", "image": ["https://opengraph.githubassets.com/096605d8760a87d0a3e234c5169c265580b4bbabda265259fdad60aa831280e8/fiber-net-gateway/fiber-gateway-cpp"], "datePublished": "2026-12-08T05:59:36", "dateModified": "2026-12-12T05:47:36.224223", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/fiber-gateway-performance-first-c23-framework-for-gateways-revers-281569.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Github."}}, {"@type": "Question", "name": "Which category does 'Fiber Gateway – performance-first C++23 framework for gatewa' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies</h1>
+        <div class="meta-line">🌐 Source: <strong>Github</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 3 min read (504 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A performance-first, batteries-included C++23 coroutine framework for gateways, reverse proxies, and asynchronous network services.</li><li style='margin-bottom:6px;'>Fiber Gateway implements its full data plane in-tree — from Linux epoll and C++23 coroutines up through TLS 1.2/1.3, QUIC v1/v2 (RFC 9368/9369), HTTP/1.1–3, a linear-time RE2-derived regex engine, streaming gzip, and a coroutine-native bytecode scripting VM — using BoringSSL crypto as its sole core cryptographic primitive dependency.</li><li style='margin-bottom:6px;'>Architecture · Benchmarks · Code at a Glance · Try in Docker · Quick Start · Scripting Engine · Documentation.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-281569"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-281569"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-281569"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Fiber Gateway – performance-first C++23 framework for gateways, reverse proxies" loading="lazy" src="https://opengraph.githubassets.com/096605d8760a87d0a3e234c5169c265580b4bbabda265259fdad60aa831280e8/fiber-net-gateway/fiber-gateway-cpp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-281569">A performance-first, batteries-included C++23 coroutine framework for gateways, reverse proxies, and asynchronous network services.</p>
+<p>Fiber Gateway implements its full data plane in-tree — from Linux epoll and C++23 coroutines up through TLS 1.2/1.3, QUIC v1/v2 (RFC 9368/9369), HTTP/1.1–3, a linear-time RE2-derived regex engine, streaming gzip, and a coroutine-native bytecode scripting VM — using BoringSSL crypto as its sole core cryptographic primitive dependency. <span style="font-size:13px;">(Related: <a href="industry-news-how-to-train-a-new-language-model-from-scratch-usin-289185.html" style="color:#2563eb; font-weight:600;">Industry News: How to train a new language model from s...</a>)</span></p>
+<p>Architecture · Benchmarks · Code at a Glance · Try in Docker · Quick Start · Scripting Engine · Documentation. <span style="font-size:13px;">(Related: <a href="stop-treating-agents-as-one-off-projects-and-start-running-them-a-289189.html" style="color:#2563eb; font-weight:600;">Stop treating agents as one-off projects and start runn...</a>)</span></p>
+<p>End-to-end reverse proxy and programmable gateway measurements comparing apps/lite_nginx against OpenResty 1.31.9.1 (Nginx 1.31.9 core + LuaJIT + OpenSSL 3.5.10 + --with-http_v3_module) under equal cgroup v2 CPU budgets (WORKERS=2, CPUQuota=200%, strict core pinning), Release + LTO + Clang 22, identical TLS 1.3 cipher (TLS_AES_128_GCM_SHA256), streaming proxy_request_buffering off, and independent third-party h2load (nghttp2/1.69.0 with ngtcp2 + nghttp3). Measured on pure Linux kernel lo (172.17.0.1, bypassing WSL2 mirrored loopback0) with 0 failed requests and 0 UDP packet drops across all main-table cells (median of 3 AB/BA pairs).</p>
+<p>Full 56-cell matrix (0 B–4 MiB), open-loop latency curves, ablations, single-host WSL2 caveats (including H3 bulk POST under rmem_max=208 KiB and the H1c &lt;= 4 KiB small-request gap), and reproducible scripts are published in feature/openresty_benchmark_report_20261206.md, feature/openresty_h1_h2_h3_benchmark_plan.md, and scripts/benchmark/openresty/. Earlier native Linux comparisons against Nginx 1.31.1 &amp; OpenResty 1.25.3.2 remain archived in feature/all_benchmark_8.md.</p>
+<p>Run lite_nginx with HTTP/1.1 (:8080), HTTP/2 + HTTP/3 (:8443 TCP/UDP), gzip, and live script routes without installing CMake 4.1 or C++23 toolchains locally:.</p>
+<p>CMake prefers a suitable Clang toolchain, then GCC, when no compiler is specified explicitly. fiber_lib links BoringSSL crypto only; BoringSSL ssl is used exclusively by test peers. protobuf-lite/protoc are fetched only when FIBER_BUILD_NACOS=ON.</p>
+<p>Run an example or validate a proxy config:.</p>
+<p>See example/README.md for all single-file examples and benchmark tools.</p>
+<p id="sec-mid-281569">FIBER_FETCH_DEPS=OFF disables fallback downloads for GoogleTest and jemalloc; it does not disable BoringSSL or protobuf population when enabled. Use FIBER_DEPS_DIR to point to a pre-populated source cache. Gzip is implemented in-tree under src/compression/; core tests compile the checked-in zlib 1.3.2 reference for differential checks without a system zlib dependency.</p>
+<p>All downloaded archives are SHA-256 verified and can be redirected to internal mirrors:.</p>
+<p>Industry observers note that static configuration is ideal for listeners and upstreams, while C++ keeps the data plane fast — but turning every canary rule, header rewrite, or multi-step upstream policy into a C++ rebuild slows iteration. Fiber's scripting engine bridges that gap inside the same gateway process.</p>
+<p>See the script module guide (简体中文) for the full language, standard library, HTTP API, and C++ embedding contract.</p>
+<p>Consume fiber_lib or optional reusable components cleanly via FetchContent:.</p>
+<p>Link fiber_lib directly for the core runtime and protocol stack, and enable FIBER_BUILD_HTTP_COMPRESSION + fiber::http_compression for .</p>
+<p>See apps/README.md for module layout and CMake conventions.</p>
+<p>Sources indicate that fiber Gateway is under active development. Core protocols and runtime modules are backed by a broad test, differential, interop, and fuzzing suite, while public APIs and application contracts may continue to evolve. Issues, benchmarks, and PRs are welcome.</p>
+<p id="sec-end-281569">Licensed under the MIT License.</p>
+<p style="margin-top: 25px;">
+<a href="https://github.com/fiber-net-gateway/fiber-gateway-cpp" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-mitch-mcconnell-makes-his-first-floor-remarks-since-289198.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #289198. Industry News: Mitch McConnell makes his first floor remarks since his return to the Senate
+        </a>
+        
+        <a href="introducing-snowball-fight-our-first-ml-agents-environment-289143.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #289143. Introducing Snowball Fight ☃️, our first ML-Agents environment
+        </a>
+        
+        <a href="liftoff-how-to-get-started-with-your-first-ml-project-289090.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #289090. Liftoff! How to get started with your first ML project 🚀
+        </a>
+        
+        <a href="train-your-first-decision-transformer-289063.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #289063. Train your first Decision Transformer
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

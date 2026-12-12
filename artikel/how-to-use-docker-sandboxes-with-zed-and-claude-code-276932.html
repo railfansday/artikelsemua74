@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-276932">Zed is great. I use it every day to write and review code, and its Agent panel lets me hand tasks to Claude Code without leaving the editor.</p>
-<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-277439.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
-<p>Doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="hostinger-vps-in-2026-hands-on-with-the-ai-managed-vps-277440.html" style="color:#2563eb; font-weight:600;">Hostinger VPS in 2026: Hands-On With the AI-Managed VPS...</a>)</span></p>
+<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials. <span style="font-size:13px;">(Related: <a href="stop-treating-agents-as-one-off-projects-and-start-running-them-a-289189.html" style="color:#2563eb; font-weight:600;">Stop treating agents as one-off projects and start runn...</a>)</span></p>
+<p>Doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="introducing-the-upcoming-microsoft-iq-putting-your-organizations--289186.html" style="color:#2563eb; font-weight:600;">Introducing the upcoming Microsoft IQ: Putting your org...</a>)</span></p>
 <p>Recent findings suggest that now, with Docker Sandboxes, that changes. Docker Sandboxes gives each agent session, no matter which agent, a microVM with its own Docker daemon. The agent can build and run applications, but only inside the sandbox, with only the folder I mount and only the network hosts I allow.</p>
 <p>In a recent development, and I don’t have to learn anything fresh, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM.</p>
 <p>That matters because I can let the agent work without approving every command, knowing that whatever it does stays inside the sandbox and never touches my machine.</p>
@@ -210,20 +210,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="how-to-use-docker-sandboxes-with-aider-264941.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #264941. How to Use Docker Sandboxes with Aider
+        <a href="breaking-how-to-use-docker-sandboxes-with-aider-288355.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288355. Breaking: How to Use Docker Sandboxes with Aider
         </a>
         
-        <a href="tech-report-7-css-features-i-use-for-writing-concise-code-276971.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276971. Tech Report: 7 CSS Features I Use For Writing Concise Code
+        <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-288461.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288461. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
         </a>
         
-        <a href="industry-news-give-sandboxed-agents-live-web-access-with-the-fire-276947.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276947. Industry News: Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes
+        <a href="industry-news-celtics-vs-hawks-prediction-odds-nba-cup-picks-star-280785.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #280785. Industry News: Celtics vs. Hawks prediction, odds, NBA Cup picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus
         </a>
         
-        <a href="tech-report-graph-memory-for-coding-agents-explained-with-a-claud-276722.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276722. Tech Report: Graph Memory for Coding Agents, Explained With a Claude Code Plugin
+        <a href="breaking-spurs-vs-grizzlies-prediction-odds-nba-picks-start-time--280782.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #280782. Breaking: Spurs vs. Grizzlies prediction, odds, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus
         </a>
         
     </div>

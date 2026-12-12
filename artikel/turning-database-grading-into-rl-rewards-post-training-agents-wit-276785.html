@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-276785">In a recent development, this is the follow up to our first blog post, The Agent Remarked It Was Done. The Database Disagreed. ThinkingBox-Training is now available on GitHub.</p>
-<p>According to recent reports, we built ThinkingBox to evaluate an agent's work by comparing the final database state with the expected outcome. We then used the same kind of executable signal as a reward on training tasks outside ThinkingBox-Bench. For Qwen3.8-27B, average success rose from 51.70% to 60.78%, while tasks completed correctly on all twenty attempts rose from 38 to 107 with 50 GRPO steps. <span style="font-size:13px;">(Related: <a href="industry-news-house-tables-democratic-lawmakers-final-effort-to-i-277451.html" style="color:#2563eb; font-weight:600;">Industry News: House tables Democratic lawmaker’s final...</a>)</span></p>
-<p>Figure 1. ThinkingBox turns executable checks of terminal database state into rewards for post-training agents on tasks outside ThinkingBox-Bench.</p>
+<p>According to recent reports, we built ThinkingBox to evaluate an agent's work by comparing the final database state with the expected outcome. We then used the same kind of executable signal as a reward on training tasks outside ThinkingBox-Bench. For Qwen3.8-27B, average success rose from 51.70% to 60.78%, while tasks completed correctly on all twenty attempts rose from 38 to 107 with 50 GRPO steps. <span style="font-size:13px;">(Related: <a href="introducing-the-upcoming-microsoft-iq-putting-your-organizations--289186.html" style="color:#2563eb; font-weight:600;">Introducing the upcoming Microsoft IQ: Putting your org...</a>)</span></p>
+<p>Figure 1. ThinkingBox turns executable checks of terminal database state into rewards for post-training agents on tasks outside ThinkingBox-Bench. <span style="font-size:13px;">(Related: <a href="stop-treating-agents-as-one-off-projects-and-start-running-them-a-289189.html" style="color:#2563eb; font-weight:600;">Stop treating agents as one-off projects and start runn...</a>)</span></p>
 <p>We built ThinkingBox to catch agents that say they are done when they are not.</p>
-<p>According to recent reports, each of its 507 tasks in ThinkingBox-Bench (our benchmark dataset) hands an agent a real backend and a set of tools, lets it work, then checks what really changed in the database. In the first post, we caught a model closing a customer's ticket as resolved while the carrier exception behind it was still open. Nine competent-looking tool calls, one wrong database row. <span style="font-size:13px;">(Related: <a href="breaking-house-votes-to-ban-lawmakers-and-top-federal-officials-f-277448.html" style="color:#2563eb; font-weight:600;">Breaking: House votes to ban lawmakers and top federal ...</a>)</span></p>
+<p>According to recent reports, each of its 507 tasks in ThinkingBox-Bench (our benchmark dataset) hands an agent a real backend and a set of tools, lets it work, then checks what really changed in the database. In the first post, we caught a model closing a customer's ticket as resolved while the carrier exception behind it was still open. Nine competent-looking tool calls, one wrong database row.</p>
 <p>Then we noticed what we had built. For most tasks, an executable check can return 1 or 0 directly from the final database state. That is not just a grader. This can be a reward function.+.</p>
 <p>According to recent reports, so we constructed a training pool from ThinkingBox-format tasks outside the benchmark and used their executable outcomes as rewards. The catch was choosing which tasks are suitable for agent training: most tasks are either already solved or hopeless for the model in front of you, and both teach it nothing.</p>
 <p>Difficulty is policy-relative: a task is hard for the current model only until that model learns it.</p>
@@ -276,20 +276,20 @@ aggregation.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-smol2operator-post-training-gui-agents-for-computer-264984.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #264984. Industry News: Smol2Operator: Post-Training GUI Agents for Computer Use
+        <a href="smol2operator-post-training-gui-agents-for-computer-use-288397.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288397. Smol2Operator: Post-Training GUI Agents for Computer Use
         </a>
         
-        <a href="breaking-trl-v10-post-training-library-built-to-move-with-the-fie-277099.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #277099. Breaking: TRL v1.0: Post-Training Library Built to Move with the Field
+        <a href="breaking-post-training-isaac-gr00t-n15-for-lerobot-so-101-arm-288556.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288556. Breaking: Post-Training Isaac GR00T N1.5 for LeRobot SO-101 Arm
         </a>
         
-        <a href="tech-report-autosynthdata-generating-training-data-for-enterprise-276851.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276851. Tech Report: AutoSynthData: Generating Training Data for Enterprise Agents
+        <a href="breaking-jupyter-agents-training-llms-to-reason-with-notebooks-288428.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #288428. Breaking: Jupyter Agents: training LLMs to reason with notebooks
         </a>
         
-        <a href="article-turning-your-android-app-into-a-tool-for-ai-agents-with-a-276784.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #276784. Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions
+        <a href="claude-and-chatgpt-project-tips-training-ai-agents-to-work-withou-285903.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #285903. Claude and ChatGPT Project Tips, Training AI Agents to Work Without You, and Industry News
         </a>
         
     </div>

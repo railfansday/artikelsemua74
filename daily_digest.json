@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-11T09:58:38.447878",
-  "totalArticles": 12643,
+  "generatedAt": "2026-12-12T06:28:33.029571",
+  "totalArticles": 12738,
   "categoryBreakdown": {
-    "Business & Policy": 557,
-    "General": 10339,
-    "Hardware & Chips": 179,
-    "AI & Tech": 1033,
-    "EV & Auto": 212,
-    "Gadgets": 323
+    "General": 10374,
+    "Business & Policy": 601,
+    "AI & Tech": 1050,
+    "Hardware & Chips": 151,
+    "Gadgets": 339,
+    "EV & Auto": 223
   },
   "topSources": {
-    "Hugging Face": 933,
-    "Co": 837,
-    "Sciencedaily": 213,
+    "Hugging Face": 936,
+    "Co": 888,
+    "Sciencedaily": 217,
     "Eschoolnews": 200,
-    "Cbssports": 170,
-    "Yahoo": 150,
+    "Cbssports": 175,
     "Electrek": 149,
+    "Yahoo": 146,
     "Dw": 144,
-    "Dailymail": 138,
-    "Realworkfromanywhere": 120
+    "Dailymail": 135,
+    "Realworkfromanywhere": 121
   },
   "latestHeadlines": [
     {
-      "id": 277464,
-      "title": "Republican who battled Trump for past two years makes his last stand",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/republican-who-battled-trump-for-past-two-years-makes-his-last-st-277464.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 277463,
-      "title": "How AOC’s Senate decision threatens the progressive path to the presidency",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-aocs-senate-decision-threatens-the-progressive-path-to-the-pr-277463.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 277462,
-      "title": "Latest Update: Trump berates Fed governors ahead of likely interest-rate hike",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-trump-berates-fed-governors-ahead-of-likely-interes-277462.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 277461,
-      "title": "Andrew Clyde elected chair of House Freedom Caucus",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/andrew-clyde-elected-chair-of-house-freedom-caucus-277461.html",
+      "id": 289202,
+      "title": "Plans for Biden presidential center hit snag, as library objects",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/plans-for-biden-presidential-center-hit-snag-as-library-objects-289202.html",
       "category": "General"
     },
     {
-      "id": 277460,
-      "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/congress-rejects-trumps-department-of-war-rebrand-in-pentagon-pol-277460.html",
+      "id": 289201,
+      "title": "Democrats renew push for CBO to provide analysis of major bills by race and income",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-renew-push-for-cbo-to-provide-analysis-of-major-bills-b-289201.html",
+      "category": "General"
+    },
+    {
+      "id": 289200,
+      "title": "Outgoing Rep. Scott Perry to lead hybrid PAC that fundraises for Freedom Caucus",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/outgoing-rep-scott-perry-to-lead-hybrid-pac-that-fundraises-for-f-289200.html",
+      "category": "General"
+    },
+    {
+      "id": 289199,
+      "title": "Industry News: Inside the national Washington Post-Ipsos poll",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-inside-the-national-washington-post-ipsos-poll-289199.html",
+      "category": "General"
+    },
+    {
+      "id": 289198,
+      "title": "Industry News: Mitch McConnell makes his first floor remarks since his return to the Senate",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-mitch-mcconnell-makes-his-first-floor-remarks-since-289198.html",
       "category": "Business & Policy"
     },
     {
-      "id": 277459,
-      "title": "Latest Update: White House nods to ‘The Apprentice’ in display about Trump’s successor",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-white-house-nods-to-the-apprentice-in-display-about-277459.html",
+      "id": 289197,
+      "title": "Google renames California landmarks after John Wayne on its maps",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/google-renames-california-landmarks-after-john-wayne-on-its-maps-289197.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 289196,
+      "title": "What to know if lawmakers can’t avert a government shutdown",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/what-to-know-if-lawmakers-cant-avert-a-government-shutdown-289196.html",
+      "category": "General"
+    },
+    {
+      "id": 289195,
+      "title": "Top Democrat indicates he will call Rubio to testify before House committee",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/top-democrat-indicates-he-will-call-rubio-to-testify-before-house-289195.html",
+      "category": "General"
+    },
+    {
+      "id": 289194,
+      "title": "Why you should pay attention to Trump’s ‘third country’ deportations",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/why-you-should-pay-attention-to-trumps-third-country-deportations-289194.html",
       "category": "Business & Policy"
     },
     {
-      "id": 277458,
-      "title": "Some progressive activists pivot to Ro Khanna in 2028 as AOC eyes Senate",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/some-progressive-activists-pivot-to-ro-khanna-in-2028-as-aoc-eyes-277458.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 277457,
-      "title": "Tech Report: Tracking who Trump is appointing to fill key administration roles",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-tracking-who-trump-is-appointing-to-fill-key-administ-277457.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 277456,
-      "title": "Industry News: The case for a younger Senate",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-the-case-for-a-younger-senate-277456.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 277455,
-      "title": "Mike Pence indicates Jensen Huang should have ‘stayed gone,’ lambastes Trump over Nvidia",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/mike-pence-indicates-jensen-huang-should-have-stayed-gone-lambast-277455.html",
-      "category": "Hardware & Chips"
+      "id": 289193,
+      "title": "Rubio’s dreams for the White House and Cuba are on a collision course",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/rubios-dreams-for-the-white-house-and-cuba-are-on-a-collision-cou-289193.html",
+      "category": "General"
     }
   ]
 }

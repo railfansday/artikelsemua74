@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: PostHog got attacked and what we're doing about it</title>
+    <meta name="description" content="Recent findings suggest that between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were loo">
+    <meta name="keywords" content="keys, posthog, attacker, data, internal, systems, they, these">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/industry-news-posthog-got-attacked-and-what-were-doing-about-it-281543.html">
+    
+    <meta property="og:title" content="Industry News: PostHog got attacked and what we're doing about it">
+    <meta property="og:description" content="Recent findings suggest that between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were loo">
+    <meta property="og:image" content="https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/industry-news-posthog-got-attacked-and-what-were-doing-about-it-281543.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: PostHog got attacked and what we're doing about it">
+    <meta name="twitter:description" content="Recent findings suggest that between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were loo">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: PostHog got attacked and what we're doing about it", "image": ["https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png"], "datePublished": "2026-12-11T22:46:00", "dateModified": "2026-12-12T05:47:34.881129", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-posthog-got-attacked-and-what-were-doing-about-it-281543.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Industry News: PostHog got attacked and what we're doing about it?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Posthog."}}, {"@type": "Question", "name": "Which category does 'Industry News: PostHog got attacked and what we're doing abo' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚠️ Warning</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: PostHog got attacked and what we're doing about it</h1>
+        <div class="meta-line">🌐 Source: <strong>Posthog</strong> &bull; 📅 11 Dec 2026 &bull; ⏱️ 8 min read (1640 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems.</li><li style='margin-bottom:6px;'>Attacks like this are common at the moment and several organizations are dealing with similar situations, but as an open source company we're particularly vulnerable to chained attacks.</li><li style='margin-bottom:6px;'>It has been revealed that an attacker chained several vulnerabilities to get into PostHog's internal systems.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-281543"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-281543"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-281543"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Industry News: PostHog got attacked and what we're doing about it" loading="lazy" src="https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-281543">Recent findings suggest that between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were looking for secrets, and mostly they seem to have wanted AI inference keys for providers like OpenAI, Anthropic, and Google.</p>
+<p>Attacks like this are common at the moment and several organizations are dealing with similar situations, but as an open source company we're particularly vulnerable to chained attacks. We also want to be very transparent about what happened and what we're doing about it.</p>
+<p>It has been revealed that an attacker chained several vulnerabilities to get into PostHog's internal systems. Their first successful request was on December 6. Their last successful request was on December 8. We've prepared guidance on what you should do at the end of this article. <span style="font-size:13px;">(Related: <a href="industry-news-mitch-mcconnell-makes-his-first-floor-remarks-since-289198.html" style="color:#2563eb; font-weight:600;">Industry News: Mitch McConnell makes his first floor re...</a>)</span></p>
+<p>In a recent development, they searched our systems for secrets, and took 329 third-party AI provider keys. These keys were sent in plain text to PostHog, such as LLM traces, AI chats, and SQL queries. <span style="font-size:13px;">(Related: <a href="why-you-should-pay-attention-to-trumps-third-country-deportations-289194.html" style="color:#2563eb; font-weight:600;">Why you should pay attention to Trump’s ‘third country’...</a>)</span></p>
+<p>The attacker got elevated account access and used it to view names and email addresses for 321 customers. No other data was accessed and we've contacted these customers directly.</p>
+<p>In total, this affected fewer than 0.5% of organizations that use PostHog and we are actively communicating with affected organizations and third parties.</p>
+<p>Industry observers note that we've directly emailed admins and owners of affected organizations, as well as individual owners. If we emailed you, follow the steps in the email. If we didn't, we've included some guidance at the end of this post to help you better secure your data.</p>
+<p>We have no evidence that the attacker downloaded any customer's analytics events, session recordings, or other product data.</p>
+<p>We've fixed every bug we know the attacker used and continue to monitor for further attacks. We continue to invest heavily in architectural improvements that will increase our defensibility.</p>
+<p>It has been revealed that we believe this attack was focused on accessing AI provider keys. These keys are valuable to attackers because they can use AI provider keys to run models on the owner's account without paying the bill.</p>
+<p>The keys that the attacker took came from three sources:.</p>
+<p>Customers who pasted keys into the setup wizard or SQL queries.</p>
+<p>It has been revealed that our customers' own people. Their keys were in the LLM traces that customer products sent to PostHog.</p>
+<p>Sources indicate that our own AI features. When they summarize or group a customer's traces, they record that work in PostHog's internal project. If a trace contained a key, our copy contained it too.</p>
+<p>When you use certain PostHog features, such as PostHog AI or AI Observability, we store the full text of prompts and responses. If you paste a key into a prompt as plain text or a product sends a trace that contains a plain text key, that key is in the data.</p>
+<p>All major AI providers (and PostHog) tell people to keep their API keys secret and never to share them for this reason, but we're now adding fresh protections to scan plain text for keys and remove them.</p>
+<p>Industry observers note that the attacker read our public source code to find vulnerabilities while continuously probing our application over an extended period. The majority of these probes failed but they were eventually able to chain vulnerabilities, so that each one gave access to the next.</p>
+<p>Recent findings suggest that many software teams are seeing attacks like this right now. PostHog is more vulnerable to them than most, because of how open we are. Our code is open source, and we publish much of how we work in public. This enables others to contribute to and learn from PostHog. It also means our security has to hold up to greater scrutiny than other closed source tools.</p>
+<p>According to recent reports, even so, we think it's vital to remain transparent. Below you can see a full timeline of the attack and responses. All times are UTC.</p>
+<p>We notified affected people and parties before disclosing this attack publicly so they could secure their accounts and keys. We felt it was safer to disclose the attack only after we had closed every vector we'd been attacked on. In this way we're able to minimize further disruption and work with affected users more directly.</p>
+<p>On December 8, out of an abundance of caution, we also:.</p>
+<p>Industry observers note that signed everyone out of PostHog in the US and the EU, at 15:28. From 15:31 to 15:41, the attacker tried old credentials against our US API. All attempts failed.</p>
+<p>Blocked the network addresses that the attacker used, at 16:10.</p>
+<p>Revoked all connected app tokens in the US, at 16:35. We additionally revoked 5,000 EU tokens which may have been affected at 20:41.</p>
+<p>Our logs don't show every action that the attacker made, but wherever we're not sure we're treating data that was potentially accessed as exposed and taking action.</p>
+<p>We know that the attacker accessed:.</p>
+<p>329 third-party AI provider keys from plain-text data.</p>
+<p>Names and email addresses for 321 customers, which the attacker viewed with elevated account access. No secrets, keys, or other information was included in this data.</p>
+<p id="sec-mid-281543">Some non-critical internal secrets and settings. We don't believe these present any risk, but have rotated them nonetheless.</p>
+<p>Other data that was potentially accessed but which we have no evidence of:.</p>
+<p>In a recent development, login sessions and connected app tokens for consumers in our US region, from 17:30 to 23:50 on December 7. We signed everyone out and revoked these tokens on December 8, so they no longer work.</p>
+<p>AI provider keys that customers saved in AI Observability settings. These keys are encrypted, but we're treating them as exposed out of an abundance of caution.</p>
+<p>Secrets that people put in plain destination fields, such as a custom webhook header. We've directly notified these owners.</p>
+<p>In a recent development, we closed the attacker's routes in. The table above highlights when we closed each one.</p>
+<p>Recent findings suggest that we worked directly with each provider to revoke the small number of exposed inference keys. Here's a full list of what keys and how many were exposed.</p>
+<p>We emailed the people who must take action:.</p>
+<p>It has been revealed that 760 people whose projects sent an exposed key to PostHog. Each email lists the provider and the last 4 characters of each key.</p>
+<p>2,365 owners and admins of organizations that had saved AI provider keys in AI Observability settings. We can't revoke these keys, so each customer must replace them.</p>
+<p>321 customers whose data the attacker viewed with elevated account access.</p>
+<p>We rotated our own secrets. We're rotating passwords and keys for our internal systems. Where possible we've removed long-lived passwords and changed to short-lived tokens.</p>
+<p>We temporarily disabled some features, such as the ability to trigger test emails from PostHog Workflows, while we hardened systems. We restored them on December 11, 12:10 UTC.</p>
+<p>We'll remove secrets accidentally sent to us in plain text from AI data. When AI events arrive, a new step will remove keys and passwords before we store them. LLM traces are now redacted, query logs scrubbed, and secrets masked in internal settings.</p>
+<p>We'll continue to block internal traffic by default. Each service can connect only to the systems that it needs. We've extended this to additional systems, including our MCP server and the specific vulnerabilities which enabled the attacker to elevate their access.</p>
+<p>Our internal tools get less access. We removed direct access to many services and reduced the access that our internal project and main app have to our data warehouse.</p>
+<p>It has been revealed that we'll log more. Some gaps in this post exist because we had no logs for specific services and types of internal traffic, especially those where log volume would be exceptionally high. We're adding those despite the (very) large cost.</p>
+<p>We're reducing sensitive data access not just from tools, but also from staff to limit exposure and decreasing visibility of secrets in our internal tools.</p>
+<p>Sources indicate that we're enforcing least-privilege database permissions. Every internal service now receives a dedicated database credential restricted solely to necessary tables, unlike the compromised service which had full read permissions across all tables.</p>
+<p>It has been revealed that we're temporarily pausing all feature work to enable engineers to further harden our systems. This work will continue as long as needed and we're including further hardening responsibilities in our support rotation work.</p>
+<p>If we emailed you, follow the steps in that email. They're specific to your account.</p>
+<p>Even if you didn't get an email, everyone should also:.</p>
+<p>Examine the personal API keys in your account settings and remove those which are no longer in use to reduce risk.</p>
+<p>Never put a secret in a prompt, an event, or a trace. If you did, replace that secret in the service that it belongs to. A key that you don't recognize can belong to one of your customers.</p>
+<p>Examine your organization members and connected services which are no longer in use and can be removed.</p>
+<p>Industry observers note that be careful of phishing. PostHog will never ask you to send a key or a password. Our security emails come only from security@posthog.com.</p>
+<p>It has been revealed that we're very sorry this happened. Protecting your data is our responsibility, and we're continuing to improve security and harden our systems with that in mind. All engineers are presently invested in actively hardening our infrastructure and their product surface areas. We're determined to learn from this attack and measurably improve our security.</p>
+<p id="sec-end-281543">According to recent reports, if you have questions, please email security@posthog.com or reach out through your PostHog Slack channel if you have a managed account. Our security team is very busy continuing to harden these systems, but will reply.</p>
+<p style="margin-top: 25px;">
+<a href="https://posthog.com/blog/posthog-attack-dec-2026" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-a-former-programmers-ai-reality-check-what-changed--287123.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #287123. Industry News: A Former Programmer’s AI Reality Check: What Changed Me From an AI Skeptic into an AI Believer, The High Costs that Many Got Wrong, and Opportunities I’m Investing In
+        </a>
+        
+        <a href="industry-news-what-happened-when-12-agents-got-access-to-every-bu-283766.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #283766. Industry News: What happened when 12 agents got access to every builder in town
+        </a>
+        
+        <a href="industry-news-deontay-wilder-got-destroyed-by-a-304-pound-opponen-281181.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #281181. Industry News: Deontay Wilder Got Destroyed By A 304-Pound Opponent In Cardiff, And It’s Time For The Bronze Bomber To Hang Up The Gloves
+        </a>
+        
+        <a href="industry-news-man-united-and-everton-set-to-host-nations-league-f-280228.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #280228. Industry News: Man United and Everton set to host Nations League finals for England - with Wembley and the Etihad unavailable (but they've got to beat Norway first!)
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

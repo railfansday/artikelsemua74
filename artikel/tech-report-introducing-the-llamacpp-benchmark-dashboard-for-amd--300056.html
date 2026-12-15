@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-300056">Industry observers note that the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware.</p>
-<p>Local inference performance changes as models, kernels, and builds evolve. We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build, compare quantizations, and follow performance over time. The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-owners-ollama-lm-studio-llamacpp-a-300693.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Owners: Ollama, LM Studi...</a>)</span></p>
-<p>According to recent reports, you can choose Hardware, Model, and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201). <span style="font-size:13px;">(Related: <a href="how-developers-can-detect-fake-payment-gateways-and-build-secure--300675.html" style="color:#2563eb; font-weight:600;">How Developers Can Detect Fake Payment Gateways and Bui...</a>)</span></p>
+<p>Local inference performance changes as models, kernels, and builds evolve. We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build, compare quantizations, and follow performance over time. The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance. <span style="font-size:13px;">(Related: <a href="tech-report-how-to-train-a-latest-language-model-from-scratch-usi-312282.html" style="color:#2563eb; font-weight:600;">Tech Report: How to train a latest language model from ...</a>)</span></p>
+<p>According to recent reports, you can choose Hardware, Model, and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201). <span style="font-size:13px;">(Related: <a href="leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-312275.html" style="color:#2563eb; font-weight:600;">Leveraging Pre-trained Language Model Checkpoints for E...</a>)</span></p>
 <p>The dashboard shows two separate tests, both measured in tokens per second:.</p>
 <p>According to recent reports, both tests start at context depth zero (n_depth=0). PP512 measures processing 512 input tokens without generation; TG128 measures generating 128 tokens without a pre-existing context. The plotted value is the mean throughput (avg_ts). These are useful reference workloads, while the Context scaling tab lets you explore token generation throughput as the context grows.</p>
 <p>We benchmark the prebuilt binaries distributed through llama-install.sh, the build and installation project behind llama.app. The public gfx1151 and gfx1201 workflows are scheduled weekly and run the standard benchmarks using the llama-bench tool  with Flash Attention on and off, with 10 repetitions per configuration.</p>
@@ -190,16 +190,16 @@
             📰 #300260. Tech Report: Transformers now runs llama.cpp quants
         </a>
         
-        <a href="serving-a-local-llm-to-several-owners-ollama-lm-studio-llamacpp-a-300693.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300693. Serving a Local LLM to Several Owners: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
+        <a href="tech-report-introducing-the-newly-introduced-microsoft-iq-putting-312163.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #312163. Tech Report: Introducing the newly introduced Microsoft IQ: Putting your organization’s intelligence to work in every agent
         </a>
         
-        <a href="ggml-and-llamacpp-join-hf-to-ensure-the-long-term-progress-of-loc-300657.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300657. GGML and llama.cpp join HF to ensure the long-term progress of Local AI
+        <a href="tech-report-introducing-ai-vs-ai-a-deep-reinforcement-learning-mu-312106.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #312106. Tech Report: Introducing ⚔️ AI vs. AI ⚔️ a deep reinforcement learning multi-agents competition system
         </a>
         
-        <a href="tech-report-introducing-anyspeechrecognizer-and-anydecisionmodel--300169.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300169. Tech Report: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms
+        <a href="industry-news-llama-2-on-amazon-sagemaker-a-benchmark-311994.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311994. Industry News: Llama 2 on Amazon SageMaker a Benchmark
         </a>
         
     </div>

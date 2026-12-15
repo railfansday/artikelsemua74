@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-12-12T22:44:09.097598",
-  "totalArticles": 12496,
+  "generatedAt": "2026-12-15T10:51:18.747313",
+  "totalArticles": 12591,
   "categoryBreakdown": {
-    "General": 10220,
-    "AI & Tech": 999,
-    "Hardware & Chips": 142,
-    "Business & Policy": 577,
-    "Gadgets": 337,
-    "EV & Auto": 221
+    "General": 10261,
+    "Business & Policy": 551,
+    "Hardware & Chips": 150,
+    "AI & Tech": 1081,
+    "Gadgets": 345,
+    "EV & Auto": 203
   },
   "topSources": {
-    "Hugging Face": 934,
-    "Co": 843,
-    "Sciencedaily": 215,
-    "Eschoolnews": 199,
-    "Cbssports": 174,
-    "Electrek": 149,
-    "Dw": 145,
-    "Yahoo": 143,
-    "Dailymail": 134,
-    "Realworkfromanywhere": 117
+    "Hugging Face": 937,
+    "Co": 801,
+    "Sciencedaily": 218,
+    "Eschoolnews": 200,
+    "Cbssports": 176,
+    "Electrek": 150,
+    "Yahoo": 149,
+    "Dw": 140,
+    "Dailymail": 136,
+    "Eurogamer": 111
   },
   "latestHeadlines": [
     {
-      "id": 300698,
-      "title": "Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/building-email-integrations-apis-webhooks-automation-and-delivera-300698.html",
+      "id": 312289,
+      "title": "Breaking: Justice Dept. taps antitrust attorneys to help with immigration cases",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-justice-dept-taps-antitrust-attorneys-to-help-with-immig-312289.html",
       "category": "General"
     },
     {
-      "id": 300697,
-      "title": "Latest Update: How to Test WCAG 2.2 in CI: What axe-core Misses",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-how-to-test-wcag-22-in-ci-what-axe-core-misses-300697.html",
+      "id": 312288,
+      "title": "Industry News: Nancy Pelosi exits Congress as a titan with a message for her party",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-nancy-pelosi-exits-congress-as-a-titan-with-a-messa-312288.html",
       "category": "General"
     },
     {
-      "id": 300696,
-      "title": "Hostinger VPS in 2026: Hands-On With the AI-Managed VPS",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/hostinger-vps-in-2026-hands-on-with-the-ai-managed-vps-300696.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 300695,
-      "title": "Is Kling 4.0 the Right AI Video Generator for Your Project?",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/is-kling-40-the-right-ai-video-generator-for-your-project-300695.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 300694,
-      "title": "How Consumer AI Companions Handle Context Windows, Persistent Memory, and Voice Latency",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-consumer-ai-companions-handle-context-windows-persistent-memo-300694.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 300693,
-      "title": "Serving a Local LLM to Several Owners: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/serving-a-local-llm-to-several-owners-ollama-lm-studio-llamacpp-a-300693.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 300692,
-      "title": "Latest Update: 5 Things Most Developers Get Wrong When Turning Images into HTML",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-5-things-most-developers-get-wrong-when-turning-ima-300692.html",
+      "id": 312287,
+      "title": "Industry News: Size of Democrats’ historic House majority is set after final midterm races",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-size-of-democrats-historic-house-majority-is-set-af-312287.html",
       "category": "General"
     },
     {
-      "id": 300691,
-      "title": "Retail Merchandising Principles for Web Designers and Developers: Display Design, Ranking Rules and Measurement",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/retail-merchandising-principles-for-web-designers-and-developers--300691.html",
+      "id": 312286,
+      "title": "Latest Update: Putin will join G-20 on Zoom, Trump says",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-putin-will-join-g-20-on-zoom-trump-says-312286.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 312285,
+      "title": "Subway beating death brings reckoning over anti-Asian violence, Mamdani indicates",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/subway-beating-death-brings-reckoning-over-anti-asian-violence-ma-312285.html",
       "category": "General"
     },
     {
-      "id": 300690,
-      "title": "Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/fine-tune-xlsr-wav2vec2-for-low-resource-asr-with-transformers-300690.html",
+      "id": 312284,
+      "title": "A 2028 Democratic field that’s all ‘straight White men’ concerns N.J. governor",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/a-2028-democratic-field-thats-all-straight-white-men-concerns-nj--312284.html",
       "category": "General"
     },
     {
-      "id": 300689,
-      "title": "Director of Machine Learning Insights",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/director-of-machine-learning-insights-300689.html",
+      "id": 312283,
+      "title": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/biden-era-commerce-secretary-accuses-lutnick-of-dereliction-of-du-312283.html",
+      "category": "Hardware & Chips"
+    },
+    {
+      "id": 312282,
+      "title": "Tech Report: How to train a latest language model from scratch using Transformers and Tokenizers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-to-train-a-latest-language-model-from-scratch-usi-312282.html",
+      "category": "General"
+    },
+    {
+      "id": 312281,
+      "title": "How to generate text: using different decoding methods for language generation with Transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-generate-text-using-different-decoding-methods-for-languag-312281.html",
+      "category": "General"
+    },
+    {
+      "id": 312280,
+      "title": "The Reformer - Pushing the limits of language modeling",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-312280.html",
       "category": "General"
     }
   ]

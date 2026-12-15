@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-300587">We recently released a Transformers.js demo browser extension powered by Gemma 4 E2B to help customers navigate the web.</p>
-<p>While building it, we ran into several practical observations about Manifest V3 runtimes, model loading, and messaging that are worth sharing. <span style="font-size:13px;">(Related: <a href="building-email-integrations-apis-webhooks-automation-and-delivera-300698.html" style="color:#2563eb; font-weight:600;">Building Email Integrations: APIs, Webhooks, Automation...</a>)</span></p>
-<p>This guide is for developers who want to run local AI features in a Chrome extension with Transformers.js under Manifest V3 constraints. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-owners-ollama-lm-studio-llamacpp-a-300693.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Owners: Ollama, LM Studi...</a>)</span></p>
+<p>While building it, we ran into several practical observations about Manifest V3 runtimes, model loading, and messaging that are worth sharing. <span style="font-size:13px;">(Related: <a href="tech-report-how-to-train-a-latest-language-model-from-scratch-usi-312282.html" style="color:#2563eb; font-weight:600;">Tech Report: How to train a latest language model from ...</a>)</span></p>
+<p>This guide is for developers who want to run local AI features in a Chrome extension with Transformers.js under Manifest V3 constraints. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-312281.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
 <p>By the end, you will have the same architecture used in this project: a background service worker that hosts models, a side panel chat UI, and a content script for page-level actions.</p>
 <p>In this guide, we will recreate the core architecture of Transformers.js Gemma 4 Browser Assistant, using the published extension as a reference and the open-source codebase as the implementation map.</p>
 <p>Before diving in, a quick scope note: I will not go deep on the React UI layer or Vite build configuration. The focus here is the high-level architecture decisions: what runs in each Chrome runtime and how those pieces are orchestrated.</p>
@@ -209,20 +209,20 @@ What is Manifest V3?.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-gemini-in-chrome-skills-add-reference-files-and-aut-297428.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #297428. Latest Update: Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern
+        <a href="industry-news-timm-transformers-use-any-timm-model-with-transform-311740.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311740. Industry News: Timm ❤️ Transformers: Use any timm model with transformers
         </a>
         
-        <a href="timm-transformers-use-any-timm-model-with-transformers-288679.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #288679. Timm ❤️ Transformers: Use any timm model with transformers
+        <a href="tricks-from-openai-gpt-oss-you-can-use-with-transformers-311412.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311412. Tricks from OpenAI gpt-oss YOU 🫵 can use with transformers
         </a>
         
-        <a href="tricks-from-openai-gpt-oss-you-can-use-with-transformers-288420.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #288420. Tricks from OpenAI gpt-oss YOU 🫵 can use with transformers
+        <a href="gemini-in-chrome-skills-add-reference-files-and-automatic-use-via-308784.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #308784. Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern
         </a>
         
-        <a href="fine-tune-xlsr-wav2vec2-for-low-resource-asr-with-transformers-300690.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300690. Fine-Tune XLSR-Wav2Vec2 for low-resource ASR with 🤗 Transformers
+        <a href="tech-report-how-to-train-a-latest-language-model-from-scratch-usi-312282.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #312282. Tech Report: How to train a latest language model from scratch using Transformers and Tokenizers
         </a>
         
     </div>

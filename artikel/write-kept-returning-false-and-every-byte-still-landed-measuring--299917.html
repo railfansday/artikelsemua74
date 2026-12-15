@@ -159,13 +159,13 @@ watching.</p>
 <p>write() returns a boolean, and that boolean is not "did it work". It is "am I still below
 my buffer mark". Here is what that means in bytes, measured on Node 22.14.0.</p>
 <p>A byte stream buffers up to 64 KiB before it asks you to slow down. Writing 16 KiB chunks
-in a tight loop shows when the request arrives:. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-300672.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+in a tight loop shows when the request arrives:.</p>
 <p>The fourth write took the buffer to exactly the mark and returned false. The bytes of
 that write were accepted all the same. In the same run, 400 writes of 16 KiB produced a
-file of 6,553,600 bytes with 397 of the 400 calls returning false. Every byte arrived. false is a request to stop pushing, never a rejection.</p>
+file of 6,553,600 bytes with 397 of the 400 calls returning false. Every byte arrived. false is a request to stop pushing, never a rejection. <span style="font-size:13px;">(Related: <a href="the-reformer-pushing-the-limits-of-language-modeling-312280.html" style="color:#2563eb; font-weight:600;">The Reformer - Pushing the limits of language modeling...</a>)</span></p>
 <p>Sources indicate that my first measurement looked wrong: zero drain events. The reason is the event loop. A
 synchronous loop that calls write() 400 times never returns to the loop, so the stream
-cannot flush and cannot emit anything. drain is an event, and events wait for the loop. <span style="font-size:13px;">(Related: <a href="latest-update-5-things-most-developers-get-wrong-when-turning-ima-300692.html" style="color:#2563eb; font-weight:600;">Latest Update: 5 Things Most Developers Get Wrong When ...</a>)</span></p>
+cannot flush and cannot emit anything. drain is an event, and events wait for the loop.</p>
 <p>Sources indicate that that run produced 100 false returns, 100 waits for drain, and a first wait of 0.86 ms. The longest wait was 4.20 ms, and the whole 6,553,600 bytes went through in 87.7 ms. The
 stream was never blocked for long; it was asking for a turn of the event loop, and the loop
 gave it one.</p>
@@ -174,7 +174,7 @@ mark, fed 2,000 chunks of 64 KiB without waiting, ended with writableLength at
 131,072,000 bytes. That is 125 MiB of pending data inside one stream object, and the
 process RSS went from 46.2 MB before the loop to 171.7 MB at its peak, an increase of about
 125 MB. The chunks were still being written to disk in the background; the queue was simply
-growing faster than the disk could take it.</p>
+growing faster than the disk could take it. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-312279.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
 <p>After 1.5 seconds all 131,072,000 bytes had been written and writableLength was back to.</p>
 <p id="sec-mid-299917">Industry observers note that piping behaves better for a reason worth knowing: pipe() reads the return value and pauses
 the source. Sending a 10 MB file through a slow Writable in 16 KiB reads peaked at
@@ -236,20 +236,20 @@ https://autocatsol.com/qa/node-writable-write-false-drain.html.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-311510.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311510. Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable
+        </a>
+        
+        <a href="industry-news-even-in-the-studio-for-many-of-us-it-was-kept-as-a--305187.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #305187. Industry News: 'Even in the studio, for many of us, it was kept as a massive secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4
+        </a>
+        
+        <a href="i-did-giseles-go-to-ab-exercise-every-day-for-a-month-heres-what--304955.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #304955. I did Gisele’s go-to ab exercise every day for a month — here’s what actually happened to my core
+        </a>
+        
         <a href="social-features-in-web-development-building-testing-and-measuring-300426.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #300426. Social Features in Web Development: Building, Testing, and Measuring What Users Actually Use
-        </a>
-        
-        <a href="benchmirt-what-are-llm-benchmarks-actually-measuring-300290.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300290. BenchMIRT: What are LLM benchmarks actually measuring?
-        </a>
-        
-        <a href="latest-update-a-key-signal-in-the-search-for-alien-life-may-actua-292991.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #292991. Latest Update: A Key Signal in the Search for Alien Life May Actually Be a False Alarm
-        </a>
-        
-        <a href="lerobot-v050-scaling-every-dimension-300650.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300650. LeRobot v0.5.0: Scaling Every Dimension
         </a>
         
     </div>

@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-300218">OpenJDK and Oracle disclosed Java4Shell (CVE-2026-114938) on November 17, and NGINX released fixes for two HTTP/2 flaws the next day. Docker began publishing fixed images for both in the Docker Hardened Images (DHI) catalog starting that same day.</p>
-<p>Sources indicate that what we know about Java4Shell is that it’s a memory-corruption bug in the Java runtime that can let an attacker with no credentials run code inside a Java application. Many container images contain a Java runtime, including application images that bundle their own, so it affects teams well beyond the ones that write Java. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-300694.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
-<p>Industry observers note that docker Hardened Images are the trusted foundation your applications should run on, because a flaw in the runtime inside an image is fixed only when that image is rebuilt, and Docker rebuilds its hardened images as soon as upstream fixes become available. Fixed images for the Amazon Corretto, SapMachine and Azul Zulu runtimes and for NGINX are in the catalog today, with Eclipse Temurin following as soon as Adoptium completes its fixed builds. <span style="font-size:13px;">(Related: <a href="latest-update-5-things-most-developers-get-wrong-when-turning-ima-300692.html" style="color:#2563eb; font-weight:600;">Latest Update: 5 Things Most Developers Get Wrong When ...</a>)</span></p>
+<p>Sources indicate that what we know about Java4Shell is that it’s a memory-corruption bug in the Java runtime that can let an attacker with no credentials run code inside a Java application. Many container images contain a Java runtime, including application images that bundle their own, so it affects teams well beyond the ones that write Java.</p>
+<p>Industry observers note that docker Hardened Images are the trusted foundation your applications should run on, because a flaw in the runtime inside an image is fixed only when that image is rebuilt, and Docker rebuilds its hardened images as soon as upstream fixes become available. Fixed images for the Amazon Corretto, SapMachine and Azul Zulu runtimes and for NGINX are in the catalog today, with Eclipse Temurin following as soon as Adoptium completes its fixed builds. <span style="font-size:13px;">(Related: <a href="industry-news-nancy-pelosi-exits-congress-as-a-titan-with-a-messa-312288.html" style="color:#2563eb; font-weight:600;">Industry News: Nancy Pelosi exits Congress as a titan w...</a>)</span></p>
 <p>Sources indicate that to decode Base64 quickly, the HotSpot JVM uses a hand-written routine built on AVX-512 instructions. That routine miscalculates a length when the input ends in unexpected padding and writes up to 62 bytes past the end of a buffer on the Java heap. Calif, the researchers who found it, turned that into heap disclosure and remote code execution.</p>
 <p>According to recent reports, they demonstrated code execution before authentication against default installations of Keycloak, Jira, Confluence, Artifactory, Jenkins and PingFederate, and after authentication against Kafka, Solr, Elasticsearch, Gerrit and Spinnaker. They note there is no universal exploit: each application needs its own, and they have not published those. As of November 18 there are no public reports of exploitation in the wild.</p>
 <p>Oracle rates the issue 8.1 (High) under CVSS 3.1. The researchers rate it 9.2 (Critical) under CVSS 4.0. CISA has issued an alert urging immediate patching.</p>
@@ -160,7 +160,7 @@
 <p>grep -m1 ‘^flags’ /proc/cpuinfo | tr ‘ ‘ ‘\n’ | grep -E ‘^(avx512f|avx512bw|avx512vbmi|bmi2)$’.</p>
 <p>The host is affected if all four flags are printed.</p>
 <p>Two other ways to check, for when a shell on the node is hard to get.</p>
-<p>Industry observers note that ask the JVM. This works in hardened images:.</p>
+<p>Industry observers note that ask the JVM. This works in hardened images:. <span style="font-size:13px;">(Related: <a href="industry-news-size-of-democrats-historic-house-majority-is-set-af-312287.html" style="color:#2563eb; font-weight:600;">Industry News: Size of Democrats’ historic House majori...</a>)</span></p>
 <p>docker run –rm –entrypoint java  -XX:+PrintFlagsFinal -version | grep -w UseAVX.</p>
 <p>In a recent development, useAVX = 3 means the JVM is using AVX-512 on that host. Treat the host as affected until the full check says otherwise. A value of 0 to 2 means AVX-512 is not in use. On ARM64 nothing is printed. The answer applies only to the host the command ran on.</p>
 <p>Ask Kubernetes. kubectl get nodes -L kubernetes.io/arch,node.kubernetes.io/instance-type reveals the architecture and instance type of every node. If you run Node Feature Discovery, nodes with the instruction set carry the label feature.node.kubernetes.io/cpu-cpuid.AVX512VBMI=true.</p>
@@ -252,20 +252,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-5-things-most-developers-get-wrong-when-turning-ima-300692.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300692. Latest Update: 5 Things Most Developers Get Wrong When Turning Images into HTML
+        <a href="tech-report-fine-tuning-clip-with-remote-sensing-satellite-images-312249.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #312249. Tech Report: Fine tuning CLIP with Remote Sensing (Satellite) images and captions
         </a>
         
-        <a href="give-sandboxed-agents-live-web-access-with-the-firecrawl-kit-for--300223.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300223. Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes
+        <a href="industry-news-introducing-textimage-augmentation-for-document-ima-311849.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311849. Industry News: Introducing TextImage Augmentation for Document Images
         </a>
         
-        <a href="tech-report-the-trust-layer-securing-agentic-ai-with-docker-ai-go-300222.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300222. Tech Report: The Trust Layer: Securing Agentic AI with Docker AI Governance
+        <a href="breaking-studio-quality-product-images-without-the-studio-the-pow-311732.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311732. Breaking: Studio-Quality Product Images Without the Studio: The Power of AI
         </a>
         
-        <a href="meet-the-new-docker-built-to-run-on-trust-300219.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300219. Meet the New Docker: Built to Run on Trust
+        <a href="generate-images-with-claude-and-hugging-face-311432.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311432. Generate Images with Claude and Hugging Face
         </a>
         
     </div>

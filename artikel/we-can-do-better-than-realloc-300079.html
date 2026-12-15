@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-300079">Every time I think realloc might be the answer, I look up its behavior and shake my head. Baking the memcpy into the semantics is just so, so bad. - Doug Gregor.</p>
-<p>The C and POSIX standards define a few functions for managing heap-allocated memory. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-300694.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>The C and POSIX standards define a few functions for managing heap-allocated memory.</p>
 <p>This is all you really need—well, actually, aligned_alloc and free are all you really need—but it leaves two possibilities on the table:.</p>
 <p>To address this, C and POSIX also specify one additional function1:.</p>
-<p>realloc does have a number of problems, several around various edge cases:. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-owners-ollama-lm-studio-llamacpp-a-300693.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Owners: Ollama, LM Studi...</a>)</span></p>
-<p>But the bigger problem is that if you wanted to use malloc+memcpy+free, you could have just done that, likely with greater knowledge of how much you actually want to memcpy. The reason people want to use realloc is because of that optimization path, where the allocation is updated in-place. And that is a useful optimization in a lot of cases!</p>
+<p>realloc does have a number of problems, several around various edge cases:. <span style="font-size:13px;">(Related: <a href="breaking-justice-dept-taps-antitrust-attorneys-to-help-with-immig-312289.html" style="color:#2563eb; font-weight:600;">Breaking: Justice Dept. taps antitrust attorneys to hel...</a>)</span></p>
+<p>But the bigger problem is that if you wanted to use malloc+memcpy+free, you could have just done that, likely with greater knowledge of how much you actually want to memcpy. The reason people want to use realloc is because of that optimization path, where the allocation is updated in-place. And that is a useful optimization in a lot of cases! <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-312269.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p>This post was prompted by me griping about Rust’s recently-stabilized Allocator API and someone else asking “what’s wrong with realloc?” None of this is novel, just accumulated insight from others over years working on compilers and low-level libraries. It’s probably been written up before, even, but this is my version; if you find others, send them to me and I’ll link them.</p>
 <p>It has been revealed that when resizing a vector (Rust Vec, Swift Array, Zig ArrayList), realloc’s behavior is pretty close to ideal. But that isn’t always true; as a simple example, expanding a hashtable requires moving the items around to the positions appropriate for the new table size. In this case, the “memcpy” part of the realloc slow path is wasted work! Not only are some of the entries in the hashtable unoccupied, but if you already have an in-place post-realloc adjustment algorithm available, it works just as well as a cross-allocation adjustment algorithm.2 So a hashtable expand would ideally look something like this:.</p>
 <p>Now, you might say this is a micro-optimization, and you wouldn’t be wrong. But data structures are exactly where micro-optimizations can make a real difference. Still, if that doesn’t convince you, there is a correctness argument to be made as well.</p>
@@ -206,20 +206,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="pixel-tag-review-better-than-you-thought-quite-good-in-fact-video-300484.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300484. Pixel Tag review: Better than you thought, quite good in fact [Video]
+        <a href="for-better-mental-health-how-often-you-exercise-may-matter-more-t-310931.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #310931. For better mental health, how often you exercise may matter more than how hard
         </a>
         
-        <a href="for-better-mental-health-how-often-you-exercise-may-matter-more-t-299558.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #299558. For better mental health, how often you exercise may matter more than how hard
+        <a href="industry-news-better-a-bald-head-than-a-cat-thats-dead-this-commo-309441.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #309441. Industry News: Better a Bald Head Than a Cat That’s Dead: This Common Hair Growth Formula Is Killing Pets
         </a>
         
-        <a href="better-a-bald-head-than-a-cat-thats-dead-this-common-hair-growth--298101.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #298101. Better a Bald Head Than a Cat That’s Dead: This Common Hair Growth Formula Is Killing Pets
+        <a href="breaking-chewys-ai-referrals-convert-better-than-seo-so-far-ceo-s-308768.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #308768. Breaking: Chewy’s AI Referrals Convert Better Than SEO So Far, CEO States via @sejournal, @MattGSouthern
         </a>
         
-        <a href="latest-update-chewys-ai-referrals-convert-better-than-seo-so-far--297408.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #297408. Latest Update: Chewy’s AI Referrals Convert Better Than SEO So Far, CEO Notes via @sejournal, @MattGSouthern
+        <a href="breaking-is-rivian-approaching-autonomy-better-than-tesla-is-306978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #306978. Breaking: Is Rivian Approaching Autonomy Better Than Tesla Is?
         </a>
         
     </div>

@@ -150,17 +150,17 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-300209">Zed is great. I use it every day to write and review code, and its Agent panel lets me hand tasks to Claude Code without leaving the editor.</p>
-<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-300695.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
-<p>It has been revealed that doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="hostinger-vps-in-2026-hands-on-with-the-ai-managed-vps-300696.html" style="color:#2563eb; font-weight:600;">Hostinger VPS in 2026: Hands-On With the AI-Managed VPS...</a>)</span></p>
+<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials.</p>
+<p>It has been revealed that doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong.</p>
 <p>Recent findings suggest that now, with Docker Sandboxes, that changes. Docker Sandboxes gives each agent session, no matter which agent, a microVM with its own Docker daemon. The agent can build and run applications, but only inside the sandbox, with only the folder I mount and only the network hosts I allow.</p>
-<p>And I don’t have to learn anything new, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM.</p>
+<p>And I don’t have to learn anything new, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM. <span style="font-size:13px;">(Related: <a href="tech-report-deploy-hugging-face-models-easily-with-amazon-sagemak-312257.html" style="color:#2563eb; font-weight:600;">Tech Report: Deploy Hugging Face models easily with Ama...</a>)</span></p>
 <p>That matters because I can let the agent work without approving every command, knowing that whatever it does stays inside the sandbox and never touches my machine.</p>
 <p>Recent findings suggest that I’m a Docker Captain. I set this up on macOS with sbx v0.51.0 and the current Zed release, and every command and output below is from that run, including the two things that didn’t work the first time.</p>
 <p>You need the sbx CLI, Zed, and a Claude account. Docker Desktop isn’t required, because sbx runs sandboxes on its own. On macOS, install both with Homebrew:.</p>
 <p>On Windows, install sbx with winget install Docker.sbx.</p>
 <p>It has been revealed that docker publishes a kit, sbx/claude-acp, that adds Claude Code’s ACP adapter to the built-in claude sandbox. Create a project folder and a sandbox for it:.</p>
 <p>In a recent development, sbx mounts the folder at the same absolute path inside the sandbox, so the agent edits your real files and you can watch the changes in Zed. Docker, packages and anything else the agent installs stay inside the microVM.</p>
-<p>The kit ships with a deny-all network policy that allows eight hosts, mostly Anthropic’s API endpoints. You can check what’s open with sbx policy ls zed-demo. That default blocked two things I needed: signing in with my Claude account and pulling base images from Docker Hub. A request to a blocked host fails with a message like this:.</p>
+<p>The kit ships with a deny-all network policy that allows eight hosts, mostly Anthropic’s API endpoints. You can check what’s open with sbx policy ls zed-demo. That default blocked two things I needed: signing in with my Claude account and pulling base images from Docker Hub. A request to a blocked host fails with a message like this:. <span style="font-size:13px;">(Related: <a href="industry-news-nancy-pelosi-exits-congress-as-a-titan-with-a-messa-312288.html" style="color:#2563eb; font-weight:600;">Industry News: Nancy Pelosi exits Congress as a titan w...</a>)</span></p>
 <p>Allow those hosts for this sandbox only:.</p>
 <p>The rules are scoped to zed-demo, so your other sandboxes keep their own policy.</p>
 <p>Start Claude Code in the sandbox, run /login, finish in your browser, then type /exit:.</p>
@@ -210,20 +210,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="breaking-how-to-use-docker-sandboxes-with-aider-288355.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #288355. Breaking: How to Use Docker Sandboxes with Aider
+        <a href="breaking-how-to-use-docker-sandboxes-with-aider-311393.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311393. Breaking: How to Use Docker Sandboxes with Aider
         </a>
         
-        <a href="7-css-features-i-use-for-writing-concise-code-300229.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300229. 7 CSS Features I Use For Writing Concise Code
+        <a href="ukrainian-dev-builds-11-kyiv-air-defense-game-in-under-25-days-us-311555.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311555. Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code
         </a>
         
-        <a href="give-sandboxed-agents-live-web-access-with-the-firecrawl-kit-for--300223.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300223. Give sandboxed agents live web access with the Firecrawl kit for Docker Sandboxes
+        <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-311548.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #311548. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
         </a>
         
-        <a href="graph-memory-for-coding-agents-explained-with-a-claude-code-plugi-300061.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300061. Graph Memory for Coding Agents, Explained With a Claude Code Plugin
+        <a href="how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator-305019.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #305019. How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator
         </a>
         
     </div>

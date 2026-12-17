@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-323130">Sources indicate that black Forest Labs FLUX.3 Image Klein is here, and it runs in Diffusers from day one. One model does text-to-image and multi-reference image-to-image, and it adds something latest, the layout control. You write bounding boxes into the prompt to say where each part of the image should go, or which parts of a reference image to move.</p>
-<p>Both open checkpoints are in the FLUX.3 Image Klein collection:.</p>
-<p>You can head on to the Hugging Face space and generate some images right now! <span style="font-size:13px;">(Related: <a href="tech-report-is-kling-40-the-right-ai-video-generator-for-your-pro-323725.html" style="color:#2563eb; font-weight:600;">Tech Report: Is Kling 4.0 the Right AI Video Generator ...</a>)</span></p>
+<p>Both open checkpoints are in the FLUX.3 Image Klein collection:. <span style="font-size:13px;">(Related: <a href="leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-335133.html" style="color:#2563eb; font-weight:600;">Leveraging Pre-trained Language Model Checkpoints for E...</a>)</span></p>
+<p>You can head on to the Hugging Face space and generate some images right now! <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-335139.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
 <p>Install the latest diffusers and transformers (for the Qwen3-VL text encoder):.</p>
 <p>Load the distilled checkpoint and generate an image:.</p>
-<p>Recent findings suggest that FLUX.3 responds best to a full scene description with the subject, the setting, the light, the composition, and the style. The official prompting guide from Black Forest Labs has more tips. The distilled checkpoint generates a 1024 × 1024 image in 16 steps by default. Pass height, width, or num_inference_steps to change them. <span style="font-size:13px;">(Related: <a href="working-with-eps-files-today-a-practical-guide-for-designers-and--323710.html" style="color:#2563eb; font-weight:600;">Working With EPS Files Today: A Practical Guide for Des...</a>)</span></p>
+<p>Recent findings suggest that FLUX.3 responds best to a full scene description with the subject, the setting, the light, the composition, and the style. The official prompting guide from Black Forest Labs has more tips. The distilled checkpoint generates a 1024 × 1024 image in 16 steps by default. Pass height, width, or num_inference_steps to change them.</p>
 <p>According to recent reports, pass a reference image (or more) with the image argument. Write the prompt as a caption of the image you want, with the change included.</p>
 <p>With several references, refer to them in the prompt as , , ... in the order they are passed to image:.</p>
 <p>It has been revealed that add a JSON list of regions after the caption. Each region has an id, a bbox, and a desc, and the caption mentions it as .</p>
@@ -226,20 +226,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-diffusers-welcomes-flux-2-323570.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323570. Latest Update: Diffusers welcomes FLUX-2
+        <a href="industry-news-swift-diffusers-fast-stable-diffusion-for-mac-334958.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334958. Industry News: Swift 🧨Diffusers - Fast Stable Diffusion for Mac
         </a>
         
-        <a href="industry-news-welcome-muse-spark-open-open-weight-frontier-multim-323127.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323127. Industry News: Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta
+        <a href="industry-news-running-if-with-diffusers-on-a-free-tier-google-col-334935.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334935. Industry News: Running IF with 🧨 diffusers on a Free Tier Google Colab
         </a>
         
-        <a href="introducing-diffusersjs-local-image-video-and-music-generation-in-322855.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #322855. Introducing Diffusers.js: local image, video and music generation in your browser
+        <a href="welcome-amused-efficient-text-to-image-generation-334825.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334825. Welcome aMUSEd: Efficient Text-to-Image Generation
         </a>
         
-        <a href="industry-news-haunting-image-wins-nature-photographer-of-the-year-317426.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #317426. Industry News: Haunting image wins Nature Photographer of the Year 2026
+        <a href="industry-news-welcome-llama-3-metas-fresh-open-llm-334766.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334766. Industry News: Welcome Llama 3 - Meta's fresh open LLM
         </a>
         
     </div>

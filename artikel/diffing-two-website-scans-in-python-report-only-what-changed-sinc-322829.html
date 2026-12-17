@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-322829">If you check a list of client sites every week, the raw results are useless after the second run. Nobody wants to re-read 80 rows to find the one site that lost its HSTS header. What you want is a short report: what is different from last time.</p>
-<p>Sources indicate that this post builds that diff in about 60 lines of standard-library Python. It assumes you already have one result row per site (tech stack, security headers, a score, certificate expiry). How you collect those rows is a different topic.</p>
-<p>Here is a made-up example of one row, only to fix the field names:. <span style="font-size:13px;">(Related: <a href="industry-news-5-questions-that-will-shape-the-2028-democratic-fie-323729.html" style="color:#2563eb; font-weight:600;">Industry News: 5 questions that will shape the 2028 Dem...</a>)</span></p>
-<p>Hashing the URL gives you a safe file name no matter what characters the URL contains. Technologies become a dict (name to version) so that lookups are easy and the order the detector returned them in does not matter.</p>
-<p>Industry observers note that the first trap is order. A detector may return technologies in a different order on two runs, and headers can arrive in any order. If you compare lists, you get "changes" that are not changes. Compare sets and dicts:. <span style="font-size:13px;">(Related: <a href="gop-senate-margin-narrows-as-first-incoming-democrat-joins-chambe-323737.html" style="color:#2563eb; font-weight:600;">GOP Senate margin narrows as first incoming Democrat jo...</a>)</span></p>
+<p>Sources indicate that this post builds that diff in about 60 lines of standard-library Python. It assumes you already have one result row per site (tech stack, security headers, a score, certificate expiry). How you collect those rows is a different topic. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-335139.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
+<p>Here is a made-up example of one row, only to fix the field names:.</p>
+<p>Hashing the URL gives you a safe file name no matter what characters the URL contains. Technologies become a dict (name to version) so that lookups are easy and the order the detector returned them in does not matter. <span style="font-size:13px;">(Related: <a href="accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-335101.html" style="color:#2563eb; font-weight:600;">Accelerating PyTorch distributed fine-tuning with Intel...</a>)</span></p>
+<p>Industry observers note that the first trap is order. A detector may return technologies in a different order on two runs, and headers can arrive in any order. If you compare lists, you get "changes" that are not changes. Compare sets and dicts:.</p>
 <p>A few details that are easy to get wrong:.</p>
 <p id="sec-mid-322829">This one is a real bug waiting to happen. If a site times out this week, its row has no headers and no technologies. Diff that against last week and you get a report saying the site lost every security header. It did not; your scan just failed.</p>
 <p>The fix is boring: only compare rows with a good status, and leave the stored snapshot alone when a scan fails, so next week's comparison still has a real baseline:.</p>
@@ -185,20 +185,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="only-two-premier-league-teams-have-won-three-or-more-of-their-las-314602.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #314602. Only two Premier League teams have won three or more of their last four matches
+        <a href="the-only-two-exercises-youll-ever-need-to-get-bigger-calves-331052.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #331052. The Only Two Exercises You’ll Ever Need to Get Bigger Calves
         </a>
         
-        <a href="the-only-two-exercises-youll-ever-need-to-get-bigger-calves-319594.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #319594. The Only Two Exercises You’ll Ever Need to Get Bigger Calves
+        <a href="task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-sin-328697.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #328697. Task Manager might have been telling you the wrong CPU speeds since last month, according to MS
         </a>
         
-        <a href="maitland-niles-last-gasp-debut-goal-salvages-evertons-miserable-w-317179.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #317179. Maitland-Niles’ last-gasp debut goal salvages Everton’s miserable week
+        <a href="industry-news-blizzard-will-talk-about-diablo-4-lord-of-hatred-on-328381.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #328381. Industry News: Blizzard will talk about Diablo 4: Lord of Hatred one last time before the expansion's launch next week
         </a>
         
-        <a href="blizzard-will-talk-about-diablo-4-lord-of-hatred-one-last-time-be-317050.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #317050. Blizzard will talk about Diablo 4: Lord of Hatred one last time before the expansion's launch next week
+        <a href="the-stock-market-has-done-this-only-14-times-in-the-last-50-years-327562.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #327562. The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027
         </a>
         
     </div>

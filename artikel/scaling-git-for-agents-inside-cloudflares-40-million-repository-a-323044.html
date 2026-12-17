@@ -167,9 +167,9 @@ Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture
 									
 									2
 									min read.</p>
-<p>According to recent reports, cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handles approximately 1.5 billion operations per month, with its growth driven largely by development platforms creating small, short-lived repositories on demand. <span style="font-size:13px;">(Related: <a href="5-ai-tools-for-creating-audio-led-music-videos-a-practical-workfl-323720.html" style="color:#2563eb; font-weight:600;">5 AI Tools for Creating Audio-Led Music Videos: A Pract...</a>)</span></p>
-<p>In a recent development, the workloads present a different scaling challenge from traditional software development. Platforms and coding agents frequently create repositories for individual projects, sessions, or tasks. Cloudflare reports a median repository size of just 120 KB, with more than 500,000 repositories created and 60,000 forks performed daily.</p>
-<p>Maintaining dedicated compute resources for each of these repositories would be expensive, particularly when many remain inactive for much of their lifetime. Cloudflare instead uses its Durable Objects platform, assigning each repository its own execution context and embedded SQLite database. <span style="font-size:13px;">(Related: <a href="talarico-faces-gop-criticism-for-saying-jesus-would-have-been-det-323741.html" style="color:#2563eb; font-weight:600;">Talarico faces GOP criticism for saying Jesus would hav...</a>)</span></p>
+<p>According to recent reports, cloudflare has shared the engineering work behind scaling Artifacts, its Git hosting service, to more than 40 million repositories following a fivefold increase in just 90 days. The company now handles approximately 1.5 billion operations per month, with its growth driven largely by development platforms creating small, short-lived repositories on demand. <span style="font-size:13px;">(Related: <a href="scaling-up-bert-inference-on-cpu-part-1-335119.html" style="color:#2563eb; font-weight:600;">Scaling-up BERT Inference on CPU (Part 1)...</a>)</span></p>
+<p>In a recent development, the workloads present a different scaling challenge from traditional software development. Platforms and coding agents frequently create repositories for individual projects, sessions, or tasks. Cloudflare reports a median repository size of just 120 KB, with more than 500,000 repositories created and 60,000 forks performed daily. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-335139.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
+<p>Maintaining dedicated compute resources for each of these repositories would be expensive, particularly when many remain inactive for much of their lifetime. Cloudflare instead uses its Durable Objects platform, assigning each repository its own execution context and embedded SQLite database.</p>
 <p>Inactive repositories retain their data without incurring active compute charges, while competing writes are coordinated within the repository itself, removing the need for a separate locking service.</p>
 <p>The choice of SQLite also accommodates two distinct patterns of repository access. While coding agents use conventional Git commands within their development environments, Cloudflare has seen growing demand for applications to access individual files, directory trees, and commits without cloning an entire repository.</p>
 <p>Industry observers note that to support both access patterns, Cloudflare stores compressed Git objects alongside structured SQL tables representing commits, directory trees, and commit history. Standard Git clients operate against the compressed objects, while direct API calls and Workers bindings query the structured data. Cloudflare reports that these direct reads now exceed 30 million operations per day.</p>
@@ -205,20 +205,20 @@ Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="breaking-cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-334355.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334355. Breaking: Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours
+        </a>
+        
+        <a href="tech-report-ai-agents-could-be-completely-transformative-for-arch-333485.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #333485. Tech Report: AI agents could be "completely transformative" for architecture and construction
+        </a>
+        
+        <a href="inside-kourtney-kardashian-and-travis-barkers-43-million-property-329988.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #329988. Inside Kourtney Kardashian and Travis Barker’s $43 Million Property Portfolio as Reality Star Sells Lemme in $1 Billion Deal
+        </a>
+        
         <a href="tech-report-inside-vakra-reasoning-tool-use-and-failure-modes-of--323405.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #323405. Tech Report: Inside VAKRA: Reasoning, Tool Use, and Failure Modes of Agents
-        </a>
-        
-        <a href="latest-update-deepseek-v4-a-million-token-context-that-agents-can-323387.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323387. Latest Update: DeepSeek-V4: a million-token context that agents can actually use
-        </a>
-        
-        <a href="developers-build-an-open-source-os-that-runs-ai-agents-inside-an--323362.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323362. Developers build an open-source OS that runs AI agents inside an Nvidia GPU
-        </a>
-        
-        <a href="more-agents-fewer-blind-spots-inside-github-copilot-code-review-323128.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323128. More agents, fewer blind spots: Inside GitHub Copilot code review
         </a>
         
     </div>

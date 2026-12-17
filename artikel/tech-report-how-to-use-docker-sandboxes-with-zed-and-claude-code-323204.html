@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-323204">Zed is great. I use it every day to write and review code, and its Agent panel lets me hand tasks to Claude Code without leaving the editor.</p>
-<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials. <span style="font-size:13px;">(Related: <a href="republican-urges-caution-against-gop-attacks-on-aoc-323738.html" style="color:#2563eb; font-weight:600;">Republican urges caution against GOP attacks on AOC...</a>)</span></p>
-<p>Industry observers note that doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="industry-news-5-questions-that-will-shape-the-2028-democratic-fie-323729.html" style="color:#2563eb; font-weight:600;">Industry News: 5 questions that will shape the 2028 Dem...</a>)</span></p>
+<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials.</p>
+<p>Industry observers note that doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="industry-news-hugging-face-and-graphcore-partner-for-ipu-optimize-335111.html" style="color:#2563eb; font-weight:600;">Industry News: Hugging Face and Graphcore partner for I...</a>)</span></p>
 <p>Recent findings suggest that now, with Docker Sandboxes, that changes. Docker Sandboxes gives each agent session, no matter which agent, a microVM with its own Docker daemon. The agent can build and run applications, but only inside the sandbox, with only the folder I mount and only the network hosts I allow.</p>
-<p>And I don’t have to learn anything upcoming, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM.</p>
+<p>And I don’t have to learn anything upcoming, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM. <span style="font-size:13px;">(Related: <a href="breaking-deploy-hugging-face-models-easily-with-amazon-sagemaker-335115.html" style="color:#2563eb; font-weight:600;">Breaking: Deploy Hugging Face models easily with Amazon...</a>)</span></p>
 <p>That matters because I can let the agent work without approving every command, knowing that whatever it does stays inside the sandbox and never touches my machine.</p>
 <p>According to recent reports, I’m a Docker Captain. I set this up on macOS with sbx v0.51.0 and the current Zed release, and every command and output below is from that run, including the two things that didn’t work the first time.</p>
 <p>You need the sbx CLI, Zed, and a Claude account. Docker Desktop isn’t required, because sbx runs sandboxes on its own. On macOS, install both with Homebrew:.</p>
@@ -210,20 +210,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="how-to-use-docker-sandboxes-with-aider-334369.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334369. How to Use Docker Sandboxes with Aider
+        </a>
+        
         <a href="tech-report-the-techbeat-goodbye-claude-code-my-first-steps-with--322878.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #322878. Tech Report: The TechBeat: Goodbye Claude Code? My First Steps With Mistral Vibe (12/16/2026)
         </a>
         
-        <a href="breaking-how-to-use-docker-sandboxes-with-aider-311393.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #311393. Breaking: How to Use Docker Sandboxes with Aider
+        <a href="tech-report-starcoder2-instruct-fully-transparent-and-permissive--334762.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334762. Tech Report: StarCoder2-Instruct: Fully Transparent and Permissive Self-Alignment for Code Generation
         </a>
         
-        <a href="tech-report-inside-vakra-reasoning-tool-use-and-failure-modes-of--323405.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323405. Tech Report: Inside VAKRA: Reasoning, Tool Use, and Failure Modes of Agents
-        </a>
-        
-        <a href="7-css-features-i-use-for-writing-concise-code-323224.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323224. 7 CSS Features I Use For Writing Concise Code
+        <a href="tech-report-our-transformers-code-agent-beats-the-gaia-benchmark-334728.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #334728. Tech Report: Our Transformers Code Agent beats the GAIA benchmark 🏅
         </a>
         
     </div>

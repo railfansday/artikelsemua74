@@ -157,7 +157,7 @@ real text editor instead of a shellâs line editor, and each command and its
 block you can act on. I donât need the AI, the accounts, or most of the other features. So I
 built my own lightweight terminal that does just those two things: Termina. It runs on
 macOS and Linux and itâs MIT licensed. GitHub Repo.</p>
-<p>Oh, and itâs written in my own programming language, Lyra.</p>
+<p>Oh, and itâs written in my own programming language, Lyra. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-335140.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
 <p>With zsh or bash (4.4+), the promptâs input is replaced by an editor of Terminaâs own, pinned
 to the bottom of the window. It does what youâd expect from a text box and not from readline:.</p>
 <p>Sources indicate that when you press Return, the text goes to the shell as a bracketed paste. The shell still runs
@@ -169,14 +169,14 @@ starts zsh (through ZDOTDIR) or bash (through --rcfile) with a small integration
 that still loads your normal config. The script emits OSC 133 marks (prompt start, command
 start, output start, end with exit status) and OSC 7 for the working directory. Termina
 reads those marks out of the byte stream to split the screen into blocks, and to tell when
-the shell is at a prompt so it can hand input to the editor. <span style="font-size:13px;">(Related: <a href="tech-report-from-script-to-screen-a-developers-workflow-for-long--323718.html" style="color:#2563eb; font-weight:600;">Tech Report: From Script to Screen: A Developer's Workf...</a>)</span></p>
+the shell is at a prompt so it can hand input to the editor. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-335126.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
 <p id="sec-mid-323188">Anything without the marks, like an older bash, another shell, or a remote shell over ssh,
 just gets a normal terminal. Underneath, Termina is a full VT emulator: 16, 256, and 24-bit
 color, wide characters, the alternate screen, and mouse reporting. vim, less, and top all
 work. The parser follows Paul Williamsâ DEC state machine.</p>
 <p>In a recent development, lyra is a compiled language Iâve been building, mainly aimed at games (it compiles through
 LLVM). Termina is about 13,000 lines of it, and itâs drawn with Lyraâs own GUI framework,
-ui, on top of SDL3, with HarfBuzz and FreeType for text. <span style="font-size:13px;">(Related: <a href="building-email-integrations-apis-webhooks-automation-and-delivera-323728.html" style="color:#2563eb; font-weight:600;">Building Email Integrations: APIs, Webhooks, Automation...</a>)</span></p>
+ui, on top of SDL3, with HarfBuzz and FreeType for text.</p>
 <p>According to recent reports, writing a real application in my own language is the best test it gets, and Termina has
 been a good one. It crashed on every keystroke until I found that a match arm overwriting
 the value it matched freed memory its bindings were still reading. That was a compiler bug
@@ -212,20 +212,20 @@ arm64.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-fisher-paykel-takes-garment-care-beyond-the-laundry-322158.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #322158. Industry News: Fisher & Paykel takes garment care beyond the laundry with Minimal Style collection
+        <a href="industry-news-stripe-product-designer-terminal-332073.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #332073. Industry News: Stripe: Product Designer, Terminal
         </a>
         
-        <a href="industry-news-the-clooneys-take-their-glamorous-date-night-style--319891.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #319891. Industry News: The Clooneys Take Their Glamorous Date-Night Style to Rome
+        <a href="industry-news-hugging-face-and-graphcore-partner-for-ipu-optimize-335111.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #335111. Industry News: Hugging Face and Graphcore partner for IPU-optimized Transformers
         </a>
         
-        <a href="industry-news-inters-202526-third-kit-released-and-its-another-to-313651.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #313651. Industry News: Inter’s 2025/26 third kit released - and it’s another Total 90-style banger
+        <a href="industry-news-course-launch-community-event-335103.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #335103. Industry News: Course Launch Community Event
         </a>
         
-        <a href="industry-news-5-questions-that-will-shape-the-2028-democratic-fie-323729.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323729. Industry News: 5 questions that will shape the 2028 Democratic field
+        <a href="industry-news-introducing-snowball-fight-our-first-ml-agents-envi-335097.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #335097. Industry News: Introducing Snowball Fight ☃️, our first ML-Agents environment
         </a>
         
     </div>

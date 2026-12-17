@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-17T01:06:58.178578",
-  "totalArticles": 12459,
+  "generatedAt": "2026-12-17T14:17:45.081110",
+  "totalArticles": 12392,
   "categoryBreakdown": {
-    "Business & Policy": 572,
-    "General": 10066,
-    "AI & Tech": 1109,
-    "Hardware & Chips": 162,
-    "EV & Auto": 219,
-    "Gadgets": 331
+    "General": 10028,
+    "AI & Tech": 1074,
+    "Hardware & Chips": 160,
+    "Business & Policy": 581,
+    "Gadgets": 327,
+    "EV & Auto": 222
   },
   "topSources": {
-    "Hugging Face": 938,
-    "Co": 777,
+    "Hugging Face": 940,
+    "Co": 781,
     "Sciencedaily": 215,
-    "Eschoolnews": 200,
-    "Cbssports": 172,
+    "Eschoolnews": 199,
+    "Cbssports": 174,
     "Electrek": 150,
-    "Yahoo": 144,
+    "Yahoo": 147,
     "Dw": 139,
     "Dailymail": 138,
-    "Realworkfromanywhere": 117
+    "Realworkfromanywhere": 116
   },
   "latestHeadlines": [
     {
-      "id": 323748,
-      "title": "Senate set to abandon nomination of ex-Hegseth aide to Army’s top post",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/senate-set-to-abandon-nomination-of-ex-hegseth-aide-to-armys-top--323748.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 323747,
-      "title": "Trump officials want to extend display of statue honoring an enslaver",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-officials-want-to-extend-display-of-statue-honoring-an-ensl-323747.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 323746,
-      "title": "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-hosts-world-leaders-for-lavish-g-20-dinner-snarling-florida-323746.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 323745,
-      "title": "California’s high court indicates it may reject Newsom’s death row mass commutation",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/californias-high-court-indicates-it-may-reject-newsoms-death-row--323745.html",
+      "id": 335140,
+      "title": "How to train a new language model from scratch using Transformers and Tokenizers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-new-language-model-from-scratch-using-transformers-335140.html",
       "category": "General"
     },
     {
-      "id": 323744,
-      "title": "Tech Report: What AOC learned about decision-making from her former career coach",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-what-aoc-learned-about-decision-making-from-her-forme-323744.html",
+      "id": 335139,
+      "title": "How to generate text: using different decoding methods for language generation with Transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-generate-text-using-different-decoding-methods-for-languag-335139.html",
       "category": "General"
     },
     {
-      "id": 323743,
-      "title": "Democrats look for inroads with MAHA supporters",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-look-for-inroads-with-maha-supporters-323743.html",
+      "id": 335138,
+      "title": "The Reformer - Pushing the limits of language modeling",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-335138.html",
       "category": "General"
     },
     {
-      "id": 323742,
-      "title": "Breaking: Most Democratic voters say Kamala Harris shouldn’t run in 2028, poll finds",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-most-democratic-voters-say-kamala-harris-shouldnt-run-in-323742.html",
+      "id": 335137,
+      "title": "Breaking: Block Sparse Matrices for Smaller and Faster Language Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-335137.html",
       "category": "General"
     },
     {
-      "id": 323741,
-      "title": "Talarico faces GOP criticism for saying Jesus would have been detained by ICE",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/talarico-faces-gop-criticism-for-saying-jesus-would-have-been-det-323741.html",
+      "id": 335136,
+      "title": "Transformer-based Encoder-Decoder Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-335136.html",
       "category": "General"
     },
     {
-      "id": 323740,
-      "title": "Trump tells world leaders he doesn’t like or respect some of them",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-tells-world-leaders-he-doesnt-like-or-respect-some-of-them-323740.html",
-      "category": "Business & Policy"
+      "id": 335135,
+      "title": "Hyperparameter Search with Transformers and Ray Tune",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-335135.html",
+      "category": "General"
     },
     {
-      "id": 323739,
-      "title": "DOJ lawyers claim people may die unless Trump can build his arch",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/doj-lawyers-claim-people-may-die-unless-trump-can-build-his-arch-323739.html",
-      "category": "Business & Policy"
+      "id": 335134,
+      "title": "Porting fairseq wmt19 translation system to transformers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-335134.html",
+      "category": "General"
+    },
+    {
+      "id": 335133,
+      "title": "Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-335133.html",
+      "category": "General"
+    },
+    {
+      "id": 335132,
+      "title": "How we sped up transformer inference 100x for 🤗 API customers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-335132.html",
+      "category": "General"
+    },
+    {
+      "id": 335131,
+      "title": "Fit More and Train Faster With ZeRO via DeepSpeed and FairScale",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-335131.html",
+      "category": "General"
     }
   ]
 }

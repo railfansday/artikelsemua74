@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-311474">Reduce Parquet file upload and download times on Hugging Face Hub by leveraging the new Xet storage layer and Apache Arrow’s Parquet Content-Defined Chunking (CDC) feature enabling more efficient and scalable data workflows.</p>
-<p>Sources indicate that TL;DR: Parquet Content-Defined Chunking (CDC) is now available in PyArrow and Pandas, enabling efficient deduplication of Parquet files on content-addressable storage systems like Hugging Face's Xet storage layer. CDC dramatically reduces data transfer and storage costs by uploading or downloading only the changed data chunks. Enable CDC by passing the use_content_defined_chunking argument:. <span style="font-size:13px;">(Related: <a href="faster-tensorflow-models-in-hugging-face-transformers-312272.html" style="color:#2563eb; font-weight:600;">Faster TensorFlow models in Hugging Face Transformers...</a>)</span></p>
+<p>Sources indicate that TL;DR: Parquet Content-Defined Chunking (CDC) is now available in PyArrow and Pandas, enabling efficient deduplication of Parquet files on content-addressable storage systems like Hugging Face's Xet storage layer. CDC dramatically reduces data transfer and storage costs by uploading or downloading only the changed data chunks. Enable CDC by passing the use_content_defined_chunking argument:. <span style="font-size:13px;">(Related: <a href="working-with-eps-files-today-a-practical-guide-for-designers-and--323710.html" style="color:#2563eb; font-weight:600;">Working With EPS Files Today: A Practical Guide for Des...</a>)</span></p>
 <p>Apache Parquet is a columnar storage format that is widely used in the data engineering community.</p>
-<p>As of today, Hugging Face hosts nearly 21 PB of datasets, with Parquet files alone accounting for over 4 PB of that storage. Optimizing Parquet storage is therefore a high priority. Hugging Face has introduced a newly introduced storage layer called Xet that leverages content-defined chunking to efficiently deduplicate chunks of data reducing storage costs and improving download/upload speeds. <span style="font-size:13px;">(Related: <a href="breaking-hugging-face-on-pytorch-xla-tpus-312271.html" style="color:#2563eb; font-weight:600;">Breaking: Hugging Face on PyTorch / XLA TPUs...</a>)</span></p>
+<p>As of today, Hugging Face hosts nearly 21 PB of datasets, with Parquet files alone accounting for over 4 PB of that storage. Optimizing Parquet storage is therefore a high priority. Hugging Face has introduced a newly introduced storage layer called Xet that leverages content-defined chunking to efficiently deduplicate chunks of data reducing storage costs and improving download/upload speeds. <span style="font-size:13px;">(Related: <a href="trump-hosts-world-leaders-for-lavish-g-20-dinner-snarling-florida-323746.html" style="color:#2563eb; font-weight:600;">Trump hosts world leaders for lavish G-20 dinner, snarl...</a>)</span></p>
 <p>Industry observers note that while Xet is format agnostic, Parquet's layout and column-chunk (data page) based compression can produce entirely different byte-level representations for data with minor changes, leading to suboptimal deduplication performance. To address this, the Parquet files should be written in a way that minimizes the byte-level differences between similar data, which is where content-defined chunking (CDC) comes into play.</p>
 <p>Let's explore the performance benefits of the upcoming Parquet CDC feature used alongside Hugging Face's Xet storage layer.</p>
 <p>For demonstration purposes, we will use a manageable sized subset of OpenOrca dataset.</p>
@@ -229,20 +229,20 @@ CSV functions, incremental Parquet writer or reading only the parquet metadata:.
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="instagram-content-workflow-drawing-fans-to-your-brand-and-industr-308899.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #308899. Instagram Content Workflow, Drawing Fans to Your Brand, and Industry News
+        <a href="instagram-content-workflow-drawing-fans-to-your-brand-and-industr-320572.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #320572. Instagram Content Workflow, Drawing Fans to Your Brand, and Industry News
         </a>
         
-        <a href="industry-news-from-optimization-to-slopaganda-the-tiktok-trends-t-307965.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #307965. Industry News: From Optimization to Slopaganda: The TikTok Trends That Defined 2026
+        <a href="content-strategy-tip-instagram-formats-for-2027-and-industry-news-320521.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #320521. Content Strategy Tip, Instagram Formats for 2027, and Industry News
         </a>
         
-        <a href="industry-news-nancy-pelosi-exits-congress-as-a-titan-with-a-messa-312288.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #312288. Industry News: Nancy Pelosi exits Congress as a titan with a message for her party
+        <a href="industry-news-5-questions-that-will-shape-the-2028-democratic-fie-323729.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323729. Industry News: 5 questions that will shape the 2028 Democratic field
         </a>
         
-        <a href="industry-news-size-of-democrats-historic-house-majority-is-set-af-312287.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #312287. Industry News: Size of Democrats’ historic House majority is set after final midterm races
+        <a href="industry-news-chipotle-reverses-controversial-grill-change-after--323705.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323705. Industry News: Chipotle reverses controversial grill change after $200M kitchen overhaul as shares plunge
         </a>
         
     </div>

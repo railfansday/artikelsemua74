@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-311325">A few weeks ago, the article ASCII Validation from 2.5 to 114 GB/s with SIMD by Modestas Valauskas sparked my interest. The author highlighted how to speed-up ASCII validation in the Dart programming language, by making the algorithm branchless and leveraging SIMD to process many bytes in parallel.</p>
-<p>Industry observers note that as a long-time user of Rust, there is a parallel to draw with the string type str which always contains valid UTF-8, as enforced by constructors such as str::from_utf8(). Given that ASCII is a subset of UTF-8 and ASCII validation should in principle be simpler (the only constraint for ASCII is that the most-significant bit in each byte is zero), this made me wonder: could we adapt Modestasâ techniques to offer a fresh str::from_ascii() API in Rust, which would only accept valid ASCII? Indeed, many strings manipulated by computers are known to be ASCII, so having a faster path to create Rust strings from them could be useful. <span style="font-size:13px;">(Related: <a href="industry-news-nancy-pelosi-exits-congress-as-a-titan-with-a-messa-312288.html" style="color:#2563eb; font-weight:600;">Industry News: Nancy Pelosi exits Congress as a titan w...</a>)</span></p>
-<p>The other question is: can we do better than 114 GB/s using SIMD in Rust? As you guessed from the title, the answer is yes, at least on my Intel(R) Core(TM) i7-8550U CPU (introduced in 2017, 4 cores, Kaby Lake architecture, L1 data cache = 4x32 KiB, L2 cache = 4x256 KiB, L3 cache = 8 MiB). <span style="font-size:13px;">(Related: <a href="tech-report-how-to-train-a-latest-language-model-from-scratch-usi-312282.html" style="color:#2563eb; font-weight:600;">Tech Report: How to train a latest language model from ...</a>)</span></p>
+<p>Industry observers note that as a long-time user of Rust, there is a parallel to draw with the string type str which always contains valid UTF-8, as enforced by constructors such as str::from_utf8(). Given that ASCII is a subset of UTF-8 and ASCII validation should in principle be simpler (the only constraint for ASCII is that the most-significant bit in each byte is zero), this made me wonder: could we adapt Modestasâ techniques to offer a fresh str::from_ascii() API in Rust, which would only accept valid ASCII? Indeed, many strings manipulated by computers are known to be ASCII, so having a faster path to create Rust strings from them could be useful. <span style="font-size:13px;">(Related: <a href="talarico-faces-gop-criticism-for-saying-jesus-would-have-been-det-323741.html" style="color:#2563eb; font-weight:600;">Talarico faces GOP criticism for saying Jesus would hav...</a>)</span></p>
+<p>The other question is: can we do better than 114 GB/s using SIMD in Rust? As you guessed from the title, the answer is yes, at least on my Intel(R) Core(TM) i7-8550U CPU (introduced in 2017, 4 cores, Kaby Lake architecture, L1 data cache = 4x32 KiB, L2 cache = 4x256 KiB, L3 cache = 8 MiB). <span style="font-size:13px;">(Related: <a href="sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-323719.html" style="color:#2563eb; font-weight:600;">Sizing GPU Memory for a RAG Service: KV Cache, Context ...</a>)</span></p>
 <p>You can find my code on Codeberg.</p>
 <p>According to recent reports, my baseline benchmark is the str::from_utf8() function. I fill a buffer with random bytes whose most-significant bit is zeroed, and pass that to the string constructor.</p>
 <p>As a counterpart, the naive ASCII validation baseline calls u8::is_ascii() on each byte, using the all() iterator combinator.</p>
@@ -218,20 +218,20 @@ And 36 more posts on this blog!</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="releasing-outlines-core-010-structured-generation-in-rust-and-pyt-311808.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #311808. Releasing Outlines-core 0.1.0: structured generation in Rust and Python
+        <a href="how-to-build-an-seo-validation-layer-into-your-cms-with-tests-323561.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323561. How to Build an SEO Validation Layer into Your CMS (With Tests)
         </a>
         
-        <a href="tech-report-discord-rebuilt-using-rust-to-reduce-impact-on-pc-res-311596.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #311596. Tech Report: Discord rebuilt using Rust to reduce impact on PC resources and gaming performance
+        <a href="industry-news-microsoft-rewrites-xbox-pc-app-in-rust-cutting-star-323499.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323499. Industry News: Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%
         </a>
         
-        <a href="latest-update-apfmt-a-pretty-expressive-rust-formatter-311310.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #311310. Latest Update: apfmt: A Pretty Expressive Rust formatter
+        <a href="rewriting-paperback-in-rust-mostly-by-hand-323018.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323018. Rewriting Paperback in Rust, mostly by hand
         </a>
         
-        <a href="7-subtle-signs-youre-dating-for-validation-not-connection-310451.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #310451. 7 Subtle Signs You’re Dating for Validation, Not Connection
+        <a href="7-subtle-signs-youre-dating-for-validation-not-connection-322028.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #322028. 7 Subtle Signs You’re Dating for Validation, Not Connection
         </a>
         
     </div>

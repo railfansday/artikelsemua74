@@ -4,96 +4,96 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua74/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 10:51:08 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:06:47 -0000</lastBuildDate>
     
             <item>
-                <title>Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/biden-era-commerce-secretary-accuses-lutnick-of-dereliction-of-du-312283.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/biden-era-commerce-secretary-accuses-lutnick-of-dereliction-of-du-312283.html</guid>
-                <description>Gina Raimondo’s criticism of Howard Lutnick on Sunday comes as he is set to testify before a Senate committee about his handling of AI chip export controls. → Read original article...</description>
+                <title>Sizing GPU Memory for a RAG Service: KV Cache, Context and Concurrency</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-323719.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-323719.html</guid>
+                <description>Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. 7 Day Free Trial. Cancel Anytime. A retrieval-augmented generation (RAG) app is usually drawn as a language model plus a vector datab...</description>
             </item>
             <item>
-                <title>Scaling-up BERT Inference on CPU (Part 1)</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/scaling-up-bert-inference-on-cpu-part-1-312261.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/scaling-up-bert-inference-on-cpu-part-1-312261.html</guid>
+                <title>Brain-inspired chip runs near absolute zero and could transform quantum computing</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-323680.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-323680.html</guid>
+                <description>Researchers at the University of Hong Kong (HKU) have unveiled a significant advance in cryogenic electronics that could help overcome key challenges in quantum computing and support future deep space missions. The team, from HKU's Department of Electrical and Computer Engineerin...</description>
+            </item>
+            <item>
+                <title>New programmable photonic chip can control how fast light moves</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/new-programmable-photonic-chip-can-control-how-fast-light-moves-323666.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/new-programmable-photonic-chip-can-control-how-fast-light-moves-323666.html</guid>
+                <description>Researchers at Seoul National University and the University of Seoul have developed a programmable photonic integrated circuit that can slow light whenever needed. The team was led by Professors Namkyoo Park and Sunkyu Yu of the Department of Electrical and Computer Engineering a...</description>
+            </item>
+            <item>
+                <title>MIT’s latest lidar chip could give self-driving cars a wider view</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/mits-latest-lidar-chip-could-give-self-driving-cars-a-wider-view-323663.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/mits-latest-lidar-chip-could-give-self-driving-cars-a-wider-view-323663.html</guid>
+                <description>According to recent reports, lidar technology uses pulses of infrared light to calculate distances and create detailed 3D maps of the surrounding environment. This allows autonomous vehicles to detect objects in their path and respond quickly. However, conventional lidar sensors ...</description>
+            </item>
+            <item>
+                <title>Cambridge scientists create a $10 chip that could put a medical lab on your wrist</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-323613.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/cambridge-scientists-create-a-10-chip-that-could-put-a-medical-la-323613.html</guid>
+                <description>In a recent development, A upcoming optical sensor costing just $10 could bring laboratory-level precision to wearable health monitors, potentially allowing people to track blood glucose without needles. The technology could also transform food testing, industrial quality control...</description>
+            </item>
+            <item>
+                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-323604.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-323604.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Tech Report: Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/tech-report-scaling-up-bert-like-model-inference-on-modern-cpu-pa-312244.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/tech-report-scaling-up-bert-like-model-inference-on-modern-cpu-pa-312244.html</guid>
+                <title>The Open Evaluation Standard: Benchmarking NVIDIA Nemotron 3 Nano with NeMo Evaluator</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/the-open-evaluation-standard-benchmarking-nvidia-nemotron-3-nano--323554.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/the-open-evaluation-standard-benchmarking-nvidia-nemotron-3-nano--323554.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-312243.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-312243.html</guid>
+                <title>NVIDIA brings agents to life with DGX Spark and Reachy Mini</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/nvidia-brings-agents-to-life-with-dgx-spark-and-reachy-mini-323544.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/nvidia-brings-agents-to-life-with-dgx-spark-and-reachy-mini-323544.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-312191.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-312191.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Save almost $400 on this 1440p gaming PC with an RTX 5060 Ti 16GB and 32GB DDR5</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/breaking-save-almost-400-on-this-1440p-gaming-pc-with-an-rtx-5060-323531.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/breaking-save-almost-400-on-this-1440p-gaming-pc-with-an-rtx-5060-323531.html</guid>
+                <description>Sources indicate that there's a deal on a pre-built gaming PC that you'll want to catch before the holidays. This ABS Cyclone Aqua gaming PC ships with an Nvidia GeForce RTX 5060 Ti 16GB for only $1,804.99, as long as you use the ABSCM5 promo code at checkout. ● Check out this de...</description>
             </item>
             <item>
-                <title>Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerate-your-models-with-optimum-intel-and-openvino-312142.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerate-your-models-with-optimum-intel-and-openvino-312142.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/breaking-rapidus-bets-on-nvidia-powered-digital-twins-to-accelera-323487.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/breaking-rapidus-bets-on-nvidia-powered-digital-twins-to-accelera-323487.html</guid>
+                <description>It has been revealed that last week, Rapidus announced its DREAM platform, which is designed to accelerate everything from process technology optimization to fab operation using digital twins technology. The DREAM platform will also adopt Nvidia's AI and Omniverse technologies, w...</description>
             </item>
             <item>
-                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-312124.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-312124.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/nvidia-posts-en-vid-ee-uh-pronunciation-lesson-after-brutal-grill-323463.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/nvidia-posts-en-vid-ee-uh-pronunciation-lesson-after-brutal-grill-323463.html</guid>
+                <description>In a recent development, nvidia seems to have nothing else crucial going on, because the company chose now to settle a debate that many people didn't even know existed. Nvidia's X account shared a post about the correct way to pronounce "Nvidia," confirming that we should be usin...</description>
             </item>
             <item>
-                <title>Breaking: Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 2</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerating-pytorch-transformers-with-intel-sapphire-ra-312107.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/breaking-accelerating-pytorch-transformers-with-intel-sapphire-ra-312107.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Unbelievable Asus gaming PC deal ships 9950X3D with 64GB of DDR5 for $2,799</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5--323408.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/unbelievable-asus-gaming-pc-deal-ships-9950x3d-with-64gb-of-ddr5--323408.html</guid>
+                <description>It has been revealed that if you're on the hunt for a powerful gaming rig for the Christmas holidays, then you might want to have a peek at this Asus desktop deal at B&amp;H Photo. With a holiday discount of $300, you can pick up the Asus Republic of Gamers GM700TZ-BS978 desktop gami...</description>
             </item>
             <item>
-                <title>Industry News: Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/industry-news-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-g-312091.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/industry-news-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-g-312091.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>A newly introduced NVIDIA Shield TV could be coming soon</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/a-newly-introduced-nvidia-shield-tv-could-be-coming-soon-323403.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/a-newly-introduced-nvidia-shield-tv-could-be-coming-soon-323403.html</guid>
+                <description>After seven long years, we could finally get a follow-up to the NVIDIA Shield TV ready to take on the living room once again. According to a couple of reports from Android Authority, code in the YouTube TV app hints that a upcoming Shield TV is being tested under the codename “da...</description>
             </item>
             <item>
-                <title>Accelerating Stable Diffusion Inference on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-312086.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-312086.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Nvidia may not be restarting RTX 3070 Ti production after all</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-323389.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-323389.html</guid>
+                <description>The GeForce RTX 3070 Ti, once one of the best graphics cards, is reportedly coming back, but only until the stockpile is depleted. A popular Chinese PC hardware modder who helped popularize the concept of motherboards with rear connectors claims that, contrary to popular rumors, ...</description>
             </item>
             <item>
-                <title>Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-312058.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-312058.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-312047.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-312047.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Fine-tuning Stable Diffusion models on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-312032.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-312032.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>AMD + 🤗: Large Language Models Out-of-the-Box Acceleration with AMD GPU</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-311972.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-311972.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding</title>
-                <link>https://railfansday.github.io/artikelsemua74/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-311953.html</link>
-                <guid>https://railfansday.github.io/artikelsemua74/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-311953.html</guid>
+                <title>Tech Report: Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents</title>
+                <link>https://railfansday.github.io/artikelsemua74/artikel/tech-report-introducing-nvidia-nemotron-3-nano-omni-long-context--323382.html</link>
+                <guid>https://railfansday.github.io/artikelsemua74/artikel/tech-report-introducing-nvidia-nemotron-3-nano-omni-long-context--323382.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
 </channel>

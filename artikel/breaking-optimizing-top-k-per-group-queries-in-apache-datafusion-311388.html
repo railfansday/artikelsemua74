@@ -153,9 +153,9 @@ as the number of window partitions grows from 100 to 100,000.</li></ul>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-311388">Posted on: Fri 11 December 2026 by Vadim Lazuk, Andrew Lamb (InfluxData).</p>
 <p>Recent findings suggest that on a 10-million-row benchmark, DataFusion's partitioned Top-K operator found
-the top two rows per group 3.08Ã to 5.32Ã faster than the sort-based plan. Benchmark results from PR #27197. <span style="font-size:13px;">(Related: <a href="block-sparse-matrices-for-smaller-and-faster-language-models-312279.html" style="color:#2563eb; font-weight:600;">Block Sparse Matrices for Smaller and Faster Language M...</a>)</span></p>
+the top two rows per group 3.08Ã to 5.32Ã faster than the sort-based plan. Benchmark results from PR #27197. <span style="font-size:13px;">(Related: <a href="progressive-youth-voter-group-founded-by-tom-steyer-to-close-amid-323730.html" style="color:#2563eb; font-weight:600;">Progressive youth voter group founded by Tom Steyer to ...</a>)</span></p>
 <p>Figure 1. Speedup for Top-K queries using ROW_NUMBER()
-as the number of window partitions grows from 100 to 100,000. See the performance section for more details. <span style="font-size:13px;">(Related: <a href="tech-report-how-to-train-a-latest-language-model-from-scratch-usi-312282.html" style="color:#2563eb; font-weight:600;">Tech Report: How to train a latest language model from ...</a>)</span></p>
+as the number of window partitions grows from 100 to 100,000. See the performance section for more details.</p>
 <p>To answer a query like âfind the three highest-revenue products in each category,â
 the engine must rank the rows within each category and
 return the top three rows in each category, discarding the rest. In SQL,
@@ -174,7 +174,7 @@ for inter-partition parallelism. The data is first repartitioned by hashing the 
 keys, so all rows for a given window partition reach the same execution partition.1
 Each execution partition independently sorts its rows by the
 PARTITION BY keys followed by the ORDER BY keys2
-and then evaluates the window function within each window partition.</p>
+and then evaluates the window function within each window partition. <span style="font-size:13px;">(Related: <a href="gop-senate-margin-narrows-as-first-incoming-democrat-joins-chambe-323737.html" style="color:#2563eb; font-weight:600;">GOP Senate margin narrows as first incoming Democrat jo...</a>)</span></p>
 <p>The proposal for the query above is shown below.</p>
 <p>According to recent reports, figure 2. The proposal uses RepartitionExec to hash the rows by category into
 execution partitions. These can sort their rows in parallel by
@@ -290,20 +290,20 @@ window_topn.rs defines the exact conditions for this optimization.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="inside-the-leadership-turmoil-at-a-top-lgbtq-political-group-307138.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #307138. Inside the leadership turmoil at a top LGBTQ+ political group
+        <a href="manchester-city-nuove-polemiche-le-top-di-premier-insorgono-per-u-315009.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #315009. Manchester City, nuove polemiche: le top di Premier insorgono per un altro motivo
         </a>
         
-        <a href="womens-world-cup-group-stage-predictions-favorites-uswnt-spain-to-301932.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #301932. Women's World Cup group stage predictions: Favorites USWNT, Spain to top groups, Jamaica to advance
+        <a href="top-news-del-16-dicembre-il-ritorno-in-campo-di-loftus-cheek-il-b-314870.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #314870. TOP NEWS del 16 dicembre: il ritorno in campo di Loftus-Cheek, il budget per il mercato e i probabili 11 anti Como
         </a>
         
-        <a href="optimizing-stable-diffusion-for-intel-cpus-with-nncf-and-optimum-312058.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #312058. Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum
+        <a href="womens-world-cup-group-stage-predictions-favorites-uswnt-spain-to-313701.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #313701. Women's World Cup group stage predictions: Favorites USWNT, Spain to top groups, Jamaica to advance
         </a>
         
-        <a href="optimizing-bark-using-transformers-312015.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #312015. Optimizing Bark using 🤗 Transformers
+        <a href="senate-set-to-abandon-nomination-of-ex-hegseth-aide-to-armys-top--323748.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323748. Senate set to abandon nomination of ex-Hegseth aide to Army’s top post
         </a>
         
     </div>

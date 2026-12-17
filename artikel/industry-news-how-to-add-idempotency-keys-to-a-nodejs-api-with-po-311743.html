@@ -153,8 +153,8 @@
 <p>Weekly. Free. One click to leave.</p>
 <p>7 Day Free Trial. Cancel Anytime.</p>
 <p>A mobile app sends POST /orders. The server creates the order, but the response is lost when the phone switches from Wi-Fi to 4G. The app sees a timeout and retries. Now the customer has two orders, and your support team has a refund to process.</p>
-<p>Industry observers note that retrying is the right thing for a client to do. The problem is that POST is not idempotent: RFC 9110 defines GET, PUT and DELETE as idempotent methods, but not POST or PATCH. Repeating a POST can repeat its side effects. <span style="font-size:13px;">(Related: <a href="industry-news-nancy-pelosi-exits-congress-as-a-titan-with-a-messa-312288.html" style="color:#2563eb; font-weight:600;">Industry News: Nancy Pelosi exits Congress as a titan w...</a>)</span></p>
-<p>According to recent reports, an idempotency key fixes this. The client generates a unique key for each logical operation and sends it with every attempt. The server does the work once, stores the response against the key, and returns the stored response for any retry. The IETF HTTPAPI working group is standardizing this pattern as the Idempotency-Key HTTP header field, and this tutorial follows its recommendations. <span style="font-size:13px;">(Related: <a href="a-2028-democratic-field-thats-all-straight-white-men-concerns-nj--312284.html" style="color:#2563eb; font-weight:600;">A 2028 Democratic field that’s all ‘straight White men’...</a>)</span></p>
+<p>Industry observers note that retrying is the right thing for a client to do. The problem is that POST is not idempotent: RFC 9110 defines GET, PUT and DELETE as idempotent methods, but not POST or PATCH. Repeating a POST can repeat its side effects. <span style="font-size:13px;">(Related: <a href="industry-news-5-questions-that-will-shape-the-2028-democratic-fie-323729.html" style="color:#2563eb; font-weight:600;">Industry News: 5 questions that will shape the 2028 Dem...</a>)</span></p>
+<p>According to recent reports, an idempotency key fixes this. The client generates a unique key for each logical operation and sends it with every attempt. The server does the work once, stores the response against the key, and returns the stored response for any retry. The IETF HTTPAPI working group is standardizing this pattern as the Idempotency-Key HTTP header field, and this tutorial follows its recommendations. <span style="font-size:13px;">(Related: <a href="republican-urges-caution-against-gop-attacks-on-aoc-323738.html" style="color:#2563eb; font-weight:600;">Republican urges caution against GOP attacks on AOC...</a>)</span></p>
 <p>Sources indicate that we'll build it with Node.js, Express 5 and PostgreSQL. By the end you'll have a table that stores keys, a function that safely claims a key under concurrent requests, an Express route that replays stored responses, and a client that retries without creating duplicates.</p>
 <p>It has been revealed that the client's job is simple: generate a key, usually a UUID, and send the same key on every retry of the same operation. The draft defines the header value as a quoted string:.</p>
 <p>The server's job is harder, because every request falls into one of five cases:.</p>
@@ -210,20 +210,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-manchester-united-will-add-three-players-to-their-s-301956.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #301956. Industry News: Manchester United will add three players to their strongest starting team this week
+        <a href="industry-news-how-to-shut-down-a-nodejs-api-without-dropping-requ-323593.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323593. Industry News: How to Shut Down a Node.js API Without Dropping Requests
         </a>
         
-        <a href="how-to-shut-down-a-nodejs-api-without-dropping-requests-300559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300559. How to Shut Down a Node.js API Without Dropping Requests
+        <a href="industry-news-the-two-second-step-to-caramelize-your-pie-crust-ju-322741.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #322741. Industry News: The two-second step to caramelize your pie crust : Just add sugar.
         </a>
         
-        <a href="industry-news-how-to-build-api-health-checks-that-dont-lie-300455.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300455. Industry News: How to Build API Health Checks That Don't Lie
+        <a href="industry-news-spotify-offers-15-more-hours-of-audiobooks-per-mont-312432.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #312432. Industry News: Spotify offers 15 more hours of Audiobooks+ per month with new add-on
         </a>
         
-        <a href="industry-news-api-security-weaknesses-trigger-massive-welfare-fra-300024.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #300024. Industry News: API Security Weaknesses Trigger Massive Welfare Fraud in South Africa
+        <a href="industry-news-5-questions-that-will-shape-the-2028-democratic-fie-323729.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323729. Industry News: 5 questions that will shape the 2028 Democratic field
         </a>
         
     </div>

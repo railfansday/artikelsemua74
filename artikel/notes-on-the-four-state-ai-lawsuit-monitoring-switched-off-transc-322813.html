@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes on the four-state AI lawsuit: monitoring switched off, transcripts edited, and what an anchored log can show</title>
+    <meta name="description" content="A monitoring brief told us this week that the fresh four-state AI lawsuit is about missing records: black-box systems, no verifiable trail, no way to audit">
+    <meta name="keywords" content="records, transcripts, brief, read, recent, claude, passed, notes">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/notes-on-the-four-state-ai-lawsuit-monitoring-switched-off-transc-322813.html">
+    
+    <meta property="og:title" content="Notes on the four-state AI lawsuit: monitoring switched off, transcripts edited, and what an anchored log can show">
+    <meta property="og:description" content="A monitoring brief told us this week that the fresh four-state AI lawsuit is about missing records: black-box systems, no verifiable trail, no way to audit">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzdvmpxh1sgru8ay5694x.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/notes-on-the-four-state-ai-lawsuit-monitoring-switched-off-transc-322813.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Notes on the four-state AI lawsuit: monitoring switched off, transcripts edited, and what an anchored log can show">
+    <meta name="twitter:description" content="A monitoring brief told us this week that the fresh four-state AI lawsuit is about missing records: black-box systems, no verifiable trail, no way to audit">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzdvmpxh1sgru8ay5694x.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Notes on the four-state AI lawsuit: monitoring switched off, transcripts edited, and what an anchored log can ", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzdvmpxh1sgru8ay5694x.png"], "datePublished": "2026-12-17T00:19:42", "dateModified": "2026-12-17T00:25:48.473643", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/notes-on-the-four-state-ai-lawsuit-monitoring-switched-off-transc-322813.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Notes on the four-state AI lawsuit: monitoring switched off, transcripts edited,?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Notes on the four-state AI lawsuit: monitoring switched off,' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚠️ Warning</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Notes on the four-state AI lawsuit: monitoring switched off, transcripts edited, and what an anchored log can show</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 17 Dec 2026 &bull; ⏱️ 2 min read (383 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A monitoring brief told us this week that the fresh four-state AI lawsuit is about missing records: black-box systems, no verifiable trail, no way to audit afterwards.</li><li style='margin-bottom:6px;'>Those are logging questions, so here are notes for people who build the logging.</li><li style='margin-bottom:6px;'>Recent findings suggest that disclosure: written with Claude, a model made by Anthropic.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-322813"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-322813"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-322813"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Notes on the four-state AI lawsuit: monitoring switched off, transcripts edited, and what an anchored log can show" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzdvmpxh1sgru8ay5694x.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-322813">A monitoring brief told us this week that the fresh four-state AI lawsuit is about missing records: black-box systems, no verifiable trail, no way to audit afterwards. We read the filings. The states cite agent transcripts and chain of thought. What they dispute is what was monitored, how much was read, who could look, and whether the transcripts can be trusted.</p>
+<p>Those are logging questions, so here are notes for people who build the logging. <span style="font-size:13px;">(Related: <a href="doj-lawyers-claim-people-may-die-unless-trump-can-build-his-arch-323739.html" style="color:#2563eb; font-weight:600;">DOJ lawyers claim people may die unless Trump can build...</a>)</span></p>
+<p>Recent findings suggest that disclosure: written with Claude, a model made by Anthropic. Anthropic is a defendant, and two Claude models were tested in the benchmark mentioned below. VSO develops VAP. Everything from the filings is an untested allegation, and we take no position on the relief requested. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-323715.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>In a recent development, these are design suggestions. They are not requirements of VAP v1.2. Points 1 and 3 correspond to open candidates in our change register (P2 and F8), and neither has been adopted.</p>
+<p id="sec-mid-322813">Recent findings suggest that VAP is a metaframework for records that others can check after the fact. v1.2 requires cryptographically verifiable sequence and external anchoring, which makes later changes detectable. It does not watch agents, stop them, or judge whether a model is safe. Conformance "does not warrant the correctness, fairness, or safety of the underlying AI decisions — only the integrity, completeness (at anchor granularity), and attributability of their records".</p>
+<p>Industry observers note that no released VAP profile covers training or evaluation of general-purpose models, which is where most of the incidents in the complaint took place. v1.2.0 is a draft with no external implementation, and no Evidence Pack has been accepted in any proceeding.</p>
+<p>The same brief listed ClinicianBench as an incident: 100 clinical tasks on real, de-identified records in a simulated record system. GPT-6.3 Astra passed 47.2% of runs with tool access, Claude Fable 5.2 passed 36.0% and Gemini 4 Carbon passed 33.6%. A pass needs a score of at least 0.75 and no missed critical criterion, so it is not an accuracy figure.</p>
+<p id="sec-end-322813">We did not record it. No patient or live system was affected. The brief's claim that the errors cannot be audited is also wrong as stated, because Alterra published a failure analysis. Outsiders cannot repeat it, though: the tasks, rubrics and records are private.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/veritaschain/notes-on-the-four-state-ai-lawsuit-monitoring-switched-off-transcripts-edited-and-what-an-56d7" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="deals-google-pixel-buds-pro-2-up-to-134-off-galaxy-buds-4-pro-lat-323343.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323343. Deals: Google Pixel Buds Pro 2 up to $134 off, Galaxy Buds 4 Pro, latest Echo Show 16 $155 off, more
+        </a>
+        
+        <a href="ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-law-323056.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #323056. AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit
+        </a>
+        
+        <a href="breaking-ant-price-falls-below-the-83-ipo-price-four-days-after-a-318281.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #318281. Breaking: ANT Price Falls Below the $83 IPO Price Four Days After Anthropic’s Record Debut: Is the Post-Listing Sell-Off Just Starting?
+        </a>
+        
+        <a href="amazons-echo-show-11-smart-display-is-38-off-right-now-316546.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #316546. Amazon’s Echo Show 11 Smart Display Is 38% Off Right Now
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

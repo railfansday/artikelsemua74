@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-15T10:51:18.747313",
-  "totalArticles": 12591,
+  "generatedAt": "2026-12-17T01:06:58.178578",
+  "totalArticles": 12459,
   "categoryBreakdown": {
-    "General": 10261,
-    "Business & Policy": 551,
-    "Hardware & Chips": 150,
-    "AI & Tech": 1081,
-    "Gadgets": 345,
-    "EV & Auto": 203
+    "Business & Policy": 572,
+    "General": 10066,
+    "AI & Tech": 1109,
+    "Hardware & Chips": 162,
+    "EV & Auto": 219,
+    "Gadgets": 331
   },
   "topSources": {
-    "Hugging Face": 937,
-    "Co": 801,
-    "Sciencedaily": 218,
+    "Hugging Face": 938,
+    "Co": 777,
+    "Sciencedaily": 215,
     "Eschoolnews": 200,
-    "Cbssports": 176,
+    "Cbssports": 172,
     "Electrek": 150,
-    "Yahoo": 149,
-    "Dw": 140,
-    "Dailymail": 136,
-    "Eurogamer": 111
+    "Yahoo": 144,
+    "Dw": 139,
+    "Dailymail": 138,
+    "Realworkfromanywhere": 117
   },
   "latestHeadlines": [
     {
-      "id": 312289,
-      "title": "Breaking: Justice Dept. taps antitrust attorneys to help with immigration cases",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-justice-dept-taps-antitrust-attorneys-to-help-with-immig-312289.html",
-      "category": "General"
-    },
-    {
-      "id": 312288,
-      "title": "Industry News: Nancy Pelosi exits Congress as a titan with a message for her party",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-nancy-pelosi-exits-congress-as-a-titan-with-a-messa-312288.html",
-      "category": "General"
-    },
-    {
-      "id": 312287,
-      "title": "Industry News: Size of Democrats’ historic House majority is set after final midterm races",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-size-of-democrats-historic-house-majority-is-set-af-312287.html",
-      "category": "General"
-    },
-    {
-      "id": 312286,
-      "title": "Latest Update: Putin will join G-20 on Zoom, Trump says",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-putin-will-join-g-20-on-zoom-trump-says-312286.html",
+      "id": 323748,
+      "title": "Senate set to abandon nomination of ex-Hegseth aide to Army’s top post",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/senate-set-to-abandon-nomination-of-ex-hegseth-aide-to-armys-top--323748.html",
       "category": "Business & Policy"
     },
     {
-      "id": 312285,
-      "title": "Subway beating death brings reckoning over anti-Asian violence, Mamdani indicates",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/subway-beating-death-brings-reckoning-over-anti-asian-violence-ma-312285.html",
+      "id": 323747,
+      "title": "Trump officials want to extend display of statue honoring an enslaver",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-officials-want-to-extend-display-of-statue-honoring-an-ensl-323747.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 323746,
+      "title": "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-hosts-world-leaders-for-lavish-g-20-dinner-snarling-florida-323746.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 323745,
+      "title": "California’s high court indicates it may reject Newsom’s death row mass commutation",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/californias-high-court-indicates-it-may-reject-newsoms-death-row--323745.html",
       "category": "General"
     },
     {
-      "id": 312284,
-      "title": "A 2028 Democratic field that’s all ‘straight White men’ concerns N.J. governor",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/a-2028-democratic-field-thats-all-straight-white-men-concerns-nj--312284.html",
+      "id": 323744,
+      "title": "Tech Report: What AOC learned about decision-making from her former career coach",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-what-aoc-learned-about-decision-making-from-her-forme-323744.html",
       "category": "General"
     },
     {
-      "id": 312283,
-      "title": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/biden-era-commerce-secretary-accuses-lutnick-of-dereliction-of-du-312283.html",
-      "category": "Hardware & Chips"
-    },
-    {
-      "id": 312282,
-      "title": "Tech Report: How to train a latest language model from scratch using Transformers and Tokenizers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-to-train-a-latest-language-model-from-scratch-usi-312282.html",
+      "id": 323743,
+      "title": "Democrats look for inroads with MAHA supporters",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-look-for-inroads-with-maha-supporters-323743.html",
       "category": "General"
     },
     {
-      "id": 312281,
-      "title": "How to generate text: using different decoding methods for language generation with Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-generate-text-using-different-decoding-methods-for-languag-312281.html",
+      "id": 323742,
+      "title": "Breaking: Most Democratic voters say Kamala Harris shouldn’t run in 2028, poll finds",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-most-democratic-voters-say-kamala-harris-shouldnt-run-in-323742.html",
       "category": "General"
     },
     {
-      "id": 312280,
-      "title": "The Reformer - Pushing the limits of language modeling",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-312280.html",
+      "id": 323741,
+      "title": "Talarico faces GOP criticism for saying Jesus would have been detained by ICE",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/talarico-faces-gop-criticism-for-saying-jesus-would-have-been-det-323741.html",
       "category": "General"
+    },
+    {
+      "id": 323740,
+      "title": "Trump tells world leaders he doesn’t like or respect some of them",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-tells-world-leaders-he-doesnt-like-or-respect-some-of-them-323740.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 323739,
+      "title": "DOJ lawyers claim people may die unless Trump can build his arch",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/doj-lawyers-claim-people-may-die-unless-trump-can-build-his-arch-323739.html",
+      "category": "Business & Policy"
     }
   ]
 }

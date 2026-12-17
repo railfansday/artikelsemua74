@@ -150,12 +150,12 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-334336">Must have been a lot of red faces in Redmond...</p>
-<p>Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code.</p>
-<p>The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes.</p>
-<p>According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: "a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing.". <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-335127.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
+<p>Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-346619.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-346620.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: "a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing.".</p>
 <p>In those days, Windows didn't have a thread pool (Chen wrote that one wouldn't arrive until Windows 2000), so the Windows Explorer team would have had to come up with their own miniature thread pool. Then Explorer could have monitored the process that created the notification icon and removed it when the process exited.</p>
 <p>"I mean they could have," writes Chen in his Old Latest Thing blog, "but that would be a lot of code to write and debug just to make a buggy program look less buggy.".</p>
-<p>The thinking ended up going the opposite way, as Chen explains: "If somebody has a bug, we should make the bug as obvious as possible so that it will rapidly be identified during acceptance testing and fixed before the program ships to customers. <span style="font-size:13px;">(Related: <a href="how-we-sped-up-transformer-inference-100x-for-api-customers-335132.html" style="color:#2563eb; font-weight:600;">How we sped up transformer inference 100x for 🤗 API cus...</a>)</span></p>
+<p>The thinking ended up going the opposite way, as Chen explains: "If somebody has a bug, we should make the bug as obvious as possible so that it will rapidly be identified during acceptance testing and fixed before the program ships to customers.</p>
 <p id="sec-mid-334336">"So yeah, if you forget to remove your notification icon when you exit, your buggy notification icon lingers on the screen, taunting you and mocking you for your mistake. That'll convince you to fix it.".</p>
 <p>In a recent development, chen goes on to add: "This principle has held up fairly well over the years. The common cases where dead notification icons linger is when the process crashed and therefore didn't have a chance to clean them up.".</p>
 <p>At this point, a cynic might gesture vaguely toward OneDrive or Outlook notifications that seem to hang around in the notification area in tribute to long-crashed applications, but doing so would seem churlish.</p>
@@ -190,16 +190,16 @@
             📰 #334619. How to Test Android Apps on Windows: A Practical Guide to Emulators and APK Testing
         </a>
         
-        <a href="deploy-livebook-notebooks-as-apps-to-hugging-face-spaces-334905.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334905. Deploy Livebook notebooks as apps to Hugging Face Spaces
+        <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-346619.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346619. How Consumer AI Companions Handle Context Windows, Persistent Memory, and Voice Latency
         </a>
         
-        <a href="ai-apps-in-a-flash-with-gradios-reload-mode-334767.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334767. AI Apps in a Flash with Gradio's Reload Mode
+        <a href="designing-apps-for-ai-glasses-6-checks-developers-should-make-bef-346599.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346599. Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping
         </a>
         
-        <a href="microsoft-windows-iis2bleed-flaw-now-exploited-in-attacks-334230.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334230. Microsoft: Windows IIS2Bleed flaw now exploited in attacks
+        <a href="industry-news-introducing-daggr-chain-apps-programmatically-inspe-346521.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346521. Industry News: Introducing Daggr: Chain apps programmatically, inspect visually
         </a>
         
     </div>

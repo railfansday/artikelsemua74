@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-334394">Reduce Parquet file upload and download times on Hugging Face Hub by leveraging the new Xet storage layer and Apache Arrow’s Parquet Content-Defined Chunking (CDC) feature enabling more efficient and scalable data workflows.</p>
-<p>Recent findings suggest that TL;DR: Parquet Content-Defined Chunking (CDC) is now available in PyArrow and Pandas, enabling efficient deduplication of Parquet files on content-addressable storage systems like Hugging Face's Xet storage layer. CDC dramatically reduces data transfer and storage costs by uploading or downloading only the changed data chunks. Enable CDC by passing the use_content_defined_chunking argument:. <span style="font-size:13px;">(Related: <a href="faster-tensorflow-models-in-hugging-face-transformers-335130.html" style="color:#2563eb; font-weight:600;">Faster TensorFlow models in Hugging Face Transformers...</a>)</span></p>
-<p>Apache Parquet is a columnar storage format that is widely used in the data engineering community. <span style="font-size:13px;">(Related: <a href="industry-news-course-launch-community-event-335103.html" style="color:#2563eb; font-weight:600;">Industry News: Course Launch Community Event...</a>)</span></p>
+<p>Recent findings suggest that TL;DR: Parquet Content-Defined Chunking (CDC) is now available in PyArrow and Pandas, enabling efficient deduplication of Parquet files on content-addressable storage systems like Hugging Face's Xet storage layer. CDC dramatically reduces data transfer and storage costs by uploading or downloading only the changed data chunks. Enable CDC by passing the use_content_defined_chunking argument:. <span style="font-size:13px;">(Related: <a href="latest-update-working-with-eps-files-today-a-practical-guide-for--346605.html" style="color:#2563eb; font-weight:600;">Latest Update: Working With EPS Files Today: A Practica...</a>)</span></p>
+<p>Apache Parquet is a columnar storage format that is widely used in the data engineering community.</p>
 <p>As of today, Hugging Face hosts nearly 21 PB of datasets, with Parquet files alone accounting for over 4 PB of that storage. Optimizing Parquet storage is therefore a high priority. Hugging Face has introduced a new storage layer called Xet that leverages content-defined chunking to efficiently deduplicate chunks of data reducing storage costs and improving download/upload speeds.</p>
-<p>While Xet is format agnostic, Parquet's layout and column-chunk (data page) based compression can produce entirely different byte-level representations for data with minor changes, leading to suboptimal deduplication performance. To address this, the Parquet files should be written in a way that minimizes the byte-level differences between similar data, which is where content-defined chunking (CDC) comes into play.</p>
+<p>While Xet is format agnostic, Parquet's layout and column-chunk (data page) based compression can produce entirely different byte-level representations for data with minor changes, leading to suboptimal deduplication performance. To address this, the Parquet files should be written in a way that minimizes the byte-level differences between similar data, which is where content-defined chunking (CDC) comes into play. <span style="font-size:13px;">(Related: <a href="designing-apps-for-ai-glasses-6-checks-developers-should-make-bef-346599.html" style="color:#2563eb; font-weight:600;">Designing Apps for AI Glasses: 6 Checks Developers Shou...</a>)</span></p>
 <p>Let's explore the performance benefits of the new Parquet CDC feature used alongside Hugging Face's Xet storage layer.</p>
 <p>For demonstration purposes, we will use a manageable sized subset of OpenOrca dataset.</p>
 <p>Since pyarrow&gt;=21.0.0 we can use Hugging Face URIs in the pyarrow functions to directly read and write parquet (and other file formats) files to the Hub using the hf:// URI scheme.</p>
@@ -229,20 +229,20 @@ CSV functions, incremental Parquet writer or reading only the parquet metadata:.
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-announcing-our-fresh-content-guidelines-and-policy-334906.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334906. Tech Report: Announcing our fresh Content Guidelines and Policy
+        <a href="how-ai-powered-cameras-are-changing-content-creation-what-develop-346511.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346511. How AI-Powered Cameras Are Changing Content Creation: What Developers Should Know
         </a>
         
-        <a href="improving-parquet-dedupe-on-hugging-face-hub-334684.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334684. Improving Parquet Dedupe on Hugging Face Hub
+        <a href="7-tools-and-strategies-for-repurposing-content-across-digital-pla-346497.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346497. 7 Tools and Strategies for Repurposing Content Across Digital Platforms
         </a>
         
-        <a href="instagram-content-workflow-drawing-fans-to-your-brand-and-industr-332008.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #332008. Instagram Content Workflow, Drawing Fans to Your Brand, and Industry News
+        <a href="nemotron-35-content-safety-customizable-multimodal-safety-for-glo-346309.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346309. Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI
         </a>
         
-        <a href="instagram-content-in-2027-whats-worth-your-time-and-what-isnt-331964.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #331964. Instagram Content in 2027: What’s Worth Your Time (and What Isn’t)
+        <a href="latest-update-lg-tv-firmware-suggests-performance-tuned-for-revie-345993.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #345993. Latest Update: LG TV Firmware Suggests Performance Tuned For Reviews Site, Not Real-Life Content
         </a>
         
     </div>

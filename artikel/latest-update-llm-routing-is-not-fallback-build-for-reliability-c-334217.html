@@ -152,9 +152,9 @@
 <p id="sec-start-334217">Recent findings suggest that on September 11, 2026, OpenAI's status history recorded elevated API errors for GPT-5.6 Sol. A provider incident is not unusual: any LLM API can slow down, enforce a rate limit, or become temporarily unavailable.</p>
 <p>The crucial question is what your application does next.</p>
 <p>The smallest possible answer often looks like this:.</p>
-<p>In a recent development, that is provider fallback. It is useful, but it is not model routing. <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-335140.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
-<p>Fallback asks: the provider failed; where should this request go now?</p>
-<p>Routing asks: which model should receive this request in the first place? <span style="font-size:13px;">(Related: <a href="leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-335133.html" style="color:#2563eb; font-weight:600;">Leveraging Pre-trained Language Model Checkpoints for E...</a>)</span></p>
+<p>In a recent development, that is provider fallback. It is useful, but it is not model routing. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>Fallback asks: the provider failed; where should this request go now? <span style="font-size:13px;">(Related: <a href="designing-apps-for-ai-glasses-6-checks-developers-should-make-bef-346599.html" style="color:#2563eb; font-weight:600;">Designing Apps for AI Glasses: 6 Checks Developers Shou...</a>)</span></p>
+<p>Routing asks: which model should receive this request in the first place?</p>
 <p>The distinction matters as soon as reliability, latency, quality, and cost affect a production system.</p>
 <p>Not every failure needs another provider.</p>
 <p>It has been revealed that A timeout, network error, 429, or 503 may be temporary. Google's Gemini API documentation recommends bounded exponential backoff for retryable errors such as 429 RESOURCE_EXHAUSTED and 503 UNAVAILABLE. Its guidance is equally important on what not to retry: a bad request, invalid credential, unsupported parameter, or broken tool schema needs a code or configuration fix, not another attempt.</p>
@@ -215,20 +215,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="qimma-a-quality-first-arabic-llm-leaderboard-323392.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #323392. QIMMA قِمّة ⛰: A Quality-First Arabic LLM Leaderboard
+        <a href="qimma-a-quality-first-arabic-llm-leaderboard-346391.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346391. QIMMA قِمّة ⛰: A Quality-First Arabic LLM Leaderboard
         </a>
         
-        <a href="introducing-the-private-hub-a-new-way-to-build-with-machine-learn-335032.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #335032. Introducing the Private Hub: A New Way to Build With Machine Learning
+        <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-346618.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346618. Serving a Local LLM to Several People: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
         </a>
         
-        <a href="starcoder-a-state-of-the-art-llm-for-code-334932.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334932. StarCoder: A State-of-the-Art LLM for Code
+        <a href="how-developers-can-detect-fake-payment-gateways-and-build-secure--346610.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346610. How Developers Can Detect Fake Payment Gateways and Build Secure Checkout Integrations
         </a>
         
-        <a href="industry-news-introducing-the-hugging-face-llm-inference-containe-334916.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334916. Industry News: Introducing the Hugging Face LLM Inference Container for Amazon SageMaker
+        <a href="how-to-build-conference-talk-slides-with-ai-without-looking-gener-346591.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346591. How to Build Conference Talk Slides With AI Without Looking Generic
         </a>
         
     </div>

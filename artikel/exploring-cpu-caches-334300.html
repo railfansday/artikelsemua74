@@ -159,9 +159,9 @@ include three levels of caching for data access, which can drop latency
 below 1 ns.</p>
 <p>Orders of magnitude. Latency to fetch
 data, log scale. Scaled so an L1 hit takes one second, DRAM takes 2.3 minutes, an SSD read 8 hours, an HDD 147 days, and a
-packet to Sydney 12 years. <span style="font-size:13px;">(Related: <a href="introducing-optimum-the-optimization-toolkit-for-transformers-at--335112.html" style="color:#2563eb; font-weight:600;">Introducing Optimum: The Optimization Toolkit for Trans...</a>)</span></p>
+packet to Sydney 12 years. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-346619.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
 <p>Industry observers note that the box is an AMD Ryzen 7 PRO 8700GE (Zen 4) tuned for benchmarking. Each core has 32 KiB of L1 data cache (L1d), 1 MiB of L2, and the eight
-cores share 16 MiB of L3. <span style="font-size:13px;">(Related: <a href="industry-news-hugging-face-and-graphcore-partner-for-ipu-optimize-335111.html" style="color:#2563eb; font-weight:600;">Industry News: Hugging Face and Graphcore partner for I...</a>)</span></p>
+cores share 16 MiB of L3. <span style="font-size:13px;">(Related: <a href="sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-346613.html" style="color:#2563eb; font-weight:600;">Sizing GPU Memory for a RAG Service: KV Cache, Context ...</a>)</span></p>
 <p>The CPU loads data in 64-byte chunks, called cache lines (e.g. a line
 holds sixteen 32-bit integers). We can visualize the effect of cache
 lines with the following benchmark that triples every K-th element of an
@@ -216,20 +216,20 @@ and past 16 MiB every node is a trip to DRAM at 107 ns.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="nextjs-165-updatetag-vs-revalidatetag-for-remote-caches-346142.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346142. Next.js 16.5: updateTag vs revalidateTag for Remote Caches
+        </a>
+        
+        <a href="marc-bookman-on-legal-thrillers-justice-and-exploring-the-human-c-343607.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #343607. Marc Bookman on legal thrillers, justice, and exploring the human cost of judgment
+        </a>
+        
         <a href="scaling-up-bert-inference-on-cpu-part-1-335119.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #335119. Scaling-up BERT Inference on CPU (Part 1)
         </a>
         
         <a href="scaling-up-bert-like-model-inference-on-modern-cpu-part-2-335102.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #335102. Scaling up BERT-like model Inference on modern CPU  - Part 2
-        </a>
-        
-        <a href="hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-334908.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334908. Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms
-        </a>
-        
-        <a href="industry-news-exploring-simple-optimizations-for-sdxl-334845.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334845. Industry News: Exploring simple optimizations for SDXL
         </a>
         
     </div>

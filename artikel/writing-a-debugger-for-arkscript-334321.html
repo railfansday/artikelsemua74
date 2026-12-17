@@ -156,12 +156,12 @@ that time. I didn’t know where to start or how it should work ; and about two 
 <p>With an ideal debugger, I’d like to be able.</p>
 <p>If we want to place breakpoints everywhere in our code (either at runtime when the debugger is running, or when writing
 code), it has to be a special instruction that won’t push anything to the stack, to avoid messing up calls:.</p>
-<p>We wouldn’t want to be passing 4 arguments to foo, but instead trigger a breakpoint while passing arguments to foo.</p>
+<p>We wouldn’t want to be passing 4 arguments to foo, but instead trigger a breakpoint while passing arguments to foo. <span style="font-size:13px;">(Related: <a href="man-discovers-airport-parking-firm-used-his-car-as-a-taxi-while-h-346594.html" style="color:#2563eb; font-weight:600;">Man discovers airport parking firm used his car as a ta...</a>)</span></p>
 <p>Breakpoints should also take (an optional) boolean argument, to be able to conditionally trigger them.To me, this should be a basic feature of any debugger: maybe I always want to trigger a breakpoint, or only inside a
 while loop when a counter is over 5 and below 10, or inside a function being called from all over my code but only
 with a specific set of arguments. This helps a lot when debugging, because I don’t want to waste time skipping
 breakpoints until I find the call I’m interested in (and sometimes miss it, forcing me to start all over again): I want
-to focus on the weirdness of my code and the bugs.</p>
+to focus on the weirdness of my code and the bugs. <span style="font-size:13px;">(Related: <a href="kai-cenat-indicates-robert-downey-jr-made-him-think-he-was-being--346604.html" style="color:#2563eb; font-weight:600;">Kai Cenat indicates Robert Downey Jr. made him think he...</a>)</span></p>
 <p>According to recent reports, in the current implementation, BREAKPOINT instructions are always emitted, and the VM skips them if the debugger
 wasn’t enabled via the CLI flag. I might compile breakpoints only if -fdebugger is passed in the future, to avoid
 computing unused conditions that would slow down code.</p>
@@ -175,12 +175,12 @@ about the current execution state of the VM:.</p>
 push values on the stack, create variables, call functions… we will have to save the VM state from before the debugger
 is called using m_debugger-&gt;saveState(context) (this is also done by the constructor of the debugger). This way, we
 can go back to the normal VM state (instruction, page and stack pointers, as well as locals and closures) after the
-debugger gives control back to the VM, using m_debugger-&gt;resetContextToSavedState(context). <span style="font-size:13px;">(Related: <a href="how-to-train-a-new-language-model-from-scratch-using-transformers-335140.html" style="color:#2563eb; font-weight:600;">How to train a new language model from scratch using Tr...</a>)</span></p>
+debugger gives control back to the VM, using m_debugger-&gt;resetContextToSavedState(context).</p>
 <p>Done this way, it is very easy to test the BREAKPOINT instruction with a nearly empty Debugger class that prints the
 context and reset an ExecutionContext:.</p>
 <p>It has been revealed that this seems identical to the breakpoint logic: catch C++ exceptions, display backtrace, launch debugger. However, there
 is a subtlety: the VM::backtrace() would traverse the stack, roll back the instruction and page pointers, and remove
-values from the stack to create a stack trace with all the function calls. <span style="font-size:13px;">(Related: <a href="industry-news-course-launch-community-event-335103.html" style="color:#2563eb; font-weight:600;">Industry News: Course Launch Community Event...</a>)</span></p>
+values from the stack to create a stack trace with all the function calls.</p>
 <p>Thus, we need to save the execution state before computing the backtrace, and reset the context to the saved state
 after. This is something that can easily be done, since popping a value from ArkScript’s VM stack doesn’t remove
 anything but returns a pointer to an element in an array, and decrement the stack pointer!</p>
@@ -236,20 +236,20 @@ of instructions in a vector. We only store the last 4096 last executed instructi
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-how-hugging-face-accelerated-development-of-witty-w-334956.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334956. Industry News: How Hugging Face Accelerated Development of Witty Works Writing Assistant
+        <a href="7-css-features-i-use-for-writing-concise-code-346125.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346125. 7 CSS Features I Use For Writing Concise Code
         </a>
         
-        <a href="how-do-you-build-securely-when-ai-is-writing-more-of-the-code-334337.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334337. How do you build securely when AI is writing more of the code?
+        <a href="tech-report-gpt-63-astra-reconstructs-unseen-writing-in-mixed-pri-345853.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #345853. Tech Report: GPT-6.3 Astra Reconstructs Unseen Writing in Mixed Privacy Tests
         </a>
         
-        <a href="jack-kerouacs-30-beliefs-and-techniques-for-writing-and-life-333819.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #333819. Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life
+        <a href="industry-news-jack-kerouacs-30-beliefs-and-techniques-for-writing-345385.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #345385. Industry News: Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life
         </a>
         
-        <a href="community-solar-can-cut-your-electric-bill-without-panels-get-the-333132.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #333132. Community Solar Can Cut Your Electric Bill Without Panels – Get the Discount in Writing
+        <a href="the-sec-just-blessed-defi-lendingwithout-writing-a-rule-340734.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #340734. The SEC Just Blessed DeFi Lending—Without Writing a Rule
         </a>
         
     </div>

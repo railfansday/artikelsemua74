@@ -150,18 +150,18 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-334223">I wrote this with help from an AI assistant for editing; the script, the runs and the opinions are mine.</p>
-<p>A redirect chain is what you get when URL A redirects to B, and B redirects to C. Each hop works. Together they cost a round trip each, and they pile up quietly every time someone changes a domain, forces HTTPS or renames a page without updating the old redirect.</p>
+<p>A redirect chain is what you get when URL A redirects to B, and B redirects to C. Each hop works. Together they cost a round trip each, and they pile up quietly every time someone changes a domain, forces HTTPS or renames a page without updating the old redirect. <span style="font-size:13px;">(Related: <a href="latest-update-your-ai-pipeline-works-but-can-you-trust-it-346611.html" style="color:#2563eb; font-weight:600;">Latest Update: Your AI Pipeline Works. But Can You Trus...</a>)</span></p>
 <p>You don't need a crawler to find them. curl shows every hop if you ask. Everything below was run on 17 November 2026.</p>
 <p>It's more than one redirect between the requested URL and the final page. Two costs, both documented:.</p>
 <p>Recent findings suggest that one redirect is normal. HTTP to HTTPS, or www to the bare domain, is exactly what redirects are for. The problem starts at two.</p>
 <p>-I asks for headers only, -L follows redirects, and grep keeps the two lines that matter:.</p>
-<p>That's a chain: HTTP to HTTPS on www, then www to the bare domain. Two hops where one would do (http://www.medium.com/ straight to https://medium.com/). I picked a well-known site on purpose: chains aren't a beginner mistake, they're what happens when two sensible rules are written separately.</p>
+<p>That's a chain: HTTP to HTTPS on www, then www to the bare domain. Two hops where one would do (http://www.medium.com/ straight to https://medium.com/). I picked a well-known site on purpose: chains aren't a beginner mistake, they're what happens when two sensible rules are written separately. <span style="font-size:13px;">(Related: <a href="latest-update-retail-merchandising-principles-for-web-designers-a-346616.html" style="color:#2563eb; font-weight:600;">Latest Update: Retail Merchandising Principles for Web ...</a>)</span></p>
 <p>curl's -w (write-out) flag has variables for exactly this:.</p>
 <p>One hop from the worst variant (HTTP plus www) straight to the final URL. That's the target. The timing is from one run from Buenos Aires; it moves a lot between runs, so compare hop counts, not milliseconds.</p>
 <p>-L hides the intermediate URLs from -w. To print each hop, follow the redirects yourself with %{redirect_url}:.</p>
-<p id="sec-mid-334223">Feed it the URLs people actually arrive on: old domains, http:// and www variants of your top pages, and every URL you ever printed on a card or a flyer. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-335127.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
+<p id="sec-mid-334223">Feed it the URLs people actually arrive on: old domains, http:// and www variants of your top pages, and every URL you ever printed on a card or a flyer.</p>
 <p>In a recent development, your sitemap. Every URL in it should answer 200 directly, because a sitemap should list final URLs. Without -L, curl reports the first response, so any redirect shows up as a 3xx:.</p>
-<p>Industry observers note that all 78 answer 200 on the first request. A line like 3 301 would mean three sitemap entries point at redirects. Swap %{http_code}\n for %{http_code} %{url_effective}\n and drop the sort | uniq -c to see which. <span style="font-size:13px;">(Related: <a href="industry-news-hugging-face-and-graphcore-partner-for-ipu-optimize-335111.html" style="color:#2563eb; font-weight:600;">Industry News: Hugging Face and Graphcore partner for I...</a>)</span></p>
+<p>Industry observers note that all 78 answer 200 on the first request. A line like 3 301 would mean three sitemap entries point at redirects. Swap %{http_code}\n for %{http_code} %{url_effective}\n and drop the sort | uniq -c to see which.</p>
 <p>In a recent development, one thing curl showed me that a redirect checker wouldn't flag: https://contento.solutions/blog/ (with the slash) answers 200 instead of redirecting. That's not a chain, it's a duplicate. The page handles it with , which is a legitimate way to do it, but now I know it's a canonical and not a redirect doing the work.</p>
 <p>Point every old URL straight at the final one. If A goes to B and B goes to C, change A's rule to go to C, and keep B's rule for anyone who arrives at B. In the Medium example that would be one rule: any http:// or www request goes to https://medium.com/ plus the path, in one hop.</p>
 <p>Industry observers note that then rerun the script. No CHAIN: lines is the goal.</p>
@@ -192,20 +192,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="10-find-my-hacks-every-iphone-user-should-know-328413.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #328413. 10 'Find My' Hacks Every iPhone User Should Know
+        <a href="caviar-from-aldi-anyone-the-chains-bougiest-find-yet-is-under-10-342463.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #342463. Caviar from Aldi, Anyone? The Chain’s Bougiest Find Yet Is Under $10
         </a>
         
-        <a href="seven-tips-to-find-every-collectible-in-gta-6-and-100-the-game-327792.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #327792. Seven Tips to Find Every Collectible in GTA 6 and 100% the Game
+        <a href="seven-tips-to-find-every-collectible-in-gta-6-and-100-the-game-339355.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #339355. Seven Tips to Find Every Collectible in GTA 6 and 100% the Game
         </a>
         
-        <a href="introducing-the-new-microsoft-iq-putting-your-organizations-intel-335099.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #335099. Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent
+        <a href="latest-update-week-15-nfl-odds-lines-totals-spreads-for-every-gam-338407.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #338407. Latest Update: Week 15 NFL odds, lines, totals, spreads for every game, including 49ers-Chargers, Bears-Bills, more
         </a>
         
-        <a href="introducing-the-open-chain-of-thought-leaderboard-334763.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334763. Introducing the Open Chain of Thought Leaderboard
+        <a href="tiny-agents-an-mcp-powered-agent-in-50-lines-of-code-346569.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346569. Tiny Agents: an MCP-powered agent in 50 lines of code
         </a>
         
     </div>

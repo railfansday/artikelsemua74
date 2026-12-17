@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-334203">I let Claude Code run long tasks while I'm away from my desk. Two things kept going wrong. It would sit for twenty minutes waiting for a permission I didn't see. Or I'd come back and wonder whether I really wanted that git push to happen.</p>
-<p>So I moved both to my phone. A push arrives when Claude needs me, and a Face ID prompt appears before anything that deploys.</p>
-<p>Recent findings suggest that disclosure: I'm building desk2app, the iPhone app I use here. Anthropic's own Remote Control in the Claude app is worth a look too. This post is about a hook you fully control. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-335127.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
-<p>Sources indicate that claude Code fires a Notification hook when it needs your input. Point it at a one-line script.</p>
-<p>Industry observers note that A PreToolUse hook sees every Bash command before it runs. If the command looks like a deploy, the hook sends an approval request and waits. Exit code 0 lets the command run. Exit code 2 blocks it, and Claude reads the reason. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-335126.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
+<p>So I moved both to my phone. A push arrives when Claude needs me, and a Face ID prompt appears before anything that deploys. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>Recent findings suggest that disclosure: I'm building desk2app, the iPhone app I use here. Anthropic's own Remote Control in the Claude app is worth a look too. This post is about a hook you fully control.</p>
+<p>Sources indicate that claude Code fires a Notification hook when it needs your input. Point it at a one-line script. <span style="font-size:13px;">(Related: <a href="from-script-to-screen-a-developers-workflow-for-long-form-ai-vide-346612.html" style="color:#2563eb; font-weight:600;">From Script to Screen: A Developer's Workflow for Long-...</a>)</span></p>
+<p>Industry observers note that A PreToolUse hook sees every Bash command before it runs. If the command looks like a deploy, the hook sends an approval request and waits. Exit code 0 lets the command run. Exit code 2 blocks it, and Claude reads the reason.</p>
 <p id="sec-mid-334203">Wire both up in ~/.claude/settings.json:.</p>
 <p>chmod +x both scripts and restart Claude Code. The timeout matters, because hooks have a short default timeout.</p>
 <p>A button in a chat app only proves that someone with an open session tapped it. With desk2app the person confirms with Face ID on their own phone, and the decision goes back to your system. For "may this go to production?" I wanted that guarantee.</p>
@@ -182,20 +182,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-google-cloud-tpus-made-available-to-hugging-face-us-334724.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334724. Industry News: Google Cloud TPUs made available to Hugging Face users
+        <a href="breaking-top-5-ai-face-swap-video-tools-in-2026-what-to-compare-b-346167.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346167. Breaking: Top 5 AI Face Swap Video Tools in 2026: What to Compare Before You Choose
         </a>
         
-        <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-334462.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334462. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
+        <a href="how-hugging-face-inference-endpoints-jobs-and-buckets-power-searc-346149.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346149. How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code
         </a>
         
-        <a href="industry-news-generate-images-with-claude-and-hugging-face-334366.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334366. Industry News: Generate Images with Claude and Hugging Face
+        <a href="tech-report-how-to-use-docker-sandboxes-with-zed-and-claude-code-346081.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346081. Tech Report: How to use Docker Sandboxes with Zed and Claude Code
         </a>
         
-        <a href="security-testing-for-replit-claude-code-334192.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334192. Security Testing for Replit, Claude Code
+        <a href="graph-memory-for-coding-agents-explained-with-a-claude-code-plugi-345933.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #345933. Graph Memory for Coding Agents, Explained With a Claude Code Plugin
         </a>
         
     </div>

@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-17T14:17:45.081110",
-  "totalArticles": 12392,
+  "generatedAt": "2026-12-17T23:02:48.828631",
+  "totalArticles": 12490,
   "categoryBreakdown": {
-    "General": 10028,
-    "AI & Tech": 1074,
-    "Hardware & Chips": 160,
-    "Business & Policy": 581,
-    "Gadgets": 327,
-    "EV & Auto": 222
+    "Business & Policy": 588,
+    "General": 10136,
+    "AI & Tech": 1057,
+    "Hardware & Chips": 182,
+    "EV & Auto": 212,
+    "Gadgets": 315
   },
   "topSources": {
-    "Hugging Face": 940,
-    "Co": 781,
-    "Sciencedaily": 215,
-    "Eschoolnews": 199,
-    "Cbssports": 174,
+    "Hugging Face": 943,
+    "Co": 795,
+    "Sciencedaily": 217,
+    "Eschoolnews": 198,
+    "Cbssports": 173,
     "Electrek": 150,
-    "Yahoo": 147,
-    "Dw": 139,
-    "Dailymail": 138,
+    "Yahoo": 145,
+    "Dw": 140,
+    "Dailymail": 137,
     "Realworkfromanywhere": 116
   },
   "latestHeadlines": [
     {
-      "id": 335140,
-      "title": "How to train a new language model from scratch using Transformers and Tokenizers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-new-language-model-from-scratch-using-transformers-335140.html",
+      "id": 346630,
+      "title": "Federal panel moves to exempt Trump’s Lincoln promenade project from review",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/federal-panel-moves-to-exempt-trumps-lincoln-promenade-project-fr-346630.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 346629,
+      "title": "Breaking: Pennsylvania Gov. Shapiro opts state into Trump’s scholarship blueprint",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-pennsylvania-gov-shapiro-opts-state-into-trumps-scholars-346629.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 346628,
+      "title": "Defense bill hits roadblock with little time left on the House’s calendar",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/defense-bill-hits-roadblock-with-little-time-left-on-the-houses-c-346628.html",
       "category": "General"
     },
     {
-      "id": 335139,
-      "title": "How to generate text: using different decoding methods for language generation with Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-generate-text-using-different-decoding-methods-for-languag-335139.html",
+      "id": 346627,
+      "title": "A family’s stock trades are complicating a populist’s path to the presidency",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/a-familys-stock-trades-are-complicating-a-populists-path-to-the-p-346627.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 346626,
+      "title": "Majority of Americans support government-run health care for first time, poll finds",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/majority-of-americans-support-government-run-health-care-for-firs-346626.html",
       "category": "General"
     },
     {
-      "id": 335138,
-      "title": "The Reformer - Pushing the limits of language modeling",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-reformer-pushing-the-limits-of-language-modeling-335138.html",
+      "id": 346625,
+      "title": "U.K. investigating leak of ambassador’s ‘angry bird’ Trump memo",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/uk-investigating-leak-of-ambassadors-angry-bird-trump-memo-346625.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 346624,
+      "title": "House Democrats unveil an ‘AI Bill of Rights’",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/house-democrats-unveil-an-ai-bill-of-rights-346624.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 346623,
+      "title": "Supreme Court will hear challenge to ban on high-capacity firearm magazines",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/supreme-court-will-hear-challenge-to-ban-on-high-capacity-firearm-346623.html",
       "category": "General"
     },
     {
-      "id": 335137,
-      "title": "Breaking: Block Sparse Matrices for Smaller and Faster Language Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-block-sparse-matrices-for-smaller-and-faster-language-mo-335137.html",
+      "id": 346622,
+      "title": "How to Test WCAG 2.2 in CI: What axe-core Misses",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-test-wcag-22-in-ci-what-axe-core-misses-346622.html",
       "category": "General"
     },
     {
-      "id": 335136,
-      "title": "Transformer-based Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/transformer-based-encoder-decoder-models-335136.html",
-      "category": "General"
-    },
-    {
-      "id": 335135,
-      "title": "Hyperparameter Search with Transformers and Ray Tune",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/hyperparameter-search-with-transformers-and-ray-tune-335135.html",
-      "category": "General"
-    },
-    {
-      "id": 335134,
-      "title": "Porting fairseq wmt19 translation system to transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/porting-fairseq-wmt19-translation-system-to-transformers-335134.html",
-      "category": "General"
-    },
-    {
-      "id": 335133,
-      "title": "Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/leveraging-pre-trained-language-model-checkpoints-for-encoder-dec-335133.html",
-      "category": "General"
-    },
-    {
-      "id": 335132,
-      "title": "How we sped up transformer inference 100x for 🤗 API customers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-335132.html",
-      "category": "General"
-    },
-    {
-      "id": 335131,
-      "title": "Fit More and Train Faster With ZeRO via DeepSpeed and FairScale",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-335131.html",
-      "category": "General"
+      "id": 346621,
+      "title": "Latest Update: Hostinger VPS in 2026: Hands-On With the AI-Managed VPS",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-hostinger-vps-in-2026-hands-on-with-the-ai-managed--346621.html",
+      "category": "AI & Tech"
     }
   ]
 }

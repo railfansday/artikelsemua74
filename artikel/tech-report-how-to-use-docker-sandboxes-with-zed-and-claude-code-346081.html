@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-346081">Industry observers note that zed is great. I use it every day to write and review code, and its Agent panel lets me hand tasks to Claude Code without leaving the editor.</p>
-<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-346620.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
-<p>According to recent reports, doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="federal-panel-moves-to-exempt-trumps-lincoln-promenade-project-fr-346630.html" style="color:#2563eb; font-weight:600;">Federal panel moves to exempt Trump’s Lincoln promenade...</a>)</span></p>
+<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials.</p>
+<p>According to recent reports, doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong.</p>
 <p>Now, with Docker Sandboxes, that changes. Docker Sandboxes gives each agent session, no matter which agent, a microVM with its own Docker daemon. The agent can build and run applications, but only inside the sandbox, with only the folder I mount and only the network hosts I allow.</p>
-<p>Recent findings suggest that and I don’t have to learn anything upcoming, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM.</p>
-<p>That matters because I can let the agent work without approving every command, knowing that whatever it does stays inside the sandbox and never touches my machine.</p>
+<p>Recent findings suggest that and I don’t have to learn anything upcoming, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>That matters because I can let the agent work without approving every command, knowing that whatever it does stays inside the sandbox and never touches my machine. <span style="font-size:13px;">(Related: <a href="the-age-of-machine-learning-as-code-has-arrived-357983.html" style="color:#2563eb; font-weight:600;">The Age of Machine Learning As Code Has Arrived...</a>)</span></p>
 <p>According to recent reports, I’m a Docker Captain. I set this up on macOS with sbx v0.51.0 and the current Zed release, and every command and output below is from that run, including the two things that didn’t work the first time.</p>
 <p>You need the sbx CLI, Zed, and a Claude account. Docker Desktop isn’t required, because sbx runs sandboxes on its own. On macOS, install both with Homebrew:.</p>
 <p>On Windows, install sbx with winget install Docker.sbx.</p>
@@ -210,20 +210,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="how-to-use-docker-sandboxes-with-aider-357217.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357217. How to Use Docker Sandboxes with Aider
+        </a>
+        
         <a href="how-to-use-docker-sandboxes-with-cline-346073.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #346073. How to Use Docker Sandboxes with Cline
         </a>
         
-        <a href="how-to-use-docker-sandboxes-with-aider-334369.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334369. How to Use Docker Sandboxes with Aider
+        <a href="tech-report-how-to-install-and-use-the-hugging-face-unity-api-357812.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357812. Tech Report: How to Install and Use the Hugging Face Unity API
         </a>
         
-        <a href="tech-report-social-features-in-web-development-building-testing-a-346327.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346327. Tech Report: Social Features in Web Development: Building, Testing, and Measuring What Owners Actually Use
-        </a>
-        
-        <a href="7-css-features-i-use-for-writing-concise-code-346125.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346125. 7 CSS Features I Use For Writing Concise Code
+        <a href="tech-report-starcoder-a-state-of-the-art-llm-for-code-357811.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357811. Tech Report: StarCoder: A State-of-the-Art LLM for Code
         </a>
         
     </div>

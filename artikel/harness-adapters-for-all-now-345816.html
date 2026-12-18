@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-345816">Recent findings suggest that the community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to train an adapter for your own model and harness.</p>
-<p>Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently. When an open-weight model has had little practice with your harness, it can spend more time figuring out how to use its tools by trial and error. <span style="font-size:13px;">(Related: <a href="defense-bill-hits-roadblock-with-little-time-left-on-the-houses-c-346628.html" style="color:#2563eb; font-weight:600;">Defense bill hits roadblock with little time left on th...</a>)</span></p>
-<p>For example, on Terminal-Bench 2.1, the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at least one of three attempts, compared with 56.2% for the base model. Both used Pi at high reasoning effort with a one-hour limit per attempt. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently. When an open-weight model has had little practice with your harness, it can spend more time figuring out how to use its tools by trial and error. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>For example, on Terminal-Bench 2.1, the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at least one of three attempts, compared with 56.2% for the base model. Both used Pi at high reasoning effort with a one-hour limit per attempt. <span style="font-size:13px;">(Related: <a href="breaking-leveraging-pre-trained-language-model-checkpoints-for-en-358010.html" style="color:#2563eb; font-weight:600;">Breaking: Leveraging Pre-trained Language Model Checkpo...</a>)</span></p>
 <p>It has been revealed that the training recipes are available to try. Community members are already building their own, including Hermes Agent adapters and 3D coding models, and you can browse ~200 published runs under the harness-adapter tag on the Hub.</p>
 <p>To see where to start, it helps to look at what the adapter learns during training.</p>
 <p>It’s common to try the same model in Pi and Codex CLI and get different results. Each harness gives the model different prompts, tools, and ways to work through the task. In our harness adapter experiments, we kept the harness loop in place and trained a small set of extra weights, called a LoRA, while keeping the base weights frozen. At inference, you can load the adapter alongside the base model and use the harness it trained in. You can also merge the weights and serve a single model to simplify deployment.</p>
@@ -265,16 +265,16 @@
             📰 #345887. Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
         </a>
         
-        <a href="latest-update-transformersjs-v4-now-available-on-npm-346505.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346505. Latest Update: Transformers.js v4: Now Available on NPM!
+        <a href="industry-news-efficient-controllable-generation-for-sdxl-with-t2i-357745.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357745. Industry News: Efficient Controllable Generation for SDXL with T2I-Adapters
         </a>
         
-        <a href="quantum-mechanics-once-baffled-scientists-now-its-changing-the-wo-346492.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346492. Quantum mechanics once baffled scientists. Now it's changing the world
+        <a href="latest-update-azure-cobalt-200-vms-now-available-proven-on-real-w-357652.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357652. Latest Update: Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era
         </a>
         
-        <a href="vote-now-to-have-your-say-in-eurogamer-readers-top-50-games-of-20-346475.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346475. Vote now to have your say in Eurogamer readers' top 50 games of 2026
+        <a href="breaking-llama-can-now-see-and-run-on-your-device-welcome-llama-3-357571.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357571. Breaking: Llama can now see and run on your device - welcome Llama 3.2
         </a>
         
     </div>

@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-345746">The official mongodb/mongodb-atlas-local Docker image starts with no authentication at all, binds a replica set to the container's hostname, and crashes on boot if you change the root password on an existing volume. I ran it on plain Docker today and measured each of those, plus how long the Atlas Search part takes to come up after the database answers.</p>
-<p>Disclosure: I maintain a MongoDB Atlas Local template on Railway and get a kickback if you deploy through it. Everything below ran on plain Docker on my own machine, not on Railway, and none of it needs the template. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-346618.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
-<p>A Linux VM with 5 vCPUs and Docker 29, 2026-12-17. Image mongodb/mongodb-atlas-local:8.0 at digest sha256:1985314b0ded756ba965e0f400d17406b7a89bec659d4763a490f42f006e4fbd (650 MB, built 2026-09-28), driven from Python with pymongo. Its default command is /usr/local/bin/runner server, which starts mongod and the Atlas Search engine (mongot) in one container. That is what gives you $search and $vectorSearch locally, the same aggregation stages you would use on MongoDB Atlas. <span style="font-size:13px;">(Related: <a href="tech-report-your-pose-model-gives-you-coordinates-not-meaning-346595.html" style="color:#2563eb; font-weight:600;">Tech Report: Your Pose Model Gives You Coordinates, Not...</a>)</span></p>
+<p>Disclosure: I maintain a MongoDB Atlas Local template on Railway and get a kickback if you deploy through it. Everything below ran on plain Docker on my own machine, not on Railway, and none of it needs the template. <span style="font-size:13px;">(Related: <a href="deploy-hugging-face-models-easily-with-amazon-sagemaker-357992.html" style="color:#2563eb; font-weight:600;">Deploy Hugging Face models easily with Amazon SageMaker...</a>)</span></p>
+<p>A Linux VM with 5 vCPUs and Docker 29, 2026-12-17. Image mongodb/mongodb-atlas-local:8.0 at digest sha256:1985314b0ded756ba965e0f400d17406b7a89bec659d4763a490f42f006e4fbd (650 MB, built 2026-09-28), driven from Python with pymongo. Its default command is /usr/local/bin/runner server, which starts mongod and the Atlas Search engine (mongot) in one container. That is what gives you $search and $vectorSearch locally, the same aggregation stages you would use on MongoDB Atlas. <span style="font-size:13px;">(Related: <a href="tech-report-hyperparameter-search-with-transformers-and-ray-tune-358012.html" style="color:#2563eb; font-weight:600;">Tech Report: Hyperparameter Search with Transformers an...</a>)</span></p>
 <p>The container's environment has no MONGODB_INITDB_ROOT_* variables, and the server accepts everything. On 127.0.0.1 that is fine for a laptop. The moment you publish the port on 0.0.0.0 (the default when you drop the 127.0.0.1: prefix), any client that reaches it can read, write and create a root user.</p>
 <p>The image reads MONGODB_INITDB_ROOT_USERNAME and MONGODB_INITDB_ROOT_PASSWORD on the first boot of an empty data directory:.</p>
 <p>Recent findings suggest that ping with no credentials still returns ok; that is normal for MongoDB and is not an open door. The server accepted the first authenticated ping 3.0 to 3.5 seconds after docker run on this machine.</p>
@@ -194,20 +194,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-346618.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346618. Serving a Local LLM to Several People: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
+        <a href="latest-update-safetensors-audited-as-really-safe-and-becoming-the-357801.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357801. Latest Update: 🐶Safetensors audited as really safe and becoming the default
         </a>
         
-        <a href="ggml-and-llamacpp-join-hf-to-ensure-the-long-term-progress-of-loc-346488.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346488. GGML and llama.cpp join HF to ensure the long-term progress of Local AI
+        <a href="latest-update-deprecation-of-git-authentication-using-password-357750.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357750. Latest Update: Deprecation of Git Authentication using password
         </a>
         
-        <a href="reachy-mini-goes-fully-local-346348.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346348. Reachy Mini goes fully local
+        <a href="keep-nextjs-service-workers-from-caching-auth-redirects-357277.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357277. Keep Next.js Service Workers from Caching Auth Redirects
         </a>
         
-        <a href="openais-gpt-63-astra-model-can-guess-a-smartphone-password-by-wat-346338.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346338. OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input
+        <a href="bing-wallpaper-caught-interfering-with-chrome-default-search-dial-357225.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357225. Bing Wallpaper caught interfering with Chrome default search dialog
         </a>
         
     </div>

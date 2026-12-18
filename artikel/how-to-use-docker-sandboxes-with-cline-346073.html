@@ -150,12 +150,12 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-346073">In a recent development, you can run Cline in Docker Sandboxes by creating a Shell sandbox, installing Cline CLI inside it, and using its default auto-approve mode for the task. Use clone mode to keep Cline’s edits in a separate copy of your Git repository, then retrieve and review its commit before applying the change on your computer.</p>
-<p>Recent findings suggest that A coding agent needs more than permission to suggest code if you want it to finish a task. It needs to edit files, install dependencies, and run tests. Approving every action interrupts that work, but removing the prompts leaves an important decision: which files should those actions be able to change? <span style="font-size:13px;">(Related: <a href="latest-update-working-with-eps-files-today-a-practical-guide-for--346605.html" style="color:#2563eb; font-weight:600;">Latest Update: Working With EPS Files Today: A Practica...</a>)</span></p>
-<p>You’ll give Cline a small Flask application and ask it to add a health endpoint, write tests, and commit the change. <span style="font-size:13px;">(Related: <a href="majority-of-americans-support-government-run-health-care-for-firs-346626.html" style="color:#2563eb; font-weight:600;">Majority of Americans support government-run health car...</a>)</span></p>
+<p>Recent findings suggest that A coding agent needs more than permission to suggest code if you want it to finish a task. It needs to edit files, install dependencies, and run tests. Approving every action interrupts that work, but removing the prompts leaves an important decision: which files should those actions be able to change?</p>
+<p>You’ll give Cline a small Flask application and ask it to add a health endpoint, write tests, and commit the change.</p>
 <p>The steps below show you how to set up Cline inside the sandbox, give it a bounded task, and review its commit before applying the changes to your working files.</p>
 <p>According to recent reports, this walkthrough uses a local sandbox on an Apple-silicon Mac. Before starting, you’ll need:.</p>
-<p>Sources indicate that you don’t need Docker Desktop or Docker Engine on your Mac to use sbx, Docker’s sandbox command-line tool. We’ll install it below. Flask is the example used to explain the results; your own project can use a different language or framework.</p>
-<p>Docker Sandboxes runs the agent’s commands in a separate Linux environment instead of your Mac’s operating system. Your Mac is the host. Docker’s isolation model uses a lightweight virtual machine, or microVM, with its own Linux kernel, the part of the operating system that manages processes and resources. That gives Cline a place to install and run development tools without installing those tools into macOS.</p>
+<p>Sources indicate that you don’t need Docker Desktop or Docker Engine on your Mac to use sbx, Docker’s sandbox command-line tool. We’ll install it below. Flask is the example used to explain the results; your own project can use a different language or framework. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>Docker Sandboxes runs the agent’s commands in a separate Linux environment instead of your Mac’s operating system. Your Mac is the host. Docker’s isolation model uses a lightweight virtual machine, or microVM, with its own Linux kernel, the part of the operating system that manages processes and resources. That gives Cline a place to install and run development tools without installing those tools into macOS. <span style="font-size:13px;">(Related: <a href="tech-report-porting-fairseq-wmt19-translation-system-to-transform-358011.html" style="color:#2563eb; font-weight:600;">Tech Report: Porting fairseq wmt19 translation system t...</a>)</span></p>
 <p>Docker’s Shell sandbox opens a Bash shell with no agent preinstalled. We use that environment to install Cline CLI, the terminal version of Cline that can read and edit files and execute commands. This setup uses the CLI inside the sandbox, rather than the Cline extension in a host editor.</p>
 <p>In a recent development, auto-approve and isolation have different jobs. Cline’s auto-approve setting lets tool calls proceed without asking you each time. Docker determines which resources the sandbox can access. Turning off approval prompts does not, by itself, restrict where an agent can read or write.</p>
 <p>Docker also lets you choose when the agent’s edits reach your project:.</p>
@@ -240,20 +240,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-how-to-use-docker-sandboxes-with-zed-and-claude-code-346081.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346081. Tech Report: How to use Docker Sandboxes with Zed and Claude Code
+        <a href="how-to-use-docker-sandboxes-with-aider-357217.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357217. How to Use Docker Sandboxes with Aider
         </a>
         
-        <a href="how-to-use-docker-sandboxes-with-aider-334369.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334369. How to Use Docker Sandboxes with Aider
+        <a href="tech-report-how-to-use-docker-sandboxes-with-zed-and-claude-code-346081.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #346081. Tech Report: How to use Docker Sandboxes with Zed and Claude Code
         </a>
         
         <a href="docker-sandboxes-now-come-with-built-in-inference-346075.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #346075. Docker Sandboxes Now Come with Built-in Inference
         </a>
         
-        <a href="what-is-bio-tagging-and-how-to-use-it-for-document-ai-training-da-346608.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346608. What Is BIO Tagging and How to Use It for Document AI Training Data
+        <a href="tech-report-how-to-install-and-use-the-hugging-face-unity-api-357812.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357812. Tech Report: How to Install and Use the Hugging Face Unity API
         </a>
         
     </div>

@@ -155,11 +155,11 @@
 <p>It has been revealed that to prevent SQL injection in Node.js, keep SQL syntax fixed and send user-supplied values separately. In PostgreSQL's pg driver, pass a values array with $1-style placeholders. In mysql2, use execute() with ? placeholders. For a part of SQL that cannot be a bound value, such as a sort column, map user choices to a small set of SQL fragments you wrote yourself.</p>
 <p>In a recent development, these examples assume accountId comes from the authenticated session, not from a request parameter. The same binding pattern applies to strings, dates, and numbers after validating them for your application's needs.</p>
 <p>Do not quote placeholders inside the SQL string. The driver handles the bound values. Parameterization does not replace authorization: keep the account restriction in the query, and derive it from trusted session data.</p>
-<p id="sec-mid-346132">A value placeholder cannot stand in for a column name or the ASC or DESC keyword. When the UI offers sorting, make the request choose between fixed query fragments. Reject unsupported options before calling the database. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p id="sec-mid-346132">A value placeholder cannot stand in for a column name or the ASC or DESC keyword. When the UI offers sorting, make the request choose between fixed query fragments. Reject unsupported options before calling the database.</p>
 <p>The interpolation above is limited to two constants. For MySQL use the same mapping and a ? placeholder with execute(). Do not pass the incoming sort value through to the query even if it normally matches a column name.</p>
-<p>It has been revealed that validate the list's size and element types first. Set an upper bound appropriate for the endpoint, and handle an empty list without building a query. For PostgreSQL integer IDs, pass the validated array as one parameter using id = ANY($2::int[]) alongside your account filter. For MySQL, build one ? per list entry, join those placeholders with commas, and pass the actual IDs in the values array. Build the placeholder string from the list length, never the list's contents. <span style="font-size:13px;">(Related: <a href="majority-of-americans-support-government-run-health-care-for-firs-346626.html" style="color:#2563eb; font-weight:600;">Majority of Americans support government-run health car...</a>)</span></p>
+<p>It has been revealed that validate the list's size and element types first. Set an upper bound appropriate for the endpoint, and handle an empty list without building a query. For PostgreSQL integer IDs, pass the validated array as one parameter using id = ANY($2::int[]) alongside your account filter. For MySQL, build one ? per list entry, join those placeholders with commas, and pass the actual IDs in the values array. Build the placeholder string from the list length, never the list's contents. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
 <p>In a recent development, validation is still useful for business rules and query cost; it is not your SQL boundary. The boundary is fixed query syntax and separate bound values.</p>
-<p>Sharing our passion for building incredible internet things.</p>
+<p>Sharing our passion for building incredible internet things. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-358004.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p id="sec-end-346132">Recent findings suggest that 7 Day Free Trial. Cancel Anytime.</p>
 <p style="margin-top: 25px;">
 <a href="https://www.sitepoint.com/prevent-sql-injection-node-js-playbook/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
@@ -184,20 +184,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="tech-report-toot-toot-6-tips-to-prevent-protein-farts-356498.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #356498. Tech Report: Toot Toot! 6 Tips to Prevent Protein Farts
+        </a>
+        
+        <a href="tech-report-ai-could-help-prevent-rheumatoid-arthritis-before-the-351621.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #351621. Tech Report: AI could help prevent rheumatoid arthritis before the pain begins
+        </a>
+        
         <a href="tech-report-nodejs-hosting-between-serverless-and-vps-predictable-346470.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #346470. Tech Report: Node.js Hosting Between Serverless and VPS: Predictable Costs Without Cold Starts
         </a>
         
-        <a href="tech-report-ai-could-help-prevent-rheumatoid-arthritis-before-the-340201.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #340201. Tech Report: AI could help prevent rheumatoid arthritis before the pain begins
-        </a>
-        
-        <a href="tech-report-patrice-evra-claims-qpr-100-per-cent-threw-the-game-a-337709.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #337709. Tech Report: Patrice Evra claims QPR '100 per cent threw the game' against Man City to prevent Man United from winning 2012 title: 'It was the biggest robbery'
-        </a>
-        
-        <a href="tech-report-contact-center-metrics-from-raw-call-logs-service-lev-334438.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334438. Tech Report: Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python
+        <a href="tech-report-block-sparse-matrices-for-smaller-and-faster-language-358014.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358014. Tech Report: Block Sparse Matrices for Smaller and Faster Language Models
         </a>
         
     </div>

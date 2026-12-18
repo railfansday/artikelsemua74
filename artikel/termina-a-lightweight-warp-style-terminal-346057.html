@@ -157,11 +157,11 @@ real text editor instead of a shellâs line editor, and each command and its
 block you can act on. I donât need the AI, the accounts, or most of the other features. So I
 built my own lightweight terminal that does just those two things: Termina. It runs on
 macOS and Linux and itâs MIT licensed. GitHub Repo.</p>
-<p>Oh, and itâs written in my own programming language, Lyra.</p>
+<p>Oh, and itâs written in my own programming language, Lyra. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
 <p>According to recent reports, with zsh or bash (4.4+), the promptâs input is replaced by an editor of Terminaâs own, pinned
 to the bottom of the window. It does what youâd expect from a text box and not from readline:.</p>
 <p>Sources indicate that when you press Return, the text goes to the shell as a bracketed paste. The shell still runs
-everything; Termina just owns the editing. <span style="font-size:13px;">(Related: <a href="how-to-add-ai-facial-expression-editing-to-your-video-pipeline-20-346602.html" style="color:#2563eb; font-weight:600;">How to Add AI Facial Expression Editing to Your Video P...</a>)</span></p>
+everything; Termina just owns the editing.</p>
 <p>Each command and its output is drawn as a card, showing how long it ran and, if it failed,
 its exit status with a red bar down the side. For now there are only a few actions:.</p>
 <p>According to recent reports, blocks come from standard shell-integration marks, not from guessing at prompts. Termina
@@ -169,7 +169,7 @@ starts zsh (through ZDOTDIR) or bash (through --rcfile) with a small integration
 that still loads your normal config. The script emits OSC 133 marks (prompt start, command
 start, output start, end with exit status) and OSC 7 for the working directory. Termina
 reads those marks out of the byte stream to split the screen into blocks, and to tell when
-the shell is at a prompt so it can hand input to the editor. <span style="font-size:13px;">(Related: <a href="from-script-to-screen-a-developers-workflow-for-long-form-ai-vide-346612.html" style="color:#2563eb; font-weight:600;">From Script to Screen: A Developer's Workflow for Long-...</a>)</span></p>
+the shell is at a prompt so it can hand input to the editor. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-358003.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
 <p id="sec-mid-346057">Anything without the marks, like an older bash, another shell, or a remote shell over ssh,
 just gets a normal terminal. Underneath, Termina is a full VT emulator: 16, 256, and 24-bit
 color, wide characters, the alternate screen, and mouse reporting. vim, less, and top all
@@ -212,20 +212,20 @@ arm64.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="deepmath-a-lightweight-math-reasoning-agent-with-smolagents-346555.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346555. DeepMath: A lightweight math reasoning Agent with smolagents
+        <a href="introducing-trackio-a-lightweight-experiment-tracking-library-fro-357351.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357351. Introducing Trackio: A Lightweight Experiment Tracking Library from Hugging Face
         </a>
         
-        <a href="pixel-a-react-toolkit-for-pixel-perfect-graphical-apps-that-run-i-345864.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #345864. Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run inside the Terminal
+        <a href="introducing-the-palmyra-mini-family-powerful-lightweight-and-read-357267.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357267. Introducing the Palmyra-mini family: Powerful, lightweight, and ready to reason!
         </a>
         
-        <a href="fisher-paykel-takes-garment-care-beyond-the-laundry-with-minimal--345098.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #345098. Fisher & Paykel takes garment care beyond the laundry with Minimal Style collection
+        <a href="fisher-paykel-takes-garment-care-beyond-the-laundry-with-minimal--356573.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #356573. Fisher & Paykel takes garment care beyond the laundry with Minimal Style collection
         </a>
         
-        <a href="a-gta-style-the-simpsons-game-is-coming-soon-344747.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #344747. A GTA-style 'The Simpsons' Game is Coming Soon
+        <a href="the-best-gifts-for-outdoorsy-people-with-great-style-355705.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #355705. The Best Gifts for Outdoorsy People With Great Style
         </a>
         
     </div>

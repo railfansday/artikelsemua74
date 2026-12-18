@@ -150,17 +150,17 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-345724">In a recent development, I added an llms.txt file to my site and two robots.txt rules for AI crawlers. Both looked fine in my editor. Both were broken on the live site, and neither failure demonstrated up anywhere obvious.</p>
-<p>Here are the two mistakes, how they revealed up, and how to check your own files. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
-<p>Industry observers note that my site is in Russian and Ukrainian, so llms.txt is full of Cyrillic. In the code editor the file was perfect. Opened in the browser at /llms.txt, it was a wall of characters like Ð¡ÐµÐ¾. <span style="font-size:13px;">(Related: <a href="industry-news-kfc-is-selling-a-deep-fried-whole-friggin-chicken-b-346601.html" style="color:#2563eb; font-weight:600;">Industry News: KFC is selling a deep-fried “Whole Frigg...</a>)</span></p>
+<p>Here are the two mistakes, how they revealed up, and how to check your own files.</p>
+<p>Industry observers note that my site is in Russian and Ukrainian, so llms.txt is full of Cyrillic. In the code editor the file was perfect. Opened in the browser at /llms.txt, it was a wall of characters like Ð¡ÐµÐ¾.</p>
 <p>Sources indicate that the file itself was valid UTF-8. The problem was the HTTP response:.</p>
 <p>Recent findings suggest that no charset. When the server does not say which encoding a plain text file uses, the client has to guess. Browsers often guess a legacy encoding, and every Cyrillic letter turns into two garbage symbols. A crawler or a script that fetches the file can make the same wrong guess, and then the "summary of your site for LLMs" is unreadable for exactly the tools it was written for.</p>
 <p>My first idea was the usual Apache line in .htaccess:.</p>
-<p>Recent findings suggest that on my hosting it had no effect on .txt files. The header stayed text/plain without a charset. Depending on the server stack, static files may be served before .htaccess rules are applied at all.</p>
+<p>Recent findings suggest that on my hosting it had no effect on .txt files. The header stayed text/plain without a charset. Depending on the server stack, static files may be served before .htaccess rules are applied at all. <span style="font-size:13px;">(Related: <a href="hosting-your-models-and-datasets-on-hugging-face-spaces-using-str-357985.html" style="color:#2563eb; font-weight:600;">Hosting your Models and Datasets on Hugging Face Spaces...</a>)</span></p>
 <p>Two fixes, depending on what you control:.</p>
 <p id="sec-mid-345724">That one never had the problem, because the server tells the client the encoding directly.</p>
 <p>If you can configure the server properly (nginx charset utf-8; with charset_types including text/plain, or a working Apache rule), that is the cleanest option. The BOM is the fix for when you cannot.</p>
 <p>To check the first bytes of the live file:.</p>
-<p>I wanted to say clearly that AI crawlers are welcome, so I added a separate group to robots.txt:.</p>
+<p>I wanted to say clearly that AI crawlers are welcome, so I added a separate group to robots.txt:. <span style="font-size:13px;">(Related: <a href="welcome-spacy-to-the-hugging-face-hub-357991.html" style="color:#2563eb; font-weight:600;">Welcome spaCy to the Hugging Face Hub...</a>)</span></p>
 <p>Sources indicate that A crawler picks the most specific group that matches its user agent and follows only that group. Rules are not merged with User-agent: *. So for GPTBot, ClaudeBot, Bingbot and the rest, the Disallow lines from the general block simply did not exist. Service scripts and a private section were open to every bot on that list, while Googlebot (which reads the * group) still saw them closed. Search Console revealed nothing wrong, because for Google nothing was wrong.</p>
 <p>The fix is to repeat every Disallow inside each named group:.</p>
 <p>According to recent reports, later, when I cleaned up the file, the repeated lines looked like duplicates and I removed them. That reopened the same hole. So if you maintain robots.txt by hand, leave a comment above the repeated rules explaining why they are there.</p>
@@ -189,20 +189,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="your-site-loads-but-google-cant-crawl-it-catching-robotstxt-mista-334599.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334599. Your Site Loads, but Google Can't Crawl It: Catching robots.txt Mistakes After a Migration
+        <a href="your-site-loads-but-google-cant-crawl-it-catching-robotstxt-mista-357408.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357408. Your Site Loads, but Google Can't Crawl It: Catching robots.txt Mistakes After a Migration
+        </a>
+        
+        <a href="how-good-are-llms-at-fixing-their-mistakes-a-chatbot-arena-experi-357531.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357531. How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs
+        </a>
+        
+        <a href="two-substantial-mistakes-cost-spurs-in-defeat-by-hull-de-zerbi-347350.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #347350. Two substantial mistakes cost Spurs in defeat by Hull - De Zerbi
         </a>
         
         <a href="why-chatgpt-couldnt-read-my-site-when-robotstxt-allowed-it-345742.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #345742. Why ChatGPT couldn't read my site when robots.txt allowed it
-        </a>
-        
-        <a href="two-substantial-mistakes-cost-spurs-in-defeat-by-hull-de-zerbi-335864.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #335864. Two substantial mistakes cost Spurs in defeat by Hull - De Zerbi
-        </a>
-        
-        <a href="how-good-are-llms-at-fixing-their-mistakes-a-chatbot-arena-experi-334650.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334650. How good are LLMs at fixing their mistakes? A chatbot arena experiment with Keras and TPUs
         </a>
         
     </div>

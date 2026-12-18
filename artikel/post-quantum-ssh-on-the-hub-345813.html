@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-345813">Edit (December 9, 2026): with OpenSSH older than 10.6, do not add the ssh-mldsa44-ed25519 lines to your known_hosts file: ssh-keygen -R and ssh-keygen -H then refuse the whole file, for every host. We updated the commands below to skip these lines on older clients. If you already added them, remove them from your known_hosts file. Thanks to the reader who reported it!</p>
-<p>It has been revealed that on Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account. <span style="font-size:13px;">(Related: <a href="my-pho-restaurant-codes-december-2026-346593.html" style="color:#2563eb; font-weight:600;">My Pho Restaurant codes (December 2026)...</a>)</span></p>
-<p>You are affected if you connect to the Hub over SSH, on your machine or in CI:.</p>
+<p>It has been revealed that on Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account. <span style="font-size:13px;">(Related: <a href="showcase-your-projects-in-spaces-using-gradio-357986.html" style="color:#2563eb; font-weight:600;">Showcase Your Projects in Spaces using Gradio...</a>)</span></p>
+<p>You are affected if you connect to the Hub over SSH, on your machine or in CI:. <span style="font-size:13px;">(Related: <a href="the-age-of-machine-learning-as-code-has-arrived-357983.html" style="color:#2563eb; font-weight:600;">The Age of Machine Learning As Code Has Arrived...</a>)</span></p>
 <p>Tokens and HTTPS access are not affected.</p>
 <p>On December 9, 2026 at 09:00 UTC:.</p>
-<p>RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected. <span style="font-size:13px;">(Related: <a href="latest-update-working-with-eps-files-today-a-practical-guide-for--346605.html" style="color:#2563eb; font-weight:600;">Latest Update: Working With EPS Files Today: A Practica...</a>)</span></p>
+<p>RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected.</p>
 <p>Your Ed25519, ECDSA and RSA keys keep working.</p>
 <p>After the rotation, your next git pull or git push over SSH, or your next SSH connection to a Space or a Job, will stop with:.</p>
 <p>Install the official keys first, then connect with strict checking:.</p>
@@ -214,20 +214,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="docker-and-the-move-to-post-quantum-cryptography-346086.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346086. Docker and the move to post-quantum cryptography
+        <a href="go-256-bit-ecc-and-post-quantum-cryptography-357195.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357195. Go, 256-bit ECC, and Post-Quantum Cryptography
         </a>
         
-        <a href="latest-update-black-kite-launches-post-quantum-susceptibility-ind-341353.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #341353. Latest Update: Black Kite launches Post-Quantum Susceptibility Index to score vendor exposure
+        <a href="black-kite-rolls-out-post-quantum-susceptibility-index-to-score-v-352803.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352803. Black Kite rolls out Post-Quantum Susceptibility Index to score vendor exposure
         </a>
         
-        <a href="amazon-says-claude-needed-at-most-three-days-per-build-to-verify--340954.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #340954. Amazon says Claude needed at most three days per build to verify post-quantum code
+        <a href="amazon-indicates-claude-needed-at-most-three-days-per-build-to-ve-352358.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352358. Amazon indicates Claude needed at most three days per build to verify post-quantum code
         </a>
         
-        <a href="binance-post-quantum-overhaul-is-80-done-with-one-american-wildca-340903.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #340903. Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard
+        <a href="xrp-ledger-post-quantum-testing-advances-as-4-schemes-run-on-alph-352270.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352270. XRP Ledger Post-Quantum Testing Advances as 4 Schemes Run on AlphaNet
         </a>
         
     </div>

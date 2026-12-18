@@ -167,9 +167,9 @@ Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Andro
 									
 									2
 									min read.</p>
-<p>Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-346618.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
-<p>Google product manager David Chou highlights the value of the new API:.</p>
-<p>Your app shouldn't wait for a language model to write a sentence when it only needs a boolean, a category, or a 1-to-5 score. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-358016.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
+<p>Google product manager David Chou highlights the value of the new API:. <span style="font-size:13px;">(Related: <a href="my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-358001.html" style="color:#2563eb; font-weight:600;">My Journey to a serverless transformers pipeline on Goo...</a>)</span></p>
+<p>Your app shouldn't wait for a language model to write a sentence when it only needs a boolean, a category, or a 1-to-5 score.</p>
 <p>The ML Kit Decisions API processes text and images in a single pass, returning results in hundreds of milliseconds on most supported devices. It supports three types of questions: BooleanQuestion for binary decisions, e.g., "is this message urgent?"; ChoiceQuestion for selecting from up to 26 mutually exclusive options; and ScoreQuestion for assigning numerical scores, e.g., evaluating photo readability. In addition to the result, which can be a boolean, a label, or a numerical score, the API returns the associated probabilities.</p>
 <p>Sources indicate that the API supports both simple and multimodal input, as well as single or multiple questions in a single request. For example, it can analyze an image and answer several questions about it simultaneously. The more advanced workflows are handled through DecisionRequests and Content specifiers.</p>
 <p>Recent findings suggest that according to Google, the ML Kit Decisions API reduces inference time by 3.8x to 5.5x and energy consumption by 50% compared to generating and decoding equivalent text responses with the Prompt API. These efficiency gains make it particularly suitable for handling in-app decision-making, such as filtering and routing application logic.</p>
@@ -205,20 +205,20 @@ Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Andro
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="training-design-for-text-to-image-models-lessons-from-ablations-346519.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346519. Training Design for Text-to-Image Models: Lessons from Ablations
+        <a href="zero-shot-image-to-text-generation-with-blip-2-357840.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357840. Zero-shot image-to-text generation with BLIP-2
         </a>
         
-        <a href="prx-part-3-training-a-text-to-image-model-in-24h-346479.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346479. PRX Part 3 — Training a Text-to-Image Model in 24h!
+        <a href="ethics-and-society-newsletter-4-bias-in-text-to-image-models-357778.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357778. Ethics and Society Newsletter #4: Bias in Text-to-Image Models
         </a>
         
-        <a href="google-wants-your-feedback-on-android-scam-detection-in-messages--346444.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346444. Google wants your feedback on Android Scam Detection in Messages, Phone app
+        <a href="introducing-wrstchen-fast-diffusion-for-image-generation-357741.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357741. Introducing Würstchen: Fast Diffusion for Image Generation
         </a>
         
-        <a href="latest-update-google-opens-android-auto-beta-to-everyone-as-redes-346343.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346343. Latest Update: Google opens Android Auto beta to everyone as redesign rolls out
+        <a href="welcome-amused-efficient-text-to-image-generation-357705.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357705. Welcome aMUSEd: Efficient Text-to-Image Generation
         </a>
         
     </div>

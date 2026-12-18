@@ -152,10 +152,10 @@
 <p id="sec-start-346455">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
 <p>It has been revealed that weekly. Free. One click to leave.</p>
 <p>Recent findings suggest that 7 Day Free Trial. Cancel Anytime.</p>
-<p>Every deploy, autoscaling event and node drain ends the same way for a running Node.js process: the platform sends it SIGTERM and waits. What happens next decides whether your people notice the deploy. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-346618.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
+<p>Every deploy, autoscaling event and node drain ends the same way for a running Node.js process: the platform sends it SIGTERM and waits. What happens next decides whether your people notice the deploy. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-358004.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p>In a recent development, if the process has no handler for that signal, it exits on the spot. Any request that was halfway through, say a report that takes three seconds of database work, never gets a response. Here is what that looks like with a plain Express app and no signal handling:.</p>
 <p>Exit code 143 is 128 plus 15, the number of SIGTERM: the process was killed by the signal rather than exiting on its own. The client gets an empty reply, and if that request was writing data, nobody knows whether the write finished.</p>
-<p>In a recent development, A graceful shutdown fixes this by draining the process: it stops taking fresh work, finishes what it already started, closes its connections and then exits. This tutorial builds that sequence for an Express 5 API backed by PostgreSQL, tests it against a real database, and covers the container and Kubernetes details that decide whether the signal ever reaches your code. <span style="font-size:13px;">(Related: <a href="supreme-court-to-hear-bid-to-toss-83m-judgment-against-trump-in-e-346597.html" style="color:#2563eb; font-weight:600;">Supreme Court to hear bid to toss $83M judgment against...</a>)</span></p>
+<p>In a recent development, A graceful shutdown fixes this by draining the process: it stops taking fresh work, finishes what it already started, closes its connections and then exits. This tutorial builds that sequence for an Express 5 API backed by PostgreSQL, tests it against a real database, and covers the container and Kubernetes details that decide whether the signal ever reaches your code. <span style="font-size:13px;">(Related: <a href="breaking-large-language-models-a-fresh-moores-law-357981.html" style="color:#2563eb; font-weight:600;">Breaking: Large Language Models: A Fresh Moore's Law?...</a>)</span></p>
 <p>The order of operations matters more than any single line of code. A process that receives SIGTERM should go through four steps:.</p>
 <p>Sources indicate that the first step is the one most implementations skip. If the server closes immediately, requests that the load balancer routes in the next second or two get connection errors, which is exactly what graceful shutdown was supposed to prevent.</p>
 <p>Create an ES module project and install Express 5 and node-postgres:.</p>
@@ -199,20 +199,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-nodejs-hosting-between-serverless-and-vps-predictable-346470.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346470. Tech Report: Node.js Hosting Between Serverless and VPS: Predictable Costs Without Cold Starts
+        <a href="how-to-add-idempotency-keys-to-a-nodejs-api-with-postgresql-357417.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357417. How to Add Idempotency Keys to a Node.js API with PostgreSQL
         </a>
         
-        <a href="software-error-shut-down-both-engines-on-airbaltic-a220-342068.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #342068. Software Error Shut Down Both Engines on airBaltic A220
+        <a href="software-error-shut-down-both-engines-on-airbaltic-a220-353503.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #353503. Software Error Shut Down Both Engines on airBaltic A220
         </a>
         
-        <a href="scientists-discover-a-hidden-switch-that-could-shut-down-arthriti-341395.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #341395. Scientists discover a hidden switch that could shut down arthritis pain
+        <a href="scientists-discover-a-hidden-switch-that-could-shut-down-arthriti-352839.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352839. Scientists discover a hidden switch that could shut down arthritis pain
         </a>
         
-        <a href="scientists-discover-a-hidden-immune-switch-that-could-shut-down-g-341383.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #341383. Scientists discover a hidden immune switch that could shut down gut inflammation
+        <a href="scientists-discover-a-hidden-immune-switch-that-could-shut-down-g-352808.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352808. Scientists discover a hidden immune switch that could shut down gut inflammation
         </a>
         
     </div>

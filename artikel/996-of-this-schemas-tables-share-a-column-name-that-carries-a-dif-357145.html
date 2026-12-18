@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>99.6% of This Schema's Tables Share a Column Name That Carries a Different Type Somewhere</title>
+    <meta name="description" content="A column name is not a type. It feels like one inside a single table and stops being one when a join crosses two. I grouped every column in the public sche">
+    <meta name="keywords" content="columns, numeric, column, tables, type, names, integer, naive">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/996-of-this-schemas-tables-share-a-column-name-that-carries-a-dif-357145.html">
+    
+    <meta property="og:title" content="99.6% of This Schema's Tables Share a Column Name That Carries a Different Type Somewhere">
+    <meta property="og:description" content="A column name is not a type. It feels like one inside a single table and stops being one when a join crosses two. I grouped every column in the public sche">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ocze6ryu62433wp2b6i.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/996-of-this-schemas-tables-share-a-column-name-that-carries-a-dif-357145.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="99.6% of This Schema's Tables Share a Column Name That Carries a Different Type Somewhere">
+    <meta name="twitter:description" content="A column name is not a type. It feels like one inside a single table and stops being one when a join crosses two. I grouped every column in the public sche">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ocze6ryu62433wp2b6i.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "99.6% of This Schema's Tables Share a Column Name That Carries a Different Type Somewhere", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ocze6ryu62433wp2b6i.png"], "datePublished": "2026-12-18T05:10:07", "dateModified": "2026-12-18T05:14:35.075811", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/996-of-this-schemas-tables-share-a-column-name-that-carries-a-dif-357145.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding 99.6% of This Schema's Tables Share a Column Name That Carries a Different Type ?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does '99.6% of This Schema's Tables Share a Column Name That Carri' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>99.6% of This Schema's Tables Share a Column Name That Carries a Different Type Somewhere</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 18 Dec 2026 &bull; ⏱️ 4 min read (847 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It feels like one inside a single table and stops being one when a join crosses two.</li><li style='margin-bottom:6px;'>The result: 1,104 names appear with more than one full type (16,106 columns, 46.5%).</li><li style='margin-bottom:6px;'>The drift is not just string lengths.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-357145"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-357145"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-357145"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="99.6% of This Schema's Tables Share a Column Name That Carries a Different Type Somewhere" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ocze6ryu62433wp2b6i.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-357145">A column name is not a type. It feels like one inside a single table and stops being one when a join crosses two. I grouped every column in the public schema of the production database by name on 2026-12-18 at 13:05 CST, inside one snapshot: 1,907 tables, 34,633 columns, 7,998 distinct names.</p>
+<p>The result: 1,104 names appear with more than one full type (16,106 columns, 46.5%). Strip length and precision to compare base types only and 740 names still span more than one, covering 13,803 columns (39.85%) in 1,900 of the 1,907 tables — 99.63% of the schema holds a column named for a different physical type elsewhere in the same database. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-358016.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
+<p>The drift is not just string lengths. Across the schema, 118 names carry both a numeric and a character type, 12 both a numeric and a timestamp, and 2 both a timestamp and a character (at, match_time). These decide whether a comparison exists, whether it coerces silently, and whether the value can be parsed.</p>
+<p>Recent findings suggest that confidence is the sharpest case: its meaning changes with the table. Of its 172 columns, 109 are integer, 10 double precision, 34 numeric (8 bare, 26 scaled), 15 character (varchar of four widths plus 2 text), 2 real, 2 smallint.</p>
+<p>I probed eight populated tables holding the column:.</p>
+<p>In a recent development, six incompatible contracts live under one name: a 0–10 ordinal (ai_predictions), a 0–1 probability (knowledge_shared_pool), a 0–10 decimal (governance_decision), a 0–100 scale (prediction_versions tops at 95, score_genius_picks at 85), a constant (entity_map, 163,116 rows all 1.000), and text labels (nami_lottery_odds_pattern, 3 distinct values between rejected and weak). A cast cannot turn rejected into a probability; only the table tells you the scale. Median of ai_predictions is 5 on a 10-point scale, governance_decision 4.0. <span style="font-size:13px;">(Related: <a href="introducing-optimum-the-optimization-toolkit-for-transformers-at--357989.html" style="color:#2563eb; font-weight:600;">Introducing Optimum: The Optimization Toolkit for Trans...</a>)</span></p>
+<p>According to recent reports, time columns drift the same way. created_at, updated_at and match_time are spread across naive timestamps, timezone-aware timestamps, epoch integers, and text:.</p>
+<p>Row figures are planner estimates (reltuples), not tallies; the shape is the point. match_time alone has six physical types, and its 15 bigint columns store epoch seconds — lottery_odds_lifecycle.match_time = 1,791,651,600 renders as 2026-10-11 01:00:00+08. The 12 bigint updated_at columns cluster in nano_* tables: nano_players.updated_at = 1,783,566,191 is 2026-07-09 11:03:11+08, spelled like the 396 naive columns. Across the *_at suffix: 3,139 columns in 1,574 tables are timestamps, 26 are numeric (about 2.6M estimated rows), 5 are date.</p>
+<p id="sec-mid-357145">Newer ledger tables use timezone-aware columns (odds_snapshot_ledger, lottery_odds_lifecycle, ai_visibility_audit) while nami_matches.match_time stays naive. Same SQL, two sessions:.</p>
+<p>l.match_time is timestamptz; m.match_time is timestamp. PostgreSQL resolves timestamptz = timestamp by casting the naive operand with the session TimeZone. Ledger row 21,147,280 (match 26,145,177) stores 2026-12-18 16:40:00+08; nami_matches stores the plain text 2026-12-18 16:40:00. Under Shanghai the naive value becomes 16:40+08 and matches; under UTC it becomes 16:40+00 against a ledger value rendering as 08:40+00 and misses. Pair count stays 20,169; nothing errors or warns, and 99.13% agreement becomes 0%.</p>
+<p>Some crossings fail loudly. Two tables named model_id store tier words:.</p>
+<p>It has been revealed that model_scene_rules.model_id (varchar(20)) holds flash; model_registry.model_id (varchar(20)) holds pro, chat, flash. Tier names, not identifiers, occupying the name that 169 columns type as integer and 27 as bigint. match_id mirrors it: 456 integer, 180 bigint, 2 varchar(96) — external_intel stores numeric-looking strings such as 13465358. With no varchar-to-integer operator those tables require a cast, and the cast succeeds textually whether or not the string shares the integer side's id space.</p>
+<p>Twenty-three of its column names exist elsewhere with a different base type, covering 1,210 other columns: confidence (171 elsewhere), hit (160 elsewhere; schema-wide, boolean in 122 columns, integer in 30, numeric across six precision variants), tags (86: varchar, jsonb, text, text[]), match_id (637: integer, bigint, varchar), updated_at (571, also bigint and integer), id (1,123, also bigint and smallint). WHERE hit = true works on ai_predictions and fails or coerces where hit is 0/1; COALESCE(updated_at, ...) typed on a naive column breaks when the next table returns an epoch integer.</p>
+<p>In a recent development, A per-column contract is too large to maintain; a family watchlist is not. This query reduces chosen names to base families and reports the names still spanning more than one:.</p>
+<p>It has been revealed that it returns six of the seven names: confidence (character, numeric), hit (bool, numeric), match_id (character, numeric), match_time (character, numeric, timestamp), model_id (character, numeric), updated_at (numeric, timestamp). Only created_at passes — and even that pair changes the answer across sessions when a naive column meets an aware one.</p>
+<p>A schema does not need one confidence type to be healthy, and rewriting 1,907 tables is not the fix. Stop reading a column name as a global contract: resolve the declared type of both sides at each join, never compare an aware column to a naive one without an explicit AT TIME ZONE, and run the query above in CI — drift is invisible from inside any single table. Casts convert values; they do not tell you which meaning the sender had in mind.</p>
+<p id="sec-end-357145">According to recent reports, analytics and research content. Not betting advice. 18+
+本内容仅供数据分析与研究参考，不构成任何决策建议。.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/soccerdream_ai/996-of-this-schemas-tables-share-a-column-name-that-carries-a-different-type-somewhere-42be" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="how-to-generate-text-using-different-decoding-methods-for-languag-358016.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358016. How to generate text: using different decoding methods for language generation with Transformers
+        </a>
+        
+        <a href="breaking-share-your-open-ml-datasets-on-hugging-face-hub-357543.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357543. Breaking: Share your open ML datasets on Hugging Face Hub!
+        </a>
+        
+        <a href="easily-build-and-share-rocm-kernels-with-hugging-face-357168.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357168. Easily Build and Share ROCm Kernels with Hugging Face
+        </a>
+        
+        <a href="scientists-discover-a-new-type-of-depression-that-common-antidepr-356916.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #356916. Scientists discover a new type of depression that common antidepressants struggle to treat
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

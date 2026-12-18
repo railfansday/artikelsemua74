@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-345734">In a recent development, an on-call engineer cleaning up a self-hosted AI workspace may be tempted to delete a group grant or a direct member grant once a model is working. Before deleting either path, compute the union of recipients and the overlap between the two paths. The calculation is small, but it prevents a common mistake: removing the only remaining path for one member while the model still looks configured for everyone else. The example below is hypothetical and illustrates editor-state reasoning, not a server access test.</p>
-<p>Industry observers note that in MonkeyAI's model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; either missing list is treated as [], and enabled is read separately (models-page.tsx L319–L325). The self-hosting guide claims a team model is granted to a member or group, and when a model is missing it advises checking whether the model is enabled and accessible to the member or group (README, self-host MonkeyAI). The editor fields describe editor state, not the server's access-control decision (models-page.tsx L319–L325). <span style="font-size:13px;">(Related: <a href="breaking-pennsylvania-gov-shapiro-opts-state-into-trumps-scholars-346629.html" style="color:#2563eb; font-weight:600;">Breaking: Pennsylvania Gov. Shapiro opts state into Tru...</a>)</span></p>
-<p>In a recent development, two boundaries matter before doing arithmetic. First, a missing recipient list and an explicit empty list both appear as [] in this editor state. Second, group membership is not in the model editor snapshot; it is a separate input. <span style="font-size:13px;">(Related: <a href="majority-of-americans-support-government-run-health-care-for-firs-346626.html" style="color:#2563eb; font-weight:600;">Majority of Americans support government-run health car...</a>)</span></p>
+<p>Industry observers note that in MonkeyAI's model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; either missing list is treated as [], and enabled is read separately (models-page.tsx L319–L325). The self-hosting guide claims a team model is granted to a member or group, and when a model is missing it advises checking whether the model is enabled and accessible to the member or group (README, self-host MonkeyAI). The editor fields describe editor state, not the server's access-control decision (models-page.tsx L319–L325). <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>In a recent development, two boundaries matter before doing arithmetic. First, a missing recipient list and an explicit empty list both appear as [] in this editor state. Second, group membership is not in the model editor snapshot; it is a separate input. <span style="font-size:13px;">(Related: <a href="breaking-leveraging-pre-trained-language-model-checkpoints-for-en-358010.html" style="color:#2563eb; font-weight:600;">Breaking: Leveraging Pre-trained Language Model Checkpo...</a>)</span></p>
 <p>Sources indicate that all records below are invented. For this hand calculation, define the editor-visible recipient set as memberIds ∪ rosters(groupIds), and define overlap as memberIds ∩ rosters(groupIds). This is a bookkeeping rule for the example, not a claim that the server computes access by this exact union.</p>
 <p>Sources indicate that clearing memberIds is safe only because both direct recipients also appear in the group roster. Removing g-research is not safe for u-chen, who has no direct member entry.</p>
 <p id="sec-mid-345734">Change one input: suppose g-research contains only {u-chen}. Keep enabled: true, groupIds: ["g-research"], and memberIds: ["u-ana", "u-ben"].</p>
@@ -182,20 +182,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="what-is-fine-tuning-how-a-base-model-becomes-a-specialist-before--352525.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352525. What Is Fine-Tuning? How a Base Model Becomes a Specialist Before OpenAI's December 15 Cutoff
+        </a>
+        
         <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #346609. What to Check Before Adding a Tripo Model to a Website
         </a>
         
-        <a href="what-is-fine-tuning-how-a-base-model-becomes-a-specialist-before--341112.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #341112. What Is Fine-Tuning? How a Base Model Becomes a Specialist Before OpenAI's December 15 Cutoff
+        <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358017. How to train a upcoming language model from scratch using Transformers and Tokenizers
         </a>
         
-        <a href="what-to-get-right-before-you-ship-webhooks-346607.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346607. What to get right before you ship webhooks
-        </a>
-        
-        <a href="designing-apps-for-ai-glasses-6-checks-developers-should-make-bef-346599.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346599. Designing Apps for AI Glasses: 6 Checks Developers Should Make Before Shipping
+        <a href="breaking-leveraging-pre-trained-language-model-checkpoints-for-en-358010.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358010. Breaking: Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models
         </a>
         
     </div>

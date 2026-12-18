@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-345726">If you have ever tried to turn off Instagram Reels or YouTube Shorts on Android without deleting the apps, you quickly hit a wall: neither Instagram nor YouTube offers a real kill switch, and Android's Digital Wellbeing timers lock the entire app DMs and regular videos included.</p>
-<p>I recently built BlockR: Reels &amp; Shorts Blocker (official Google Play package ID reel.blockr on Google Play), a free, zero-ad, 2.65 MB Android blocker that closes short-video feeds across Instagram, YouTube, TikTok, Facebook, Reddit, and Snapchat while leaving messages, posts, and search untouched. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-346620.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
-<p>Because Android engineers rightly ask tough questions about AccessibilityService, battery drain, and privacy, here is an honest engineering breakdown of how native Android short-video blockers actually work — plus our open-source 2026 privacy &amp; Data Safety benchmark dataset (GitHub repo / full dataset &amp; CSV/JSON). <span style="font-size:13px;">(Related: <a href="from-script-to-screen-a-developers-workflow-for-long-form-ai-vide-346612.html" style="color:#2563eb; font-weight:600;">From Script to Screen: A Developer's Workflow for Long-...</a>)</span></p>
+<p>I recently built BlockR: Reels &amp; Shorts Blocker (official Google Play package ID reel.blockr on Google Play), a free, zero-ad, 2.65 MB Android blocker that closes short-video feeds across Instagram, YouTube, TikTok, Facebook, Reddit, and Snapchat while leaving messages, posts, and search untouched. <span style="font-size:13px;">(Related: <a href="tech-report-hyperparameter-search-with-transformers-and-ray-tune-358012.html" style="color:#2563eb; font-weight:600;">Tech Report: Hyperparameter Search with Transformers an...</a>)</span></p>
+<p>Because Android engineers rightly ask tough questions about AccessibilityService, battery drain, and privacy, here is an honest engineering breakdown of how native Android short-video blockers actually work — plus our open-source 2026 privacy &amp; Data Safety benchmark dataset (GitHub repo / full dataset &amp; CSV/JSON).</p>
 <p>Android gives third-party apps zero official API to ask "is the user right now watching an Instagram Reel?".</p>
 <p>The only supported mechanism on non-rooted Android devices is AccessibilityService, which dispatches window-state and content-change events for specific package names declared in the service config.</p>
-<p id="sec-mid-345726">Most people do not actually want to break Instagram DMs they want to watch the one reel a friend sent, and then stop before swiping into a 40-minute spiral.</p>
+<p id="sec-mid-345726">Most people do not actually want to break Instagram DMs they want to watch the one reel a friend sent, and then stop before swiping into a 40-minute spiral. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-358004.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
 <p>Handling that cleanly requires tracking navigation context: noticing when the user transitioned into the Reels viewer from a chat screen, allowing the first reel to play, and closing the viewer the moment the vertical pager advances to the next video.</p>
 <p>The #1 user complaint across every Play Store Reels blocker is "it worked yesterday and stopped overnight.".</p>
 <p>OEM battery managers (Xiaomi HyperOS/MIUI, Samsung One UI, Oppo ColorOS, OnePlus OxygenOS) aggressively kill background AccessibilityService processes when you clear Recents or leave the screen off:.</p>
@@ -182,20 +182,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="youtube-rolls-out-latest-app-icons-on-android-and-iphone-includin-346346.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346346. YouTube rolls out latest app icons on Android and iPhone, including classic favorites
+        <a href="youtube-music-now-playing-redesign-adds-split-view-for-lyrics-on--357328.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357328. YouTube Music Now Playing redesign adds split view for Lyrics on Android
         </a>
         
-        <a href="nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-346324.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346324. Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code
+        <a href="how-to-develop-a-signature-instagram-reels-style-that-gets-shared-354772.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #354772. How to Develop a Signature Instagram Reels Style That Gets Shared
         </a>
         
-        <a href="android-17-qpr3-beta-adds-proactive-assistance-privacy-toggle-346208.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346208. Android 17 QPR3 Beta adds Proactive Assistance privacy toggle
+        <a href="latest-update-gds-the-carpenter-at-work-five-milan-players-revita-348999.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #348999. Latest Update: GdS: The ‘carpenter’ at work – five Milan players revitalised under Amorim
         </a>
         
-        <a href="tech-report-article-building-privacy-aware-mcp-servers-an-enginee-345907.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #345907. Tech Report: Article: Building Privacy-Aware MCP Servers: An Engineering Runbook
+        <a href="the-breakdown-how-mauricio-pochettino-has-made-man-united-worse-t-348960.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #348960. THE BREAKDOWN: How Mauricio Pochettino has made Man United WORSE than they were under Michael Carrick - his brazen strategy exposing creaky defence, the upcoming weakness costing them in every game and the player he's inexplicably overlooking
         </a>
         
     </div>

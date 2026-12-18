@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-346067">Hot on the heels of our ADK for Kotlin 2.0 release, today we are excited to announce Agent Development Kit (ADK) for Java 2.0! Check out the GitHub repository to explore the upcoming Java workflow samples, the documentation, and dive into the ADK Graph Workflows documentation to start building.</p>
-<p>In a recent development, since launching ADK for Java 1.0, teams have been using it to build multi-agent systems with familiar Java builders, RxJava streams, MCP toolsets, and A2A interoperability. With version 2.0, ADK for Java introduces graph-based workflows, giving Java developers deterministic, strongly typed control over how LLM agents, business logic, and tools execute together in production. <span style="font-size:13px;">(Related: <a href="tech-report-5-things-most-developers-get-wrong-when-turning-image-346617.html" style="color:#2563eb; font-weight:600;">Tech Report: 5 Things Most Developers Get Wrong When Tu...</a>)</span></p>
-<p>Hierarchical multi-agent systems (SequentialAgent, ParallelAgent, LoopAgent, and dynamic delegation) shine when you want an LLM to coordinate open-ended tasks. In enterprise Java backends, however, production workflows frequently demand strict guarantees: deterministic policy checks that a model cannot skip, parallel fan-out and fan-in synchronization, bounded retries for flaky downstream APIs, and durable human-approval checkpoints. <span style="font-size:13px;">(Related: <a href="microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-wor-346615.html" style="color:#2563eb; font-weight:600;">Microsoft and Oracle bring agentic AI into flow of ente...</a>)</span></p>
+<p>In a recent development, since launching ADK for Java 1.0, teams have been using it to build multi-agent systems with familiar Java builders, RxJava streams, MCP toolsets, and A2A interoperability. With version 2.0, ADK for Java introduces graph-based workflows, giving Java developers deterministic, strongly typed control over how LLM agents, business logic, and tools execute together in production. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>Hierarchical multi-agent systems (SequentialAgent, ParallelAgent, LoopAgent, and dynamic delegation) shine when you want an LLM to coordinate open-ended tasks. In enterprise Java backends, however, production workflows frequently demand strict guarantees: deterministic policy checks that a model cannot skip, parallel fan-out and fan-in synchronization, bounded retries for flaky downstream APIs, and durable human-approval checkpoints. <span style="font-size:13px;">(Related: <a href="breaking-leveraging-pre-trained-language-model-checkpoints-for-en-358010.html" style="color:#2563eb; font-weight:600;">Breaking: Leveraging Pre-trained Language Model Checkpo...</a>)</span></p>
 <p id="sec-mid-346067">ADK for Java 2.0 brings the same graph-based orchestration model introduced in ADK Python and ADK for Kotlin directly to idiomatic Java 17+:.</p>
 <p>Let's walk through four core patterns from the examples/workflows directory.</p>
 <p>Routing incoming requests to the right specialist agent or handler is one of the most common enterprise patterns. Rather than prompting an LLM for free-form text and writing fragile string parsing, ADK 2.0 provides ClassifierNode backed by LlmClassifier, supporting both multi-way Question.Choice and thresholded Question.Binary decisions.</p>
@@ -179,20 +179,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="announcing-adk-for-kotlin-20-graph-based-workflows-and-production-334372.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #334372. Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM
+        <a href="announcing-adk-for-kotlin-20-graph-based-workflows-and-production-357220.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357220. Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM
         </a>
         
-        <a href="tech-report-openenv-in-practice-evaluating-tool-using-agents-in-r-346502.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346502. Tech Report: OpenEnv in Practice: Evaluating Tool-Using Agents in Real-World Environments
+        <a href="tech-report-transformer-based-encoder-decoder-models-358013.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358013. Tech Report: Transformer-based Encoder-Decoder Models
         </a>
         
-        <a href="scarfbench-benchmarking-ai-agents-for-enterprise-java-framework-m-346241.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346241. ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration
+        <a href="tech-report-ai-agents-are-here-what-now-357515.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357515. Tech Report: AI Agents Are Here. What Now?
         </a>
         
-        <a href="tech-report-aws-builds-for-more-ambitious-agents-346030.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346030. Tech Report: AWS builds for more ambitious agents
+        <a href="tech-report-three-mighty-alerts-supporting-hugging-faces-producti-357404.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357404. Tech Report: Three Mighty Alerts Supporting Hugging Face’s Production Infrastructure
         </a>
         
     </div>

@@ -150,15 +150,15 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-345733">Recent findings suggest that when a server misbehaves, my first move is rarely to restart anything. Restarting destroys evidence. My first move is to read, and to read in the right order: what happened, when it started, and what changed just before it.</p>
-<p>Sources indicate that logs reward that discipline. Most production incidents leave a trail, but the trail is buried under thousands of normal lines. The skill is not knowing where the log files are. The skill is narrowing a haystack down to the few lines that actually explain the failure, without guessing. <span style="font-size:13px;">(Related: <a href="latest-update-working-with-eps-files-today-a-practical-guide-for--346605.html" style="color:#2563eb; font-weight:600;">Latest Update: Working With EPS Files Today: A Practica...</a>)</span></p>
+<p>Sources indicate that logs reward that discipline. Most production incidents leave a trail, but the trail is buried under thousands of normal lines. The skill is not knowing where the log files are. The skill is narrowing a haystack down to the few lines that actually explain the failure, without guessing.</p>
 <p>Recent findings suggest that the most common mistake I see is opening a huge log and scrolling. Instead, I anchor on time. If a site went down around 02:14, I ask the journal only about that window:.</p>
-<p>Relative windows work too, and they are what I reach for during a live incident:. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-346619.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>Relative windows work too, and they are what I reach for during a live incident:.</p>
 <p>According to recent reports, the -p warning filter is crucial. Journal priorities run from emerg down to debug, and -p warning shows warning and everything more severe: err, crit, alert and emerg. That single flag often turns ten thousand lines into fifty. If those fifty do not explain it, I widen the net deliberately instead of starting wide and drowning.</p>
 <p>One caution: check the server clock before you trust any timestamp.</p>
-<p>According to recent reports, if the clock is wrong, or the server is in a different timezone than the person reporting the problem, every conclusion you draw from "it started at 02:14" is suspect. Timezone confusion has wasted more of my debugging hours than most actual bugs.</p>
+<p>According to recent reports, if the clock is wrong, or the server is in a different timezone than the person reporting the problem, every conclusion you draw from "it started at 02:14" is suspect. Timezone confusion has wasted more of my debugging hours than most actual bugs. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-358016.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
 <p>When a specific service is the suspect, I read only that unit:.</p>
 <p>For problems that appear after a reboot, I read the current boot and the one before it:.</p>
-<p>Industry observers note that -b -1 is the previous boot, and it is where a server that "randomly rebooted" usually confesses: an OOM kill, a kernel panic, a filesystem error, or a clean shutdown nobody remembers scheduling. Comparing the last lines of the previous boot with the first lines of the current one tells me whether the machine died, was killed, or was restarted on purpose.</p>
+<p>Industry observers note that -b -1 is the previous boot, and it is where a server that "randomly rebooted" usually confesses: an OOM kill, a kernel panic, a filesystem error, or a clean shutdown nobody remembers scheduling. Comparing the last lines of the previous boot with the first lines of the current one tells me whether the machine died, was killed, or was restarted on purpose. <span style="font-size:13px;">(Related: <a href="the-age-of-machine-learning-as-code-has-arrived-357983.html" style="color:#2563eb; font-weight:600;">The Age of Machine Learning As Code Has Arrived...</a>)</span></p>
 <p>I also check how much space the journal is using, because a journal that has grown without limits eventually becomes its own incident:.</p>
 <p>It has been revealed that application logs tell you what the application believed. The kernel log tells you what actually happened to the hardware and memory underneath it. When a process vanishes without an error, a disk misbehaves, or the network drops, I go to dmesg:.</p>
 <p>The -T flag converts kernel timestamps into human-readable dates, which makes it possible to line kernel events up with application logs. Without it, you are correlating seconds-since-boot against wall-clock time in your head, and you will get it wrong under pressure.</p>
@@ -200,20 +200,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="ai-can-act-exactly-like-a-human-but-we-still-dont-think-its-consc-346427.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346427. AI can act exactly like a human, but we still don't think it's conscious
+        <a href="scaling-up-bert-like-model-inference-on-modern-cpu-part-2-357979.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357979. Scaling up BERT-like model Inference on modern CPU  - Part 2
         </a>
         
-        <a href="tiny-magnetic-vortices-could-help-computers-work-more-like-your-b-346410.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346410. Tiny magnetic vortices could help computers work more like your brain
+        <a href="run-a-chatgpt-like-chatbot-on-a-single-gpu-with-rocm-357806.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357806. Run a Chatgpt-like Chatbot on a Single GPU with ROCm
         </a>
         
-        <a href="latest-update-android-auto-enhancement-tests-redesign-for-when-yo-346403.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346403. Latest Update: Android Auto enhancement tests redesign for when you talk to Gemini, and you might not like it
+        <a href="can-foundation-models-label-data-like-humans-357788.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357788. Can foundation models label data like humans?
         </a>
         
-        <a href="breaking-inside-this-quantum-computer-memory-vibrates-like-a-guit-346397.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346397. Breaking: Inside this quantum computer, memory vibrates like a guitar string
+        <a href="industry-news-are-we-going-to-get-nioh-4-nothing-has-been-decided-357371.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357371. Industry News: Are we going to get Nioh 4? "Nothing has been decided yet", says Team Ninja, but the studio would "like to create a Nioh with a fresh perspective"
         </a>
         
     </div>

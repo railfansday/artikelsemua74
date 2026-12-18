@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Run Claude Code, Codex and Antigravity on a Headless Linux Server With Tailscale, Controlled From Your Phone</title>
+    <meta name="description" content="TaroBird is an open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). It supports Codex, Claude Code, DeepSeek and">
+    <meta name="keywords" content="network, host, phone, server, code, tarobot, tarobird, tailscale">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/run-claude-code-codex-and-antigravity-on-a-headless-linux-server--357118.html">
+    
+    <meta property="og:title" content="Run Claude Code, Codex and Antigravity on a Headless Linux Server With Tailscale, Controlled From Your Phone">
+    <meta property="og:description" content="TaroBird is an open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). It supports Codex, Claude Code, DeepSeek and">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjubr1pihjd6l9k1h6ek0.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/run-claude-code-codex-and-antigravity-on-a-headless-linux-server--357118.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Run Claude Code, Codex and Antigravity on a Headless Linux Server With Tailscale, Controlled From Your Phone">
+    <meta name="twitter:description" content="TaroBird is an open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). It supports Codex, Claude Code, DeepSeek and">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjubr1pihjd6l9k1h6ek0.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Run Claude Code, Codex and Antigravity on a Headless Linux Server With Tailscale, Controlled From Your Phone", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjubr1pihjd6l9k1h6ek0.png"], "datePublished": "2026-12-18T05:12:30", "dateModified": "2026-12-18T05:14:33.859874", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/run-claude-code-codex-and-antigravity-on-a-headless-linux-server--357118.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Run Claude Code, Codex and Antigravity on a Headless Linux Server With Tailscale?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Run Claude Code, Codex and Antigravity on a Headless Linux S' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Run Claude Code, Codex and Antigravity on a Headless Linux Server With Tailscale, Controlled From Your Phone</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 18 Dec 2026 &bull; ⏱️ 4 min read (887 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>TaroBird is an open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM).</li><li style='margin-bottom:6px;'>If you want to run Claude Code, Codex or Antigravity on a headless Linux server or VPS and control them from your phone over Tailscale, TaroBird v1.11.4 gives that server a chat-style interface without a desktop.</li><li style='margin-bottom:6px;'>Sources indicate that the TaroBird documentation describes the model directly: "TaroBot can run as a headless host.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-357118"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-357118"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-357118"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Run Claude Code, Codex and Antigravity on a Headless Linux Server With Tailscale, Controlled From Your Phone" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjubr1pihjd6l9k1h6ek0.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-357118">TaroBird is an open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). It supports Codex, Claude Code, DeepSeek and other terminal agents, with no learning curve. Your phone can pick up any task from your computer at any time: away from your desk, you can still send tasks, follow progress and get results.</p>
+<p>If you want to run Claude Code, Codex or Antigravity on a headless Linux server or VPS and control them from your phone over Tailscale, TaroBird v1.11.4 gives that server a chat-style interface without a desktop. The standalone Host and CLI package runs TaroBird as a background service on the server, the official Claude Code, Codex and Antigravity CLIs installed there become Bots, and your phone pairs with the host so you can send tasks, follow progress, answer approvals and receive files from anywhere your Tailscale network reaches. The same server can later join a private network with your Mac or PC, so every host's Bots appear in one list. <span style="font-size:13px;">(Related: <a href="train-a-sentence-embedding-model-with-1b-training-pairs-357982.html" style="color:#2563eb; font-weight:600;">Train a Sentence Embedding Model with 1B Training Pairs...</a>)</span></p>
+<p>Sources indicate that the TaroBird documentation describes the model directly: "TaroBot can run as a headless host. You can close its desktop window and use a paired phone to create Bots, send tasks, respond to approvals and receive files. The host computer still needs to be awake and reachable." On a Linux server there is no desktop window to begin with, so the Host CLI manages the host while the installed AI CLIs execute the work. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>Download the standalone Host and CLI package tarobird-1.11.4.tgz from GitHub Releases, under the same system user that will run the Bots. The package needs a compatible Node (Node 22.12 or later; official Node 24 is recommended). Then:.</p>
+<p>In a recent development, tarobot init requires --name, because the first run must name the host. On Linux, the host stores its data in $XDG_DATA_HOME/com.tarobot.client/host (by default under ~/.local/share/), and tarobot service install registers a systemd --user service. After tarobot start, the host runs in the background and is ready to pair.</p>
+<p>Recent findings suggest that install and sign in to the official Claude Code, Codex and Antigravity CLIs on the server under the same user. On a headless host you can check what TaroBird detects with tarobird engines status --json, and set a full program path per engine with tarobird engines set. Each Bot then runs its official CLI on the server, and its workspace, conversations and files stay there.</p>
+<p id="sec-mid-357118">Connect the server and your phone to the same Tailscale network, then create a pairing invitation on the server:.</p>
+<p>Industry observers note that --tailscale uses the existing Tailscale network interface; on the same LAN you can use tarobot pair --lan instead. The command prints a terminal QR code and the full connection details. On the phone, open TaroBird and use Scan connection QR code, or copy the connection details and use Paste connection details. The phone then indicates an 8-digit pairing code. If no device is paired yet, approve it on the server with tarobot devices approve followed by that code. The pairing screen notes: "CLI hosts also support confirmation from a paired phone. Without a paired device, run tarobot devices approve followed by the code above in the host terminal." An invitation is valid for 5 minutes and allows one upcoming device to request pairing, so run tarobot pair --tailscale again if it expires.</p>
+<p>Once paired, open a Claude Code, Codex or Antigravity Bot chat on your phone, send a task, and read the reply as it arrives. The phone bottom bar shows Message, Bot and Me, plus Workflow when TeamWork is enabled. Me -&gt; Tools on the selected computer gives you File center, Skills &amp; MCP, Scheduled tasks and Bot status for the server. In v1.11.4, the mobile app opens the conversation list while paired computers reconnect: previously visible conversations can appear from local storage, and each computer refreshes its own list as soon as it connects.</p>
+<p>In a recent development, after the first phone is paired, new devices can be confirmed from that phone. Devices &amp; network shows Add device (described as "Phone, tablet or computer · Show connection QR code") and Enter code to confirm. On a desktop with TaroBird, Add device offers Same Wi-Fi and Remote access with Tailscale; the Tailscale option notes: "No separate VPS is needed. Keep your computer awake and online and both devices connected to Tailscale. Your network access rules must allow the phone to reach the host." Enter the 8-digit code shown on the new device, check it, and tap Approve pairing.</p>
+<p>If your Mac or PC also runs TaroBird, the server can share one list with it. Before any network exists, Devices &amp; network reveals No network yet with the explanation "A network brings each host’s Bots into one list. Bots, conversations and files stay on their original computers." Choose Create network on one host, then Join network next to the other under Hosts available to join. From the CLI, the same steps are tarobot network create --name, tarobot network offer, tarobot network propose, tarobot network admit and tarobot network join. With Network-wide Bot messaging on, a Bot on the Linux server can hand a task to a Bot on your desktop, and the reply comes back to the conversation.</p>
+<p id="sec-end-357118">Install TaroBird on your server and phone from TaroBird on GitHub:.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/hugo-lange/run-claude-code-codex-and-antigravity-on-a-headless-linux-server-with-tailscale-controlled-from-35pf" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-357329.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357329. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
+        </a>
+        
+        <a href="llm-inference-on-edge-a-fun-and-easy-guide-to-run-llms-via-react--357479.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357479. LLM Inference on Edge: A Fun and Easy Guide to run LLMs via React Native on your Phone!
+        </a>
+        
+        <a href="free-ai-pentest-for-replit-claude-code-357100.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #357100. Free AI pentest for Replit, Claude Code
+        </a>
+        
+        <a href="breaking-perplexity-moves-into-vibe-coding-with-its-rival-to-clau-352670.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #352670. Breaking: Perplexity moves into vibe coding with its rival to Claude Code and Cursor
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

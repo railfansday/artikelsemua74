@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-346039">Gleam's first-party support for FFI (Foreign Function Interface) lets you define functions which implementation live outside your regular gleam code. When building a website with Lustre, they can be called to run code from external javascript libraries. In my case, I used a small diagram renderer library called Pele to render my mermaid code blocks.</p>
-<p>In a recent development, the library needs to be imported first. If you are already using lustre_dev_tools, just add a link to the project's configuration file, and it will be automatically included in the final html during the build process, creating a global pele object that can be used inside your code. <span style="font-size:13px;">(Related: <a href="federal-panel-moves-to-exempt-trumps-lincoln-promenade-project-fr-346630.html" style="color:#2563eb; font-weight:600;">Federal panel moves to exempt Trump’s Lincoln promenade...</a>)</span></p>
-<p>Now we just need to write some Javascript code. This snippet selects each  element that contain the "mermaid" class, and it renders the SVG inside them. The diagrams can also be themed using CSS variables to match your website's look. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-346609.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>In a recent development, the library needs to be imported first. If you are already using lustre_dev_tools, just add a link to the project's configuration file, and it will be automatically included in the final html during the build process, creating a global pele object that can be used inside your code. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>Now we just need to write some Javascript code. This snippet selects each  element that contain the "mermaid" class, and it renders the SVG inside them. The diagrams can also be themed using CSS variables to match your website's look. <span style="font-size:13px;">(Related: <a href="how-to-generate-text-using-different-decoding-methods-for-languag-358016.html" style="color:#2563eb; font-weight:600;">How to generate text: using different decoding methods ...</a>)</span></p>
 <p id="sec-mid-346039">Sources indicate that that javascript implementation lives in a file called blog_ffi.mjs inside my src directory. When writing the external function you also need to point it at the correct file and function name.</p>
 <p>There's a chance of the DOM not being ready in time when you try to patch it. To prevent that, we can use effect.before_paint to run the external code as a side-effect just after the virtual document is ready, but before we display it on the screen. I configured the function to run during navigation. Whenever a page opens, a message is sent and the effect is triggered.</p>
 <p id="sec-end-346039">Recent findings suggest that I used it to display how my website loads data from different sources. Sending a bunch of requests on startup and updating the Model as the responses are decoded.</p>
@@ -178,20 +178,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="federal-panel-moves-to-exempt-trumps-lincoln-promenade-project-fr-346630.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346630. Federal panel moves to exempt Trump’s Lincoln promenade project from review
+        <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358017. How to train a upcoming language model from scratch using Transformers and Tokenizers
         </a>
         
-        <a href="breaking-pennsylvania-gov-shapiro-opts-state-into-trumps-scholars-346629.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346629. Breaking: Pennsylvania Gov. Shapiro opts state into Trump’s scholarship blueprint
+        <a href="how-to-generate-text-using-different-decoding-methods-for-languag-358016.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358016. How to generate text: using different decoding methods for language generation with Transformers
         </a>
         
-        <a href="defense-bill-hits-roadblock-with-little-time-left-on-the-houses-c-346628.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346628. Defense bill hits roadblock with little time left on the House’s calendar
+        <a href="latest-update-the-reformer-pushing-the-limits-of-language-modelin-358015.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358015. Latest Update: The Reformer - Pushing the limits of language modeling
         </a>
         
-        <a href="a-familys-stock-trades-are-complicating-a-populists-path-to-the-p-346627.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346627. A family’s stock trades are complicating a populist’s path to the presidency
+        <a href="tech-report-block-sparse-matrices-for-smaller-and-faster-language-358014.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #358014. Tech Report: Block Sparse Matrices for Smaller and Faster Language Models
         </a>
         
     </div>

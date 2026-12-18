@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368541">Autonomous agent loops fail and retry constantly. An LLM calls your issue_credit tool, your HTTP handler writes to Postgres, and then a network timeout or agent runtime restart causes the model to invoke issue_credit a second time with identical parameters.</p>
-<p>Sources indicate that without idempotency, your user gets credited twice—or worse, receives two duplicate emails and webhook events. Relying on in-memory Set caches fails the moment your server restarts or scales beyond one container. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-369409.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
-<p>The rock-solid solution combines two classic database patterns inside a single ACID transaction: an idempotency key ledger and a transactional outbox table.</p>
+<p>Sources indicate that without idempotency, your user gets credited twice—or worse, receives two duplicate emails and webhook events. Relying on in-memory Set caches fails the moment your server restarts or scales beyond one container. <span style="font-size:13px;">(Related: <a href="tech-report-how-to-add-idempotency-keys-to-a-nodejs-api-with-post-380344.html" style="color:#2563eb; font-weight:600;">Tech Report: How to Add Idempotency Keys to a Node.js A...</a>)</span></p>
+<p>The rock-solid solution combines two classic database patterns inside a single ACID transaction: an idempotency key ledger and a transactional outbox table. <span style="font-size:13px;">(Related: <a href="ex-overwatch-boss-jeff-kaplan-says-live-service-games-get-more-ha-380320.html" style="color:#2563eb; font-weight:600;">Ex-Overwatch boss Jeff Kaplan says live-service games g...</a>)</span></p>
 <p>Create two tables alongside your business domain table (wallet_credits). Notice the composite primary key (scope, idempotency_key) and the request_hash column, which prevents accidental reuse of the same key with different arguments.</p>
 <p>Because wallet_credits, idempotency_ledger, and outbox_events live in the same database, either all three commit together or none of them exist.</p>
-<p id="sec-mid-368541">Industry observers note that when your agent tool handler receives a call, compute a deterministic SHA-256 hash of the canonical arguments. Inside BEGIN ... COMMIT, insert a lock or check idempotency_ledger first. Using pg_advisory_xact_lock keyed on (scope, idempotencyKey) serializes concurrent duplicate requests cleanly without throwing serialization errors to the caller. <span style="font-size:13px;">(Related: <a href="industry-news-5-summit-takeaways-trump-denounced-ukraines-leader--369421.html" style="color:#2563eb; font-weight:600;">Industry News: 5 summit takeaways: Trump denounced Ukra...</a>)</span></p>
+<p id="sec-mid-368541">Industry observers note that when your agent tool handler receives a call, compute a deterministic SHA-256 hash of the canonical arguments. Inside BEGIN ... COMMIT, insert a lock or check idempotency_ledger first. Using pg_advisory_xact_lock keyed on (scope, idempotencyKey) serializes concurrent duplicate requests cleanly without throwing serialization errors to the caller.</p>
 <p>Here is the complete TypeScript implementation (src/creditTool.ts):.</p>
 <p>Notice what happens if the LLM agent retries issue_credit three times with the same idempotencyKey: the first call inserts the credit and queues exactly one outbox event; the second and third calls return { ...responsePayload, replayed: true } with zero extra database mutations and zero duplicate notifications.</p>
 <p>In a recent development, now a lightweight background worker drains outbox_events and sends webhooks or emails asynchronously. Using FOR UPDATE SKIP LOCKED lets you run multiple worker instances concurrently without two workers grabbing the same outbox row.</p>
@@ -183,20 +183,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="how-to-add-idempotency-keys-to-a-nodejs-api-with-postgresql-357417.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357417. How to Add Idempotency Keys to a Node.js API with PostgreSQL
+        <a href="tech-report-how-to-add-idempotency-keys-to-a-nodejs-api-with-post-380344.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380344. Tech Report: How to Add Idempotency Keys to a Node.js API with PostgreSQL
         </a>
         
-        <a href="introducing-the-latest-microsoft-iq-putting-your-organizations-in-369401.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369401. Introducing the latest Microsoft IQ: Putting your organization’s intelligence to work in every agent
+        <a href="tuning-evaluation-metrics-to-your-agents-domain-380268.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380268. Tuning evaluation metrics to your agent's domain
         </a>
         
-        <a href="why-the-agent-isnt-the-hard-part-where-developers-go-wrong-with-a-369389.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369389. Why the Agent Isn’t the Hard Part: Where Developers Go Wrong With Agentic Workflows
+        <a href="gemini-agent-will-soon-get-google-messages-access-as-gemini-live--380267.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380267. Gemini agent will soon get Google Messages access as Gemini Live goes agentic
         </a>
         
-        <a href="tech-report-what-an-ai-marketing-agent-actually-does-and-how-to-b-369372.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369372. Tech Report: What an AI Marketing Agent Actually Does, and How to Build a Guarded One
+        <a href="google-antigravity-how-agent-first-development-works-380173.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380173. Google Antigravity: How Agent-First Development Works
         </a>
         
     </div>

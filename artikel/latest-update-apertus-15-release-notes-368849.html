@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368849">Our latest release, Apertus 1.5, extends the 8B and 70B Apertus 1.0 models with image/audio understanding, an optional thinking mode, a four times longer context window, improved instruction-following, and better tool use. The updated 8B and 70B model weights were released to Hugging Face on July 24, 2026 under an Apache 2.0 license. Further details are now available from the project Technical Report, and summarized here.</p>
-<p>Apertus 1.5 is a continued pretraining of the first generation model: adding 4 trillion tokens of text and multimodal training data to the 8B model and 2 trillion tokens to the 70B model, for a total of 19T and 17T, respectively. As with every Apertus release, the models are fully open: open weights, open data, open values, and full training details. <span style="font-size:13px;">(Related: <a href="introducing-the-latest-microsoft-iq-putting-your-organizations-in-369401.html" style="color:#2563eb; font-weight:600;">Introducing the latest Microsoft IQ: Putting your organ...</a>)</span></p>
-<p>The full Apertus 1.5 training pipeline. <span style="font-size:13px;">(Related: <a href="breaking-your-ai-pipeline-works-but-can-you-trust-it-369402.html" style="color:#2563eb; font-weight:600;">Breaking: Your AI Pipeline Works. But Can You Trust It?...</a>)</span></p>
-<p>Industry observers note that we introduce multimodality in v1.5 models in an early-fusion manner, where images and audio enter Apertus as discrete tokens in the same sequence with text tokens, instead of using a separate vision encoder. Images are tokenized with the Emu3.5 tokenizer (a 512×512 image becomes 1,024 tokens) and audio with WavTokenizer (40 tokens per second). We only extend the vocabulary, so the architecture stays unchanged and training runs at text-only speed. The models understand images and audio but generate only text.</p>
+<p>Apertus 1.5 is a continued pretraining of the first generation model: adding 4 trillion tokens of text and multimodal training data to the 8B model and 2 trillion tokens to the 70B model, for a total of 19T and 17T, respectively. As with every Apertus release, the models are fully open: open weights, open data, open values, and full training details. <span style="font-size:13px;">(Related: <a href="a-preflight-checklist-for-shipping-3d-models-on-the-web-380340.html" style="color:#2563eb; font-weight:600;">A Preflight Checklist for Shipping 3D Models on the Web...</a>)</span></p>
+<p>The full Apertus 1.5 training pipeline.</p>
+<p>Industry observers note that we introduce multimodality in v1.5 models in an early-fusion manner, where images and audio enter Apertus as discrete tokens in the same sequence with text tokens, instead of using a separate vision encoder. Images are tokenized with the Emu3.5 tokenizer (a 512×512 image becomes 1,024 tokens) and audio with WavTokenizer (40 tokens per second). We only extend the vocabulary, so the architecture stays unchanged and training runs at text-only speed. The models understand images and audio but generate only text. <span style="font-size:13px;">(Related: <a href="studio-quality-product-images-without-the-studio-the-power-of-ai-380343.html" style="color:#2563eb; font-weight:600;">Studio-Quality Product Images Without the Studio: The P...</a>)</span></p>
 <p>Starting from Apertus 1.0, we continue pretraining in four stages:.</p>
 <p>Overall, more than half of the training tokens are text-only, which preserves the language abilities of Apertus 1.0. The text data is refreshed with sources such as FineWeb2-HQ+, FinePDFs, and Nemotron-CC. All fresh data, multimodal included, meets the same bar as before: publicly available, permissively licensed, and with robots.txt opt-outs respected retroactively. Every source is listed in apertus-data-transparency.</p>
 <p>Post-training runs in five stages: SFT → long-context SFT → RL → DPO → charter alignment (SDPO).</p>
@@ -196,20 +196,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="stage-tour-gets-its-first-upgrade-since-release-here-are-the-patc-362748.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #362748. Stage Tour Gets Its First Upgrade Since Release, Here Are The Patch Notes
+        <a href="stage-tour-gets-its-first-update-since-release-here-are-the-patch-374312.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #374312. Stage Tour Gets Its First Update Since Release, Here Are The Patch Notes
         </a>
         
-        <a href="tech-report-read-trumps-message-vetoing-bill-to-release-more-epst-369396.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369396. Tech Report: Read Trump’s message vetoing bill to release more Epstein files
+        <a href="tech-report-git-prepares-for-its-30-release-380097.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380097. Tech Report: Git prepares for its 3.0 release
         </a>
         
-        <a href="2027-movies-release-calendar-all-latest-films-coming-out-next-yea-369379.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369379. 2027 movies release calendar: All latest films coming out next year
+        <a href="git-prepares-for-its-30-release-380078.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380078. [$] Git prepares for its 3.0 release
         </a>
         
-        <a href="one-piece-chapter-1202-release-date-major-spoilers-369370.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369370. One Piece Chapter 1202: Release date & major spoilers
+        <a href="journaling-for-anxiety-15-prompts-to-help-you-release-stress-379991.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #379991. Journaling for anxiety: 15 prompts to help you release stress
         </a>
         
     </div>

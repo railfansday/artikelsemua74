@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368878">Industry observers note that hot on the heels of our ADK for Kotlin 2.0 release, today we are excited to announce Agent Development Kit (ADK) for Java 2.0! Check out the GitHub repository to explore the new Java workflow samples, the documentation, and dive into the ADK Graph Workflows documentation to start building.</p>
-<p>It has been revealed that since launching ADK for Java 1.0, teams have been using it to build multi-agent systems with familiar Java builders, RxJava streams, MCP toolsets, and A2A interoperability. With version 2.0, ADK for Java introduces graph-based workflows, giving Java developers deterministic, strongly typed control over how LLM agents, business logic, and tools execute together in production. <span style="font-size:13px;">(Related: <a href="5-things-most-developers-get-wrong-when-turning-images-into-html-369407.html" style="color:#2563eb; font-weight:600;">5 Things Most Developers Get Wrong When Turning Images ...</a>)</span></p>
-<p>It has been revealed that hierarchical multi-agent systems (SequentialAgent, ParallelAgent, LoopAgent, and dynamic delegation) shine when you want an LLM to coordinate open-ended tasks. In enterprise Java backends, however, production workflows frequently demand strict guarantees: deterministic policy checks that a model cannot skip, parallel fan-out and fan-in synchronization, bounded retries for flaky downstream APIs, and durable human-approval checkpoints. <span style="font-size:13px;">(Related: <a href="white-house-denies-trump-changed-taiwan-chips-policy-in-xi-dinner-369415.html" style="color:#2563eb; font-weight:600;">White House denies Trump changed Taiwan, chips policy i...</a>)</span></p>
-<p id="sec-mid-368878">ADK for Java 2.0 brings the same graph-based orchestration model introduced in ADK Python and ADK for Kotlin directly to idiomatic Java 17+:.</p>
+<p>It has been revealed that since launching ADK for Java 1.0, teams have been using it to build multi-agent systems with familiar Java builders, RxJava streams, MCP toolsets, and A2A interoperability. With version 2.0, ADK for Java introduces graph-based workflows, giving Java developers deterministic, strongly typed control over how LLM agents, business logic, and tools execute together in production. <span style="font-size:13px;">(Related: <a href="tech-report-sovereignty-you-can-verify-how-microsoft-and-intel-bu-380338.html" style="color:#2563eb; font-weight:600;">Tech Report: Sovereignty you can verify: How Microsoft ...</a>)</span></p>
+<p>It has been revealed that hierarchical multi-agent systems (SequentialAgent, ParallelAgent, LoopAgent, and dynamic delegation) shine when you want an LLM to coordinate open-ended tasks. In enterprise Java backends, however, production workflows frequently demand strict guarantees: deterministic policy checks that a model cannot skip, parallel fan-out and fan-in synchronization, bounded retries for flaky downstream APIs, and durable human-approval checkpoints.</p>
+<p id="sec-mid-368878">ADK for Java 2.0 brings the same graph-based orchestration model introduced in ADK Python and ADK for Kotlin directly to idiomatic Java 17+:. <span style="font-size:13px;">(Related: <a href="microsoft-ignite-2026-whats-newly-introduced-in-azure-the-platfor-380349.html" style="color:#2563eb; font-weight:600;">Microsoft Ignite 2026: What’s newly introduced in Azure...</a>)</span></p>
 <p>Let's walk through four core patterns from the examples/workflows directory.</p>
 <p>Industry observers note that routing incoming requests to the right specialist agent or handler is one of the most common enterprise patterns. Rather than prompting an LLM for free-form text and writing fragile string parsing, ADK 2.0 provides ClassifierNode backed by LlmClassifier, supporting both multi-way Question.Choice and thresholded Question.Binary decisions.</p>
 <p id="sec-end-368878">Here is a support-ticket workflow adapted from ClassifierNodeWorkflow.java. Notice how the first node (processInput) takes the incoming user message directly as a String without manual Content unwrapping, and how technical tickets flow into a second binary urgency classifier with a 0.7 probability threshold:.</p>
@@ -179,20 +179,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="announcing-adk-for-kotlin-20-graph-based-workflows-and-production-357220.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357220. Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM
+        <a href="announcing-adk-for-kotlin-20-graph-based-workflows-and-production-380295.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380295. Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM
+        </a>
+        
+        <a href="qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-authori-380065.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380065. QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production
         </a>
         
         <a href="scarfbench-benchmarking-ai-agents-for-enterprise-java-framework-m-369021.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #369021. ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration
         </a>
         
-        <a href="why-the-agent-isnt-the-hard-part-where-developers-go-wrong-with-a-369389.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369389. Why the Agent Isn’t the Hard Part: Where Developers Go Wrong With Agentic Workflows
-        </a>
-        
-        <a href="latest-update-tiny-agents-an-mcp-powered-agent-in-50-lines-of-cod-369358.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369358. Latest Update: Tiny Agents: an MCP-powered agent in 50 lines of code
+        <a href="how-to-build-ai-agents-with-python-fastapi-and-enterprise-apis-380307.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380307. How to Build AI Agents With Python, FastAPI, and Enterprise APIs
         </a>
         
     </div>

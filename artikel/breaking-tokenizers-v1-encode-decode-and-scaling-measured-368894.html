@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368894">Sources indicate that the tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling happening in the rest of the pipeline. Yet, in some cases, it has rapidly become key to accelerating (or slowing down) your machine learning work.</p>
-<p>Recent findings suggest that as models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enough pressure on the tokenizer that it starves the model of data. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-369408.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Users: Ollama, LM Studio...</a>)</span></p>
-<p>Recent findings suggest that this is why we have chosen to heavily focus on performance for the upcoming version 1 of tokenizers. Tokenization should be light and should scale with your workflow. Your GPUs should never sit idle waiting for the CPU to complete its tokenization. <span style="font-size:13px;">(Related: <a href="5-ai-tools-for-creating-audio-led-music-videos-a-practical-workfl-369405.html" style="color:#2563eb; font-weight:600;">5 AI Tools for Creating Audio-Led Music Videos: A Pract...</a>)</span></p>
+<p>Recent findings suggest that as models become faster and workloads scale, that balance begins to shift. Training on massive datasets, serving many concurrent requests, or repeatedly processing long inputs can put enough pressure on the tokenizer that it starves the model of data. <span style="font-size:13px;">(Related: <a href="tech-report-azure-cobalt-200-vms-now-available-proven-on-real-wor-380350.html" style="color:#2563eb; font-weight:600;">Tech Report: Azure Cobalt 200 VMs now available, proven...</a>)</span></p>
+<p>Recent findings suggest that this is why we have chosen to heavily focus on performance for the upcoming version 1 of tokenizers. Tokenization should be light and should scale with your workflow. Your GPUs should never sit idle waiting for the CPU to complete its tokenization. <span style="font-size:13px;">(Related: <a href="from-ai-generated-html-to-a-wordpress-child-theme-a-practical-wor-380341.html" style="color:#2563eb; font-weight:600;">From AI-Generated HTML to a WordPress Child Theme: A Pr...</a>)</span></p>
 <p>In this article, we look at what makes v1 faster than v0.23, often by tens of times.</p>
 <p>This work was entirely possible thanks to the rest of the ecosystem. Tokenization is a very active area of open source work, and libraries such as gigatoken, tiktoken, kitoken, tokie, fastokens, wordchipper and ai-tokenizer, as well as many others, have each pushed on what a fast tokenizer can be. We read that work, and several of the ideas below reached us because another project showed they were worth trying.</p>
 <p>Before this refactor, tokenizers was nowhere near the performance it could have had, so contributing to it may not have seemed worth it. With this refactor, we hope to make clear that we intend tokenizers to be a library worth contributing to.</p>
@@ -211,20 +211,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="scaling-up-the-uks-sought-after-semiconductor-strengths-376494.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #376494. Scaling up the UK’s sought-after semiconductor strengths
+        </a>
+        
+        <a href="a-fresh-kind-of-force-has-been-directly-measured-for-the-first-ti-376481.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #376481. A fresh kind of force has been directly measured for the first time
+        </a>
+        
+        <a href="eigen-labs-proposes-ending-token-inflation-and-scaling-back-crypt-375156.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #375156. Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI
+        </a>
+        
         <a href="lerobot-v050-scaling-every-dimension-369229.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #369229. LeRobot v0.5.0: Scaling Every Dimension
-        </a>
-        
-        <a href="benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips-369003.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369003. Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips
-        </a>
-        
-        <a href="i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-mo-368694.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #368694. I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More
-        </a>
-        
-        <a href="breaking-tokenizers-v100-faster-correct-everywhere-368576.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #368576. Breaking: tokenizers v1.0.0: Faster. Correct. Everywhere.
         </a>
         
     </div>

@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-18T13:40:04.107198",
-  "totalArticles": 12408,
+  "generatedAt": "2026-12-18T22:37:47.262302",
+  "totalArticles": 11926,
   "categoryBreakdown": {
-    "Business & Policy": 560,
-    "AI & Tech": 1026,
-    "General": 10124,
-    "Hardware & Chips": 177,
-    "Gadgets": 312,
-    "EV & Auto": 209
+    "AI & Tech": 907,
+    "General": 9787,
+    "Gadgets": 311,
+    "Business & Policy": 582,
+    "EV & Auto": 209,
+    "Hardware & Chips": 130
   },
   "topSources": {
-    "Hugging Face": 943,
-    "Co": 806,
-    "Sciencedaily": 217,
+    "Co": 845,
+    "Hugging Face": 256,
+    "Sciencedaily": 218,
     "Eschoolnews": 198,
-    "Cbssports": 173,
+    "Cbssports": 174,
     "Electrek": 150,
-    "Yahoo": 146,
-    "Dw": 140,
+    "Yahoo": 140,
+    "Dw": 139,
     "Dailymail": 137,
     "Realworkfromanywhere": 118
   },
   "latestHeadlines": [
     {
-      "id": 369425,
-      "title": "U.K. investigating leak of ambassador’s ‘angry bird’ Trump memo",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/uk-investigating-leak-of-ambassadors-angry-bird-trump-memo-369425.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 369424,
-      "title": "House Democrats unveil an ‘AI Bill of Rights’",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/house-democrats-unveil-an-ai-bill-of-rights-369424.html",
+      "id": 380351,
+      "title": "Continuous improvement comes to Microsoft Foundry",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/continuous-improvement-comes-to-microsoft-foundry-380351.html",
       "category": "AI & Tech"
     },
     {
-      "id": 369423,
-      "title": "Tech Report: Supreme Court will hear challenge to ban on high-capacity firearm magazines",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-supreme-court-will-hear-challenge-to-ban-on-high-capa-369423.html",
+      "id": 380350,
+      "title": "Tech Report: Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-azure-cobalt-200-vms-now-available-proven-on-real-wor-380350.html",
       "category": "General"
     },
     {
-      "id": 369422,
-      "title": "Latest Update: Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-supreme-court-to-hear-bid-to-toss-83m-judgment-agai-369422.html",
-      "category": "Business & Policy"
+      "id": 380349,
+      "title": "Microsoft Ignite 2026: What’s newly introduced in Azure, the platform purpose-built for AI",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/microsoft-ignite-2026-whats-newly-introduced-in-azure-the-platfor-380349.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 369421,
-      "title": "Industry News: 5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-5-summit-takeaways-trump-denounced-ukraines-leader--369421.html",
-      "category": "Business & Policy"
+      "id": 380348,
+      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/introducing-azure-catalyst-agentic-modernization-and-new-ai-infra-380348.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 369420,
-      "title": "Tracking who Trump is appointing to fill key administration roles",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tracking-who-trump-is-appointing-to-fill-key-administration-roles-369420.html",
-      "category": "Business & Policy"
+      "id": 380347,
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructu-380347.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 369419,
-      "title": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallou-369419.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 369418,
-      "title": "Tech Report: 4 questions that will shape the 2028 Republican field",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-4-questions-that-will-shape-the-2028-republican-field-369418.html",
+      "id": 380346,
+      "title": "Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/building-email-integrations-apis-webhooks-automation-and-delivera-380346.html",
       "category": "General"
     },
     {
-      "id": 369417,
-      "title": "Alaska ends probe of spoiler claims in Senate race involving two Dan Sullivans",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/alaska-ends-probe-of-spoiler-claims-in-senate-race-involving-two--369417.html",
-      "category": "Business & Policy"
+      "id": 380345,
+      "title": "How to Test Android Apps on Windows: A Practical Guide to Emulators and APK Testing",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-test-android-apps-on-windows-a-practical-guide-to-emulator-380345.html",
+      "category": "Gadgets"
     },
     {
-      "id": 369416,
-      "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/us-endangered-civilians-by-boarding-troops-at-hotels-amid-iran-wa-369416.html",
+      "id": 380344,
+      "title": "Tech Report: How to Add Idempotency Keys to a Node.js API with PostgreSQL",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-to-add-idempotency-keys-to-a-nodejs-api-with-post-380344.html",
       "category": "General"
+    },
+    {
+      "id": 380343,
+      "title": "Studio-Quality Product Images Without the Studio: The Power of AI",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/studio-quality-product-images-without-the-studio-the-power-of-ai-380343.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 380342,
+      "title": "Your Site Loads, but Google Can't Crawl It: Catching robots.txt Mistakes After a Migration",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/your-site-loads-but-google-cant-crawl-it-catching-robotstxt-mista-380342.html",
+      "category": "AI & Tech"
     }
   ]
 }

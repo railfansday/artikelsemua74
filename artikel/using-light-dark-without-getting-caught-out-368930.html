@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368930">I honestly hadn’t thought about “getting caught” by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains:.</p>
-<p>Industry observers note that without fallbacks, browsers that don’t support light-dark()typically use black text on a white background in Light Mode, and white text on a dark grey background in Dark Mode. They’re not the exact colours I’d want, but my website looks fine. <span style="font-size:13px;">(Related: <a href="industry-news-5-summit-takeaways-trump-denounced-ukraines-leader--369421.html" style="color:#2563eb; font-weight:600;">Industry News: 5 summit takeaways: Trump denounced Ukra...</a>)</span></p>
+<p>Industry observers note that without fallbacks, browsers that don’t support light-dark()typically use black text on a white background in Light Mode, and white text on a dark grey background in Dark Mode. They’re not the exact colours I’d want, but my website looks fine. <span style="font-size:13px;">(Related: <a href="studio-quality-product-images-without-the-studio-the-power-of-ai-380343.html" style="color:#2563eb; font-weight:600;">Studio-Quality Product Images Without the Studio: The P...</a>)</span></p>
 <p>Again, it’s risky, so test thoroughly.</p>
-<p>Like Martin, I initially began implementing color themes based on media queries sniffing out user preferences. But it became super cumbersome to write prefers-color-scheme time and again. I mean, totally DX-world problems. I also remembered the piece Sara Joy wrote with us a while back encouraging a jump into the light-dark() waters and thought it’d be nice to take that advice.</p>
-<p>Sources indicate that doing that, I ran into another DX annoyance: writing two color values for each light-dark(). CSS variables help, of course, but even then it exhausted me. That says something more about me than the feature, but I digress. So, I took Martin’s process one step further to abstract all the things:. <span style="font-size:13px;">(Related: <a href="5-things-most-developers-get-wrong-when-turning-images-into-html-369407.html" style="color:#2563eb; font-weight:600;">5 Things Most Developers Get Wrong When Turning Images ...</a>)</span></p>
+<p>Like Martin, I initially began implementing color themes based on media queries sniffing out user preferences. But it became super cumbersome to write prefers-color-scheme time and again. I mean, totally DX-world problems. I also remembered the piece Sara Joy wrote with us a while back encouraging a jump into the light-dark() waters and thought it’d be nice to take that advice. <span style="font-size:13px;">(Related: <a href="latest-update-free-browser-game-is-super-smash-bros-but-with-popu-380325.html" style="color:#2563eb; font-weight:600;">Latest Update: Free browser game is Super Smash Bros. b...</a>)</span></p>
+<p>Sources indicate that doing that, I ran into another DX annoyance: writing two color values for each light-dark(). CSS variables help, of course, but even then it exhausted me. That says something more about me than the feature, but I digress. So, I took Martin’s process one step further to abstract all the things:.</p>
 <p>According to recent reports, very nice, at least for my penchant for laziness. But I ran into another issue because sometimes text needs to go the other direction. Keep abstracting. I could define the background variable which is normally the contrast to text:.</p>
 <p>In a recent development, works, but using a helper called “surface” on a property controlling color bothers me too. I may be lazy, but I’m a little anal with semantics. Hence:.</p>
 <p id="sec-mid-368930">Industry observers note that …where “reverse” means it goes the opposite direction of a normal “light-dark” call and the “dark” value is called first. But even that is still too much for my brain to handle because now I’m left with multiple tokens to remember if I want things to be super semantic:.</p>
@@ -186,20 +186,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="how-to-clean-mold-from-bathroom-caulk-permanently-without-using-h-362136.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #362136. How to clean mold from bathroom caulk permanently — without using household bleach
+        <a href="breaking-007-first-light-is-officially-getting-a-sequel-from-io-i-374330.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #374330. Breaking: 007 First Light Is Officially Getting A Sequel From IO Interactive
         </a>
         
-        <a href="lizzo-sued-by-massive-freedia-for-allegedly-using-her-music-and-v-362023.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #362023. Lizzo Sued by Massive Freedia for Allegedly Using Her Music and Voice Without Permission
+        <a href="bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-373939.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #373939. Bond romp 007 First Light is getting a sequel, with IO promising a "creative approach" and yet more gadgets but presumably no Robert Pattinson
         </a>
         
-        <a href="getting-started-with-sentiment-analysis-using-python-357964.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357964. Getting Started with Sentiment Analysis using Python
+        <a href="007-first-light-is-officially-getting-a-sequel-as-amazon-and-io-i-373915.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #373915. 007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies
         </a>
         
-        <a href="how-to-build-conference-talk-slides-with-ai-without-looking-gener-369390.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369390. How to Build Conference Talk Slides With AI Without Looking Generic
+        <a href="how-to-clean-mold-from-bathroom-caulk-permanently-without-using-h-373569.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #373569. How to clean mold from bathroom caulk permanently — without using household bleach
         </a>
         
     </div>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faster Monte Carlo with Rust's Algebraic Floats</title>
+    <meta name="description" content="When I was working on game engines, we compiled different modules with the fast math flag for C, and kind of also prayed that it would not break anything e">
+    <meta name="keywords" content="different, algebraic, floats, compiler, same, numbers, operations, these">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/faster-monte-carlo-with-rusts-algebraic-floats-373572.html">
+    
+    <meta property="og:title" content="Faster Monte Carlo with Rust's Algebraic Floats">
+    <meta property="og:description" content="When I was working on game engines, we compiled different modules with the fast math flag for C, and kind of also prayed that it would not break anything e">
+    <meta property="og:image" content="https://manualmeida.dev/og/faster-monte-carlo-rust-algebraic.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/faster-monte-carlo-with-rusts-algebraic-floats-373572.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Faster Monte Carlo with Rust's Algebraic Floats">
+    <meta name="twitter:description" content="When I was working on game engines, we compiled different modules with the fast math flag for C, and kind of also prayed that it would not break anything e">
+    <meta name="twitter:image" content="https://manualmeida.dev/og/faster-monte-carlo-rust-algebraic.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Faster Monte Carlo with Rust's Algebraic Floats", "image": ["https://manualmeida.dev/og/faster-monte-carlo-rust-algebraic.png"], "datePublished": "2026-12-16T00:00:00.000Z", "dateModified": "2026-12-18T21:59:11.799973", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/faster-monte-carlo-with-rusts-algebraic-floats-373572.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Faster Monte Carlo with Rust's Algebraic Floats?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Manualmeida."}}, {"@type": "Question", "name": "Which category does 'Faster Monte Carlo with Rust's Algebraic Floats' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Faster Monte Carlo with Rust's Algebraic Floats</h1>
+        <div class="meta-line">🌐 Source: <strong>Manualmeida</strong> &bull; 📅 16 Dec 2026 &bull; ⏱️ 9 min read (1876 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>When I was working on game engines, we compiled different modules with the fast math flag for C,
+and kind of also prayed that it would not break anything else.</li><li style='margin-bottom:6px;'>Rust 1.98 shipped the
+algebraic operators:
+algebraic_add, algebraic_sub, algebraic_mul, algebraic_div and algebraic_rem, on f32 and
+f64.</li><li style='margin-bottom:6px;'>Let’s see how I used them to speed up Monte Carlo in NoiseLang.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-373572"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-373572"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-373572"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Faster Monte Carlo with Rust's Algebraic Floats" loading="lazy" src="https://manualmeida.dev/og/faster-monte-carlo-rust-algebraic.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-373572">When I was working on game engines, we compiled different modules with the fast math flag for C,
+and kind of also prayed that it would not break anything else. This is the infamous -ffast-math. It applies as an all or nothing switch at the compiler level, so we had a lot less control over
+which parts were okay to use it in and which parts were not, and you had to break the code into
+different static libraries that you then link together.</p>
+<p>Rust 1.98 shipped the
+algebraic operators:
+algebraic_add, algebraic_sub, algebraic_mul, algebraic_div and algebraic_rem, on f32 and
+f64. Rust allows you to control only the operations where you’re actually okay with fast math, and
+not the entire application. So it’s a big win, and a great improvement compared to C. I heard about
+them from a Hacker News post about Itamar
+Turner-Trauring’s
+Faster floating point math with Rust’s newly introduced algebraic operators. <span style="font-size:13px;">(Related: <a href="continuous-improvement-comes-to-microsoft-foundry-380351.html" style="color:#2563eb; font-weight:600;">Continuous improvement comes to Microsoft Foundry...</a>)</span></p>
+<p>Let’s see how I used them to speed up Monte Carlo in NoiseLang.</p>
+<p>Recent findings suggest that one of the key ideas is that integers in computers follow some of the real algebraic properties of
+numbers, like the associative one, so the compiler is able to use these mathematical properties to
+optimize code. It is a lot more willing to optimize integer operations with vectorization, where
+it uses SIMD instructions. It is also able to fold constants and regroup things, and even
+turn loops into closed form expressions where the loop completely disappears. Another good example
+is that multiplications by 2, by 4, by 8 become shifts, and divisions by a constant might become a
+multiply by some sort of magic number that is generated at compile time. <span style="font-size:13px;">(Related: <a href="from-ai-generated-html-to-a-wordpress-child-theme-a-practical-wor-380341.html" style="color:#2563eb; font-weight:600;">From AI-Generated HTML to a WordPress Child Theme: A Pr...</a>)</span></p>
+<p>However, with floats, these optimizations and this kind of reordering of additions and
+multiplications do not apply, because floats
+round. A float has a fixed number of bits, so it can only store some numbers exactly, and 0.1 is not one of them. The
+IEEE 754 standard indicates that every operation computes the
+exact result and then rounds it to the nearest float:.</p>
+<p>Industry observers note that the addition from math is linear. The rounding around it is not a linear
+operation, so the two groupings of a sum are two different expressions:.</p>
+<p>With real numbers both are a+b+ca + b + ca+b+c. With floats they can give different numbers.</p>
+<p>In a recent development, with integers both groupings give the same number, so the compiler can regroup a sum
+        however it likes. With floats every addition rounds, so the grouping changes the result.</p>
+<p>With integers the compiler can do one multiply instead of two. With floats that changes
+        the result, so it can't.</p>
+<p>Recent findings suggest that with integers a division by a constant becomes a multiply by a magic number generated at
+        compile time. With floats the same trick multiplies by 0.2, which is already
+        rounded.</p>
+<p>With integers x + 0 is x, so the addition disappears. Floats have two
+        zeros, and -0.0 + 0.0 is 0.0, so it has to stay.</p>
+<p>Industry observers note that with integers, doing it in one step or in two gives the same number. With floats the
+        result is different.</p>
+<p>According to recent reports, vectorization allows you to run instructions that execute multiple additions in one single
+instruction. The thing is that
+while mathematically those operations are equivalent, for floats they are not, so the compiler cannot
+apply this optimization.</p>
+<p>This is the simplest case, a loop that adds up a list of floats:.</p>
+<p>Recent findings suggest that A loop like this, that folds many values into one, is called a reduction. Each trip around the
+loop needs the sum that the previous trip produced, so the additions can only happen one after
+another.</p>
+<p>Here is the same loop, with one method call changed:.</p>
+<p>According to recent reports, when we say algebraic, we are saying to the compiler, you know what, I actually don’t care so much
+about this difference, and I’m fine with it. So you leave free control to the compiler to apply
+these optimizations. The
+std docs say it like this:.</p>
+<p>According to recent reports, algebraic operators of the form a.algebraic_*(b) allow the compiler to optimize floating point
+operations using all the usual algebraic properties of real numbers — despite the fact that those
+properties do not hold on floating point numbers. This can give a great performance boost since
+it may unlock vectorization.</p>
+<p>Addition is associative, so you could deal the numbers into four piles and add the four
+        totals at the end, and it takes six ticks instead of sixteen.</p>
+<p>The four lanes do the same operation at the same moment, and that is what SIMD
+        instructions are for. Each block is one instruction adding four numbers.</p>
+<p>They are the same sixteen numbers, but the sum is slightly different, because the adds
+        happened in a different order.</p>
+<p>In math the two orders are the same sum:.</p>
+<p>Recent findings suggest that the reordered sum is faster but its results are different. Yes, the difference is tiny,
+and in this example the four-lane sum is even the accurate one, but
+nevertheless a change in behavior that compilers are not allowed to do without explicit permission.</p>
+<p>So when Rust introduced these fresh algebraic operators, it’s not about new functions of the CPU, but
+just hinting
+specific flags to LLVM,
+and there’s a bunch of them:.</p>
+<p id="sec-mid-373572">Using these APIs will not necessarily change the assembly. The only thing they do is assign some
+specific flags in LLVM that, if they can opportunistically be used for vectorization or
+optimization, will be used. Otherwise, nothing will change.</p>
+<p>Another thing you get with this is that these optimizations, while they don’t cause undefined
+behavior per the spec, might provide different values on different architectures, so it’s not
+something that is fully portable across platforms. The docs go further:.</p>
+<p>Sources indicate that algebraic operations are non-deterministic. This means that two invocations of such an operation
+with the same inputs may produce different results even within a single program run. No guarantees
+are made about the results of individual operations, except that they produce some valid
+floating-point value.</p>
+<p>Reordering only helps a reduction like the sum above, because that is the only place where you can use the associative property to group things together, but does not help to fuse different kinds of operations.</p>
+<p>The classic case is a polynomial:.</p>
+<p>It has been revealed that to compute it, you do a multiplication and then an addition, once per coefficient. With floats,
+those are two instructions, and each one rounds. When you use the algebraic operators, the compiler
+can run the multiplication and the addition in one single instruction, that we call fused, and it
+rounds only once.</p>
+<p>That is half the instructions for the polynomial, and almost always the same answer.</p>
+<p>NoiseLang is my Monte Carlo language. You write P(X + Y &lt; 10), and the
+engine draws millions of samples, evaluates the expression on each one, and folds the results into
+an estimate:.</p>
+<p>That fold is a float reduction (Σx gives the estimate and Σx² its
+standard error), and it runs once for every column the engine ever produces.</p>
+<p>Before Rust 1.98 the only way to get a fast fold was to do the compiler’s job by hand, so NoiseLang
+dealt each column into eight accumulators, in the source:.</p>
+<p>Sources indicate that one of the learnings is that while it’s possible to manually write the code to break the operations
+into different lanes, when you just do the naive operation, but describe it with algebraic adds and
+multiplications, the compiler found ways to speed things up even more, for example with fusion of
+multiplications and additions, and using more lanes. On my M4 Pro:.</p>
+<p>It has been revealed that I decided to investigate further and look at the assembly, to understand what the compiler was doing. Turns out the compiler-optimized algebraic
+version runs in 16 lanes and fuses the square into the sum, using a different instruction called
+fmla.2d, while my eight handwritten lanes have a separate multiply and add for the squares, plus four
+shuffle instructions.</p>
+<p>Effectively, that’s 1.5 float instructions per element against 2.5 in my own work, a ratio of 1.67,
+and the measured speedup was 1.65x.</p>
+<p>Sources indicate that the same operators went into four more places (the conditional fold, Gram-Schmidt, the correlation
+matrix and the random fills). The details are in the pull requests, the
+loop fixes, the
+algebraic folds and the
+algebraic fills.</p>
+<p>I was happy to see that these optimizations on the kernel, lead to real performance improvements on e2e benchs. Testing real programs running in NoiseLang complete a lot faster now.</p>
+<p>Sources indicate that I measured all of this on my machine, an M4 Pro. Times are in milliseconds.</p>
+<p>Sources indicate that in NoiseLang, because of the nature of Monte Carlo and the random nature of it, we allow certain
+numbers and results to not be bit identical. In fact, that will be the case anyway if the seed is
+different, or on different architectures. Making it completely bit identical will affect the
+performance in a way that doesn’t provide any value. So for us, it’s reasonable to accept some
+change, especially in parts where the error is not accumulated.</p>
+<p>I think there are many different cases where you don’t want to use algebraic floats, whatever needs to be bit identical,
+things you hash, checksums or simply because using them will provide no value and make your code ugly and harder to understand.</p>
+<p>It has been revealed that one interesting example, I recently learnt about while doing some research is the Kahan summation, which depends
+on this behavior of floats to compute and reduce the error. Kahan summation recovers the error of each addition with an expression that is zero in
+real-number algebra:.</p>
+<p>Compiled with Rust 1.98, the correction is gone from the assembly and what is left is a plain
+vectorized sum. The advice in Itamar’s article is to mix
+strict and algebraic operations and keep the strict ones wherever the rounding is the point.</p>
+<p>It has been revealed that noiseLang has one of these for sin and cos. They first reduce the angle with the Cody-Waite
+trick, which subtracts a constant in two pieces to keep the low bits:.</p>
+<p>Under reassociation that is just x - k * (PIO2_HI_F32 + PIO2_LO_F32), which discards the low part that the
+two-piece form exists to keep, so this line is strict no matter what is around it.</p>
+<p>Industry observers note that there are other cases where you use something like a floor or a ceil, and any small difference can
+completely change the meaning. These are the places where you will actually introduce new bugs.</p>
+<p>If you are building software in Rust that interacts with a lot of data, like some sort of analytics
+software, simulation software, software that acts on top of geometry and computes different values,
+or game engines, there is probably a good chance that this can be used. If not, it is a lot less
+likely that you will have good opportunities for using it.</p>
+<p id="sec-end-373572">Thanks for reading! If you liked this, take a look at what I'm building right now:
+ForzeField, Marisco and NoiseLang.</p>
+<p style="margin-top: 25px;">
+<a href="https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more--380239.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380239. Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps
+        </a>
+        
+        <a href="thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquer-380216.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380216. Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs
+        </a>
+        
+        <a href="pathway-reports-faster-matrix-multiplication-on-existing-nvidia-a-380106.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380106. Pathway Reports Faster Matrix Multiplication on Existing NVIDIA and AMD GPUs
+        </a>
+        
+        <a href="rust-anything-automates-incremental-rust-migrations-using-behavio-380088.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380088. Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

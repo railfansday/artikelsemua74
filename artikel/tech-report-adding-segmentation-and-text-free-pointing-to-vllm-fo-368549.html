@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368549">📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin.</p>
-<p>A few weeks ago we released Molmo 3, an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. <span style="font-size:13px;">(Related: <a href="industry-news-how-developers-can-detect-fake-payment-gateways-and-369400.html" style="color:#2563eb; font-weight:600;">Industry News: How Developers Can Detect Fake Payment G...</a>)</span></p>
-<p>I will leave the details of Molmo 3 to the original post and the tech report. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the more general issue of how code infrastructure affects AI model design. <span style="font-size:13px;">(Related: <a href="top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallou-369419.html" style="color:#2563eb; font-weight:600;">Top general’s promotion is derailed by Senate amid Iran...</a>)</span></p>
+<p>A few weeks ago we released Molmo 3, an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. <span style="font-size:13px;">(Related: <a href="tech-report-sovereignty-you-can-verify-how-microsoft-and-intel-bu-380338.html" style="color:#2563eb; font-weight:600;">Tech Report: Sovereignty you can verify: How Microsoft ...</a>)</span></p>
+<p>I will leave the details of Molmo 3 to the original post and the tech report. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the more general issue of how code infrastructure affects AI model design. <span style="font-size:13px;">(Related: <a href="introducing-azure-catalyst-agentic-modernization-and-new-ai-infra-380348.html" style="color:#2563eb; font-weight:600;">Introducing Azure Catalyst agentic modernization and ne...</a>)</span></p>
 <p>First, a quick overview of Molmo 3 and how the pointing and segmentation heads work.</p>
 <p>A flow schematic using Molmo 2 as an example.</p>
 <p>Molmo 3 follows a pretty standard VLM approach that combines a language model, a vision transformer (ViT), and a connector, as shown above.</p>
@@ -214,20 +214,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-congress-drops-sports-swaps-definition-from-intellige-368940.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #368940. Tech Report: Congress drops sports ‘swaps’ definition from intelligence bill, but defense text is disputed
+        <a href="tech-report-21-holiday-make-ahead-breakfast-recipes-so-you-can-sl-379977.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #379977. Tech Report: 21 holiday make-ahead breakfast recipes (so you can sleep in!) : When it comes to stress-free holiday breakfast, a little planning goes a long way.
         </a>
         
-        <a href="tech-report-hybrid-text-to-sql-evaluation-high-accuracy-at-a-lowe-368661.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #368661. Tech Report: Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge
+        <a href="tech-report-1-bowl-honey-almond-snack-cake-gluten-free-379938.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #379938. Tech Report: 1-Bowl Honey Almond Snack Cake (Gluten-Free)
         </a>
         
-        <a href="tech-report-text-neck-exercises-simple-moves-to-ease-digital-stra-367905.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #367905. Tech Report: Text Neck Exercises: Simple Moves to Ease Digital Strain
+        <a href="tech-report-bingo-blitz-free-credits-daily-links-december-2026-374375.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #374375. Tech Report: Bingo Blitz free credits daily links (December 2026)
         </a>
         
-        <a href="tech-report-european-central-bank-raises-rates-and-bank-of-englan-363774.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #363774. Tech Report: European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin
+        <a href="tech-report-bungies-next-step-in-saving-marathon-is-to-make-it-fr-374276.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #374276. Tech Report: Bungie's Next Step in Saving Marathon Is to Make it Free-to-Play, Kind Of
         </a>
         
     </div>

@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368528">According to recent reports, feeding a raw GitHub repository into an LLM is the fastest way to burn your token budget. A standard React or Python project is often 80% noise. A single package-lock.json or poetry.lock file can easily exceed 50,000 tokens. If you naively clone a repo and dump every file into a prompt, you are paying for the LLM to read minified JavaScript, binary assets, and dependency trees that contribute zero signal to your RAG (Retrieval-Augmented Generation) system.</p>
-<p>To build a production-grade code RAG pipeline, you need a pre-processing step that filters by extension, respects file size limits, and generates a structural directory tree so the LLM understands the project architecture. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-369410.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
+<p>To build a production-grade code RAG pipeline, you need a pre-processing step that filters by extension, respects file size limits, and generates a structural directory tree so the LLM understands the project architecture. <span style="font-size:13px;">(Related: <a href="tech-report-sovereignty-you-can-verify-how-microsoft-and-intel-bu-380338.html" style="color:#2563eb; font-weight:600;">Tech Report: Sovereignty you can verify: How Microsoft ...</a>)</span></p>
 <p>In a typical modern web repository, the distribution of "content" vs "noise" is staggering:.</p>
-<p>By stripping these, you often reduce the context size by 90% without losing any logic-relevant information. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-369409.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
+<p>By stripping these, you often reduce the context size by 90% without losing any logic-relevant information. <span style="font-size:13px;">(Related: <a href="studio-quality-product-images-without-the-studio-the-power-of-ai-380343.html" style="color:#2563eb; font-weight:600;">Studio-Quality Product Images Without the Studio: The P...</a>)</span></p>
 <p>Industry observers note that instead of using git clone, which pulls the entire .git history, it is more efficient to stream the repository as a zip archive. The following script demonstrates how to filter files in memory using Python.</p>
 <p>LLMs perform significantly better when they see the "shape" of the codebase before the actual content. A simple ASCII tree helps the model resolve imports and understand module relationships. When building your RAG context, always prepend a tree structure.</p>
 <p id="sec-mid-368528">Recent findings suggest that the DIY approach works for small, public repositories. However, it breaks swiftly when you hit GitHub API rate limits, need to process private repositories, or want to handle massive repos with thousands of files.</p>
@@ -184,20 +184,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-369404.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369404. Sizing GPU Memory for a RAG Service: KV Cache, Context and Concurrency
+        <a href="how-i-keep-my-rag-index-fresh-without-re-embedding-everything-by--380047.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380047. How I Keep My RAG Index Fresh Without Re-embedding Everything - By Gopi Gugan
         </a>
         
-        <a href="deepseek-v4-a-million-token-context-that-agents-can-actually-use-369161.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369161. DeepSeek-V4: a million-token context that agents can actually use
+        <a href="latest-update-mind-blowing-alzheimers-breakthrough-two-hours-of-s-379883.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #379883. Latest Update: "Mind-blowing" Alzheimer’s breakthrough: Two hours of sleep restored without clearing brain plaques
         </a>
         
-        <a href="industry-news-turning-web-pages-into-clean-markdown-for-rag-what--369041.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369041. Industry News: Turning Web Pages into Clean Markdown for RAG: What Breaks and How to Fix It
+        <a href="industry-news-french-parliament-passes-2027-budget-without-stable-375020.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #375020. Industry News: French Parliament passes 2027 budget without stablecoin swap tax
         </a>
         
-        <a href="mind-blowing-alzheimers-breakthrough-two-hours-of-sleep-restored--368312.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #368312. "Mind-blowing" Alzheimer’s breakthrough: Two hours of sleep restored without clearing brain plaques
+        <a href="how-to-clean-mold-from-bathroom-caulk-permanently-without-using-h-373569.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #373569. How to clean mold from bathroom caulk permanently — without using household bleach
         </a>
         
     </div>

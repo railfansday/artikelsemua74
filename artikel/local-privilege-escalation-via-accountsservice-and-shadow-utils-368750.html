@@ -164,12 +164,12 @@ you're using AccountsService (quite likely, these days), and consider
 upgrading soon if you're not.</p>
 <p>The bug that enables this LPE is decades old, so you can assume your
 version of shadow-utils is vulnerable.</p>
-<p>Recent findings suggest that -  Disable AccountsService. -  Install it from the upstream tarball (or from git(1), and remove your system programs from the shadow-utils package. Either of them should work. <span style="font-size:13px;">(Related: <a href="breaking-designing-apps-for-ai-glasses-6-checks-developers-should-369392.html" style="color:#2563eb; font-weight:600;">Breaking: Designing Apps for AI Glasses: 6 Checks Devel...</a>)</span></p>
-<p>It has been revealed that this is 2026, you have to assume any program that has filesystem access can get root. Maybe in 2027 we can go back to the good old days of setting up accounts on the family mainframe for every one of your friends, but for now, the only secure systems are the ones that are off. <span style="font-size:13px;">(Related: <a href="introducing-the-latest-microsoft-iq-putting-your-organizations-in-369401.html" style="color:#2563eb; font-weight:600;">Introducing the latest Microsoft IQ: Putting your organ...</a>)</span></p>
+<p>Recent findings suggest that -  Disable AccountsService. -  Install it from the upstream tarball (or from git(1), and remove your system programs from the shadow-utils package. Either of them should work.</p>
+<p>It has been revealed that this is 2026, you have to assume any program that has filesystem access can get root. Maybe in 2027 we can go back to the good old days of setting up accounts on the family mainframe for every one of your friends, but for now, the only secure systems are the ones that are off. <span style="font-size:13px;">(Related: <a href="tech-report-sovereignty-you-can-verify-how-microsoft-and-intel-bu-380338.html" style="color:#2563eb; font-weight:600;">Tech Report: Sovereignty you can verify: How Microsoft ...</a>)</span></p>
 <p>I just requested a CVE for another unrelated local privilege escalation in accountsservice. Do I win an internet point? Many distros still ship NetworkManager-vpnc installed by default, which also allows local privilege escalation. Unprivileged users can use a malicious VPN configuration file to run commands as root: no need to use sudo or abuse accountsservice. So yes, I agree with you.</p>
 <p>It has been revealed that many distros still ship NetworkManager-vpnc installed by default, which also allows local privilege escalation. Unprivileged people can use a malicious VPN configuration file to run commands as root: no need to use sudo or abuse accountsservice. So yes, I agree with you.</p>
 <p>This is 2026, you have to assume any program that has filesystem access can get root.</p>
-<p>Industry observers note that is this true? I'd really like to hear more opinions on this.</p>
+<p>Industry observers note that is this true? I'd really like to hear more opinions on this. <span style="font-size:13px;">(Related: <a href="industry-news-bringing-health-ai-to-the-edge-with-medgemma-2-380323.html" style="color:#2563eb; font-weight:600;">Industry News: Bringing Health AI to the Edge with MedG...</a>)</span></p>
 <p>According to recent reports, true in what sense? I don't read that as "we've given up, all local users are root now" policy and more "we get local privilege escalation after local privilege escalation vulnerability" pragmatism that says if you seriously have untrusted local users, you should be factoring that into your defense in depth planning. Is it true that we've been having more LPE vulnerabilities? I haven't been tracking those numbers, but if that's something you doubt, you're welcome to dig into the numbers and see. Personally, I find it believable.</p>
 <p>Is it true that we've been having more LPE vulnerabilities? I haven't been tracking those numbers, but if that's something you doubt, you're welcome to dig into the numbers and see. Personally, I find it believable.</p>
 <p>Recent findings suggest that another way to think about this is that I don't believe there has ever been a time where there wasn't at least one LPE in Linux, that just wasn't known about at the time. An enormous investment in LLM-assisted fuzzing has uncovered a lot of latent quality issues of varying severity in a lot of projects over the last year, which highlights what the real state of software quality is, not just what we believe about our security.</p>
@@ -217,16 +217,16 @@ version of shadow-utils is vulnerable.</p>
             📰 #368824. CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6
         </a>
         
-        <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-369408.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369408. Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
+        <a href="annas-archive-shutdown-social-media-mourns-as-shadow-libraries-pi-380217.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380217. Anna’s Archive shutdown: Social media mourns as shadow libraries, piracy face mounting legal troubles
         </a>
         
-        <a href="ggml-and-llamacpp-join-hf-to-ensure-the-long-term-progress-of-loc-369242.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369242. GGML and llama.cpp join HF to ensure the long-term progress of Local AI
+        <a href="exhibiting-in-grandmas-house-fresh-taiwanese-art-fair-pairs-inter-379766.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #379766. Exhibiting in grandma’s house: fresh Taiwanese art fair pairs international contemporary art with local heritage
         </a>
         
-        <a href="reachy-mini-goes-fully-local-369112.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #369112. Reachy Mini goes fully local
+        <a href="jal-business-class-via-multiple-transfer-partners-378961.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #378961. JAL Business Class via Multiple Transfer Partners
         </a>
         
     </div>

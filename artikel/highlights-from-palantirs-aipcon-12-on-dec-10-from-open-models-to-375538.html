@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highlights from Palantir's AIPCon 12 on Dec. 10, from open models to on-premises AI</title>
+    <meta name="description" content="Palantir's Dec. 10 customer conference covered Thinking Machines Lab models in AIP, customer results, on-premises hardware, and FDE sessions. David Paul Mo">
+    <meta name="keywords" content="palantir, said, models, karp, aipcon, conference, would, according">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/highlights-from-palantirs-aipcon-12-on-dec-10-from-open-models-to-375538.html">
+    
+    <meta property="og:title" content="Highlights from Palantir's AIPCon 12 on Dec. 10, from open models to on-premises AI">
+    <meta property="og:description" content="Palantir's Dec. 10 customer conference covered Thinking Machines Lab models in AIP, customer results, on-premises hardware, and FDE sessions. David Paul Mo">
+    <meta property="og:image" content="https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/palantir-aipcon-1200x630.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/highlights-from-palantirs-aipcon-12-on-dec-10-from-open-models-to-375538.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Highlights from Palantir's AIPCon 12 on Dec. 10, from open models to on-premises AI">
+    <meta name="twitter:description" content="Palantir's Dec. 10 customer conference covered Thinking Machines Lab models in AIP, customer results, on-premises hardware, and FDE sessions. David Paul Mo">
+    <meta name="twitter:image" content="https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/palantir-aipcon-1200x630.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Highlights from Palantir's AIPCon 12 on Dec. 10, from open models to on-premises AI", "image": ["https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/palantir-aipcon-1200x630.jpg"], "datePublished": "2026-12-18T19:42:05.691Z", "dateModified": "2026-12-18T22:00:35.470525", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/highlights-from-palantirs-aipcon-12-on-dec-10-from-open-models-to-375538.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Highlights from Palantir's AIPCon 12 on Dec. 10, from open models to on-premises?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Qz."}}, {"@type": "Question", "name": "Which category does 'Highlights from Palantir's AIPCon 12 on Dec. 10, from open m' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Highlights from Palantir's AIPCon 12 on Dec. 10, from open models to on-premises AI</h1>
+        <div class="meta-line">🌐 Source: <strong>Qz</strong> &bull; 📅 18 Dec 2026 &bull; ⏱️ 2 min read (395 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>10 customer conference covered Thinking Machines Lab models in AIP, customer results, on-premises hardware, and FDE sessions.</li><li style='margin-bottom:6px;'>It has been revealed that palantir Technologies hosted its AIPCon 12 customer conference on Dec.</li><li style='margin-bottom:6px;'>Palantir CEO Alex Karp named Anthropic and Palantir as the two strongest companies in the public AI market in an interview from the conference, according to the Miami Herald.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-375538"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-375538"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-375538"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Highlights from Palantir's AIPCon 12 on Dec. 10, from open models to on-premises AI" loading="lazy" src="https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/palantir-aipcon-1200x630.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-375538">Palantir's Dec. 10 customer conference covered Thinking Machines Lab models in AIP, customer results, on-premises hardware, and FDE sessions.</p>
+<p>David Paul Morris / Bloomberg via Getty Images. <span style="font-size:13px;">(Related: <a href="studio-quality-product-images-without-the-studio-the-power-of-ai-380343.html" style="color:#2563eb; font-weight:600;">Studio-Quality Product Images Without the Studio: The P...</a>)</span></p>
+<p>It has been revealed that palantir Technologies hosted its AIPCon 12 customer conference on Dec. 10. The organization remarked the event centered on customers using operational AI and sovereignty, and was powered entirely by its own Foundry and AIP software. <span style="font-size:13px;">(Related: <a href="continuous-improvement-comes-to-microsoft-foundry-380351.html" style="color:#2563eb; font-weight:600;">Continuous improvement comes to Microsoft Foundry...</a>)</span></p>
+<p>Palantir CEO Alex Karp named Anthropic and Palantir as the two strongest companies in the public AI market in an interview from the conference, according to the Miami Herald. Karp said Anthropic was "the dominant player" in closed-weight models. He rejected a comparison between Palantir and Nvidia's role as a financial backstop for AI startups. Karp said Palantir had $10 billion in the bank and could use that capital to help promising partners grow if needed.</p>
+<p>Palantir CEO Alex Karp highlighted a partnership that brings Thinking Machines Lab's open-weight models into Palantir's AIP, according to the Miami Herald. Karp spoke at the manufacturer's AIPCon 12 customer conference on Dec. 10.</p>
+<p>Karp said that letting "one model to rule them all" dominate America would be "disastrous," according to the Miami Herald.</p>
+<p id="sec-mid-375538">Thinking Machines Lab was also among the companies listed to give keynotes at AIPCon 12.</p>
+<p>Palantir Technologies mentioned customers at its AIPCon 12 conference on Dec. 10 would highlight mission outcomes. The manufacturer said those outcomes ranged from changing the economics of construction to faster clinical intervention for patients with sepsis.</p>
+<p>Palantir CEO Karp argued that corporate buyers have had enough of untested AI hype and are looking for real operational return, and said such return comes from "model plus ontology," according to the Miami Herald.</p>
+<p>Palantir said every organization attending its AIPCon 12 conference on Dec. 10 would have NVIDIA DGX Spark and Dell Pro Precision GB10 hardware available. The manufacturer said this would give customers exclusive access to developing open models in on-premises environments.</p>
+<p>Palantir remarked sovereignty was at the core of the results its customers would present. The firm said those results included post-training their own models with custom weights.</p>
+<p id="sec-end-375538">According to recent reports, palantir also planned a series of spotlights by its forward-deployed engineers, or FDEs, on its technical advances. The company said those sessions would cover Decision Models, Infinite Cognition, Apollo, and the development of a Tabletop Data Center.</p>
+<p style="margin-top: 25px;">
+<a href="https://qz.com/highlights-from-palantirs-aipcon-12-on-dec-10" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-open-weight-models-as-good-as-frontier-llms-for-diagnosi-380107.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380107. Breaking: Open-weight models as good as frontier LLMs for diagnosing outages
+        </a>
+        
+        <a href="industry-news-mistral-thinks-its-upcoming-open-weight-ai-models-a-369784.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369784. Industry News: Mistral Thinks Its Upcoming Open-Weight AI Models Are Cheap Enough to Leapfrog China’s
+        </a>
+        
+        <a href="mistral-takes-aim-at-chinas-open-ai-dominance-with-2-new-models-369530.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369530. Mistral takes aim at China’s open AI dominance with 2 new models
+        </a>
+        
+        <a href="industry-news-codex-is-open-sourcing-ai-models-369331.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369331. Industry News: Codex is Open Sourcing AI models
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

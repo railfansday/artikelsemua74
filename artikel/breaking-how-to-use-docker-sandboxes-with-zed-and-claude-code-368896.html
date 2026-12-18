@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-368896">Recent findings suggest that zed is great. I use it every day to write and review code, and its Agent panel lets me hand tasks to Claude Code without leaving the editor.</p>
-<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials. <span style="font-size:13px;">(Related: <a href="latest-update-supreme-court-to-hear-bid-to-toss-83m-judgment-agai-369422.html" style="color:#2563eb; font-weight:600;">Latest Update: Supreme Court to hear bid to toss $83M j...</a>)</span></p>
-<p>In a recent development, doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="latest-update-hostinger-vps-in-2026-hands-on-with-the-ai-managed--369411.html" style="color:#2563eb; font-weight:600;">Latest Update: Hostinger VPS in 2026: Hands-On With the...</a>)</span></p>
-<p>Recent findings suggest that now, with Docker Sandboxes, that changes. Docker Sandboxes gives each agent session, no matter which agent, a microVM with its own Docker daemon. The agent can build and run applications, but only inside the sandbox, with only the folder I mount and only the network hosts I allow.</p>
+<p>But I want an element of isolation for those agent sessions. I let agents run Docker commands all the time, and I don’t like them doing it against my host Docker, right next to my files and credentials.</p>
+<p>In a recent development, doing that manually is challenging. Running the agent in a plain container means mounting the Docker socket, which hands it my host Docker anyway. Setting up a separate VM for every project is slow and easy to get wrong. <span style="font-size:13px;">(Related: <a href="tech-report-sovereignty-you-can-verify-how-microsoft-and-intel-bu-380338.html" style="color:#2563eb; font-weight:600;">Tech Report: Sovereignty you can verify: How Microsoft ...</a>)</span></p>
+<p>Recent findings suggest that now, with Docker Sandboxes, that changes. Docker Sandboxes gives each agent session, no matter which agent, a microVM with its own Docker daemon. The agent can build and run applications, but only inside the sandbox, with only the folder I mount and only the network hosts I allow. <span style="font-size:13px;">(Related: <a href="ai-app-development-in-2026-architecture-tools-and-a-practical-bui-380335.html" style="color:#2563eb; font-weight:600;">AI App Development in 2026: Architecture, Tools and a P...</a>)</span></p>
 <p>And I don’t have to learn anything newly introduced, because it integrates easily with Zed. Zed connects to coding agents through the Agent Client Protocol (ACP), and any command that speaks ACP can be an agent in Zed. So I create a sandbox with Docker’s Claude ACP kit and add sbx exec -i  claude-agent-acp as a custom agent. Zed’s agent panel works the same as before, but with Docker Sandboxes, Claude Code now runs inside a microVM.</p>
 <p>That matters because I can let the agent work without approving every command, knowing that whatever it does stays inside the sandbox and never touches my machine.</p>
 <p>In a recent development, I’m a Docker Captain. I set this up on macOS with sbx v0.51.0 and the current Zed release, and every command and output below is from that run, including the two things that didn’t work the first time.</p>
@@ -210,20 +210,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="how-to-use-docker-sandboxes-with-aider-380141.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380141. How to Use Docker Sandboxes with Aider
+        </a>
+        
         <a href="how-to-use-docker-sandboxes-with-cline-368890.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #368890. How to Use Docker Sandboxes with Cline
         </a>
         
-        <a href="how-to-use-docker-sandboxes-with-aider-357217.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357217. How to Use Docker Sandboxes with Aider
+        <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-380288.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380288. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
         </a>
         
-        <a href="7-css-features-i-use-for-writing-concise-code-368913.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #368913. 7 CSS Features I Use For Writing Concise Code
-        </a>
-        
-        <a href="docker-sandboxes-now-come-with-built-in-inference-368892.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #368892. Docker Sandboxes Now Come with Built-in Inference
+        <a href="glean-adds-automatic-model-routing-for-claude-code-and-codex-380056.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380056. Glean Adds Automatic Model Routing for Claude Code and Codex
         </a>
         
     </div>

@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357125">Recent findings suggest that reviewing AI-written Python is slow mostly because the diff is noisy. A chunk of that noise is mechanical: it can be found without a model and without reading the whole file.</p>
-<p>According to recent reports, before any LLM or human reads a PR, run a small deterministic AST pass. Same input, same output, no tokens, under a second. <span style="font-size:13px;">(Related: <a href="hugging-face-reads-feb-2021-long-range-transformers-358003.html" style="color:#2563eb; font-weight:600;">Hugging Face Reads, Feb. 2021 - Long-range Transformers...</a>)</span></p>
-<p>None of these need context. They give exact file:line locations, so the reviewer can verify in a glance and spend the real review time on logic, intent and design.</p>
+<p>According to recent reports, before any LLM or human reads a PR, run a small deterministic AST pass. Same input, same output, no tokens, under a second. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-369399.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>None of these need context. They give exact file:line locations, so the reviewer can verify in a glance and spend the real review time on logic, intent and design. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-369409.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
 <p id="sec-mid-357125">I ran the same static check on a few well-known Python codebases:.</p>
 <p>It has been revealed that that last Django hit is the useful lesson: mechanical scans have false positives. Confirm them, then lower the noise for next runs. The AST pass is a filter that shortens the list; it is not a verdict.</p>
-<p>The model part gets cheaper when its first input is already small and exact. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+<p>The model part gets cheaper when its first input is already small and exact.</p>
 <p id="sec-end-357125">Industry observers note that sample reports on public Python packages are open to read (no signup): https://tidycloud.org/reviews.html — 400+ packages. The report above and a 24h AI-summarised review-pack for your own repo is $20 one-time (no seat subscription): https://tidycloud.org/order?item=review-pack&amp;amount=20&amp;artifact_id=100&amp;channel_id=16⟨=en.</p>
 <p style="margin-top: 25px;">
 <a href="https://dev.to/benjaminfies1e/reviewing-ai-written-python-faster-a-deterministic-ast-pass-first-53i6" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
@@ -179,20 +179,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="westminster-university-offers-first-years-a-free-brighton-season--355840.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #355840. Westminster University Offers First-Years a Free Brighton Season Pass
+        <a href="breaking-westminster-university-offers-first-years-a-free-brighto-367307.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #367307. Breaking: Westminster University Offers First-Years a Free Brighton Season Pass
         </a>
         
-        <a href="latest-update-xbox-labs-first-project-is-a-faster-pc-app-which-th-351571.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #351571. Latest Update: Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%
+        <a href="breaking-story-first-tools-second-a-practical-workflow-for-ai-gen-369395.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369395. Breaking: Story First, Tools Second: A Practical Workflow for AI-Generated Short Dramas
         </a>
         
-        <a href="tech-report-block-sparse-matrices-for-smaller-and-faster-language-358014.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #358014. Tech Report: Block Sparse Matrices for Smaller and Faster Language Models
+        <a href="continuous-batching-from-first-principles-369348.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369348. Continuous batching from first principles
         </a>
         
-        <a href="fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-358008.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #358008. Fit More and Train Faster With ZeRO via DeepSpeed and FairScale
+        <a href="worlds-first-superconducting-quantum-heat-engine-could-help-unloc-369316.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369316. World’s first superconducting quantum heat engine could help unlock massive quantum computers
         </a>
         
     </div>

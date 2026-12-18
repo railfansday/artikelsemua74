@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why a Retried Request Can Bring Back a Removed Favorite</title>
+    <meta name="description" content="A client opens a gallery containing 600 wedding photos, selects 42 favorites, changes their mind about three of them, and closes the browser. The next morn">
+    <meta name="keywords" content="request, selection, client, revision, recent, database, server, state">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/why-a-retried-request-can-bring-back-a-removed-favorite-368520.html">
+    
+    <meta property="og:title" content="Why a Retried Request Can Bring Back a Removed Favorite">
+    <meta property="og:description" content="A client opens a gallery containing 600 wedding photos, selects 42 favorites, changes their mind about three of them, and closes the browser. The next morn">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwvu1cqyy98lden2l928.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/why-a-retried-request-can-bring-back-a-removed-favorite-368520.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Why a Retried Request Can Bring Back a Removed Favorite">
+    <meta name="twitter:description" content="A client opens a gallery containing 600 wedding photos, selects 42 favorites, changes their mind about three of them, and closes the browser. The next morn">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwvu1cqyy98lden2l928.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Why a Retried Request Can Bring Back a Removed Favorite", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwvu1cqyy98lden2l928.jpg"], "datePublished": "2026-12-18T13:00:50", "dateModified": "2026-12-18T13:05:26.609908", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/why-a-retried-request-can-bring-back-a-removed-favorite-368520.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Why a Retried Request Can Bring Back a Removed Favorite?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Why a Retried Request Can Bring Back a Removed Favorite' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Why a Retried Request Can Bring Back a Removed Favorite</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 18 Dec 2026 &bull; ⏱️ 4 min read (809 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A client opens a gallery containing 600 wedding photos, selects 42 favorites, changes their mind about three of them, and closes the browser.</li><li style='margin-bottom:6px;'>The next morning, the photographer receives a selection of 40 images.</li><li style='margin-bottom:6px;'>Recent findings suggest that nothing crashed.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-368520"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-368520"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-368520"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Why a Retried Request Can Bring Back a Removed Favorite" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwvu1cqyy98lden2l928.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-368520">A client opens a gallery containing 600 wedding photos, selects 42 favorites, changes their mind about three of them, and closes the browser.</p>
+<p>The next morning, the photographer receives a selection of 40 images. <span style="font-size:13px;">(Related: <a href="5-things-most-developers-get-wrong-when-turning-images-into-html-369407.html" style="color:#2563eb; font-weight:600;">5 Things Most Developers Get Wrong When Turning Images ...</a>)</span></p>
+<p>Recent findings suggest that nothing crashed. Every request eventually reached the server. The database is healthy, and the application logs contain no obvious exceptions. <span style="font-size:13px;">(Related: <a href="introducing-the-latest-microsoft-iq-putting-your-organizations-in-369401.html" style="color:#2563eb; font-weight:600;">Introducing the latest Microsoft IQ: Putting your organ...</a>)</span></p>
+<p>The problem is that one of those requests succeeded twice, with another operation in between.</p>
+<p>This is a surprisingly easy bug to introduce when building an online client gallery for photographers that supports interactive photo selection across unreliable connections.</p>
+<p>A straightforward implementation of a favorites feature might expose an endpoint like this:.</p>
+<p>The backend reads the current state and reverses it.</p>
+<p>The implementation looks reasonable until the network becomes unreliable.</p>
+<p>In a recent development, the client intended to select an image. The database now claims otherwise.</p>
+<p>The underlying problem is that the request describes an action without specifying the desired result.</p>
+<p>A better API allows the client to communicate exactly what the resulting state should be.</p>
+<p>The corresponding handler becomes simpler.</p>
+<p>Sending the same request multiple times produces the same selection state, assuming no other writes intervene.</p>
+<p>This property is called idempotency.</p>
+<p>For applications with automatic retries, unreliable mobile connections, and background synchronization, it eliminates an entire category of bugs.</p>
+<p>Unfortunately, it doesn't solve every ordering problem.</p>
+<p>Imagine a client tapping the favorite button twice because they reconsidered their selection.</p>
+<p>The browser sends two requests.</p>
+<p>Request A succeeds, but its response is delayed. Request B subsequently succeeds. An automatic retry of A then reaches the server.</p>
+<p>The image becomes selected again.</p>
+<p>It has been revealed that both operations individually have idempotent semantics. Their execution order still matters.</p>
+<p>This is where optimistic concurrency becomes useful.</p>
+<p>Instead of storing a single boolean, maintain a revision number alongside the selection.</p>
+<p>A simplified database table might look like this:.</p>
+<p>Each client receives the current revision when loading the gallery.</p>
+<p id="sec-mid-368520">When submitting a change, it includes the revision that the change was based on.</p>
+<p>The database accepts the update only if that revision is still current.</p>
+<p>The comparison and mutation happen inside a single database statement.</p>
+<p>Recent findings suggest that that detail matters. Reading the revision in application code and issuing an unconditional enhancement afterward would introduce another race condition.</p>
+<p>This example assumes the selection row already exists. Applications that create rows on demand also need to handle concurrent inserts through a unique constraint and conflict-aware insertion.</p>
+<p>The concurrency behavior can be demonstrated without running a database.</p>
+<p>The delayed request carries revision zero. The server has already advanced to revision two, so the stale write cannot overwrite the newer decision.</p>
+<p>It has been revealed that the in-memory example illustrates the rule. A production implementation needs the database to enforce it atomically.</p>
+<p>Returning 409 Conflict is only half the implementation.</p>
+<p>A common mistake is to fetch the latest revision and automatically resubmit every rejected request.</p>
+<p>That effectively gives stale operations permission to overwrite newer ones.</p>
+<p>For a photo proofing gallery, I prefer a small mutation queue for each image.</p>
+<p>Industry observers note that the interface updates immediately when the user clicks. While a request is pending, subsequent clicks upgrade the locally desired state.</p>
+<p>Once the server responds, the frontend compares the confirmed state with the latest local intention.</p>
+<p>In a recent development, if they differ, it sends another request using the newly confirmed revision. If another device has modified the selection, the application reconciles that conflict explicitly.</p>
+<p>Different photos can still be updated in parallel.</p>
+<p>Online photo proofing involves frequent changes to individual image selections. Revision checks prevent outdated requests from silently replacing more recent client decisions.</p>
+<p>Industry observers note that yes. A client gallery can synchronize favorites through server-side storage and a consistent participant identity. Concurrent edits require a defined conflict resolution strategy.</p>
+<p>In a recent development, local storage is useful for temporary interface state and recovery. Server-side persistence provides a shared source of truth for photographers and clients working across devices.</p>
+<p>It has been revealed that client photo selection works well with independent updates for individual images. This avoids transferring an entire favorites collection whenever someone changes a single selection.</p>
+<p>In a recent development, A reliable workflow can create an immutable snapshot when the client confirms their final selection. The photographer then has a stable editing list, even if subsequent changes are allowed.</p>
+<p>A favorites feature is easy to demonstrate on a fast connection with a single browser tab.</p>
+<p>The more revealing test is to delay responses, replay completed requests, open a second device, and change the same selection from both sessions.</p>
+<p>For a photographer preparing hundreds of images for retouching, a single incorrect favorite can mean unnecessary editing work or a missing deliverable.</p>
+<p id="sec-end-368520">The most useful guarantee is that a request from yesterday cannot silently undo a decision made today.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/gallerydock/why-a-retried-request-can-bring-back-a-removed-favorite-33hg" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="my-favorite-xreal-xr-glasses-are-back-down-to-their-254-black-fri-369156.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369156. My favorite Xreal XR glasses are back down to their $254 Black Friday price
+        </a>
+        
+        <a href="breaking-this-houston-startup-wants-to-bring-shipbuilding-back-to-369124.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369124. Breaking: This Houston startup wants to bring shipbuilding back to the U.S.
+        </a>
+        
+        <a href="tech-report-meghan-markle-brings-back-a-beloved-as-ever-favorite--367019.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #367019. Tech Report: Meghan Markle Brings Back a ‘Beloved’ As Ever Favorite Before Christmas
+        </a>
+        
+        <a href="krispy-kremes-fan-favorite-1-doughnut-deal-is-back-just-in-time-f-365380.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #365380. Krispy Kreme’s Fan-Favorite $1 Doughnut Deal Is Back Just in Time for the Holidays
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

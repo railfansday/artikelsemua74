@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357240">Don't put your .sql backups in the public web root.</p>
-<p>Recent findings suggest that welcome back to PWNED, where we take a closer look at others' mistakes so we can hopefully learn from them. Today, we're talking about a backup file placement that wasn't very smart. <span style="font-size:13px;">(Related: <a href="welcome-spacy-to-the-hugging-face-hub-357991.html" style="color:#2563eb; font-weight:600;">Welcome spaCy to the Hugging Face Hub...</a>)</span></p>
-<p>Our story of stupidity comes courtesy of Maxence Lassus, founder of AI customer response firm Asterias. When Lassus was working for a client on a migration, he noticed something was wrong.</p>
+<p>Recent findings suggest that welcome back to PWNED, where we take a closer look at others' mistakes so we can hopefully learn from them. Today, we're talking about a backup file placement that wasn't very smart. <span style="font-size:13px;">(Related: <a href="latest-update-working-with-eps-files-today-a-practical-guide-for--369394.html" style="color:#2563eb; font-weight:600;">Latest Update: Working With EPS Files Today: A Practica...</a>)</span></p>
+<p>Our story of stupidity comes courtesy of Maxence Lassus, founder of AI customer response firm Asterias. When Lassus was working for a client on a migration, he noticed something was wrong. <span style="font-size:13px;">(Related: <a href="5-things-most-developers-get-wrong-when-turning-images-into-html-369407.html" style="color:#2563eb; font-weight:600;">5 Things Most Developers Get Wrong When Turning Images ...</a>)</span></p>
 <p>In a recent development, "A growing business hired me to migrate their monolithic web app to a containerized Docker setup," Lassus noted. "While doing a preliminary scan of their production virtual private server, I noticed their reverse proxy was serving static assets directly from a shared /var/www/ directory without any directory access restrictions.".</p>
 <p>Sources indicate that if you're not familiar with Linux web servers, /var/www is a common location for storing website files. If an administrator has misconfigured their reverse proxy to point at /var/www instead of a dedicated subfolder inside it, without access restrictions, anyone can get to them by typing https://www.thisdomain.com/filename. So Lassus pointed his web browser at https://www.clientsdomain.com/backup.sql to see what would happen, and a 4.2 GB file started downloading.</p>
 <p>Files with the .sql extension contain SQL statements and are commonly used to store database dumps, such as backups of MySQL databases. It's relatively easy to import such a dump into a compatible MySQL server and read the data it contains. And here the file was on the open web for anyone to download. The web server, which was Nginx, was configured to use a default MIME type for files with unrecognized extensions (including .sql), apparently prompting the browser to download the file rather than display its contents, as it would with a JPEG image.</p>
@@ -184,20 +184,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-film-studios-are-bringing-the-press-tour-to-influen-354829.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #354829. Industry News: Film studios are bringing the press tour to influencers, but is there anyone left to influence?
+        <a href="film-studios-are-bringing-the-press-tour-to-influencers-but-is-th-366326.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #366326. Film studios are bringing the press tour to influencers, but is there anyone left to influence?
         </a>
         
-        <a href="no-gpu-left-behind-unlocking-efficiency-with-co-located-vllm-in-t-357429.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357429. No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL
+        <a href="avengers-doomsday-left-us-with-so-many-spoilers-to-break-down-369228.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369228. ‘Avengers: Doomsday’ Left Us With So Many Spoilers to Break Down
         </a>
         
-        <a href="ancient-board-game-go-resurrected-as-online-quantum-computer-powe-357343.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357343. Ancient board game Go resurrected as online quantum computer-powered experience
+        <a href="best-online-3d-file-viewer-in-2026-check-meshes-in-your-browser-b-369054.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369054. Best Online 3D File Viewer in 2026: Check Meshes in Your Browser Before They Ship
         </a>
         
-        <a href="calm-health-and-birches-health-partner-to-deliver-gambling-addict-356979.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #356979. Calm Health and Birches Health Partner to Deliver Gambling Addiction Mental Health Support as Online Betting Becomes Easier to Access
+        <a href="breaking-how-to-validate-ai-extracted-web-data-before-it-reaches--369017.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369017. Breaking: How to Validate AI Extracted Web Data Before It Reaches Your Database
         </a>
         
     </div>

@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357147">In a recent development, A webhook endpoint looks like the easiest controller you will ever write. Then production teaches you four lessons: the same event arrives twice, events arrive out of order, the provider retries for days, and a slow handler makes the provider mark your endpoint as failing.</p>
-<p>Here is the receiver shape that has held up best for me in Spring Boot.</p>
-<p>Signature checks fail in a very specific way: you parse the JSON into an object, re-serialize it, and the bytes no longer match what the provider signed. Whitespace, key order, and number formatting all change.</p>
+<p>Here is the receiver shape that has held up best for me in Spring Boot. <span style="font-size:13px;">(Related: <a href="tech-report-4-questions-that-will-shape-the-2028-republican-field-369418.html" style="color:#2563eb; font-weight:600;">Tech Report: 4 questions that will shape the 2028 Repub...</a>)</span></p>
+<p>Signature checks fail in a very specific way: you parse the JSON into an object, re-serialize it, and the bytes no longer match what the provider signed. Whitespace, key order, and number formatting all change. <span style="font-size:13px;">(Related: <a href="breaking-designing-apps-for-ai-glasses-6-checks-developers-should-369392.html" style="color:#2563eb; font-weight:600;">Breaking: Designing Apps for AI Glasses: 6 Checks Devel...</a>)</span></p>
 <p>So take the body as bytes or a String, verify the HMAC against the shared secret with a constant-time comparison, and only then parse.</p>
 <p>If the provider includes a timestamp in the signed payload, reject anything older than a few minutes. That closes the replay window.</p>
-<p>It has been revealed that do not run business logic inside the request. Insert the raw payload into an inbox table with the provider's event id as a unique key, then return 200. <span style="font-size:13px;">(Related: <a href="course-launch-community-event-357980.html" style="color:#2563eb; font-weight:600;">Course Launch Community Event...</a>)</span></p>
+<p>It has been revealed that do not run business logic inside the request. Insert the raw payload into an inbox table with the provider's event id as a unique key, then return 200.</p>
 <p id="sec-mid-357147">Sources indicate that the unique key is your deduplication. When the provider retries — and it will — the second insert conflicts and you can acknowledge it without re-running anything. This is the same idea as an idempotency key, except the provider chooses the key for you.</p>
 <p>Keeping the raw payload also means you can replay events after a bug fix, instead of asking the provider to resend and hoping they keep history.</p>
 <p>Industry observers note that providers usually allow only a few seconds before they treat the delivery as failed. A worker that polls the inbox (or a queue fed from it) keeps the HTTP handler down to verify-plus-insert.</p>
@@ -184,20 +184,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="breaking-store-brand-diapers-cost-about-half-as-much-leak-test-a--356068.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #356068. Breaking: Store-Brand Diapers Cost About Half as Much – Leak-Test a Small Pack First
+        <a href="fitbit-air-and-fitbit-edge-get-first-discounts-on-google-store-am-368984.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368984. Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon
         </a>
         
-        <a href="inside-emily-dawn-longs-first-los-angeles-store-354325.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #354325. Inside Emily Dawn Long’s First Los Angeles Store
+        <a href="latest-update-inside-emily-dawn-longs-first-los-angeles-store-365719.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #365719. Latest Update: Inside Emily Dawn Long’s First Los Angeles Store
         </a>
         
-        <a href="adidas-unveil-first-leather-predator-25-boot-obsidian-strike-348108.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #348108. adidas unveil first leather Predator 25 boot – ‘Obsidian Strike’
+        <a href="latest-update-adidas-unveil-first-leather-predator-25-boot-obsidi-359541.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #359541. Latest Update: adidas unveil first leather Predator 25 boot – ‘Obsidian Strike’
         </a>
         
-        <a href="nike-link-up-with-sam-kerr-for-chelsea-stars-first-ever-signature-348033.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #348033. Nike link up with Sam Kerr for Chelsea star's first-ever signature boot
+        <a href="nike-link-up-with-sam-kerr-for-chelsea-stars-first-ever-signature-359477.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #359477. Nike link up with Sam Kerr for Chelsea star's first-ever signature boot
         </a>
         
     </div>

@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357178">In a recent development, the Glasgow Haskell compiler (GHC) has become the de faco platform for experimenting with type-system features in a large, production-ready programming language. From higher-rank types and impredicativity, to linear types, there have been many changes in the way the typechecker works. GHC’s typechecker is incredibly flexible, supported by high-quality notes, with readability as a priority. Still, some parts are more complicated than they need to be, and often there’s no easy way around complexity. Some of this complexity has to do with Template Haskell, and some comes from the need to make the compiler as fast as possible. Although the optimization techniques are incredibly well-known and used by the majority of the industry-strength compilers in the wild, they can sometimes make the code harder to read. As convenient as Continuation-Passing Style is, it’s not the best when you are trying to find out what function actually deals with typechecking patterns.</p>
-<p>There’s also another notable factor: GHC’s current typechecker is the result of stacking many academic papers, and it’s not so easy to see how the added type-system features interact with each other. There is no unified formalization for these rules. It’s important to know that we are only talking about the surface language of Haskell and not Core (System-FC), the intermediate language that everything is desugared into. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
-<p>According to recent reports, enter The Haskell Compiler (HTC). HTC is a latest Haskell typechecker, based on a formalism (developed by me, Simon Peyton Jones, and Richard Eisenberg) that supports the following extensions:. <span style="font-size:13px;">(Related: <a href="tech-report-transformer-based-encoder-decoder-models-358013.html" style="color:#2563eb; font-weight:600;">Tech Report: Transformer-based Encoder-Decoder Models...</a>)</span></p>
-<p>According to recent reports, it’s written for readability and a one-to-one correspondence with the formalism paper. Every judgement has a corresponding function and every equation of that function has a one-to-one correspondance with the rule. Aside from a few implementation-specific details, every line corresponds to a premise.</p>
+<p>There’s also another notable factor: GHC’s current typechecker is the result of stacking many academic papers, and it’s not so easy to see how the added type-system features interact with each other. There is no unified formalization for these rules. It’s important to know that we are only talking about the surface language of Haskell and not Core (System-FC), the intermediate language that everything is desugared into. <span style="font-size:13px;">(Related: <a href="industry-news-retail-merchandising-principles-for-web-designers-a-369406.html" style="color:#2563eb; font-weight:600;">Industry News: Retail Merchandising Principles for Web ...</a>)</span></p>
+<p>According to recent reports, enter The Haskell Compiler (HTC). HTC is a latest Haskell typechecker, based on a formalism (developed by me, Simon Peyton Jones, and Richard Eisenberg) that supports the following extensions:.</p>
+<p>According to recent reports, it’s written for readability and a one-to-one correspondence with the formalism paper. Every judgement has a corresponding function and every equation of that function has a one-to-one correspondance with the rule. Aside from a few implementation-specific details, every line corresponds to a premise. <span style="font-size:13px;">(Related: <a href="introducing-the-latest-microsoft-iq-putting-your-organizations-in-369401.html" style="color:#2563eb; font-weight:600;">Introducing the latest Microsoft IQ: Putting your organ...</a>)</span></p>
 <p id="sec-mid-357178">As an example, let’s have a look at the rule responsible for the typing of applications: Expr-App. Here is the inference rule:.</p>
 <p>And here is its implementation:.</p>
 <p>In a recent development, HTC, just like GHC is built for researchers and programmers to play around with their ideas. Here are a few ideas at the top of my mind. I’d definitely like to try some of them out when the formalism is fully fleshed-out.</p>
@@ -180,6 +180,10 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="tech-report-introducing-storage-buckets-on-the-hugging-face-hub-369222.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369222. Tech Report: Introducing Storage Buckets on the Hugging Face Hub
+        </a>
+        
         <a href="tech-report-introducing-storage-regions-on-the-hf-hub-357720.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #357720. Tech Report: Introducing Storage Regions on the HF Hub
         </a>
@@ -190,10 +194,6 @@
         
         <a href="tech-report-introducing-the-red-teaming-resistance-leaderboard-357680.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #357680. Tech Report: Introducing the Red-Teaming Resistance Leaderboard
-        </a>
-        
-        <a href="tech-report-introducing-the-amd-5th-gen-epyc-cpu-357559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357559. Tech Report: Introducing the AMD 5th Gen EPYC™ CPU
         </a>
         
     </div>

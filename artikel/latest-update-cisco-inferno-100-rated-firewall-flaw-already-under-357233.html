@@ -150,15 +150,15 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357233">CVE-2026-131524 allows attackers to get root and run rampant.</p>
-<p>Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited.</p>
-<p>Sources indicate that “This vulnerability is due to improper handling of an internal buffer,” Cisco wrote in a Wednesday advisory that details CVE-2026-131524. “An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.”.</p>
+<p>Cisco has revealed that a 10.0-rated flaw in the VPN web server of its Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) can allow unauthenticated arbitrary code execution and is already being exploited. <span style="font-size:13px;">(Related: <a href="industry-news-how-developers-can-detect-fake-payment-gateways-and-369400.html" style="color:#2563eb; font-weight:600;">Industry News: How Developers Can Detect Fake Payment G...</a>)</span></p>
+<p>Sources indicate that “This vulnerability is due to improper handling of an internal buffer,” Cisco wrote in a Wednesday advisory that details CVE-2026-131524. “An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.”. <span style="font-size:13px;">(Related: <a href="sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-369404.html" style="color:#2563eb; font-weight:600;">Sizing GPU Memory for a RAG Service: KV Cache, Context ...</a>)</span></p>
 <p>Industry observers note that it gets worse, because in November Cisco’s Product Security Incident Response Team “became aware of active exploitation of this vulnerability.” The USA’s Cybersecurity and Infrastructure Security Agency (CISA) has listed the vuln in its Known Exploited Vulnerabilities Catalog. The Australian Signals Directorate says it is also aware of active exploitation.</p>
 <p>Security intelligence firm Censys states it can see over 132,000 ASA and FTD hosts online but can't assess how many are vulnerable.</p>
 <p>Cisco has updated its software to fix the flaw and states it slipped the fix into September software releases it created after internal research turned up multiple flaws, including critical ones, in its firewalls and other products.</p>
 <p id="sec-mid-357233">If you’ve adopted those releases, you’ve already plugged this particular hole, although patching alone won’t evict any attackers who’ve slipped through it. If you’re still testing the fixed software, or if implementing it just hasn’t made its way to the top of your to-patch list, Cisco suggests getting to it sooner rather than later.</p>
 <p>In a recent development, cisco hasn’t offered any detail about the extent of exploitation activity targeting CVE-2026-131524, or who is conducting attacks. Nor has it included indicators of compromise in its advisory.</p>
-<p>Also on Wednesday, the networking giant confirmed a quartet of flaws in its FTD and ASA products, three of which could allow an unauthenticated, remote attacker to bypass authentication or hijack a VPN session. The fourth could allow an attacker to disrupt another user’s login. <span style="font-size:13px;">(Related: <a href="latest-update-fine-tuning-clip-with-remote-sensing-satellite-imag-357984.html" style="color:#2563eb; font-weight:600;">Latest Update: Fine tuning CLIP with Remote Sensing (Sa...</a>)</span></p>
-<p>Cisco rates CVE-2026-131525 at 7.4/10 on the CVSS scale, CVE-2026-131527 at 6.8, and CVE-2026-131526 and CVE-2026-131529 at 5.3. <span style="font-size:13px;">(Related: <a href="introducing-optimum-the-optimization-toolkit-for-transformers-at--357989.html" style="color:#2563eb; font-weight:600;">Introducing Optimum: The Optimization Toolkit for Trans...</a>)</span></p>
+<p>Also on Wednesday, the networking giant confirmed a quartet of flaws in its FTD and ASA products, three of which could allow an unauthenticated, remote attacker to bypass authentication or hijack a VPN session. The fourth could allow an attacker to disrupt another user’s login.</p>
+<p>Cisco rates CVE-2026-131525 at 7.4/10 on the CVSS scale, CVE-2026-131527 at 6.8, and CVE-2026-131526 and CVE-2026-131529 at 5.3.</p>
 <p>They’re exploitable if people’ kit is configured for remote access SSL VPN and at least one tunnel group is configured exclusively with an authentication method that requires interactive follow-up steps, such as LDAP, RADIUS, or LOCAL authentication.</p>
 <p id="sec-end-357233">These vulns need close attention because Cisco indicates “a software release that is affected by one of the vulnerabilities may not be affected by the other vulnerabilities.” The networking giant has also pointed out that the fixes for these four flaws aren’t in its September hardening releases, so installing those updates alone won’t address them. ®.</p>
 <p style="margin-top: 25px;">
@@ -184,20 +184,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="critical-fortinet-authentication-bypass-flaw-under-attack-346014.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346014. Critical Fortinet authentication bypass flaw under attack
+        <a href="critical-fortinet-authentication-bypass-flaw-under-attack-368844.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368844. Critical Fortinet authentication bypass flaw under attack
+        </a>
+        
+        <a href="latest-update-critical-microsoft-nemesiis-flaw-under-active-explo-368642.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368642. Latest Update: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation
+        </a>
+        
+        <a href="trump-admin-pauses-leases-for-five-offshore-wind-projects-already-364428.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #364428. Trump admin ‘pauses’ leases for five offshore wind projects already under construction
         </a>
         
         <a href="the-5-most-under-rated-tools-on-hugging-face-357581.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #357581. The 5 Most Under-Rated Tools on Hugging Face
-        </a>
-        
-        <a href="trump-admin-pauses-leases-for-five-offshore-wind-projects-already-353020.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #353020. Trump admin ‘pauses’ leases for five offshore wind projects already under construction
-        </a>
-        
-        <a href="critical-microsoft-nemesiis-flaw-under-active-exploitation-345836.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #345836. Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation
         </a>
         
     </div>

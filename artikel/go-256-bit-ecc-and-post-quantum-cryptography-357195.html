@@ -160,7 +160,7 @@ cryptographic discoveries disclosed by frontier AI companies.</p>
 cryptography for years, and we are in a good position to protect Go consumers. We
 recommend that developers upgrade to Go 1.27.5 and Go 1.26.12 released on
 December 8, 2026. We encourage Go users to remain ready to update Go programs to
-the latest toolchains as they are released over the coming months.</p>
+the latest toolchains as they are released over the coming months. <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-369410.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
 <p>Sources indicate that the security of the Go software supply chain rests on the Go Checksum
 Database. Its transparency log now carries both a legacy Ed25519 signature
 and a new ML-DSA-44 signature.</p>
@@ -168,7 +168,7 @@ and a new ML-DSA-44 signature.</p>
 signatures on the transparency log when downloading Go modules.</p>
 <p>We strongly recommend upgrading your local toolchain and CI systems which
 may fetch go.sum lines for new or updated dependencies, or
-toolchain updates.</p>
+toolchain updates. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-369408.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Users: Ollama, LM Studio...</a>)</span></p>
 <p>While older toolchains will continue to work, they should not be considered
 secure indefinitely or against every attacker.</p>
 <p>Sources indicate that crypto/tls has supported and preferred the post-quantum hybrid
@@ -176,7 +176,7 @@ X25519MLKEM768 since Go 1.24. TLS connections with other modern peers, for
 example browsers, are safe against passive attackers and
 harvest-now-decrypt-later (HNDL) attacks. We took action to further protect
 connections with legacy peers while allowing you to easily apply stricter
-policies. <span style="font-size:13px;">(Related: <a href="deploy-hugging-face-models-easily-with-amazon-sagemaker-357992.html" style="color:#2563eb; font-weight:600;">Deploy Hugging Face models easily with Amazon SageMaker...</a>)</span></p>
+policies.</p>
 <p>Ensure that you are not setting tls.Config.CurvePreferences, and that
 go.mod version is not older than go 1.24, which may unintentionally
 disable post-quantum key exchanges.</p>
@@ -199,7 +199,7 @@ unavoidable for security, the cost of connecting to PQ-capable servers is the
 result of TLS 1.3 proactively sending key shares before knowing what the server
 supports. You can avoid that by either using the tlskex=pq GODEBUG setting
 (see below) or combining the tlskex=no256ecc and tlsdemote256ecc=0 settings. The latter configuration will still connect to non-PQ TLS 1.3 servers that
-support P-384 or P-521, at the cost of an extra round-trip. <span style="font-size:13px;">(Related: <a href="how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html" style="color:#2563eb; font-weight:600;">How to train a upcoming language model from scratch usi...</a>)</span></p>
+support P-384 or P-521, at the cost of an extra round-trip.</p>
 <p>Recent findings suggest that in addition to re-ordering default choices, we introduced a new GODEBUG
 setting to easily enforce stricter policies. A similar GODEBUG setting for
 TLS authentication is documented below. Presently, default behavior remains
@@ -290,20 +290,20 @@ smoothly.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="docker-and-the-move-to-post-quantum-cryptography-346086.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #346086. Docker and the move to post-quantum cryptography
+        <a href="docker-and-the-move-to-post-quantum-cryptography-368898.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368898. Docker and the move to post-quantum cryptography
         </a>
         
-        <a href="black-kite-rolls-out-post-quantum-susceptibility-index-to-score-v-352803.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #352803. Black Kite rolls out Post-Quantum Susceptibility Index to score vendor exposure
+        <a href="post-quantum-ssh-on-the-hub-368644.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368644. Post-quantum SSH on the Hub
         </a>
         
-        <a href="amazon-indicates-claude-needed-at-most-three-days-per-build-to-ve-352358.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #352358. Amazon indicates Claude needed at most three days per build to verify post-quantum code
+        <a href="tech-report-black-kite-introduces-post-quantum-susceptibility-ind-364287.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #364287. Tech Report: Black Kite introduces Post-Quantum Susceptibility Index to score vendor exposure
         </a>
         
-        <a href="xrp-ledger-post-quantum-testing-advances-as-4-schemes-run-on-alph-352270.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #352270. XRP Ledger Post-Quantum Testing Advances as 4 Schemes Run on AlphaNet
+        <a href="avalanche-unveils-quill-to-bring-post-quantum-security-to-multisi-363751.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #363751. Avalanche unveils Quill to bring post-quantum security to multisig wallets
         </a>
         
     </div>

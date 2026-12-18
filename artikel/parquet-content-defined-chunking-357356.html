@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357356">Reduce Parquet file upload and download times on Hugging Face Hub by leveraging the newly introduced Xet storage layer and Apache Arrow’s Parquet Content-Defined Chunking (CDC) feature enabling more efficient and scalable data workflows.</p>
-<p>Sources indicate that TL;DR: Parquet Content-Defined Chunking (CDC) is now available in PyArrow and Pandas, enabling efficient deduplication of Parquet files on content-addressable storage systems like Hugging Face's Xet storage layer. CDC dramatically reduces data transfer and storage costs by uploading or downloading only the changed data chunks. Enable CDC by passing the use_content_defined_chunking argument:. <span style="font-size:13px;">(Related: <a href="faster-tensorflow-models-in-hugging-face-transformers-358007.html" style="color:#2563eb; font-weight:600;">Faster TensorFlow models in Hugging Face Transformers...</a>)</span></p>
-<p>Apache Parquet is a columnar storage format that is widely used in the data engineering community. <span style="font-size:13px;">(Related: <a href="course-launch-community-event-357980.html" style="color:#2563eb; font-weight:600;">Course Launch Community Event...</a>)</span></p>
-<p>In a recent development, as of today, Hugging Face hosts nearly 21 PB of datasets, with Parquet files alone accounting for over 4 PB of that storage. Optimizing Parquet storage is therefore a high priority. Hugging Face has introduced a new storage layer called Xet that leverages content-defined chunking to efficiently deduplicate chunks of data reducing storage costs and improving download/upload speeds.</p>
+<p>Sources indicate that TL;DR: Parquet Content-Defined Chunking (CDC) is now available in PyArrow and Pandas, enabling efficient deduplication of Parquet files on content-addressable storage systems like Hugging Face's Xet storage layer. CDC dramatically reduces data transfer and storage costs by uploading or downloading only the changed data chunks. Enable CDC by passing the use_content_defined_chunking argument:. <span style="font-size:13px;">(Related: <a href="white-house-denies-trump-changed-taiwan-chips-policy-in-xi-dinner-369415.html" style="color:#2563eb; font-weight:600;">White House denies Trump changed Taiwan, chips policy i...</a>)</span></p>
+<p>Apache Parquet is a columnar storage format that is widely used in the data engineering community.</p>
+<p>In a recent development, as of today, Hugging Face hosts nearly 21 PB of datasets, with Parquet files alone accounting for over 4 PB of that storage. Optimizing Parquet storage is therefore a high priority. Hugging Face has introduced a new storage layer called Xet that leverages content-defined chunking to efficiently deduplicate chunks of data reducing storage costs and improving download/upload speeds. <span style="font-size:13px;">(Related: <a href="trump-vetoes-newly-introduced-epstein-files-measure-risking-overr-369413.html" style="color:#2563eb; font-weight:600;">Trump vetoes newly introduced Epstein files measure, ri...</a>)</span></p>
 <p>According to recent reports, while Xet is format agnostic, Parquet's layout and column-chunk (data page) based compression can produce entirely different byte-level representations for data with minor changes, leading to suboptimal deduplication performance. To address this, the Parquet files should be written in a way that minimizes the byte-level differences between similar data, which is where content-defined chunking (CDC) comes into play.</p>
 <p>Let's explore the performance benefits of the newly introduced Parquet CDC feature used alongside Hugging Face's Xet storage layer.</p>
 <p>For demonstration purposes, we will use a manageable sized subset of OpenOrca dataset.</p>
@@ -229,20 +229,20 @@ CSV functions, incremental Parquet writer or reading only the parquet metadata:.
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-announcing-our-fresh-content-guidelines-and-policy-357786.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357786. Industry News: Announcing our fresh Content Guidelines and Policy
+        <a href="how-ai-powered-cameras-are-changing-content-creation-what-develop-369341.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369341. How AI-Powered Cameras Are Changing Content Creation: What Developers Should Know
         </a>
         
-        <a href="latest-update-improving-parquet-dedupe-on-hugging-face-hub-357565.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #357565. Latest Update: Improving Parquet Dedupe on Hugging Face Hub
+        <a href="tech-report-7-tools-and-strategies-for-repurposing-content-across-369326.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369326. Tech Report: 7 Tools and Strategies for Repurposing Content Across Digital Platforms
         </a>
         
-        <a href="breaking-sanity-by-bleed-visual-brand-identity-for-a-content-os-356628.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #356628. Breaking: Sanity by Bleed: Visual Brand Identity for a Content OS
+        <a href="breaking-nemotron-35-content-safety-customizable-multimodal-safet-369082.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #369082. Breaking: Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI
         </a>
         
-        <a href="latest-update-content-engineer-developer-documentation-at-livekit-355051.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #355051. Latest Update: Content Engineer, Developer Documentation at LiveKit
+        <a href="lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-re-368799.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368799. LG TV Firmware Suggests Performance Tuned For Reviews Site, Not Real-Life Content
         </a>
         
     </div>

@@ -151,11 +151,11 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357132">In a recent development, "Invisible name" tricks look like a hack, but there is no hack involved. They work because Unicode contains characters that are real, valid text — they just render with little or no visible glyph. Understanding which character you are using matters, because platforms treat them very differently.</p>
 <p>Recent findings suggest that U+200B ZERO WIDTH SPACE is exactly what the name indicates: a space with no width. It is useful for line-break hints in long strings, but many platforms strip it on save because they treat it as formatting noise. If a blank name "doesn't work", this character is often the reason.</p>
-<p>According to recent reports, U+3164 HANGUL FILLER comes from Korean text layout, where it fills an empty syllable block. It has real width, so most systems keep it, yet it draws nothing on screen. That combination — kept by validation, invisible to the eye — is why it is the workhorse for blank display names on services like Discord and TikTok. <span style="font-size:13px;">(Related: <a href="tech-report-block-sparse-matrices-for-smaller-and-faster-language-358014.html" style="color:#2563eb; font-weight:600;">Tech Report: Block Sparse Matrices for Smaller and Fast...</a>)</span></p>
-<p>In a recent development, U+2800 BRAILLE PATTERN BLANK is the empty Braille cell. It also has width and renders blank in most fonts, which makes it a common fallback when U+3164 is blocked. Some fonts, however, draw it as a visible box, so it is worth testing on the target platform first.</p>
+<p>According to recent reports, U+3164 HANGUL FILLER comes from Korean text layout, where it fills an empty syllable block. It has real width, so most systems keep it, yet it draws nothing on screen. That combination — kept by validation, invisible to the eye — is why it is the workhorse for blank display names on services like Discord and TikTok. <span style="font-size:13px;">(Related: <a href="industry-news-retail-merchandising-principles-for-web-designers-a-369406.html" style="color:#2563eb; font-weight:600;">Industry News: Retail Merchandising Principles for Web ...</a>)</span></p>
+<p>In a recent development, U+2800 BRAILLE PATTERN BLANK is the empty Braille cell. It also has width and renders blank in most fonts, which makes it a common fallback when U+3164 is blocked. Some fonts, however, draw it as a visible box, so it is worth testing on the target platform first. <span style="font-size:13px;">(Related: <a href="breaking-story-first-tools-second-a-practical-workflow-for-ai-gen-369395.html" style="color:#2563eb; font-weight:600;">Breaking: Story First, Tools Second: A Practical Workfl...</a>)</span></p>
 <p>Recent findings suggest that every platform runs its own validation. Some trim whitespace, some reject specific Unicode ranges, and some check that a name contains at least one letter or digit. That last rule is why a fully blank username is usually impossible — usernames are identifiers — while display names, which are free text, often accept filler characters.</p>
 <p id="sec-mid-357132">Validation also changes over time. A character that worked last year can be blocked in the next app patch, which is why guides go stale swiftly and why testing on the actual platform beats trusting an old screenshot.</p>
-<p>If you are building a form and want to see what a user actually pasted, print the code points instead of the string:. <span style="font-size:13px;">(Related: <a href="simple-considerations-for-simple-people-building-fancy-neural-net-358004.html" style="color:#2563eb; font-weight:600;">Simple considerations for simple people building fancy ...</a>)</span></p>
+<p>If you are building a form and want to see what a user actually pasted, print the code points instead of the string:.</p>
 <p>This is also the fastest way to debug a blank-name report: two strings can look identical — both empty — while containing completely different characters.</p>
 <p>Invisible characters are legitimate typography, but they can confuse screen readers and make names hard to search or mention. A blank display name is a fun cosmetic choice in a game or chat app; in work tools, a readable name is kinder to everyone else.</p>
 <p>If you want to try the characters without hunting through a character map, InvisiGenz is a free tool that copies them ready to paste, with per-platform notes on which character each service right now accepts.</p>
@@ -183,20 +183,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="nikons-snapbridge-app-tested-how-well-does-it-actually-work-356670.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #356670. Nikon’s SnapBridge app tested: How well does it actually work?
+        <a href="nikons-snapbridge-app-tested-how-well-does-it-actually-work-368069.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368069. Nikon’s SnapBridge app tested: How well does it actually work?
         </a>
         
-        <a href="trying-to-conceive-heres-how-to-actually-share-the-work-355503.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #355503. Trying To Conceive? Here's How To Actually Share The Work
+        <a href="tech-report-trying-to-conceive-heres-how-to-actually-share-the-wo-366941.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #366941. Tech Report: Trying To Conceive? Here's How To Actually Share The Work
         </a>
         
-        <a href="does-onda-pro-actually-work-i-tried-it-before-my-friends-wedding-354254.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #354254. Does ONDA Pro Actually Work? I Tried It Before My Friend’s Wedding
+        <a href="does-onda-pro-actually-work-i-tried-it-before-my-friends-wedding-365711.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #365711. Does ONDA Pro Actually Work? I Tried It Before My Friend’s Wedding
         </a>
         
-        <a href="latest-update-these-touch-screen-gloves-actually-work-and-look-go-354095.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #354095. Latest Update: These Touch-Screen Gloves Actually Work and Look Good
+        <a href="these-touch-screen-gloves-actually-work-and-look-good-365536.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #365536. These Touch-Screen Gloves Actually Work and Look Good
         </a>
         
     </div>

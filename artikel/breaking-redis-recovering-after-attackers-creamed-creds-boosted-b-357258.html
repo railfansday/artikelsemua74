@@ -150,18 +150,18 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-357258">Database outfit confident this didn’t escalate to a supply chain attack.</p>
-<p>Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories.</p>
-<p>The firm’s incident report, penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.”.</p>
+<p>Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-users-ollama-lm-studio-llamacpp-an-369408.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several Users: Ollama, LM Studio...</a>)</span></p>
+<p>The firm’s incident report, penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.”. <span style="font-size:13px;">(Related: <a href="sizing-gpu-memory-for-a-rag-service-kv-cache-context-and-concurre-369404.html" style="color:#2563eb; font-weight:600;">Sizing GPU Memory for a RAG Service: KV Cache, Context ...</a>)</span></p>
 <p>“Later that day, the attacker used a compromised access key to read stored credentials,” he added.</p>
 <p>On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories.</p>
-<p>Nine of those repos were public and Redis claims they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.”. <span style="font-size:13px;">(Related: <a href="tech-report-hyperparameter-search-with-transformers-and-ray-tune-358012.html" style="color:#2563eb; font-weight:600;">Tech Report: Hyperparameter Search with Transformers an...</a>)</span></p>
+<p>Nine of those repos were public and Redis claims they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.”.</p>
 <p>“The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed.</p>
 <p>The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.”.</p>
 <p id="sec-mid-357258">Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.”.</p>
 <p>Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.”.</p>
 <p>Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key.</p>
 <p>“We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote.</p>
-<p>The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. <span style="font-size:13px;">(Related: <a href="latest-update-fine-tuning-clip-with-remote-sensing-satellite-imag-357984.html" style="color:#2563eb; font-weight:600;">Latest Update: Fine tuning CLIP with Remote Sensing (Sa...</a>)</span></p>
+<p>The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases.</p>
 <p>Aikido advises owners to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.”.</p>
 <p>The incident has created extra work for customers who install or revision Redis from packages.redis.io. The tech giant says they’ll need to remove the old key and configure the replacement before future installs or updates.</p>
 <p id="sec-end-357258">It has been revealed that the company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®.</p>
@@ -188,20 +188,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="latest-update-redis-suffers-security-breach-exposing-customer-dat-345762.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #345762. Latest Update: Redis suffers security breach exposing customer database backups
+        <a href="redis-suffers-security-breach-exposing-customer-database-backups-368562.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368562. Redis suffers security breach exposing customer database backups
         </a>
         
-        <a href="after-recovering-from-knee-surgery-78-year-old-jeannie-rice-runs--356309.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #356309. After Recovering from Knee Surgery, 78-Year-Old Jeannie Rice Runs Her 139th Marathon in 3:41
+        <a href="three-critical-vmware-vulns-allow-attackers-to-execute-code-on-th-368773.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368773. Three critical VMware vulns allow attackers to execute code on the host
         </a>
         
-        <a href="a-upcoming-approach-to-middle-school-math-data-boosted-our-state--354534.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #354534. A upcoming approach to middle school math data boosted our state test scores
+        <a href="attackers-exploit-critical-microsoft-exchange-zero-day-flaw-368668.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368668. Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw
         </a>
         
-        <a href="patching-closes-the-door-warns-bitdefender-about-ms-server-vulner-351317.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #351317. 'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'
+        <a href="nemesiis-exploitation-surges-as-attackers-hunt-for-aspnet-keys-368627.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #368627. NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys
         </a>
         
     </div>

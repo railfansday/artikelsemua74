@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-12-18T05:55:13.573819",
-  "totalArticles": 12387,
+  "generatedAt": "2026-12-18T13:40:04.107198",
+  "totalArticles": 12408,
   "categoryBreakdown": {
-    "General": 10071,
-    "AI & Tech": 1035,
-    "Hardware & Chips": 182,
-    "Business & Policy": 574,
-    "Gadgets": 314,
-    "EV & Auto": 211
+    "Business & Policy": 560,
+    "AI & Tech": 1026,
+    "General": 10124,
+    "Hardware & Chips": 177,
+    "Gadgets": 312,
+    "EV & Auto": 209
   },
   "topSources": {
-    "Hugging Face": 944,
-    "Co": 784,
+    "Hugging Face": 943,
+    "Co": 806,
     "Sciencedaily": 217,
     "Eschoolnews": 198,
     "Cbssports": 173,
     "Electrek": 150,
-    "Yahoo": 141,
-    "Dw": 139,
+    "Yahoo": 146,
+    "Dw": 140,
     "Dailymail": 137,
-    "Realworkfromanywhere": 115
+    "Realworkfromanywhere": 118
   },
   "latestHeadlines": [
     {
-      "id": 358017,
-      "title": "How to train a upcoming language model from scratch using Transformers and Tokenizers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-train-a-upcoming-language-model-from-scratch-using-transfo-358017.html",
+      "id": 369425,
+      "title": "U.K. investigating leak of ambassador’s ‘angry bird’ Trump memo",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/uk-investigating-leak-of-ambassadors-angry-bird-trump-memo-369425.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 369424,
+      "title": "House Democrats unveil an ‘AI Bill of Rights’",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/house-democrats-unveil-an-ai-bill-of-rights-369424.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 369423,
+      "title": "Tech Report: Supreme Court will hear challenge to ban on high-capacity firearm magazines",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-supreme-court-will-hear-challenge-to-ban-on-high-capa-369423.html",
       "category": "General"
     },
     {
-      "id": 358016,
-      "title": "How to generate text: using different decoding methods for language generation with Transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-generate-text-using-different-decoding-methods-for-languag-358016.html",
+      "id": 369422,
+      "title": "Latest Update: Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-supreme-court-to-hear-bid-to-toss-83m-judgment-agai-369422.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 369421,
+      "title": "Industry News: 5 summit takeaways: Trump denounced Ukraine’s leader, basked in spotlight",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-5-summit-takeaways-trump-denounced-ukraines-leader--369421.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 369420,
+      "title": "Tracking who Trump is appointing to fill key administration roles",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tracking-who-trump-is-appointing-to-fill-key-administration-roles-369420.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 369419,
+      "title": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallou-369419.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 369418,
+      "title": "Tech Report: 4 questions that will shape the 2028 Republican field",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-4-questions-that-will-shape-the-2028-republican-field-369418.html",
       "category": "General"
     },
     {
-      "id": 358015,
-      "title": "Latest Update: The Reformer - Pushing the limits of language modeling",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-the-reformer-pushing-the-limits-of-language-modelin-358015.html",
-      "category": "General"
+      "id": 369417,
+      "title": "Alaska ends probe of spoiler claims in Senate race involving two Dan Sullivans",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/alaska-ends-probe-of-spoiler-claims-in-senate-race-involving-two--369417.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 358014,
-      "title": "Tech Report: Block Sparse Matrices for Smaller and Faster Language Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-block-sparse-matrices-for-smaller-and-faster-language-358014.html",
-      "category": "General"
-    },
-    {
-      "id": 358013,
-      "title": "Tech Report: Transformer-based Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-transformer-based-encoder-decoder-models-358013.html",
-      "category": "General"
-    },
-    {
-      "id": 358012,
-      "title": "Tech Report: Hyperparameter Search with Transformers and Ray Tune",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-hyperparameter-search-with-transformers-and-ray-tune-358012.html",
-      "category": "General"
-    },
-    {
-      "id": 358011,
-      "title": "Tech Report: Porting fairseq wmt19 translation system to transformers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-porting-fairseq-wmt19-translation-system-to-transform-358011.html",
-      "category": "General"
-    },
-    {
-      "id": 358010,
-      "title": "Breaking: Leveraging Pre-trained Language Model Checkpoints for Encoder-Decoder Models",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-leveraging-pre-trained-language-model-checkpoints-for-en-358010.html",
-      "category": "General"
-    },
-    {
-      "id": 358009,
-      "title": "How we sped up transformer inference 100x for 🤗 API customers",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-we-sped-up-transformer-inference-100x-for-api-customers-358009.html",
-      "category": "General"
-    },
-    {
-      "id": 358008,
-      "title": "Fit More and Train Faster With ZeRO via DeepSpeed and FairScale",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/fit-more-and-train-faster-with-zero-via-deepspeed-and-fairscale-358008.html",
+      "id": 369416,
+      "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/us-endangered-civilians-by-boarding-troops-at-hotels-amid-iran-wa-369416.html",
       "category": "General"
     }
   ]

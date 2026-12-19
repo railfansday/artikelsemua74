@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-18T22:37:47.262302",
-  "totalArticles": 11926,
+  "generatedAt": "2026-12-19T06:14:20.474263",
+  "totalArticles": 11633,
   "categoryBreakdown": {
-    "AI & Tech": 907,
-    "General": 9787,
-    "Gadgets": 311,
-    "Business & Policy": 582,
-    "EV & Auto": 209,
-    "Hardware & Chips": 130
+    "Business & Policy": 576,
+    "General": 9594,
+    "Hardware & Chips": 111,
+    "AI & Tech": 838,
+    "Gadgets": 309,
+    "EV & Auto": 205
   },
   "topSources": {
-    "Co": 845,
-    "Hugging Face": 256,
-    "Sciencedaily": 218,
+    "Co": 841,
+    "Sciencedaily": 216,
     "Eschoolnews": 198,
     "Cbssports": 174,
     "Electrek": 150,
-    "Yahoo": 140,
+    "Yahoo": 144,
     "Dw": 139,
     "Dailymail": 137,
-    "Realworkfromanywhere": 118
+    "Realworkfromanywhere": 118,
+    "Eurogamer": 110
   },
   "latestHeadlines": [
     {
-      "id": 380351,
-      "title": "Continuous improvement comes to Microsoft Foundry",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/continuous-improvement-comes-to-microsoft-foundry-380351.html",
-      "category": "AI & Tech"
+      "id": 390984,
+      "title": "Trump vetoes newly introduced Epstein files measure, risking override by Congress",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-vetoes-newly-introduced-epstein-files-measure-risking-overr-390984.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 380350,
-      "title": "Tech Report: Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-azure-cobalt-200-vms-now-available-proven-on-real-wor-380350.html",
+      "id": 390983,
+      "title": "Read Trump’s message vetoing bill to release more Epstein files",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/read-trumps-message-vetoing-bill-to-release-more-epstein-files-390983.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 390982,
+      "title": "It reads like a Trump Truth Social post. It’s a Justice Dept. court filing.",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/it-reads-like-a-trump-truth-social-post-its-a-justice-dept-court--390982.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 390981,
+      "title": "It’s Howard Lutnick’s turn in the barrel",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/its-howard-lutnicks-turn-in-the-barrel-390981.html",
       "category": "General"
     },
     {
-      "id": 380349,
-      "title": "Microsoft Ignite 2026: What’s newly introduced in Azure, the platform purpose-built for AI",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/microsoft-ignite-2026-whats-newly-introduced-in-azure-the-platfor-380349.html",
-      "category": "AI & Tech"
+      "id": 390980,
+      "title": "Latest Update: Democratic lawmaker demands Nvidia briefing from attorney general, FBI director",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-democratic-lawmaker-demands-nvidia-briefing-from-at-390980.html",
+      "category": "Hardware & Chips"
     },
     {
-      "id": 380348,
-      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/introducing-azure-catalyst-agentic-modernization-and-new-ai-infra-380348.html",
-      "category": "AI & Tech"
+      "id": 390979,
+      "title": "Breaking: What lawmakers are saying about Trump’s veto of the Epstein files bill",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-what-lawmakers-are-saying-about-trumps-veto-of-the-epste-390979.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 380347,
-      "title": "The path from AI spend to AI value runs through your infrastructure",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructu-380347.html",
-      "category": "AI & Tech"
+      "id": 390978,
+      "title": "Breaking: Schiff drafting bill to require disclosure of donations for Trump projects",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-schiff-drafting-bill-to-require-disclosure-of-donations--390978.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 380346,
-      "title": "Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/building-email-integrations-apis-webhooks-automation-and-delivera-380346.html",
+      "id": 390977,
+      "title": "Democrats question DOJ’s use of antitrust lawyers on immigration cases",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-question-dojs-use-of-antitrust-lawyers-on-immigration-c-390977.html",
       "category": "General"
     },
     {
-      "id": 380345,
-      "title": "How to Test Android Apps on Windows: A Practical Guide to Emulators and APK Testing",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-test-android-apps-on-windows-a-practical-guide-to-emulator-380345.html",
-      "category": "Gadgets"
+      "id": 390976,
+      "title": "How Congress voted on overriding Trump’s veto of Epstein bill",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-congress-voted-on-overriding-trumps-veto-of-epstein-bill-390976.html",
+      "category": "Business & Policy"
     },
     {
-      "id": 380344,
-      "title": "Tech Report: How to Add Idempotency Keys to a Node.js API with PostgreSQL",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/tech-report-how-to-add-idempotency-keys-to-a-nodejs-api-with-post-380344.html",
-      "category": "General"
-    },
-    {
-      "id": 380343,
-      "title": "Studio-Quality Product Images Without the Studio: The Power of AI",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/studio-quality-product-images-without-the-studio-the-power-of-ai-380343.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 380342,
-      "title": "Your Site Loads, but Google Can't Crawl It: Catching robots.txt Mistakes After a Migration",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/your-site-loads-but-google-cant-crawl-it-catching-robotstxt-mista-380342.html",
-      "category": "AI & Tech"
+      "id": 390975,
+      "title": "Congress overriding Trump’s Epstein veto is rare moment in modern U.S. politics",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/congress-overriding-trumps-epstein-veto-is-rare-moment-in-modern--390975.html",
+      "category": "Business & Policy"
     }
   ]
 }

@@ -167,8 +167,8 @@ LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migratio
 									
 									2
 									min read.</p>
-<p>LinkedIn has introduced Database Pin, a per-entity routing mechanism that preserves read-after-write consistency during live database migrations. LinkedIn's Business Platform (LBP) developed the approach to move payments, billing, quoting, contracts, and ordering systems from Oracle to MySQL without interrupting customer traffic or losing transactional correctness. <span style="font-size:13px;">(Related: <a href="microsoft-ignite-2026-whats-newly-introduced-in-azure-the-platfor-380349.html" style="color:#2563eb; font-weight:600;">Microsoft Ignite 2026: What’s newly introduced in Azure...</a>)</span></p>
-<p>LinkedIn addressed a consistency risk in asynchronous replication: a write may succeed on one database while a subsequent read reaches another before the change is replicated. This can expose stale financial data or inconsistent order states. The team evaluated five migration approaches, including dual writes, CDC with shadow reads, distributed locking, cohort-based write blocking, and dual reads with conflict resolution, but each introduced trade-offs in consistency, availability, or complexity. <span style="font-size:13px;">(Related: <a href="your-site-loads-but-google-cant-crawl-it-catching-robotstxt-mista-380342.html" style="color:#2563eb; font-weight:600;">Your Site Loads, but Google Can't Crawl It: Catching ro...</a>)</span></p>
+<p>LinkedIn has introduced Database Pin, a per-entity routing mechanism that preserves read-after-write consistency during live database migrations. LinkedIn's Business Platform (LBP) developed the approach to move payments, billing, quoting, contracts, and ordering systems from Oracle to MySQL without interrupting customer traffic or losing transactional correctness. <span style="font-size:13px;">(Related: <a href="trump-vetoes-newly-introduced-epstein-files-measure-risking-overr-390984.html" style="color:#2563eb; font-weight:600;">Trump vetoes newly introduced Epstein files measure, ri...</a>)</span></p>
+<p>LinkedIn addressed a consistency risk in asynchronous replication: a write may succeed on one database while a subsequent read reaches another before the change is replicated. This can expose stale financial data or inconsistent order states. The team evaluated five migration approaches, including dual writes, CDC with shadow reads, distributed locking, cohort-based write blocking, and dual reads with conflict resolution, but each introduced trade-offs in consistency, availability, or complexity. <span style="font-size:13px;">(Related: <a href="it-reads-like-a-trump-truth-social-post-its-a-justice-dept-court--390982.html" style="color:#2563eb; font-weight:600;">It reads like a Trump Truth Social post. It’s a Justice...</a>)</span></p>
 <p>Database Pin uses a short-lived key-value record associated with each entity to control database routing. Before every read or write, a routing library checks the pin store. An active pin takes precedence over the migration feature flag. Writes refresh the pin, while its configured TTL accounts for replication lag. Once the pin expires, routing follows the feature flag.</p>
 <p>Database Pin System Architecture (Source: LinkedIn Blog Post).</p>
 <p>Krithika Ramaswamy describes the routing behavior as:.</p>
@@ -206,20 +206,20 @@ LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migratio
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-why-your-knees-crack-during-squats-and-when-its-actua-379112.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #379112. Tech Report: Why Your Knees Crack During Squats (and When It's Actually a Problem)
+        <a href="tech-report-littlebird-debuts-v2-with-ai-that-automatically-finds-386543.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #386543. Tech Report: Littlebird debuts v2 with AI that automatically finds answers during live meetings
         </a>
         
-        <a href="tech-report-how-to-tiptoe-through-tide-pools-during-the-next-king-378756.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #378756. Tech Report: How to Tiptoe Through Tide Pools During the Next King Tide
+        <a href="tech-report-scientists-turn-dna-into-a-memory-device-that-uses-10-390922.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390922. Tech Report: Scientists turn DNA into a memory device that uses 100x less power
         </a>
         
-        <a href="tech-report-how-health-and-wellness-brands-get-ahead-with-tv-duri-377663.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #377663. Tech Report: How health and wellness brands get ahead with TV during Q5
+        <a href="tech-report-sony-pumps-cigarette-smoke-into-ps5s-to-test-them-and-390888.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390888. Tech Report: Sony pumps cigarette smoke into PS5s to test them and always uses the same brand
         </a>
         
-        <a href="tech-report-dolly-parton-to-receive-posthumous-caregiver-champion-375806.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #375806. Tech Report: Dolly Parton To Receive Posthumous Caregiver Champion Award for ‘Meaningful’ Role She Played at Home During Husband Carl Dean’s Health Battle
+        <a href="tech-report-google-releases-upgraded-gemini-live-1-just-14-days-a-390744.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390744. Tech Report: Google releases upgraded ‘Gemini Live 1’ just 14 days after its last audio model
         </a>
         
     </div>

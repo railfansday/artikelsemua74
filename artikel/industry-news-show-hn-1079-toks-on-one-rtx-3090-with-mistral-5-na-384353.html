@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</title>
+    <meta name="description" content="High-speed inference for oversized sparse MoE models on a single GPU — built as a drop-in upgrade to llama.cpp. Run a 49.7 GiB, 95B Mixture-of-Experts mode">
+    <meta name="keywords" content="nano, nemochonk, tokens, prefetch, single, llama, model, user">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/industry-news-show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-na-384353.html">
+    
+    <meta property="og:title" content="Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)">
+    <meta property="og:description" content="High-speed inference for oversized sparse MoE models on a single GPU — built as a drop-in upgrade to llama.cpp. Run a 49.7 GiB, 95B Mixture-of-Experts mode">
+    <meta property="og:image" content="https://opengraph.githubassets.com/d2b6148b21154b552076a81eefccdb3384df5cb9b23e104b500b2bcd0f152ea3/V3sr/chonk.cpp">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/industry-news-show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-na-384353.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)">
+    <meta name="twitter:description" content="High-speed inference for oversized sparse MoE models on a single GPU — built as a drop-in upgrade to llama.cpp. Run a 49.7 GiB, 95B Mixture-of-Experts mode">
+    <meta name="twitter:image" content="https://opengraph.githubassets.com/d2b6148b21154b552076a81eefccdb3384df5cb9b23e104b500b2bcd0f152ea3/V3sr/chonk.cpp">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)", "image": ["https://opengraph.githubassets.com/d2b6148b21154b552076a81eefccdb3384df5cb9b23e104b500b2bcd0f152ea3/V3sr/chonk.cpp"], "datePublished": "2026-12-18T19:57:18", "dateModified": "2026-12-19T05:29:14.192749", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/industry-news-show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-na-384353.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Github."}}, {"@type": "Question", "name": "Which category does 'Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mis' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</h1>
+        <div class="meta-line">🌐 Source: <strong>Github</strong> &bull; 📅 18 Dec 2026 &bull; ⏱️ 2 min read (354 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>High-speed inference for oversized sparse MoE models on a single GPU — built as a drop-in upgrade to llama.cpp.</li><li style='margin-bottom:6px;'>Run a 49.7 GiB, 95B Mixture-of-Experts model (NemoChonk-Nano-95B-A7B) on a single 24 GB RTX 3090 at 108.2 tok/s on diverse 4K prose (119.3 tok/s warm short code), scaling to 171.4 tok/s on RTX 5090 and 266.3 tok/s (1-user) / 637.4 tok/s (8-user) on a 96 GB RTX PRO 6000 Max-Q.</li><li style='margin-bottom:6px;'>Sources indicate that install | What Fits My GPU?</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-384353"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-384353"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-384353"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Industry News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)" loading="lazy" src="https://opengraph.githubassets.com/d2b6148b21154b552076a81eefccdb3384df5cb9b23e104b500b2bcd0f152ea3/V3sr/chonk.cpp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-384353">High-speed inference for oversized sparse MoE models on a single GPU — built as a drop-in upgrade to llama.cpp.</p>
+<p>Run a 49.7 GiB, 95B Mixture-of-Experts model (NemoChonk-Nano-95B-A7B) on a single 24 GB RTX 3090 at 108.2 tok/s on diverse 4K prose (119.3 tok/s warm short code), scaling to 171.4 tok/s on RTX 5090 and 266.3 tok/s (1-user) / 637.4 tok/s (8-user) on a 96 GB RTX PRO 6000 Max-Q. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-390957.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+<p>Sources indicate that install | What Fits My GPU? | Single-GPU Benchmarks | Controlled Speedups | Quality &amp; Fidelity | 8-User Serving | Linux Source Build. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-390965.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
+<p>Prebuilt self-contained binaries (CUDA 12.8 and Vulkan) with fail-closed SHA256SUMS.txt verification and atomic rollback on upgrades (Python 3 and model weights are separate prerequisites; current published release is v1.1.0, with v1.2.0 prebuilt binaries built from this tree):.</p>
+<p>Launch with one command (chonk_launch.py auto-detects GPU VRAM tier, OS headroom, CPU cores, and GGUF architecture):.</p>
+<p>All measurements below come from SHA-256 checksummed live receipts in docs/receipts/ using NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4 + mtp-NemoChonk-Nano-Q3Kout-Q2Kexp (q8_0 KV, --temp 0 --seed 35028). The six PCIe-offloaded Linux runs used a source build pinned to 72aae5a0 (v1.1, predating the optional Sniper patch; 8K context on 12 GB, 16K context on 16–48 GB, separate cloud hosts with 252–1,008 GiB RAM):.</p>
+<p id="sec-mid-384353">From rtx3090_v2_release_matrix_receipt.json (Q8_0-MXFP4, 128 output tokens, prompt cache off):.</p>
+<p>Pinned upstream llama.cpp (80ca635e) already includes --moe-cache-fit, so we report all four configurations honestly (A4000 A/B receipt):.</p>
+<p>On the revised broadening patch (parity v2 receipt), both prefetch-off (133.8 tok/s, +2.0% vs 131.2 fitted stock) and prefetch-on (133.0 tok/s, +1.4%, 7,895 / 9,044 prefetches issued) passed 6/6 exact token parity against their matched fitted-stock modes; generalized prefetch remains off by default outside NemoChonk (--experimental-prefetch to opt in).</p>
+<p>Task evaluations measure model capability on NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4 (96 GB PRO 6000 systems); WikiText-2 perplexity and KL divergence measure paired quantization fidelity on RTX 3090 (32 × 512 tokens) against BF16-MXFP4:.</p>
+<p>All three patches apply cleanly in order to pinned llama.cpp commit 80ca635e13fe0baadbb82861e5937b0400ce7ba2:.</p>
+<p id="sec-end-384353">Historical v1 RTX 3090 1.0× real-time replay (100.78 tok/s sustained over 768 output tokens across 300 MTP-2 decode bursts after 4,123 prompt tokens; prefill 10.21s not shown — trace):.</p>
+<p style="margin-top: 25px;">
+<a href="https://github.com/V3sr/chonk.cpp" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-mistral-announces-nano-and-flash-the-first-two-mist-386709.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #386709. Industry News: Mistral announces Nano and Flash, the first two Mistral 5 AI family models
+        </a>
+        
+        <a href="industry-news-css-timeline-scope-one-scroll-multiple-carousels-390711.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390711. Industry News: CSS timeline-scope: One Scroll, Multiple Carousels
+        </a>
+        
+        <a href="industry-news-anylanguagemodel-10-one-year-of-local-models-on-app-390590.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390590. Industry News: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms
+        </a>
+        
+        <a href="industry-news-welcome-le-chonk-mistral-large-4-on-hugging-face-390568.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390568. Industry News: Welcome Le Chonk: Mistral Large 4 on Hugging Face
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-380024">In a recent development, if you have built any agent workflow that calls external APIs, you know the ritual: create an account, generate an API key, store the key, watch the monthly minimum, hope the agent does not burn your quota. For a workflow that needs a handful of one-off calls, a subscription is a poor fit.</p>
-<p>Sources indicate that HTTP has had an answer to this since 1997. Status code 402 means "Payment Required". Almost nobody used it, until now.</p>
-<p>According to recent reports, x402 is a protocol built on that old status code. When a client hits an x402 endpoint without payment, the server answers 402 with a price and payment details. The client sends a signed USDC micropayment on Base, replays the request, and gets the data. No API keys, no accounts, no monthly minimum. Cost per call: fractions of a cent to a few cents, priced per endpoint. <span style="font-size:13px;">(Related: <a href="tech-report-azure-cobalt-200-vms-now-available-proven-on-real-wor-380350.html" style="color:#2563eb; font-weight:600;">Tech Report: Azure Cobalt 200 VMs now available, proven...</a>)</span></p>
+<p>Sources indicate that HTTP has had an answer to this since 1997. Status code 402 means "Payment Required". Almost nobody used it, until now. <span style="font-size:13px;">(Related: <a href="industry-news-how-developers-can-detect-fake-payment-gateways-and-390958.html" style="color:#2563eb; font-weight:600;">Industry News: How Developers Can Detect Fake Payment G...</a>)</span></p>
+<p>According to recent reports, x402 is a protocol built on that old status code. When a client hits an x402 endpoint without payment, the server answers 402 with a price and payment details. The client sends a signed USDC micropayment on Base, replays the request, and gets the data. No API keys, no accounts, no monthly minimum. Cost per call: fractions of a cent to a few cents, priced per endpoint. <span style="font-size:13px;">(Related: <a href="breaking-how-to-build-conference-talk-slides-with-ai-without-look-390947.html" style="color:#2563eb; font-weight:600;">Breaking: How to Build Conference Talk Slides With AI W...</a>)</span></p>
 <p>Recent findings suggest that for an autonomous agent this is the native model. The agent does not have a credit card. It can have a wallet.</p>
-<p>In a recent development, paying is half the problem. The other half is finding the right tool. MCP (Model Context Protocol) solves discovery: your agent connects to one server, lists the available tools with their descriptions and schemas, and picks what it needs. <span style="font-size:13px;">(Related: <a href="ai-app-development-in-2026-architecture-tools-and-a-practical-bui-380335.html" style="color:#2563eb; font-weight:600;">AI App Development in 2026: Architecture, Tools and a P...</a>)</span></p>
+<p>In a recent development, paying is half the problem. The other half is finding the right tool. MCP (Model Context Protocol) solves discovery: your agent connects to one server, lists the available tools with their descriptions and schemas, and picks what it needs.</p>
 <p id="sec-mid-380024">Sources indicate that I run a catalog that combines both: 624+ pay-per-call tools exposed over MCP, settled in USDC on Base. Categories include sanctions and compliance pre-checks (static OFAC data), economics and market data, and general data lookups. 33 of the tools are completely free, no signup.</p>
 <p>Add the server to any MCP client (Claude Desktop, Cursor, or your own stack):.</p>
 <p>The agent lists the tools, and every tool description tells it exactly what it costs and what it returns. When it calls a paid one, the x402 flow handles payment automatically, no human in the loop.</p>
@@ -183,20 +183,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="kamala-harris-calls-current-minimum-wage-poverty-wages-urges-demo-387235.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #387235. Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay
+        </a>
+        
+        <a href="anthropic-joins-the-nasdaq-100-on-dec-21-heres-the-price-id-pay-384146.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #384146. Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay.
+        </a>
+        
+        <a href="shania-twain-calls-for-equal-pay-and-more-diversity-in-country-mu-381888.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #381888. Shania Twain calls for equal pay and more diversity in country music
+        </a>
+        
         <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-380288.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #380288. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
-        </a>
-        
-        <a href="kamala-harris-calls-current-minimum-wage-poverty-wages-urges-demo-376124.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #376124. Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay
-        </a>
-        
-        <a href="breaking-vici-properties-yields-nearly-8-after-dropping-over-20-f-373321.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #373321. Breaking: VICI Properties Yields Nearly 8% After Dropping Over 20% From Its High. Here's the Exact Price I'd Pay to Buy More of It for 2027
-        </a>
-        
-        <a href="shania-twain-calls-for-equal-pay-and-more-diversity-in-country-mu-370085.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #370085. Shania Twain calls for equal pay and more diversity in country music
         </a>
         
     </div>

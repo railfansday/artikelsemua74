@@ -155,8 +155,8 @@ Jad ↬.</li><li style='margin-bottom:6px;'>Weekly tips on front-end & UX.Trust
 More about
 Jad ↬.</p>
 <p>Weekly tips on front-end &amp; UX.Trusted by 182,000+ folks.</p>
-<p>Sources indicate that most of us install a dependency once and never look at it again. It does its job, the tests pass, and we move on. But the web platform keeps moving too, and a surprising number of the libraries sitting in your package.json today are now built into the browser. <span style="font-size:13px;">(Related: <a href="tech-report-azure-cobalt-200-vms-now-available-proven-on-real-wor-380350.html" style="color:#2563eb; font-weight:600;">Tech Report: Azure Cobalt 200 VMs now available, proven...</a>)</span></p>
-<p>According to recent reports, in a typical mid-sized JavaScript app, you can often find somewhere between 60KB and 90KB (minified and gzipped) of dependencies that the platform can now handle on its own. Date and number formatting, HTTP requests, modals, tooltips, deep cloning, grouping arrays: these were all real gaps a few years ago. A lot of them aren’t gaps anymore. <span style="font-size:13px;">(Related: <a href="microsoft-ignite-2026-whats-newly-introduced-in-azure-the-platfor-380349.html" style="color:#2563eb; font-weight:600;">Microsoft Ignite 2026: What’s newly introduced in Azure...</a>)</span></p>
+<p>Sources indicate that most of us install a dependency once and never look at it again. It does its job, the tests pass, and we move on. But the web platform keeps moving too, and a surprising number of the libraries sitting in your package.json today are now built into the browser. <span style="font-size:13px;">(Related: <a href="working-with-eps-files-today-a-practical-guide-for-designers-and--390952.html" style="color:#2563eb; font-weight:600;">Working With EPS Files Today: A Practical Guide for Des...</a>)</span></p>
+<p>According to recent reports, in a typical mid-sized JavaScript app, you can often find somewhere between 60KB and 90KB (minified and gzipped) of dependencies that the platform can now handle on its own. Date and number formatting, HTTP requests, modals, tooltips, deep cloning, grouping arrays: these were all real gaps a few years ago. A lot of them aren’t gaps anymore. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-390966.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
 <p>It has been revealed that the reason those libraries stick around isn’t laziness. It’s that most teams don’t re-audit their dependencies on a Baseline cadence, or are simply not aware of how fast browsers are shipping these days. You check npm audit for security, but is this library still doing something the browser can’t? is a question that rarely gets asked. So the libraries stay.</p>
 <p>In this article, we’ll run that audit together. Instead of going through dependencies one by one, we’ll work in clusters, because the wins tend to come in groups. We’ll do the bundle math, build a small decision framework you can reuse, and stay honest about the cases where the platform still falls short. By the end, you’ll have a repeatable process you can run on your own package.json.</p>
 <p>Recent findings suggest that before we start deleting things, let’s rapidly recap what Baseline is. Feel free to skip this section if you’re already familiar.</p>
@@ -254,20 +254,20 @@ Jad ↬.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="industry-news-ask-dr-paola-help-should-a-cat-with-kidney-disease--378318.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #378318. Industry News: Ask Dr. Paola – HELP! Should a Cat With Kidney Disease Consume More or Less Protein? (November 30, 2026)
+        <a href="ask-dr-paola-help-should-a-cat-with-kidney-disease-consume-more-o-389259.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #389259. Ask Dr. Paola – HELP! Should a Cat With Kidney Disease Consume More or Less Protein? (November 30, 2026)
         </a>
         
-        <a href="the-power-of-one-how-the-school-librarian-can-help-schools-do-mor-377347.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #377347. The power of one: How the school librarian can help schools do more with less
+        <a href="the-power-of-one-how-the-school-librarian-can-help-schools-do-mor-388309.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #388309. The power of one: How the school librarian can help schools do more with less
         </a>
         
-        <a href="building-a-javascript-media-analytics-dashboard-with-html5-audio--380317.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380317. Building a JavaScript Media Analytics Dashboard With HTML5 Audio and Video Events
+        <a href="what-to-get-right-before-you-ship-webhooks-390954.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390954. What to get right before you ship webhooks
         </a>
         
-        <a href="ai-powered-bionic-eye-breakthrough-could-help-the-blind-see-again-380277.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380277. AI-powered bionic eye breakthrough could help the blind see again
+        <a href="breaking-worlds-first-superconducting-quantum-heat-engine-could-h-390927.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390927. Breaking: World’s first superconducting quantum heat engine could help unlock massive quantum computers
         </a>
         
     </div>

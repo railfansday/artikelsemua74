@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Parse .EML Files & Extract Email Attachments via One API Call (n8n Cloud, curl, Python)</title>
+    <meta name="description" content="It has been revealed that if you have ever tried to read a forwarded email inside n8n Cloud, you know the awkward part: the thing you actually care about a">
+    <meta name="keywords" content="email, forwarded, attachment, json, cloud, same, text, actor">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/how-to-parse-eml-files-extract-email-attachments-via-one-api-call-390332.html">
+    
+    <meta property="og:title" content="How to Parse .EML Files & Extract Email Attachments via One API Call (n8n Cloud, curl, Python)">
+    <meta property="og:description" content="It has been revealed that if you have ever tried to read a forwarded email inside n8n Cloud, you know the awkward part: the thing you actually care about a">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fptxsq116s4c8x699el8m.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/how-to-parse-eml-files-extract-email-attachments-via-one-api-call-390332.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Parse .EML Files & Extract Email Attachments via One API Call (n8n Cloud, curl, Python)">
+    <meta name="twitter:description" content="It has been revealed that if you have ever tried to read a forwarded email inside n8n Cloud, you know the awkward part: the thing you actually care about a">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fptxsq116s4c8x699el8m.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to Parse .EML Files & Extract Email Attachments via One API Call (n8n Cloud, curl, Python)", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fptxsq116s4c8x699el8m.png"], "datePublished": "2026-12-19T05:31:08", "dateModified": "2026-12-19T05:35:09.657565", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/how-to-parse-eml-files-extract-email-attachments-via-one-api-call-390332.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding How to Parse .EML Files & Extract Email Attachments via One API Call (n8n Cloud,?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in AI & Tech originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'How to Parse .EML Files & Extract Email Attachments via One ' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the AI & Tech section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to Parse .EML Files & Extract Email Attachments via One API Call (n8n Cloud, curl, Python)</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 19 Dec 2026 &bull; ⏱️ 3 min read (615 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that if you have ever tried to read a forwarded email inside n8n Cloud, you know the awkward part: the thing you actually care about arrives as an .eml attachment, and n8n has no built-in node that opens it.</li><li style='margin-bottom:6px;'>An .eml file is "just structured text", but it hides multipart nesting, base64 and quoted-printable encodings, RFC 2047 encoded subjects, legacy charsets, inline cid: images and forwarded emails embedded as message/rfc822 parts.</li><li style='margin-bottom:6px;'>This guide shows how to turn a raw .eml into clean JSON (headers, plain text, HTML, Markdown body, attachment list with download links) with one HTTP request, from n8n Cloud, curl or Python.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-390332"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-390332"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-390332"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How to Parse .EML Files &amp; Extract Email Attachments via One API Call (n8n Cloud, curl, Python)" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fptxsq116s4c8x699el8m.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-390332">It has been revealed that if you have ever tried to read a forwarded email inside n8n Cloud, you know the awkward part: the thing you actually care about arrives as an .eml attachment, and n8n has no built-in node that opens it. In a March 2026 n8n community thread, a user described exactly this: a workflow that receives an email forwarded as an attachment, and needs the headers and text of that attached .eml. They noted that libraries like mailparse are "not available for cloud version", and replies pointed to an external service, self-hosting, or hand-written code. Earlier threads (February 2025, April 2025) hit the same wall: community .eml nodes need a self-hosted instance.</p>
+<p>An .eml file is "just structured text", but it hides multipart nesting, base64 and quoted-printable encodings, RFC 2047 encoded subjects, legacy charsets, inline cid: images and forwarded emails embedded as message/rfc822 parts. Splitting on the first blank line works for a demo and breaks on real exports. <span style="font-size:13px;">(Related: <a href="read-trumps-message-vetoing-bill-to-release-more-epstein-files-390983.html" style="color:#2563eb; font-weight:600;">Read Trump’s message vetoing bill to release more Epste...</a>)</span></p>
+<p>This guide shows how to turn a raw .eml into clean JSON (headers, plain text, HTML, Markdown body, attachment list with download links) with one HTTP request, from n8n Cloud, curl or Python. <span style="font-size:13px;">(Related: <a href="working-with-eps-files-today-a-practical-guide-for-designers-and--390952.html" style="color:#2563eb; font-weight:600;">Working With EPS Files Today: A Practical Guide for Des...</a>)</span></p>
+<p>Industry observers note that full disclosure: we built the tool used here. It is a fresh email mode in our PDF to Text &amp; Markdown + EML Email Parser Actor on the Apify Store. All payloads, run IDs, timings and outputs below come from live Apify cloud runs on build 1.0.9 (December 19, 2026).</p>
+<p>Give it an email in any of these ways:.</p>
+<p>Each email becomes one dataset row with:.</p>
+<p>Input (synthetic sample email, 3,416 bytes, shortened):.</p>
+<p>Sources indicate that run X9sAe0mu76e120iVa succeeded on build 1.0.9 in about 8.0 s of run time (most of that is container start-up). Shortened output row:.</p>
+<p>We downloaded both attachment URLs without any auth header: both returned HTTP 200, and the bytes matched the original files exactly (SHA-256 checked). The same email sent by URL (emlUrl, run j4yvfwxvb4e4h3fj5, about 8.5 s) gave the same result.</p>
+<p id="sec-mid-390332">The inline logo is flagged isInline: true, so you can skip signature logos; attachmentCount counts only non-inline files.</p>
+<p>According to recent reports, forwarding "as attachment" wraps the original message in a message/rfc822 part. Run ufTfsPbgvSedWFTxC sent a forwarded .eml by URL plus a second, base64url-encoded plain email in rawEmlBase64. Both were parsed (2 of 2, about 9.5 s). Shortened output for the forwarded one:.</p>
+<p>So the original sender, date, body and the PDF inside the forwarded email are all available without a second parsing step.</p>
+<p>For a binary attachment, send "rawEmlBase64": "{{ $binary.data.data }}" (n8n stores binary data as base64). For a direct URL, send "emlUrl": "{{ $json.url }}".</p>
+<p>Then map {{ $json.subject }}, {{ $json.from }}, {{ $json.markdownBody }} and loop over {{ $json.attachments }} to download each downloadUrl with another HTTP Request node (Response Format: File).</p>
+<p>Sending bytes as base64 avoids any encoding problems with raw 8-bit emails.</p>
+<p>The Actor uses flat pay-per-event pricing: US$0.004 per converted document on the Free plan ($4 per 1,000), with small discounts on higher Apify intends, plus Apify's tiny Actor-start fee. Each successfully parsed email counts as one converted document. Failed emails (bad URL, not an email, too large) are free.</p>
+<p>The same Actor still converts PDF, Word, PowerPoint, Excel, HTML, EPUB and more to Markdown with table-safe RAG chunks. We ran the same PDF and DOCX through build 1.0.7 and build 1.0.9 (runs ipCDUBvgGwK33t8K8 and XOi4Wflf4XENquR1D): the outputs were identical apart from timestamps. Email mode only activates when you send email inputs or .eml links.</p>
+<p id="sec-end-390332">Try it on one real forwarded email and check the headers and attachment hashes before wiring it into a bigger workflow.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/andrewaidurham/how-to-parse-eml-files-extract-email-attachments-via-one-api-call-n8n-cloud-curl-python-54g" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-contact-center-metrics-from-raw-call-logs-service-lev-380262.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #380262. Tech Report: Contact Center Metrics From Raw Call Logs: Service Level, Abandonment and Erlang C in SQL and Python
+        </a>
+        
+        <a href="trump-vetoes-newly-introduced-epstein-files-measure-risking-overr-390984.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390984. Trump vetoes newly introduced Epstein files measure, risking override by Congress
+        </a>
+        
+        <a href="read-trumps-message-vetoing-bill-to-release-more-epstein-files-390983.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390983. Read Trump’s message vetoing bill to release more Epstein files
+        </a>
+        
+        <a href="breaking-what-lawmakers-are-saying-about-trumps-veto-of-the-epste-390979.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390979. Breaking: What lawmakers are saying about Trump’s veto of the Epstein files bill
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

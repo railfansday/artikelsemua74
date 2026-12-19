@@ -150,11 +150,11 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-380036">According to recent reports, NVIDIA, Salesforce, Adobe, Intel, Pfizer, Mastercard... a huge share of large employers run their careers site on Workday (*.myworkdayjobs.com). If you build a job board, track hiring signals for sales, or watch your target companies, you need those jobs.</p>
-<p>It has been revealed that workday has no official public jobs API. But the careers site itself is a single-page app that talks to a JSON endpoint, and that endpoint is public. Here's how it works and the four undocumented limits I hit. <span style="font-size:13px;">(Related: <a href="ex-overwatch-boss-jeff-kaplan-says-live-service-games-get-more-ha-380320.html" style="color:#2563eb; font-weight:600;">Ex-Overwatch boss Jeff Kaplan says live-service games g...</a>)</span></p>
+<p>It has been revealed that workday has no official public jobs API. But the careers site itself is a single-page app that talks to a JSON endpoint, and that endpoint is public. Here's how it works and the four undocumented limits I hit. <span style="font-size:13px;">(Related: <a href="your-ai-pipeline-works-but-can-you-trust-it-390959.html" style="color:#2563eb; font-weight:600;">Your AI Pipeline Works. But Can You Trust It?...</a>)</span></p>
 <p>It has been revealed that that's /wday/cxs/{tenant}/{site}. Watch out for an optional locale segment (/en-US/NVIDIAExternalCareerSite) — strip it. A few companies use wd3.myworkdaysite.com/recruiting/{tenant}/{site} instead.</p>
-<p>Each posting gives you title, locationsText, postedOn and an externalPath like /job/US-CA-Santa-Clara/Senior-Software-Engineer_JR2021172.</p>
+<p>Each posting gives you title, locationsText, postedOn and an externalPath like /job/US-CA-Santa-Clara/Senior-Software-Engineer_JR2021172. <span style="font-size:13px;">(Related: <a href="your-pose-model-gives-you-coordinates-not-meaning-390949.html" style="color:#2563eb; font-weight:600;">Your Pose Model Gives You Coordinates, Not Meaning...</a>)</span></p>
 <p>GET the API base + externalPath:.</p>
-<p>Here you also get the real ISO posting date (startDate), the closing date (endDate), the country with ISO code, and additionalLocations. <span style="font-size:13px;">(Related: <a href="cross-country-codes-december-2026-380326.html" style="color:#2563eb; font-weight:600;">Cross Country codes (December 2026)...</a>)</span></p>
+<p>Here you also get the real ISO posting date (startDate), the closing date (endDate), the country with ISO code, and additionalLocations.</p>
 <p>Recent findings suggest that 1. limit maxes out at 20. Ask for 21 and you get HTTP 400.</p>
 <p>2. total is only on the first page. Page 2 onwards returns "total": 0. If your loop re-reads it every page, it stops after page 1.</p>
 <p>It has been revealed that 3. total is capped at 2,000 — and the offset wraps around. This is the nasty one. NVIDIA's API notes "total": 2000, but if you sum the facet counts in the same response you get 2,683. And at offset=2000 Workday silently returns page 1 again. A naive scraper misses 25% of NVIDIA's jobs without any error.</p>
@@ -191,20 +191,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-cap-your-job-search-costs-the-irs-wont-let-you-deduct-378930.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #378930. Tech Report: Cap Your Job Search Costs – The IRS Won’t Let You Deduct Them
+        <a href="stretch-projects-can-get-you-promoted-pick-one-that-fits-the-job--389856.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #389856. Stretch Projects Can Get You Promoted – Pick One That Fits the Job Above Yours
         </a>
         
-        <a href="stretch-projects-can-get-you-promoted-pick-one-that-fits-the-job--378889.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #378889. Stretch Projects Can Get You Promoted – Pick One That Fits the Job Above Yours
+        <a href="the-dyson-r2-nurovi-almost-won-me-over-i-just-cant-get-past-the-t-384609.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #384609. The Dyson R2 Nurovi almost won me over — I just can’t get past the tangles and polarizing design
         </a>
         
-        <a href="the-dyson-r2-nurovi-almost-won-me-over-i-just-cant-get-past-the-t-373401.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #373401. The Dyson R2 Nurovi almost won me over — I just can’t get past the tangles and polarizing design
+        <a href="can-a-new-name-get-tp-link-past-the-fccs-router-ban-384204.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #384204. Can a New Name Get TP-Link Past the FCC’s Router Ban?
         </a>
         
-        <a href="can-a-fresh-name-get-tp-link-past-the-fccs-router-ban-373235.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #373235. Can a Fresh Name Get TP-Link Past the FCC’s Router Ban?
+        <a href="newcastle-scrape-past-millwall-to-extend-jaissles-unbeaten-start-383917.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #383917. Newcastle scrape past Millwall to extend Jaissle’s unbeaten start
         </a>
         
     </div>

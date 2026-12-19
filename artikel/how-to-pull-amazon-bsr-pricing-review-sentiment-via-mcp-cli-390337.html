@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Pull Amazon BSR, Pricing & Review Sentiment via MCP & CLI</title>
+    <meta name="description" content="Originally published at shopintel.dev/guides/amazon-bsr-pricing-tracker-mcp. Build a repeatable Amazon competitor research workflow directly inside your te">
+    <meta name="keywords" content="shopintel, amazon, local, code, asin, pricing, claude, research">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-390337.html">
+    
+    <meta property="og:title" content="How to Pull Amazon BSR, Pricing & Review Sentiment via MCP & CLI">
+    <meta property="og:description" content="Originally published at shopintel.dev/guides/amazon-bsr-pricing-tracker-mcp. Build a repeatable Amazon competitor research workflow directly inside your te">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn7yulggocobvtr3ja5rq.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-390337.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Pull Amazon BSR, Pricing & Review Sentiment via MCP & CLI">
+    <meta name="twitter:description" content="Originally published at shopintel.dev/guides/amazon-bsr-pricing-tracker-mcp. Build a repeatable Amazon competitor research workflow directly inside your te">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn7yulggocobvtr3ja5rq.jpg">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to Pull Amazon BSR, Pricing & Review Sentiment via MCP & CLI", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn7yulggocobvtr3ja5rq.jpg"], "datePublished": "2026-12-19T05:30:55", "dateModified": "2026-12-19T05:35:09.785834", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-390337.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding How to Pull Amazon BSR, Pricing & Review Sentiment via MCP & CLI?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'How to Pull Amazon BSR, Pricing & Review Sentiment via MCP &' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to Pull Amazon BSR, Pricing & Review Sentiment via MCP & CLI</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 19 Dec 2026 &bull; ⏱️ 2 min read (385 words, 📖 Standard)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Originally published at shopintel.dev/guides/amazon-bsr-pricing-tracker-mcp.</li><li style='margin-bottom:6px;'>Build a repeatable Amazon competitor research workflow directly inside your terminal, Cursor, Claude, or VS Code using @shopintel/mcp-server (v0.1.1, MIT).</li><li style='margin-bottom:6px;'>Sources indicate that TL;DR: Run npx -y @shopintel/mcp-server with five subcommands (status, specs, pricing, reviews, bsr) or call the matching MCP tools (get_byok_status, get_product_specs, get_live_pricing, get_review_sentiment, get_bsr_snapshot) in Cursor, Claude, or VS Code.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-390337"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-390337"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-390337"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How to Pull Amazon BSR, Pricing &amp; Review Sentiment via MCP &amp; CLI" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn7yulggocobvtr3ja5rq.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-390337">Originally published at shopintel.dev/guides/amazon-bsr-pricing-tracker-mcp.</p>
+<p>Build a repeatable Amazon competitor research workflow directly inside your terminal, Cursor, Claude, or VS Code using @shopintel/mcp-server (v0.1.1, MIT). Below is a complete walkthrough of all five commands on a real verified ASIN (B09XS7JWHH), three copy-paste AI agent prompt recipes, and how to scale cleanly once you outgrow zero-key local mode. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-390965.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
+<p>Sources indicate that TL;DR: Run npx -y @shopintel/mcp-server with five subcommands (status, specs, pricing, reviews, bsr) or call the matching MCP tools (get_byok_status, get_product_specs, get_live_pricing, get_review_sentiment, get_bsr_snapshot) in Cursor, Claude, or VS Code. Start free in SHOPINTEL_MODE=local, then switch to Bright Data, Firecrawl, Apify, or a custom Railway relay for catalog-scale tracking. <span style="font-size:13px;">(Related: <a href="5-ai-tools-for-creating-audio-led-music-videos-a-practical-workfl-390962.html" style="color:#2563eb; font-weight:600;">5 AI Tools for Creating Audio-Led Music Videos: A Pract...</a>)</span></p>
+<p>Every command below runs locally in SHOPINTEL_MODE=local with zero external API keys. We pace requests with SHOPINTEL_REQUEST_DELAY_MS=3000 to respect storefront rate limits during single-ASIN research on Amazon US ASIN B09XS7JWHH (Sony WH-1000XM5 Premium Noise Cancelling Wireless Headphones, Black):.</p>
+<p>Here is the actual live Amazon US capture for B09XS7JWHH in SHOPINTEL_MODE=local via local fetch transport — returning structured categoryPath, bullets, hardware specs, stock availability ("inStock": true, "Only 3 left in stock - order soon."), and explicit transport + capturedAt metadata:.</p>
+<p>And the same live lookup rendered inside the companion VS Code / Open VSX sidebar (SuberisDiash.shopintel):.</p>
+<p id="sec-mid-390337">Once @shopintel/mcp-server is registered in Cursor, Claude Desktop, Claude Code, or VS Code, use these prompts to turn raw tool outputs into structured research artifacts:.</p>
+<p>Local Playwright/fetch fallback is built for honest $0 evaluation and low-volume single-ASIN lookups. When you move from ad-hoc checks to multi-ASIN BSR watchlists, geo-localized Buy Box monitoring, or multi-page review pulls, Amazon throttling on residential/office IPs becomes the bottleneck. Switch transport via env vars without altering a single prompt or CLI command:.</p>
+<p>If your team wants centralized response caching, shared rate-limiting, or corporate egress IPs across multiple developers' IDEs, host a private HTTPS relay (e.g., on Railway) and set:.</p>
+<p>When wiring FIRECRAWL_API_KEY, BRIGHTDATA_API_TOKEN, or APIFY_TOKEN in your MCP client config:.</p>
+<p>Explore the full guide and setup docs at shopintel.dev/guides/amazon-bsr-pricing-tracker-mcp or star the MIT repo at github.com/SuberisDiash/shopintel.</p>
+<p id="sec-end-390337">In a recent development, disclosure: Some provider links above (`go.shopintel.dev/`) are affiliate links, meaning ShopIntel may earn a commission at no extra cost to you. ShopIntel is MIT-licensed and Strict BYOK—you can run it free in local mode or point it at your own custom endpoint anytime.*.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/suberisdiash/how-to-pull-amazon-bsr-pricing-review-sentiment-via-mcp-cli-3ikc" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="review-amazons-alexa-tablet-11-is-a-remarkably-good-choice-especi-390798.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390798. Review: Amazon’s Alexa Tablet 11 is a remarkably good choice, especially when it’s on sale
+        </a>
+        
+        <a href="canva-review-2022-details-pricing-features-390404.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390404. Canva Review 2022: Details, Pricing & Features
+        </a>
+        
+        <a href="limewire-ai-studio-review-2023-details-pricing-features-390324.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390324. LimeWire AI Studio Review 2023: Details, Pricing & Features
+        </a>
+        
+        <a href="avengers-doomsday-review-the-mcu-chugs-along-with-a-serviceable-s-390912.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390912. Avengers Doomsday review: The MCU chugs along with a serviceable superhero movie
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

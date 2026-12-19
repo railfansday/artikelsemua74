@@ -152,13 +152,13 @@
 <p id="sec-start-380041">In a recent development, you run INSERT INTO members (name) VALUES ('Lee'); and get ERROR 1364 (HY000): Field 'id' doesn't have a default value. The id is the primary key, so surely MySQL numbers it for you? Not unless the column indicates so. This indicates up a lot with tables migrated from another database or rewritten by hand.</p>
 <p>According to recent reports, I reproduced it on MySQL 8.4. All output below is real mysql client output.</p>
 <p>A table with a primary key but no AUTO_INCREMENT:.</p>
-<p>As long as you supply the id yourself, nothing goes wrong. <span style="font-size:13px;">(Related: <a href="deals-google-home-speaker-80-galaxy-z-fold-8-up-to-610-off-asus-g-380312.html" style="color:#2563eb; font-weight:600;">Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $...</a>)</span></p>
+<p>As long as you supply the id yourself, nothing goes wrong. <span style="font-size:13px;">(Related: <a href="5-things-most-developers-get-wrong-when-turning-images-into-html-390964.html" style="color:#2563eb; font-weight:600;">5 Things Most Developers Get Wrong When Turning Images ...</a>)</span></p>
 <p>Leave id out and insert only the name:.</p>
-<p id="sec-mid-380041">In a recent development, PRIMARY KEY means "unique and not null". It does not generate numbers. The id column is NOT NULL with no default, so when you omit it there is nothing to put in it. <span style="font-size:13px;">(Related: <a href="ai-app-development-in-2026-architecture-tools-and-a-practical-bui-380335.html" style="color:#2563eb; font-weight:600;">AI App Development in 2026: Architecture, Tools and a P...</a>)</span></p>
+<p id="sec-mid-380041">In a recent development, PRIMARY KEY means "unique and not null". It does not generate numbers. The id column is NOT NULL with no default, so when you omit it there is nothing to put in it.</p>
 <p>COLUMN_DEFAULT is NULL, IS_NULLABLE is NO, and EXTRA is empty. On an auto-numbered column, EXTRA would say auto_increment.</p>
 <p>The latest row got 2, the next number after the existing 1.</p>
 <p>Other causes of ERROR 1364 (an INSERT that leaves out a NOT NULL column, a NOT NULL column added later, a TEXT column with no default, created_at without DEFAULT CURRENT_TIMESTAMP, a trigger whose log-table INSERT misses a column) are on this page, each reproduced, checked, and fixed on a real database:
-https://errorfixlab.96ssg.com/en/mysql-1364/.</p>
+https://errorfixlab.96ssg.com/en/mysql-1364/. <span style="font-size:13px;">(Related: <a href="how-to-test-wcag-22-in-ci-what-axe-core-misses-390969.html" style="color:#2563eb; font-weight:600;">How to Test WCAG 2.2 in CI: What axe-core Misses...</a>)</span></p>
 <p id="sec-end-380041">This article was written with the help of generative AI, based on output actually run in a test environment.</p>
 <p style="margin-top: 25px;">
 <a href="https://dev.to/mer_go_2e02357bc2e0ccdaf3/mysql-error-1364-field-id-doesnt-have-a-default-value-the-primary-key-has-no-autoincrement-f8h" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
@@ -183,20 +183,20 @@ https://errorfixlab.96ssg.com/en/mysql-1364/.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructu-380347.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380347. The path from AI spend to AI value runs through your infrastructure
+        <a href="breaking-scientists-discovered-the-brain-doesnt-make-decisions-th-390932.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390932. Breaking: Scientists discovered the brain doesn't make decisions the way we thought
         </a>
         
-        <a href="how-to-pass-an-api-key-to-a-remote-mcp-server-in-cursor-claude-co-380288.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380288. How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
+        <a href="breaking-this-new-qubit-could-be-100-times-less-error-prone-in-su-390897.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390897. Breaking: This new qubit could be 100 times less error-prone in superfluid quantum computer breakthrough
         </a>
         
-        <a href="mysql-database-dump-left-online-for-anyone-to-download-380160.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380160. MySQL database dump left online for anyone to download
+        <a href="why-react-setstate-with-the-same-value-still-renders-390722.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390722. Why React setState with the Same Value Still Renders
         </a>
         
-        <a href="bing-wallpaper-caught-interfering-with-chrome-default-search-dial-380149.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380149. Bing Wallpaper caught interfering with Chrome default search dialog
+        <a href="dharma-field-extractor-any-document-in-structured-fields-in-json--390551.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #390551. Dharma Field Extractor: Any Document In, Structured Fields in JSON Out
         </a>
         
     </div>

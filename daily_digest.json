@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-19T06:14:20.474263",
-  "totalArticles": 11633,
+  "generatedAt": "2026-12-19T13:40:58.785543",
+  "totalArticles": 11588,
   "categoryBreakdown": {
-    "Business & Policy": 576,
-    "General": 9594,
+    "General": 9543,
+    "AI & Tech": 832,
+    "Gadgets": 323,
+    "Business & Policy": 570,
     "Hardware & Chips": 111,
-    "AI & Tech": 838,
-    "Gadgets": 309,
-    "EV & Auto": 205
+    "EV & Auto": 209
   },
   "topSources": {
-    "Co": 841,
+    "Co": 812,
     "Sciencedaily": 216,
     "Eschoolnews": 198,
-    "Cbssports": 174,
+    "Cbssports": 175,
     "Electrek": 150,
-    "Yahoo": 144,
+    "Yahoo": 145,
     "Dw": 139,
     "Dailymail": 137,
     "Realworkfromanywhere": 118,
-    "Eurogamer": 110
+    "Eurogamer": 111
   },
   "latestHeadlines": [
     {
-      "id": 390984,
-      "title": "Trump vetoes newly introduced Epstein files measure, risking override by Congress",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/trump-vetoes-newly-introduced-epstein-files-measure-risking-overr-390984.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 390983,
-      "title": "Read Trump’s message vetoing bill to release more Epstein files",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/read-trumps-message-vetoing-bill-to-release-more-epstein-files-390983.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 390982,
-      "title": "It reads like a Trump Truth Social post. It’s a Justice Dept. court filing.",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/it-reads-like-a-trump-truth-social-post-its-a-justice-dept-court--390982.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 390981,
-      "title": "It’s Howard Lutnick’s turn in the barrel",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/its-howard-lutnicks-turn-in-the-barrel-390981.html",
+      "id": 401572,
+      "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-b-401572.html",
       "category": "General"
     },
     {
-      "id": 390980,
-      "title": "Latest Update: Democratic lawmaker demands Nvidia briefing from attorney general, FBI director",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/latest-update-democratic-lawmaker-demands-nvidia-briefing-from-at-390980.html",
-      "category": "Hardware & Chips"
+      "id": 401571,
+      "title": "Microsoft Ignite 2026: What’s newly introduced in Azure, the platform purpose-built for AI",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/microsoft-ignite-2026-whats-newly-introduced-in-azure-the-platfor-401571.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 390979,
-      "title": "Breaking: What lawmakers are saying about Trump’s veto of the Epstein files bill",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-what-lawmakers-are-saying-about-trumps-veto-of-the-epste-390979.html",
-      "category": "Business & Policy"
+      "id": 401570,
+      "title": "Introducing Azure Catalyst agentic modernization and newly introduced AI infrastructure innovations",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/introducing-azure-catalyst-agentic-modernization-and-newly-introd-401570.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 390978,
-      "title": "Breaking: Schiff drafting bill to require disclosure of donations for Trump projects",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-schiff-drafting-bill-to-require-disclosure-of-donations--390978.html",
-      "category": "Business & Policy"
+      "id": 401569,
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructu-401569.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 390977,
-      "title": "Democrats question DOJ’s use of antitrust lawyers on immigration cases",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/democrats-question-dojs-use-of-antitrust-lawyers-on-immigration-c-390977.html",
+      "id": 401568,
+      "title": "An obscure Postal Service proposal is scaring survey researchers",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/an-obscure-postal-service-proposal-is-scaring-survey-researchers-401568.html",
       "category": "General"
     },
     {
-      "id": 390976,
-      "title": "How Congress voted on overriding Trump’s veto of Epstein bill",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-congress-voted-on-overriding-trumps-veto-of-epstein-bill-390976.html",
-      "category": "Business & Policy"
+      "id": 401567,
+      "title": "Breaking: Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/breaking-sovereignty-you-can-verify-how-microsoft-and-intel-build-401567.html",
+      "category": "AI & Tech"
     },
     {
-      "id": 390975,
-      "title": "Congress overriding Trump’s Epstein veto is rare moment in modern U.S. politics",
-      "url": "https://railfansday.github.io/artikelsemua74/artikel/congress-overriding-trumps-epstein-veto-is-rare-moment-in-modern--390975.html",
-      "category": "Business & Policy"
+      "id": 401566,
+      "title": "Building Email Integrations: APIs, Webhooks, Automation, and Deliverability",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/building-email-integrations-apis-webhooks-automation-and-delivera-401566.html",
+      "category": "General"
+    },
+    {
+      "id": 401565,
+      "title": "How to Test Android Apps on Windows: A Practical Guide to Emulators and APK Testing",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-test-android-apps-on-windows-a-practical-guide-to-emulator-401565.html",
+      "category": "Gadgets"
+    },
+    {
+      "id": 401564,
+      "title": "How to Add Idempotency Keys to a Node.js API with PostgreSQL",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/how-to-add-idempotency-keys-to-a-nodejs-api-with-postgresql-401564.html",
+      "category": "General"
+    },
+    {
+      "id": 401563,
+      "title": "Tom Hardy’s GTA 6 obsession is reportedly delaying tv show’s filming",
+      "url": "https://railfansday.github.io/artikelsemua74/artikel/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filmin-401563.html",
+      "category": "General"
     }
   ]
 }

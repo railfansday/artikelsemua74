@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket vs polling tested: polling every 250 ms used 17x more data</title>
+    <meta name="description" content="Originally published on tabishapps.com. It has been revealed that the test: 200 clients each wanted the same 20 live updates. I served them six ways on one">
+    <meta name="keywords" content="polling, websocket, every, server, data, updates, delay, test">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/websocket-vs-polling-tested-polling-every-250-ms-used-17x-more-da-401277.html">
+    
+    <meta property="og:title" content="WebSocket vs polling tested: polling every 250 ms used 17x more data">
+    <meta property="og:description" content="Originally published on tabishapps.com. It has been revealed that the test: 200 clients each wanted the same 20 live updates. I served them six ways on one">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F12vj65ynt34ozzr60sbo.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/websocket-vs-polling-tested-polling-every-250-ms-used-17x-more-da-401277.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WebSocket vs polling tested: polling every 250 ms used 17x more data">
+    <meta name="twitter:description" content="Originally published on tabishapps.com. It has been revealed that the test: 200 clients each wanted the same 20 live updates. I served them six ways on one">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F12vj65ynt34ozzr60sbo.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "WebSocket vs polling tested: polling every 250 ms used 17x more data", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F12vj65ynt34ozzr60sbo.png"], "datePublished": "2026-12-19T12:12:59", "dateModified": "2026-12-19T12:15:40.558654", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/websocket-vs-polling-tested-polling-every-250-ms-used-17x-more-da-401277.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding WebSocket vs polling tested: polling every 250 ms used 17x more data?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'WebSocket vs polling tested: polling every 250 ms used 17x m' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>WebSocket vs polling tested: polling every 250 ms used 17x more data</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 19 Dec 2026 &bull; ⏱️ 7 min read (1428 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that the test: 200 clients each wanted the same 20 live updates.</li><li style='margin-bottom:6px;'>According to recent reports, the result: WebSocket moved 0.38 MB with a 1.6 ms average delay.</li><li style='margin-bottom:6px;'>The advice: polling cannot be both fast and cheap.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-401277"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-401277"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-401277"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="WebSocket vs polling tested: polling every 250 ms used 17x more data" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F12vj65ynt34ozzr60sbo.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-401277">Originally published on tabishapps.com.</p>
+<p>It has been revealed that the test: 200 clients each wanted the same 20 live updates. I served them six ways on one Mac: polling every 5 s, 1 s and 250 ms, long polling, Server-Sent Events (SSE) and WebSocket. Each setup ran three times. <span style="font-size:13px;">(Related: <a href="breaking-sovereignty-you-can-verify-how-microsoft-and-intel-build-401567.html" style="color:#2563eb; font-weight:600;">Breaking: Sovereignty you can verify: How Microsoft and...</a>)</span></p>
+<p>According to recent reports, the result: WebSocket moved 0.38 MB with a 1.6 ms average delay. Polling every 250 ms moved 6.6 MB (17.5 times more), took 125 ms to deliver and used 24 times the server CPU. Polling every 5 s was cheap, but updates arrived 2.5 s late on average. <span style="font-size:13px;">(Related: <a href="every-mcu-movie-ranked-from-worst-to-best-including-doomsday-401551.html" style="color:#2563eb; font-weight:600;">Every MCU movie ranked from worst to best, including Do...</a>)</span></p>
+<p>The advice: polling cannot be both fast and cheap. If updates go one way (server to browser), SSE did almost as well as WebSocket. If you need messages both ways, use WebSocket. If a 5 to 30 second delay is fine, plain polling is simple and good enough.</p>
+<p>Six ways to push 20 updates to 200 clients. Data moved relative to WebSocket (median of 3 runs).</p>
+<p>Sources indicate that "WebSocket vs polling" is one of those questions where every answer claims "WebSocket is faster". I wanted the size of the gap, and to see where simple polling is still fine.</p>
+<p>The ideas are well documented: see MDN on the WebSocket API and MDN on server-sent events. This test adds numbers for delay, data and CPU, from one fair setup.</p>
+<p>It has been revealed that one server, six ways to get updates. A small Node.js server (Node 26, no npm packages, WebSocket handshake written by hand per RFC 6455) offered all six. Clients ran in a separate process on the same Mac (Apple M3 Pro), over localhost.</p>
+<p>The same load for each. 200 clients, and 20 updates sent to all of them at random gaps averaging 1.5 s (same random seed every time). That is 4,000 deliveries per run. Every upgrade was about 100 bytes of JSON with a timestamp.</p>
+<p>What I measured. Delay: time from the server creating the upgrade to the client reading it. Data: bytes read and written on the server's sockets during the run, headers included. CPU: the server process's CPU time. Polling used keep-alive connections, as browsers do.</p>
+<p>It has been revealed that rules set before running: every run must deliver all 4,000 updates, and the result is the median of three runs. All 18 runs delivered 4,000 of 4,000.</p>
+<p>It has been revealed that the run lasted about 34 seconds for each setup. Polling every 250 ms made 26,645 requests for 4,000 deliveries, so about 85% of the requests came back empty. Each request carried roughly 250 bytes of overhead even when the answer was [].</p>
+<p>According to recent reports, the delay for polling is simple maths: an upgrade waits for the next poll, so the average delay is half the interval (2.5 s for 5 s, 0.5 s for 1 s, 125 ms for 250 ms). The numbers matched that almost exactly. Polling can only get faster by asking more often, and that costs data and CPU in proportion.</p>
+<p>It was fast (4.8 ms average) but not cheap. After every enhancement each client has to send a upcoming request, so 4,000 deliveries meant 4,001 requests and 3.5 times the data of WebSocket. It also needs the server to hold 200 open requests. It works through almost any proxy, which is why it is still a good fallback, but it is not a free upgrade over short polling.</p>
+<p>In a recent development, for updates that only go from server to browser, yes in this test. SSE was within 20% of WebSocket on data and delay, and it uses plain HTTP, reconnects by itself in browsers and needs no special server code. It did use about twice the server CPU of my hand-written WebSocket path (48 ms against 24 ms, a small number on both sides). WebSocket also carries messages from the client to the server on the same connection, which SSE cannot do. Chat, multiplayer games and shared editing need that. A live score, a build log or a price ticker does not.</p>
+<p>Sources indicate that polling every 5 s used less data than long polling. 0.70 MB against 1.32 MB, because there were only 1,401 requests. The trade is delay: 2.5 s on average. If your consumers would not notice that, cheap polling wins.</p>
+<p>Recent findings suggest that the WebSocket cost per upgrade was tiny. 0.38 MB for 4,000 deliveries is about 94 bytes each, and the update itself was about 100 bytes. The wire overhead of a WebSocket frame is a few bytes.</p>
+<p>Industry observers note that CPU followed requests, not data. Polling every 250 ms used 567 ms of server CPU against 24 ms for WebSocket in the same 34 seconds. The cost of one request (parsing headers, building a response) is far more than the cost of the 100 bytes inside.</p>
+<p>The fast setups stayed fast. Long polling, SSE and WebSocket all had a 95th-percentile delay under 15 ms, even with 200 clients in one process.</p>
+<p id="sec-mid-401277">It has been revealed that localhost has no network. Real owners add 20 to 300 ms of latency to every setup equally, and packet loss and mobile networks add more. The ratios for data and CPU should carry over, the millisecond values will not.</p>
+<p>Industry observers note that 200 clients, one server process. I did not test 10,000 open connections, where memory per connection, file-descriptor limits and load balancers decide the design. Many open connections cost memory that polling does not.</p>
+<p>It has been revealed that one message shape. About 100 bytes per upgrade, 1 update per 1.5 s per client. Rarer updates make polling look worse (more empty requests). Much bigger updates make the overhead matter less.</p>
+<p>Hand-written WebSocket server. It sends text frames and ignores pings. A production library adds heartbeats and compression, which cost a little CPU and data. HTTP/2 and gzip would also shrink the polling overhead a little.</p>
+<p>Other things matter in practice: reconnect logic, authentication, proxies that drop idle connections, and browser limits on open connections.</p>
+<p>An AI helped build the test. I wrote the blueprint and the code with an AI assistant's help and ran every measurement myself. The Mac was also running a browser during parts of the run.</p>
+<p>Recent findings suggest that updates every few seconds are fine (a dashboard, an order status): poll every 5 to 30 seconds. It is the simplest, works everywhere and cost little here.</p>
+<p>Server-to-browser updates that should feel instant (scores, notifications, progress bars): SSE first, WebSocket if you hit its limits.</p>
+<p>Two-way, low-delay messages (chat, games, collaboration): WebSocket.</p>
+<p>Old networks or strict proxies: long polling as the fallback.</p>
+<p>Industry observers note that never poll faster than you need. Going from 5 s to 250 ms was 20 times the requests for a 20 times shorter delay. Ask whether your users can tell.</p>
+<p>If you are choosing between data formats for the messages themselves, see our JSON vs CSV test, and for how repeat requests can be answered from cache, the Cache-Control test.</p>
+<p>Sources indicate that yes. In my test of 200 clients, WebSocket delivered updates in 1.6 ms on average. Polling every 250 ms took 125 ms, and polling every 5 s took 2.5 s, because an patch waits for the next poll.</p>
+<p>Sources indicate that yes, and the more often you poll the worse it gets. For the same 4,000 updates, polling every 250 ms moved 17.5 times more data than WebSocket, and polling every 1 s moved 5.2 times more. Most requests came back empty but still carried about 250 bytes of headers.</p>
+<p>Long polling keeps one HTTP request open until there is news, answers it, and the client sends a upcoming request. WebSocket keeps one connection open for messages in both directions. In my test long polling was fast (4.8 ms) but used 3.5 times the data of WebSocket.</p>
+<p>Industry observers note that use SSE if updates only go from server to browser: it was within 20% of WebSocket on data and delay, and it is simpler. Use WebSocket if the browser also sends frequent messages, as in chat or games.</p>
+<p>When a delay of several seconds is acceptable and updates are not constant. Polling needs no special server support, works through any proxy and, at a 5 second interval, cost only 1.9 times the data of WebSocket in this test.</p>
+<p>IETF: RFC 6455, The WebSocket Protocol.</p>
+<p>IETF: RFC 6202, Known Complications and Best Practices for the Use of Long Polling and Streaming in Bidirectional HTTP.</p>
+<p id="sec-end-401277">Node.js: HTTP module documentation.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/tabishhassan5121472/websocket-vs-polling-tested-polling-every-250-ms-used-17x-more-data-59e4" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="339-million-miles-later-latest-data-shows-waymo-prevents-over-two-397434.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #397434. 339 Million Miles Later: Latest Data Shows Waymo Prevents Over Two Injury Crashes Every Day
+        </a>
+        
+        <a href="weve-tested-over-40-pickleball-paddles-these-are-the-10-best-for--396752.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #396752. We've Tested Over 40 Pickleball Paddles. These Are the 10 Best for Every Type of Player.
+        </a>
+        
+        <a href="industry-news-ios-273-has-three-new-features-ive-used-almost-ever-395105.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #395105. Industry News: iOS 27.3 has three new features I’ve used almost every day
+        </a>
+        
+        <a href="breaking-gds-milan-worse-in-every-way-without-rabiot-the-data-as--393519.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #393519. Breaking: GdS: Milan ‘worse in every way’ without Rabiot – the data as Amorim tests solutions
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

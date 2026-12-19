@@ -150,13 +150,13 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-390473">It has been revealed that TDLR: Agents can now be evaluated on realistic, long-running benchmarks entirely on the Hugging Face Hub. We evaluated six open models, from Hy4 to Inkling-2-Mini, on Google's Physical-Engineering's Last Exam (PLE). All pieces, from sandboxing to traces, ran on HF's infrastructure. Code is here.</p>
-<p>It has been revealed that AI benchmarks are no longer a prompt and an answer. Each task is a container holding a whole project, sometimes with several apps running inside it. A harness drives the model through tens or hundreds of tool calls, and grading may need a container of its own plus an LLM judge. Running all of this usually takes a workstation with Docker, a handful of API keys, and a laptop that has to stay awake for a day. <span style="font-size:13px;">(Related: <a href="maduro-urges-judge-to-toss-us-charges-arguing-he-is-immune-from-p-390973.html" style="color:#2563eb; font-weight:600;">Maduro urges judge to toss U.S. charges, arguing he is ...</a>)</span></p>
+<p>It has been revealed that AI benchmarks are no longer a prompt and an answer. Each task is a container holding a whole project, sometimes with several apps running inside it. A harness drives the model through tens or hundreds of tool calls, and grading may need a container of its own plus an LLM judge. Running all of this usually takes a workstation with Docker, a handful of API keys, and a laptop that has to stay awake for a day. <span style="font-size:13px;">(Related: <a href="the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructu-401569.html" style="color:#2563eb; font-weight:600;">The path from AI spend to AI value runs through your in...</a>)</span></p>
 <p>This post explains how we did it, what broke along the way, and how to read the numbers.</p>
 <p>PLE is one of the natively supported benchmarks on the Hub (learn more about this latest feature here).</p>
 <p>According to recent reports, if you're designing an evaluation of your own (choosing the claim, checking the verifier,
 reporting uncertainty, deciding what to open), start with
 How to build and maintain an agentic evaluation. This post is the second half. It focuses on running a large, hard and private benchmark at scale on the Hub,
-with harnesses that weren't built for it. <span style="font-size:13px;">(Related: <a href="microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-wor-390970.html" style="color:#2563eb; font-weight:600;">Microsoft and Oracle bring agentic AI into flow of ente...</a>)</span></p>
+with harnesses that weren't built for it. <span style="font-size:13px;">(Related: <a href="azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-b-401572.html" style="color:#2563eb; font-weight:600;">Azure Cobalt 200 VMs now available, proven on real work...</a>)</span></p>
 <p>Every piece of the run lives on the Hub. The benchmark's tasks are a gated dataset, the models are served through Inference Providers, and the evaluation framework, Harbor, runs each task in an HF Jobs sandbox, which is serverless CPU and GPU compute. Each PLE task comes with a Docker image, and the complex ones are stored in the Hub's container registry. Each finished trial is pushed to a private dataset as a session trace. Once you've run the launch_job.sh script, you can close your laptop.</p>
 <p>We evaluated all six models with Terminus-2, a minimal agent harness created the by Harbor authors. We also ran GLM-5.3-Flash and the two Inkling models with OpenAI's Codex, a more sophisticated harness. Connecting them to the Hub took three thin infrastructure adapters. These are explained in detail below.</p>
 <p>A full run costs between about $7 and $220. PLE has 29 tasks and the agent gets 3 attempts (trials) at each; for GLM-5.3-Flash that came to $47–60 per harness, almost all of it inference, and sandboxes add about two dollars. Bigger models and longer Codex sessions cost more, as the cost section shows.</p>
@@ -267,16 +267,16 @@ evaluating org) and are reproducible from them with the scoring script in the co
             📰 #390652. Industry News: Evaluating sandbox agents with Harbor on Gemini platform
         </a>
         
-        <a href="longitudinal-simulations-for-evaluating-ai-health-agents-390699.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390699. Longitudinal simulations for evaluating AI health agents
+        <a href="industry-news-this-android-find-hub-wallet-tracker-disguises-itse-401449.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401449. Industry News: This Android Find Hub wallet tracker disguises itself as a normal credit card
         </a>
         
-        <a href="industry-news-give-your-coding-agents-a-memory-you-own-390673.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390673. Industry News: Give Your Coding Agents a Memory You Own
+        <a href="industry-news-securing-machine-to-machine-access-to-gemini-enterp-401443.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401443. Industry News: Securing machine-to-machine access to Gemini Enterprise agents
         </a>
         
-        <a href="ai-output-fixes-persistent-ai-agents-and-industry-news-388742.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #388742. AI Output Fixes, Persistent AI Agents, and Industry News
+        <a href="industry-news-what-we-shipped-on-docker-hub-in-2026-401377.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401377. Industry News: What we shipped on Docker Hub in 2026
         </a>
         
     </div>

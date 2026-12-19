@@ -152,9 +152,9 @@
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-390655">Today we’re announcing AWS Emulator, a local emulator for Amazon Web Services (AWS) that you run on your machine. The AWS Command Line Interface (AWS CLI), the AWS SDKs, and your coding agents speak to it over a local HTTPS endpoint using the same AWS APIs they would use in the cloud, from your laptop. AWS Emulator has no additional service fee. You pay only for AWS resources when you deploy on AWS. Its source is on GitHub. You install it from an RPM or Debian package on Linux, and on macOS and Windows you run it in Docker.</p>
 <p>How it works
-         You install the emulator, start it, and point your tools at the local endpoint. When AWS Emulator starts, it generates its own credentials, a config file, and a certificate, and writes them to ~/.aws/emulator/9297/. You set environment variables so the AWS SDK talks to your laptop instead of AWS, and your application code stays unchanged. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-390965.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
-<p>In a recent development, from there, your existing tests, CLI scripts, and coding agents keep working the way they already do. A unit test that creates an Amazon DynamoDB table, writes an item, and reads it back is the same test, and it runs on your machine without a deployment. A coding agent can create resources, check the result, and iterate again without waiting on a deployment in a Region. <span style="font-size:13px;">(Related: <a href="it-reads-like-a-trump-truth-social-post-its-a-justice-dept-court--390982.html" style="color:#2563eb; font-weight:600;">It reads like a Trump Truth Social post. It’s a Justice...</a>)</span></p>
-<p>The emulator is implemented in Rust so that it stays light on CPU and memory on a laptop. It supports the APIs of AWS services that have an API model in the AWS API models repository on GitHub, and because it’s built from those models, the same ones the AWS SDKs use, your requests and the errors you get back have the same shape as on AWS.</p>
+         You install the emulator, start it, and point your tools at the local endpoint. When AWS Emulator starts, it generates its own credentials, a config file, and a certificate, and writes them to ~/.aws/emulator/9297/. You set environment variables so the AWS SDK talks to your laptop instead of AWS, and your application code stays unchanged.</p>
+<p>In a recent development, from there, your existing tests, CLI scripts, and coding agents keep working the way they already do. A unit test that creates an Amazon DynamoDB table, writes an item, and reads it back is the same test, and it runs on your machine without a deployment. A coding agent can create resources, check the result, and iterate again without waiting on a deployment in a Region. <span style="font-size:13px;">(Related: <a href="studio-quality-product-images-without-the-studio-the-power-of-ai-401559.html" style="color:#2563eb; font-weight:600;">Studio-Quality Product Images Without the Studio: The P...</a>)</span></p>
+<p>The emulator is implemented in Rust so that it stays light on CPU and memory on a laptop. It supports the APIs of AWS services that have an API model in the AWS API models repository on GitHub, and because it’s built from those models, the same ones the AWS SDKs use, your requests and the errors you get back have the same shape as on AWS. <span style="font-size:13px;">(Related: <a href="azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-b-401572.html" style="color:#2563eb; font-weight:600;">Azure Cobalt 200 VMs now available, proven on real work...</a>)</span></p>
 <p>If you are a developer, especially one working with coding agents such as Kiro or Claude Code, you can use that loop to test AWS interactions of real complexity locally.</p>
 <p>Let’s try it out
          To get started, I installed the package on Amazon Linux 2023. The package adds the aws-emulator command to /usr/bin/, so it’s on the path.</p>
@@ -207,20 +207,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="latest-update-mlb-players-united-against-salary-cap-but-lockout-t-394309.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #394309. Latest Update: MLB players united against salary cap, but lockout threatens to test union solidarity
+        </a>
+        
         <a href="tech-report-aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-a-390653.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #390653. Tech Report: AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)
         </a>
         
-        <a href="mlb-players-united-against-salary-cap-but-lockout-threatens-to-te-383662.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #383662. MLB players united against salary cap, but lockout threatens to test union solidarity
+        <a href="how-to-test-android-apps-on-windows-a-practical-guide-to-emulator-401565.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401565. How to Test Android Apps on Windows: A Practical Guide to Emulators and APK Testing
         </a>
         
-        <a href="how-to-test-wcag-22-in-ci-what-axe-core-misses-390969.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390969. How to Test WCAG 2.2 in CI: What axe-core Misses
-        </a>
-        
-        <a href="a-classic-brain-test-exposed-ais-biggest-weakness-390939.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390939. A classic brain test exposed AI's biggest weakness
+        <a href="industry-news-how-2026-was-a-turning-point-for-the-fight-against--401516.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401516. Industry News: How 2026 was a turning point for the fight against Massive Tech and AI
         </a>
         
     </div>

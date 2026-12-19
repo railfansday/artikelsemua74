@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-390326">Sources indicate that client portals fail adoption when external stakeholders have to remember yet another password just to upload monthly bank statements or vendor bills. Replacing passwords with scoped magic links improves completion rates—but storing raw tokens in your database turns a single read-only SQL leak or log dump into full portal impersonation.</p>
-<p>In this tutorial, we build a zero-dependency magic-link token engine in TypeScript featuring 256-bit CSPRNG generation, SHA-256 digest-only persistence, constant-time digest comparison, strict expiry/revocation enforcement, and atomic token rotation. <span style="font-size:13px;">(Related: <a href="industry-news-how-developers-can-detect-fake-payment-gateways-and-390958.html" style="color:#2563eb; font-weight:600;">Industry News: How Developers Can Detect Fake Payment G...</a>)</span></p>
-<p>Generate 32 bytes (256 bits) of entropy with Node crypto.randomBytes, encode the client-facing secret as base64url, and persist only its SHA-256 digest plus a short non-secret prefix for admin audit logs:. <span style="font-size:13px;">(Related: <a href="breaking-story-first-tools-second-a-practical-workflow-for-ai-gen-390953.html" style="color:#2563eb; font-weight:600;">Breaking: Story First, Tools Second: A Practical Workfl...</a>)</span></p>
+<p>In this tutorial, we build a zero-dependency magic-link token engine in TypeScript featuring 256-bit CSPRNG generation, SHA-256 digest-only persistence, constant-time digest comparison, strict expiry/revocation enforcement, and atomic token rotation. <span style="font-size:13px;">(Related: <a href="breaking-sovereignty-you-can-verify-how-microsoft-and-intel-build-401567.html" style="color:#2563eb; font-weight:600;">Breaking: Sovereignty you can verify: How Microsoft and...</a>)</span></p>
+<p>Generate 32 bytes (256 bits) of entropy with Node crypto.randomBytes, encode the client-facing secret as base64url, and persist only its SHA-256 digest plus a short non-secret prefix for admin audit logs:. <span style="font-size:13px;">(Related: <a href="industry-news-avengers-doomsday-post-credit-scenes-explained-secr-401546.html" style="color:#2563eb; font-weight:600;">Industry News: Avengers Doomsday post-credit scenes exp...</a>)</span></p>
 <p id="sec-mid-390326">Hash the inbound request token, verify fixed-length buffers via crypto.timingSafeEqual to eliminate timing side channels, and reject expired or revoked records before returning workspace context:.</p>
 <p>When a client forwards an old link to the wrong recipient or needs an extended upload window, rotate atomically inside a single repository transaction so two active links never coexist for the same request:.</p>
 <p id="sec-end-390326">To see how scoped passwordless document portals work in production for accounting client collection, explore Aneras Zero-Login Client Portals.</p>
@@ -178,20 +178,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="emirates-now-expects-zero-boeing-777x-deliveries-in-2027-after-ge-387244.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #387244. Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE's Engine Fix Fails
+        <a href="building-a-deterministic-side-by-side-optical-and-room-fit-compar-401274.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401274. Building a Deterministic Side-by-Side Optical and Room-Fit Comparator in TypeScript
         </a>
         
-        <a href="brain-inspired-chip-runs-near-absolute-zero-and-could-transform-q-390938.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390938. Brain-inspired chip runs near absolute zero and could transform quantum computing
+        <a href="tech-report-emirates-now-expects-zero-boeing-777x-deliveries-in-2-397834.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #397834. Tech Report: Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE's Engine Fix Fails
         </a>
         
-        <a href="breaking-worlds-first-superconducting-quantum-heat-engine-could-h-390927.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390927. Breaking: World’s first superconducting quantum heat engine could help unlock massive quantum computers
+        <a href="building-email-integrations-apis-webhooks-automation-and-delivera-401566.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401566. Building Email Integrations: APIs, Webhooks, Automation, and Deliverability
         </a>
         
-        <a href="how-to-implement-schema-for-answer-engine-optimization-390825.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390825. How to Implement Schema for Answer Engine Optimization
+        <a href="industry-news-avengers-doomsday-post-credit-scenes-explained-secr-401546.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401546. Industry News: Avengers Doomsday post-credit scenes explained: Secret Wars link not everyone gets to see
         </a>
         
     </div>

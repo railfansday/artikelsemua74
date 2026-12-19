@@ -157,16 +157,16 @@ model types, and its test suite is big: 88,000+ CPU tests on main, plus
 (SDPA) for T5. As a side effect, UMT5's decoder could attend to future tokens. During training, it could peek at the answer it was supposed to predict. Nothing crashed, and the bug stayed in main for almost two months.</p>
 <p>It has been revealed that when we later replayed those commits, a small UMT5 model running on CPU flagged
 it on every one of them. This post is about that model and the tests built
-around it. <span style="font-size:13px;">(Related: <a href="what-to-check-before-adding-a-tripo-model-to-a-website-390957.html" style="color:#2563eb; font-weight:600;">What to Check Before Adding a Tripo Model to a Website...</a>)</span></p>
+around it. <span style="font-size:13px;">(Related: <a href="azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-b-401572.html" style="color:#2563eb; font-weight:600;">Azure Cobalt 200 VMs now available, proven on real work...</a>)</span></p>
 <p>Sources indicate that transformers supports over 750
 model types, and its test suite is big: 88,000+ CPU tests on main, plus
 200,000+ GPU tests in a daily run. Model tests are only part of it: we also
 test pipelines, training, distributed execution, quantization and attention
-kernels. <span style="font-size:13px;">(Related: <a href="what-is-bio-tagging-and-how-to-use-it-for-document-ai-training-da-390955.html" style="color:#2563eb; font-weight:600;">What Is BIO Tagging and How to Use It for Document AI T...</a>)</span></p>
+kernels.</p>
 <p>The integration tests load real checkpoints and exercise the model's API on
 real hardware. Running all of that on every PR would mean keeping a lot of GPUs
 busy all day long, which isn't practical. By the time a scheduled run finds a
-regression, it may already be in main.</p>
+regression, it may already be in main. <span style="font-size:13px;">(Related: <a href="breaking-sovereignty-you-can-verify-how-microsoft-and-intel-build-401567.html" style="color:#2563eb; font-weight:600;">Breaking: Sovereignty you can verify: How Microsoft and...</a>)</span></p>
 <p>Our approach is to shrink the model instead. We build a fixture: a small
 model made from the real checkpoint's configuration, with fewer and narrower
 layers but every kind of layer it has, and its tokenizer and processor files
@@ -292,20 +292,20 @@ and contribute a usage path or review a generated contract.</p>
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="what-to-check-before-adding-a-tripo-model-to-a-website-390957.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390957. What to Check Before Adding a Tripo Model to a Website
+        <a href="texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-401457.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401457. Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model
         </a>
         
-        <a href="your-pose-model-gives-you-coordinates-not-meaning-390949.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390949. Your Pose Model Gives You Coordinates, Not Meaning
+        <a href="gemini-4-neon-pricing-context-limits-and-model-choice-401388.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401388. Gemini 4 Neon Pricing, Context Limits and Model Choice
         </a>
         
-        <a href="why-your-isolation-forest-model-is-too-confident-and-how-to-fix-i-390889.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390889. Why Your Isolation Forest Model Is Too Confident and How to Fix It
+        <a href="how-github-copilot-fusion-picks-a-model-and-other-questions-from--401368.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401368. How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day
         </a>
         
-        <a href="gemini-titanium-is-googles-new-frontier-cybersecurity-model-390773.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390773. Gemini Titanium is Google’s new frontier cybersecurity model
+        <a href="openais-new-gpt-live-12-model-listens-speaks-and-sees-all-at-once-401351.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401351. OpenAI's New GPT-Live-1.2 Model Listens, Speaks and Sees 'All At Once'
         </a>
         
     </div>

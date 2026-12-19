@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-390479">The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware.</p>
-<p>According to recent reports, local inference performance changes as models, kernels, and builds evolve. We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build, compare quantizations, and follow performance over time. The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-390965.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
-<p>You can choose Hardware, Model, and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201). <span style="font-size:13px;">(Related: <a href="industry-news-how-developers-can-detect-fake-payment-gateways-and-390958.html" style="color:#2563eb; font-weight:600;">Industry News: How Developers Can Detect Fake Payment G...</a>)</span></p>
+<p>According to recent reports, local inference performance changes as models, kernels, and builds evolve. We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build, compare quantizations, and follow performance over time. The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance. <span style="font-size:13px;">(Related: <a href="breaking-sovereignty-you-can-verify-how-microsoft-and-intel-build-401567.html" style="color:#2563eb; font-weight:600;">Breaking: Sovereignty you can verify: How Microsoft and...</a>)</span></p>
+<p>You can choose Hardware, Model, and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201).</p>
 <p>The dashboard demonstrates two separate tests, both measured in tokens per second:.</p>
-<p>According to recent reports, both tests start at context depth zero (n_depth=0). PP512 measures processing 512 input tokens without generation; TG128 measures generating 128 tokens without a pre-existing context. The plotted value is the mean throughput (avg_ts). These are useful reference workloads, while the Context scaling tab lets you explore token generation throughput as the context grows.</p>
+<p>According to recent reports, both tests start at context depth zero (n_depth=0). PP512 measures processing 512 input tokens without generation; TG128 measures generating 128 tokens without a pre-existing context. The plotted value is the mean throughput (avg_ts). These are useful reference workloads, while the Context scaling tab lets you explore token generation throughput as the context grows. <span style="font-size:13px;">(Related: <a href="azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-b-401572.html" style="color:#2563eb; font-weight:600;">Azure Cobalt 200 VMs now available, proven on real work...</a>)</span></p>
 <p>We benchmark the prebuilt binaries distributed through llama-install.sh, the build and installation project behind llama.app. The public gfx1151 and gfx1201 workflows are scheduled weekly and run the standard benchmarks using the llama-bench tool  with Flash Attention on and off, with 10 repetitions per configuration.</p>
 <p>In a recent development, the model set evolves and at the moment includes Inkling 2 Mini, Qwen, Gemma, gpt-oss, and LFM models, covering both dense and mixture-of-experts architectures. Available GGUF formats include Q4_K_M, Q8_0, other quantizations, and higher-precision formats such as BF16 and F16.</p>
 <p>Industry observers note that the explorer reads directly from the public ggml-org/install.sh-benches-data Storage Bucket on Hugging Face. The data source link beside the chart title opens the folder for the selected build, hardware, and model.</p>
@@ -189,6 +189,10 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-401448.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401448. AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics
+        </a>
+        
         <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-390965.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #390965. Serving a Local LLM to Several People: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
         </a>
@@ -197,12 +201,8 @@
             📰 #390647. Transformers now runs llama.cpp quants
         </a>
         
-        <a href="amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-380205.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380205. AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics
-        </a>
-        
-        <a href="breaking-acemagic-retro-x5-2026-review-modern-ryzen-muscle-hides--390806.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390806. Breaking: AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case
+        <a href="introducing-azure-catalyst-agentic-modernization-and-newly-introd-401570.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401570. Introducing Azure Catalyst agentic modernization and newly introduced AI infrastructure innovations
         </a>
         
     </div>

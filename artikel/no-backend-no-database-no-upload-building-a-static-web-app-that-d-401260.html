@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Backend, No Database, No Upload: Building a Static Web App That Does Heavy Work</title>
+    <meta name="description" content="Architecture notes from a 200-tool site that runs entirely on GitHub Pages. Photo by Paul Hanaoka on Unsplash. Most web apps that process files look the sa">
+    <meta name="keywords" content="tool, pages, every, first, static, files, page, site">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/no-backend-no-database-no-upload-building-a-static-web-app-that-d-401260.html">
+    
+    <meta property="og:title" content="No Backend, No Database, No Upload: Building a Static Web App That Does Heavy Work">
+    <meta property="og:description" content="Architecture notes from a 200-tool site that runs entirely on GitHub Pages. Photo by Paul Hanaoka on Unsplash. Most web apps that process files look the sa">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijvl9vuf7q792lia5zgt.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/no-backend-no-database-no-upload-building-a-static-web-app-that-d-401260.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="No Backend, No Database, No Upload: Building a Static Web App That Does Heavy Work">
+    <meta name="twitter:description" content="Architecture notes from a 200-tool site that runs entirely on GitHub Pages. Photo by Paul Hanaoka on Unsplash. Most web apps that process files look the sa">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijvl9vuf7q792lia5zgt.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "No Backend, No Database, No Upload: Building a Static Web App That Does Heavy Work", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijvl9vuf7q792lia5zgt.png"], "datePublished": "2026-12-19T12:15:00", "dateModified": "2026-12-19T12:15:39.581885", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/no-backend-no-database-no-upload-building-a-static-web-app-that-d-401260.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding No Backend, No Database, No Upload: Building a Static Web App That Does Heavy Wo?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'No Backend, No Database, No Upload: Building a Static Web Ap' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>No Backend, No Database, No Upload: Building a Static Web App That Does Heavy Work</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 19 Dec 2026 &bull; ⏱️ 3 min read (534 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Architecture notes from a 200-tool site that runs entirely on GitHub Pages.</li><li style='margin-bottom:6px;'>Most web apps that process files look the same: a frontend, an API, a queue, some workers, object storage and a database to tie it together.</li><li style='margin-bottom:6px;'>Here's how the pieces fit, and the trade-offs I'd tell anyone considering the same approach.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-401260"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-401260"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-401260"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="No Backend, No Database, No Upload: Building a Static Web App That Does Heavy Work" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fijvl9vuf7q792lia5zgt.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-401260">Architecture notes from a 200-tool site that runs entirely on GitHub Pages.</p>
+<p>Photo by Paul Hanaoka on Unsplash.</p>
+<p>Most web apps that process files look the same: a frontend, an API, a queue, some workers, object storage and a database to tie it together. My site, toowl, has none of that. It's a folder of static files on GitHub Pages, and it still merges PDFs, transcribes audio, compresses video and removes image backgrounds. <span style="font-size:13px;">(Related: <a href="breaking-improving-video-quality-for-the-web-a-practical-workflow-401538.html" style="color:#2563eb; font-weight:600;">Breaking: Improving Video Quality for the Web: A Practi...</a>)</span></p>
+<p>Here's how the pieces fit, and the trade-offs I'd tell anyone considering the same approach.</p>
+<p>React 19, TypeScript, Vite and Tailwind CSS for the app. For the actual work, a long list of libraries: pdf.js and pdf-lib for PDFs, qpdf compiled to WebAssembly, ExcelJS, Mediabunny on WebCodecs for audio and video, ONNX Runtime Web for the small AI models, Tesseract for OCR, LibreDWG for CAD drawings. <span style="font-size:13px;">(Related: <a href="tech-report-a-preflight-checklist-for-shipping-3d-models-on-the-w-401548.html" style="color:#2563eb; font-weight:600;">Tech Report: A Preflight Checklist for Shipping 3D Mode...</a>)</span></p>
+<p>It has been revealed that deployment is a GitHub Actions workflow that builds the site and publishes it to Pages. That's the entire infrastructure.</p>
+<p>Recent findings suggest that every tool lives in its own folder and is registered once in a central registry.ts: slug, category, icon, keywords, and a lazy import of the component. Everything else is derived from that registry:.</p>
+<p>Sources indicate that adding a tool means writing the component and adding one entry. No routing file to edit, no menu to enhancement.</p>
+<p id="sec-mid-401260">The home page is a command palette with one search box. It loads fast because it carries almost nothing. Each tool is a React.lazy component, and its heavy libraries are dynamic import() calls inside the tool, so pdf.js or an AI model is only downloaded when someone actually opens the tool that uses it.</p>
+<p>Industry observers note that this is the single most important decision in the whole project. Without it, 200 tools would mean a multi-megabyte first load.</p>
+<p>When you have dozens of PDF tools, you don't want dozens of PDF parsers. A shared text-extraction module feeds PDF to Word, PDF to Excel, PDF to PowerPoint and PDF to Markdown. A shared PDF-editing module handles rotated pages and encryption for merge, split, watermark and sign. All audio and video goes through one media module.</p>
+<p>Fix a bug once, and every tool that uses that engine gets the fix.</p>
+<p>A static single-page app has a classic SEO problem: every URL serves the same empty index.html. A build script fixes that by writing an index.html for every tool page, with its own title, description, hreflang links between the two languages and JSON-LD, plus sitemap.xml and a 404.html. A reload on static hosting never 404s, and search engines see a real page for each tool.</p>
+<p>A small hand-written service worker handles caching: pages are network-first, so a deploy highlights up immediately, and hashed build files are cache-first, since their names change whenever their content does. Each tool's code is cached the first time it's used, so a tool you opened once keeps working without a connection, and installing the app doesn't download every tool's libraries up front.</p>
+<p>According to recent reports, if you're building something that handles files, try sketching it without a backend first. You might be surprised how much of it still works.</p>
+<p id="sec-end-401260">Originally published on Medium.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/chalidade/no-backend-no-database-no-upload-building-a-static-web-app-that-does-heavy-work-2l7n" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-nikons-snapbridge-app-tested-how-well-does-it-actua-400818.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #400818. Industry News: Nikon’s SnapBridge app tested: How well does it actually work?
+        </a>
+        
+        <a href="moving-a-web-app-to-a-vps-a-developers-pre-migration-checklist-401447.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401447. Moving a Web App to a VPS: A Developer's Pre-Migration Checklist
+        </a>
+        
+        <a href="people-are-drilling-holes-in-christmas-tree-trunks-to-make-them-l-399798.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #399798. People Are Drilling Holes in Christmas Tree Trunks to Make Them Last Longer – But Does It Work?
+        </a>
+        
+        <a href="when-ai-does-the-work-who-does-the-learning-399296.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #399296. When AI does the work, who does the learning?
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

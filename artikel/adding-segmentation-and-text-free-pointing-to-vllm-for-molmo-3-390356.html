@@ -150,8 +150,8 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-390356">📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin.</p>
-<p>According to recent reports, A few weeks ago we released Molmo 3, an upgrade to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. <span style="font-size:13px;">(Related: <a href="industry-news-how-developers-can-detect-fake-payment-gateways-and-390958.html" style="color:#2563eb; font-weight:600;">Industry News: How Developers Can Detect Fake Payment G...</a>)</span></p>
-<p>I will leave the details of Molmo 3 to the original post and the tech report. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the more general issue of how code infrastructure affects AI model design. <span style="font-size:13px;">(Related: <a href="latest-update-democratic-lawmaker-demands-nvidia-briefing-from-at-390980.html" style="color:#2563eb; font-weight:600;">Latest Update: Democratic lawmaker demands Nvidia brief...</a>)</span></p>
+<p>According to recent reports, A few weeks ago we released Molmo 3, an upgrade to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. <span style="font-size:13px;">(Related: <a href="breaking-sovereignty-you-can-verify-how-microsoft-and-intel-build-401567.html" style="color:#2563eb; font-weight:600;">Breaking: Sovereignty you can verify: How Microsoft and...</a>)</span></p>
+<p>I will leave the details of Molmo 3 to the original post and the tech report. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the more general issue of how code infrastructure affects AI model design. <span style="font-size:13px;">(Related: <a href="introducing-azure-catalyst-agentic-modernization-and-newly-introd-401570.html" style="color:#2563eb; font-weight:600;">Introducing Azure Catalyst agentic modernization and ne...</a>)</span></p>
 <p>First, a quick overview of Molmo 3 and how the pointing and segmentation heads work.</p>
 <p>A flow schematic using Molmo 2 as an example.</p>
 <p>Molmo 3 follows a pretty standard VLM approach that combines a language model, a vision transformer (ViT), and a connector, as shown above.</p>
@@ -214,20 +214,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-390965.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390965. Serving a Local LLM to Several People: Ollama, LM Studio, llama.cpp and vLLM Benchmarked
+        <a href="tech-report-free-browser-game-is-super-smash-bros-but-with-popula-401561.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401561. Tech Report: Free browser game is Super Smash Bros. but with popular streamers
         </a>
         
-        <a href="what-to-check-before-adding-a-tripo-model-to-a-website-390957.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390957. What to Check Before Adding a Tripo Model to a Website
+        <a href="this-free-grammar-checker-is-like-grammarly-without-ai-401501.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401501. This free grammar checker is like Grammarly without AI
         </a>
         
-        <a href="latest-update-youtube-puts-video-queues-on-tvs-behind-a-paywall-d-390904.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390904. Latest Update: YouTube puts video queues on TVs behind a paywall despite being free on desktop for years
+        <a href="industry-news-gemini-for-mac-gets-messages-mail-other-apple-integ-401444.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401444. Industry News: Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free
         </a>
         
-        <a href="free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-gene-390801.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390801. Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC
+        <a href="free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210--401426.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401426. Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings
         </a>
         
     </div>

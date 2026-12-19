@@ -150,10 +150,10 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-390507">It has been revealed that today we are releasing DaisyRose-27B, RadixArk’s first model, built on Qwen3.8-27B and trained with reinforcement learning using Miles. We trained it on long-horizon agent tasks with sessions up to 1M tokens, with just 1,200 curated tasks in 18 days on 144 H200 GPUs. DaisyRose-27B improves Terminal-Bench 4.1 pass@1 from 5.6% to 12.0%. Beyond Terminal-Bench 4.1, it also delivers gains on a variety of other reasoning, instruction following, and coding benchmarks.</p>
-<p>The checkpoints are available under Apache 2.0:.</p>
-<p>The model retains Qwen3.8-27B’s architecture, tokenizer, chat template, image understanding, and 256K-token context window. The longer training sessions use harness summarization to span multiple trajectories. See the model card for model properties and inference settings. <span style="font-size:13px;">(Related: <a href="how-consumer-ai-companions-handle-context-windows-persistent-memo-390966.html" style="color:#2563eb; font-weight:600;">How Consumer AI Companions Handle Context Windows, Pers...</a>)</span></p>
-<p>Sources indicate that we recommend serving DaisyRose-27B with SGLang and DSpark speculative decoding. The SGLang cookbook provides launch configurations for different GPUs and checkpoint formats. <span style="font-size:13px;">(Related: <a href="serving-a-local-llm-to-several-people-ollama-lm-studio-llamacpp-a-390965.html" style="color:#2563eb; font-weight:600;">Serving a Local LLM to Several People: Ollama, LM Studi...</a>)</span></p>
-<p>After starting the server with the served model name DaisyRose-27B on port 30000, you can send a request using the OpenAI Python client:.</p>
+<p>The checkpoints are available under Apache 2.0:. <span style="font-size:13px;">(Related: <a href="azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-b-401572.html" style="color:#2563eb; font-weight:600;">Azure Cobalt 200 VMs now available, proven on real work...</a>)</span></p>
+<p>The model retains Qwen3.8-27B’s architecture, tokenizer, chat template, image understanding, and 256K-token context window. The longer training sessions use harness summarization to span multiple trajectories. See the model card for model properties and inference settings.</p>
+<p>Sources indicate that we recommend serving DaisyRose-27B with SGLang and DSpark speculative decoding. The SGLang cookbook provides launch configurations for different GPUs and checkpoint formats.</p>
+<p>After starting the server with the served model name DaisyRose-27B on port 30000, you can send a request using the OpenAI Python client:. <span style="font-size:13px;">(Related: <a href="hr-organization-apologizes-after-using-party-emoji-to-announce-pr-401535.html" style="color:#2563eb; font-weight:600;">HR organization apologizes after using party emoji to a...</a>)</span></p>
 <p>Industry observers note that the model thinks before answering by default. Its reasoning is returned in reasoning_content, and its final answer in content. These settings follow the model card’s quickstart.</p>
 <p>Industry observers note that daisyRose-27B scores higher than the original Qwen3.8-27B model on every benchmark above. The largest gain is on Terminal Bench 4.1, where pass@1 rises from 5.6% to 12.0%.</p>
 <p>Scores use the higher of the BF16 and FP8 runs for each benchmark; the two differ by less than one point wherever both were evaluated. The model card includes comparison sources and evaluation settings.</p>
@@ -197,20 +197,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
+        <a href="everai-llm-engineer-post-training-remote-turkey-399626.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #399626. EverAI: LLM Engineer — Post-Training (Remote - Turkey)
+        </a>
+        
         <a href="turning-database-grading-into-rl-rewards-post-training-agents-wit-390578.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
             📰 #390578. Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox
         </a>
         
-        <a href="it-reads-like-a-trump-truth-social-post-its-a-justice-dept-court--390982.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390982. It reads like a Trump Truth Social post. It’s a Justice Dept. court filing.
+        <a href="industry-news-avengers-doomsday-post-credit-scenes-explained-secr-401546.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401546. Industry News: Avengers Doomsday post-credit scenes explained: Secret Wars link not everyone gets to see
         </a>
         
-        <a href="what-is-bio-tagging-and-how-to-use-it-for-document-ai-training-da-390955.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390955. What Is BIO Tagging and How to Use It for Document AI Training Data
-        </a>
-        
-        <a href="hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to--390833.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390833. Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency
+        <a href="latest-update-can-i-get-an-avengers-doomsday-movie-ticket-refund--401521.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401521. Latest Update: Can I get an ‘Avengers: Doomsday’ movie ticket refund over the post-credits controversy?
         </a>
         
     </div>

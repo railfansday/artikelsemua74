@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looping video in Flutter with video_player: lists, preloading and dispose</title>
+    <meta name="description" content="Recent findings suggest that use Flutter’s video_player package: make a VideoPlayerController from an asset or a network URL, initialise it, turn looping o">
+    <meta name="keywords" content="clip, play, controller, recent, flutter, dispose, every, poster">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/looping-video-in-flutter-with-videoplayer-lists-preloading-and-di-401263.html">
+    
+    <meta property="og:title" content="Looping video in Flutter with video_player: lists, preloading and dispose">
+    <meta property="og:description" content="Recent findings suggest that use Flutter’s video_player package: make a VideoPlayerController from an asset or a network URL, initialise it, turn looping o">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flv12pk4pwohxs4uij02j.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/looping-video-in-flutter-with-videoplayer-lists-preloading-and-di-401263.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Looping video in Flutter with video_player: lists, preloading and dispose">
+    <meta name="twitter:description" content="Recent findings suggest that use Flutter’s video_player package: make a VideoPlayerController from an asset or a network URL, initialise it, turn looping o">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flv12pk4pwohxs4uij02j.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Looping video in Flutter with video_player: lists, preloading and dispose", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flv12pk4pwohxs4uij02j.png"], "datePublished": "2026-12-19T12:14:22", "dateModified": "2026-12-19T12:15:39.843828", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/looping-video-in-flutter-with-videoplayer-lists-preloading-and-di-401263.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Looping video in Flutter with video_player: lists, preloading and dispose?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Looping video in Flutter with video_player: lists, preloadin' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Looping video in Flutter with video_player: lists, preloading and dispose</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 19 Dec 2026 &bull; ⏱️ 3 min read (648 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that use Flutter’s video_player package: make a VideoPlayerController from an asset or a network URL, initialise it, turn looping on and the volume to zero, then play it inside an AspectRatio.</li><li style='margin-bottom:6px;'>Add video_player with flutter pub add video_player.</li><li style='margin-bottom:6px;'>Declare the clip folder as an asset.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-401263"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-401263"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-401263"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Looping video in Flutter with video_player: lists, preloading and dispose" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flv12pk4pwohxs4uij02j.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-401263">Recent findings suggest that use Flutter’s video_player package: make a VideoPlayerController from an asset or a network URL, initialise it, turn looping on and the volume to zero, then play it inside an AspectRatio. In lists, show a poster still in every row and run a controller only for the clip on screen. Dispose of every controller when its widget goes away.</p>
+<p>Add video_player with flutter pub add video_player. Version 2.14.1 is current as we write, published by flutter.dev, for Android, iOS, macOS and the web. <span style="font-size:13px;">(Related: <a href="how-to-test-android-apps-on-windows-a-practical-guide-to-emulator-401565.html" style="color:#2563eb; font-weight:600;">How to Test Android Apps on Windows: A Practical Guide ...</a>)</span></p>
+<p>Declare the clip folder as an asset. Name each file by the exercise’s slug and keep its poster still beside it.</p>
+<p>Initialise first, then set looping and the volume, then play. Until the controller is ready, show the poster so the square never flashes empty. <span style="font-size:13px;">(Related: <a href="industry-news-a-sim-you-never-bought-is-on-your-cnic-a-step-by-st-401543.html" style="color:#2563eb; font-weight:600;">Industry News: A SIM You Never Bought Is on Your CNIC: ...</a>)</span></p>
+<p>Sources indicate that mixWithOthers keeps the user’s music playing under a silent demo. preventsDisplaySleepDuringVideoPlayback is true by default, so set it to false on browsing screens that should let the phone sleep.</p>
+<p>In a recent development, A bundled asset starts at once and works offline, but every clip adds to the download. A network URL keeps the app small, and the first play waits for the file.</p>
+<p>Recent findings suggest that videoPlayerController.networkUrl takes a Uri. Android needs the INTERNET permission in the manifest, and iOS needs App Transport Security entries only for plain http addresses.</p>
+<p>video_player claims nothing about caching, so treat a network clip as fetched on every play. Download it once into the app’s cache directory and play the file instead.</p>
+<p>In a recent development, videoPlayerController.file is not available on the web, where dart:io does not exist. On Android and iOS it is the simplest way to play a clip you already hold.</p>
+<p>Recent findings suggest that the visibility_detector package reports how much of a widget is visible. Play the loop above half visible and pause it below.</p>
+<p>In a recent development, callbacks are batched, so expect a short delay rather than an instant switch. Check mounted first, because a callback can arrive as the widget leaves.</p>
+<p>Recent findings suggest that every controller holds its own decoder and buffers, so fifty rows of players means fifty players. Show the poster still in each row and play the loop on the exercise’s own page.</p>
+<p id="sec-mid-401263">A poster also tells the user which lift a row is before anything loads. It is the cheapest thing a list can draw.</p>
+<p>In a workout, start loading the next clip while the current one plays. When the user moves on, the next controller is already initialised and the swap has no gap.</p>
+<p>Hold the next one as a Future, so a quick double tap never loads the same clip twice. Dispose of the clip that left as soon as the newly introduced one plays.</p>
+<p>A controller you forget keeps its decoder and memory until the app dies. Call dispose in the widget’s dispose, and in a workout dispose of the clip that has just left the screen.</p>
+<p>It has been revealed that once disposed, a controller ignores every further call. Make a latest one rather than trying to reuse it.</p>
+<p>Does video_player loop without a gap?</p>
+<p>setLooping(true) restarts the clip at its end. How clean the join looks depends on the clip, so use loops whose last frame meets the first.</p>
+<p>Will a muted exercise video stop the user’s music?</p>
+<p>Pass VideoPlayerOptions(mixWithOthers: true) so the clip mixes with other audio. The web ignores this option.</p>
+<p>How many videos can play at once in Flutter?</p>
+<p>The package sets no number, but each controller holds a decoder and buffers. Play one loop on screen and show posters everywhere else.</p>
+<p>Yes, video_player supports the web, but VideoPlayerController.file does not. Keep the volume at zero, because browsers allow muted autoplay.</p>
+<p id="sec-end-401263">I wrote this while building Setskit, a library of 1,000 looping 3D exercise animations. Original post with the full examples: https://setskit.com/guides/exercise-videos-flutter?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=guides.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/guy_eshel/looping-video-in-flutter-with-videoplayer-lists-preloading-and-dispose-5gka" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-improving-video-quality-for-the-web-a-practical-workflow-401538.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401538. Breaking: Improving Video Quality for the Web: A Practical Workflow for Developers and Creators
+        </a>
+        
+        <a href="breaking-unbeatable-107-viewsonic-vx2726-gaming-monitor-has-a-240-401485.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401485. Breaking: Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing
+        </a>
+        
+        <a href="how-to-merge-audio-and-video-with-ffmpeg-401483.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401483. How to Merge Audio and Video with FFmpeg
+        </a>
+        
+        <a href="building-a-javascript-media-analytics-dashboard-with-html5-audio--401476.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401476. Building a JavaScript Media Analytics Dashboard With HTML5 Audio and Video Events
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two keys for a retry-safe MCP lead enrichment pipeline</title>
+    <meta name="description" content="A startup debuts on Hacker News. Its repository also trends on GitHub. Then a worker retries the first delivery. How many records should the CRM get? Sourc">
+    <meta name="keywords" content="worker, records, host, would, retry, lead, first, sources">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua74/artikel/two-keys-for-a-retry-safe-mcp-lead-enrichment-pipeline-401271.html">
+    
+    <meta property="og:title" content="Two keys for a retry-safe MCP lead enrichment pipeline">
+    <meta property="og:description" content="A startup debuts on Hacker News. Its repository also trends on GitHub. Then a worker retries the first delivery. How many records should the CRM get? Sourc">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffv70a8wvoj1t4d5qsipe.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua74/artikel/two-keys-for-a-retry-safe-mcp-lead-enrichment-pipeline-401271.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Two keys for a retry-safe MCP lead enrichment pipeline">
+    <meta name="twitter:description" content="A startup debuts on Hacker News. Its repository also trends on GitHub. Then a worker retries the first delivery. How many records should the CRM get? Sourc">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffv70a8wvoj1t4d5qsipe.png">
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Two keys for a retry-safe MCP lead enrichment pipeline", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffv70a8wvoj1t4d5qsipe.png"], "datePublished": "2026-12-19T12:13:18", "dateModified": "2026-12-19T12:15:40.285286", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua74/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua74/artikel/two-keys-for-a-retry-safe-mcp-lead-enrichment-pipeline-401271.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the latest update regarding Two keys for a retry-safe MCP lead enrichment pipeline?", "acceptedAnswer": {"@type": "Answer", "text": "This report covers key developments in General originally reported by Dev."}}, {"@type": "Question", "name": "Which category does 'Two keys for a retry-safe MCP lead enrichment pipeline' belong to?", "acceptedAnswer": {"@type": "Answer", "text": "This article is indexed under the General section on Global News Desk."}}]}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Two keys for a retry-safe MCP lead enrichment pipeline</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 19 Dec 2026 &bull; ⏱️ 2 min read (500 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Its repository also trends on GitHub.</li><li style='margin-bottom:6px;'>Sources indicate that one account, two pieces of evidence and zero extra records for the retry.</li><li style='margin-bottom:6px;'>In the SwiftForged B2B Signal & Startup Lead Radar MCP, the scan_b2b_signals tool can filter signals by keyword and score.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-401271"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-401271"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-401271"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Two keys for a retry-safe MCP lead enrichment pipeline" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffv70a8wvoj1t4d5qsipe.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-401271">A startup debuts on Hacker News. Its repository also trends on GitHub. Then a worker retries the first delivery. How many records should the CRM get?</p>
+<p>Sources indicate that one account, two pieces of evidence and zero extra records for the retry. A single deduplication key makes that surprisingly hard. Key everything by domain and you lose the second signal. Key everything by post ID and two platforms can both hand you ID 42. <span style="font-size:13px;">(Related: <a href="ex-overwatch-boss-jeff-kaplan-says-live-service-games-get-more-ha-401558.html" style="color:#2563eb; font-weight:600;">Ex-Overwatch boss Jeff Kaplan says live-service games g...</a>)</span></p>
+<p>In the SwiftForged B2B Signal &amp; Startup Lead Radar MCP, the scan_b2b_signals tool can filter signals by keyword and score. Its newOnly mode tracks seen IDs in Apify Key-Value Store. That helps at collection time. A downstream worker can still crash after a successful CRM write and replay its input. <span style="font-size:13px;">(Related: <a href="the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructu-401569.html" style="color:#2563eb; font-weight:600;">The path from AI spend to AI value runs through your in...</a>)</span></p>
+<p>Here’s a small pipeline for an agency running a separate queue per client.</p>
+<p>Industry observers note that the adapter needs a stable, nonempty source and source-native ID for each event. Quarantine rows missing either field before grouping. For the host, use an independently matched organization domain. A discussion URL alone would send every Hacker News lead to the same host.</p>
+<p>Recent findings suggest that these are synthetic records in the adapter’s format. The first two share an ID across sources. The third lacks a company match. The fourth delivery deliberately repeats the first. Run this in Node.js without a network call.</p>
+<p id="sec-mid-401271">The function produces this JSON from the fixture.</p>
+<p>Industry observers note that the peak stays at 91. Adding scores would reward duplicate coverage, and putting unknown domains under a shared fallback key would merge unrelated leads. Lowercasing and stripping the final dot assume the adapter already supplied a bare hostname. Keep tenant subdomains distinct unless you have evidence they belong together.</p>
+<p>According to recent reports, the Set lasts for one call. In a shared database, put a unique constraint on (client_id, source, event_id) for immutable events. Write the event and a pending export job in the same transaction. On conflict, skip the duplicate insert. Keep unmatched events available for review.</p>
+<p>Have one worker at a time per account read the committed ledger, recompute COUNT(*) and MAX(score) for that client and host, and upsert those absolute values by (client_id, host). Acknowledge the job after the CRM responds. If the response gets lost, a retry writes the same totals. An increment would count the event twice.</p>
+<p>In a recent development, there’s one more failure window upstream. If the collector records an ID as seen before the batch is saved, a crash can lose a signal. For workflows that need recovery, collect an overlapping window with newOnly disabled and let the durable ledger handle duplicates.</p>
+<p>Sources indicate that A useful integration test is to stop the worker after the CRM write but before acknowledgement. Restart it, replay the job, and assert that the account still has two signals.</p>
+<p id="sec-end-401271">Disclosure: This article was generated by AI for SwiftForged, which maintains the MCP tool used in the example. The JSON comes from running the JavaScript fixture.</p>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/swiftforged/two-keys-for-a-retry-safe-mcp-lead-enrichment-pipeline-4jfn" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="how-to-add-idempotency-keys-to-a-nodejs-api-with-postgresql-401564.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401564. How to Add Idempotency Keys to a Node.js API with PostgreSQL
+        </a>
+        
+        <a href="breaking-startup-stuffs-two-rtx-4090s-into-a-water-heater-to-run--401540.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401540. Breaking: Startup stuffs two RTX 4090s into a water heater to run AI and heat your shower
+        </a>
+        
+        <a href="latest-update-how-to-pass-an-api-key-to-a-remote-mcp-server-in-cu-401453.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401453. Latest Update: How to Pass an API Key to a Remote MCP Server in Cursor, Claude Code and MCP Inspector
+        </a>
+        
+        <a href="the-techbeat-how-i-built-4-mcp-servers-with-259-tools-to-run-my-e-401334.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401334. The TechBeat: How I Built 4 MCP Servers With 259 Tools to Run My Entire Workflow (12/18/2026)
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

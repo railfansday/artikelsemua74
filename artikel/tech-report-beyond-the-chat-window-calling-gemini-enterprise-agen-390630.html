@@ -150,9 +150,9 @@
 </div>
 <div class="article-body" style="line-height: 1.8;">
 <p id="sec-start-390630">Publishing a custom Agent Development Kit (ADK) agent to Gemini Enterprise gives employees an immediate, governed place to chat with it in the web app.</p>
-<p>Right after launch, almost every engineering team hears the same next request from the business: "Can our other apps call this agent too?". <span style="font-size:13px;">(Related: <a href="is-kling-40-the-right-ai-video-generator-for-your-project-390967.html" style="color:#2563eb; font-weight:600;">Is Kling 4.0 the Right AI Video Generator for Your Proj...</a>)</span></p>
-<p>In a recent development, teams don't want to deploy and maintain a duplicate copy of the agent just for API callers. At the same time, calling the underlying runtime directly bypasses the per-agent sharing controls, centralized visibility, and governance you configured in Gemini Enterprise. <span style="font-size:13px;">(Related: <a href="microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-wor-390970.html" style="color:#2563eb; font-weight:600;">Microsoft and Oracle bring agentic AI into flow of ente...</a>)</span></p>
-<p id="sec-mid-390630">In this guide, you'll see how Gemini Enterprise and the open Agent2Agent (A2A) protocol solve this without writing standalone A2A server code or giving up per-agent access control. You'll learn when to pick the managed A2A proxy versus v1 streamAssist, configure least-privilege Identity and Access Management (IAM), and invoke your registered agent using runnable curl, Python, and ADK code, or jump straight to the official A2A endpoint guide.</p>
+<p>Right after launch, almost every engineering team hears the same next request from the business: "Can our other apps call this agent too?". <span style="font-size:13px;">(Related: <a href="breaking-sovereignty-you-can-verify-how-microsoft-and-intel-build-401567.html" style="color:#2563eb; font-weight:600;">Breaking: Sovereignty you can verify: How Microsoft and...</a>)</span></p>
+<p>In a recent development, teams don't want to deploy and maintain a duplicate copy of the agent just for API callers. At the same time, calling the underlying runtime directly bypasses the per-agent sharing controls, centralized visibility, and governance you configured in Gemini Enterprise.</p>
+<p id="sec-mid-390630">In this guide, you'll see how Gemini Enterprise and the open Agent2Agent (A2A) protocol solve this without writing standalone A2A server code or giving up per-agent access control. You'll learn when to pick the managed A2A proxy versus v1 streamAssist, configure least-privilege Identity and Access Management (IAM), and invoke your registered agent using runnable curl, Python, and ADK code, or jump straight to the official A2A endpoint guide. <span style="font-size:13px;">(Related: <a href="how-to-test-android-apps-on-windows-a-practical-guide-to-emulator-401565.html" style="color:#2563eb; font-weight:600;">How to Test Android Apps on Windows: A Practical Guide ...</a>)</span></p>
 <p>The Agent2Agent (A2A) protocol gives applications and multi-agent systems a standard way to exchange structured messages over HTTPS. Many developers assume adopting A2A means wrapping their Python ADK agent inside a standalone A2A server, managing an AgentCard endpoint, and deploying another service.</p>
 <p>In Gemini Enterprise, you don't have to.</p>
 <p id="sec-end-390630">In a recent development, custom agents registered in Gemini Enterprise (including ADK agents hosted on Agent Runtime on Gemini Enterprise Agent Platform, remote A2A agents, and Dialogflow agents) and Workflow Builder chat agents (lowCodeAgentDefinition) are A2A-compatible by default. Gemini Enterprise automatically exposes a managed A2A proxy speaking A2A protocol version 0.3.0 over HTTP+JSON under the /v1 path prefix in front of each registered agent (figure 1).</p>
@@ -179,20 +179,20 @@
     <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
         <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
         
-        <a href="tech-report-panzura-opens-enterprise-file-systems-to-ai-agents-wi-386770.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #386770. Tech Report: Panzura opens enterprise file systems to AI agents with real-time security
+        <a href="industry-news-securing-machine-to-machine-access-to-gemini-enterp-401443.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401443. Industry News: Securing machine-to-machine access to Gemini Enterprise agents
         </a>
         
-        <a href="securing-machine-to-machine-access-to-gemini-enterprise-agents-380305.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380305. Securing machine-to-machine access to Gemini Enterprise agents
+        <a href="breaking-how-to-build-ai-agents-with-python-fastapi-and-enterpris-401469.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401469. Breaking: How to Build AI Agents With Python, FastAPI, and Enterprise APIs
         </a>
         
-        <a href="tech-report-build-a-gemini-4-neon-tool-calling-loop-in-nodejs-380187.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #380187. Tech Report: Build a Gemini 4 Neon Tool-Calling Loop in Node.js
+        <a href="build-a-gemini-4-neon-tool-calling-loop-in-nodejs-401400.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #401400. Build a Gemini 4 Neon Tool-Calling Loop in Node.js
         </a>
         
-        <a href="gemini-agent-in-the-gemini-app-is-a-latest-continuous-chat-that-p-390820.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
-            📰 #390820. ‘Gemini agent’ in the Gemini app is a latest continuous chat that proactively messages you
+        <a href="tech-report-the-secret-of-tomorrow-moving-beyond-flat-design-to-i-400835.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #400835. Tech Report: The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences
         </a>
         
     </div>
